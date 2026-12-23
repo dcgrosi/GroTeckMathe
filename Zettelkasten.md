@@ -1,0 +1,60 @@
+# Das Zettelkasten-Prinzip
+
+**Wurzel:** Dennis C. Großer · Aufgenommen ins Repository am 23. Dezember 2026 · **Dokumentation des Arbeitsprinzips — keine fachliche Aussage.**
+
+Das Zettelkasten-Prinzip ist die Ordnung hinter allem: hinter den Büchern, den Notizen, der Fachlandkarte — und jetzt auch hinter diesem Repository. Es ist kein Mathematiksatz und kein Bauteil. Es ist die Regel, wie Wissen behandelt wird, damit es später noch zu prüfen ist.
+
+## Die Regeln des Zettelkastens
+
+1. **Jeder Zettel trägt eine Kennung und ein Datum.** Wann etwas festgehalten wurde, steht am Zettel; wann das Erlebnis war, kann früher liegen. Beides wird nicht vermischt.
+2. **Originale werden nie überschrieben — nur angehängt.** Das ist R5. Eine Korrektur steht datiert daneben; die alte Fassung bleibt als veraltet erhalten. Neue Fassungen verweisen zurück.
+3. **Pro Original eine Ablagestelle.** Fachübergreifende Quellen werden per Verweis verbunden, nicht kopiert. Alte Register werden nicht überschrieben.
+4. **Fehlt die Quelle, wird die Lücke benannt — nicht gefüllt.** Eine benannte Lücke ist Information; eine gefüllte Lücke ist eine Behauptung.
+5. **Nicht alles wissen — wissen, wo es steht.** Das Register trägt das Wiederfinden; das Gedächtnis darf ruhig lückenlos bis 3.789 Seiten sein oder nicht.
+
+Die verwandte Denktradition ist der klassische Zettelkasten (etwa der von Niklas Luhmann): Karteikarten, Nummern, Verweise, ein Kasten, der mitwächst. Dennis' Kasten ist eine eigene Fassung dieser Idee — mit Kennungen, Bänden, Registern und jetzt dem Repository als Anbau.
+
+## Die Zahlen des Kastens (aus dem Bestand, Stand 12.–14.12.2026)
+
+- **20.365 redaktionelle Kennungen** aus **48 Quelldateien** im Zettelregister — davon 11.371 für weitere Bandfassungen.
+- Der Teil `04_Mathe_und_NotebookLM` des Registers: **399 Einträge** aus zwei Dateien.
+- Die Werkausgabe: **7 Bände, 3.789 Seiten**, 15.781.333 Byte — einschließlich des Zuwachses vom 28. November.
+- Die Kennungen markieren Fundstellen; sie sind keine Zählung verschiedener Ideen.
+
+## Wie eine Zeile ihre Herkunft trägt
+
+In Dennis' Registern trägt jede Zeile ein Zeichen für ihre Herkunft und ihren Stand:
+
+- **[B]** — Originalaussage von Dennis (aus Spracheingabe oder Buch).
+- **[P]** — geprüfter/rechnerischer Stand (nachgerechnet, belegt).
+- **[M]** — Anschluss oder Modell (Arbeitsfassung, nicht bestätigt).
+
+Dazu Fundstellen-Kennungen wie `Z-ae6531517424` (Zettel-Kennung mit Band- und Seitenangabe). Ein Beispiel aus dem Bestand: Band 6, PDF-S. 12–13, Hauptband Zeile 159, Kennung `Z-ae6531517424` — der Vermerk vom 3. November über Luna. Wer die Zeile prüfen will, hat Band, Seite, Zeile und Kennung — und muss niemandem glauben.
+
+## Wie das Prinzip in diesem Haus weiterlebt
+
+- **R5 gilt auch hier:** Jede Änderung kommt als eigener Eintrag (Pull Request); nichts wird überschrieben; jedes Datum bleibt sichtbar.
+- **Das Forschungsregister** ist der Zettelkasten-Index des Hauses: jede Einheit mit Ort und ehrlichem Status.
+- **Nachpruefen.md** ist die Zettel-Prüfung: jede Aussage so abgelegt, dass sie gegengeprüft werden kann statt geglaubt.
+- **Die Lücken bleiben stehen:** die 31 offenen Querfragen, die offenen Anschlüsse der Fachlandkarte, die Grenz-Abschnitte in jedem Dokument — benannt, nicht gefüllt.
+
+## Die anderen Wissenschaften — die sechs fachlichen Querwege
+
+Vom 18.12.2026 (Nachtrag „Gegenseitige Registereingänge"): sechs fachliche Querwege verbinden die Mathematik mit den anderen Wissenschaften — als **dokumentarische Suchbeziehungen, keine technische Integration und keine neue Freigabe**; die Rückverweise aus diesen Dateien sind noch offen:
+
+- [Wissenschaft](https://drive.google.com/file/d/1XCkqzm7h2Lsjlrl2FYTf-6Oh_mf9mDEa/view)
+- [Mathematik](https://drive.google.com/file/d/1zcT_JHp6SBybzG0gWVQ3w45_eUa0bxvb/view)
+- [Quellen](https://drive.google.com/file/d/1k_s91aq8yQuvJUtwiQF-qLe5EjY0yXZP/view)
+- [Buchwege](https://drive.google.com/file/d/1Xm8d_umjR_bXgp6NjLomNS9JoWqoQ5wM/view)
+- [Parallelverarbeitung](https://drive.google.com/file/d/1o4r-RS4CaH7B4Ev1G0WaLHYfjslFkHfH/view)
+- [Blitz](https://drive.google.com/file/d/11994XZJWHqdjeMXDkGnJBoIMe0z1yvUK/view)
+
+Dazu die weiterlaufenden Verbindungen: [Luna — Originalmodule und Prüfungen](https://docs.google.com/document/d/1-bzG5Nri9lvXpLPz-5x-SYSPDmAjAKCtgFiPwnLWIl8/edit) und [App-Zugänge — Entwicklung und Transport](https://docs.google.com/document/d/1w9lRtrT0jenvan57dzaMaA4diFSn7ZKQ81ZXSNRpi74/edit). Die Fachknoten der anderen Wissenschaften (27 Fächer) sind im Kreuznetz-Kapitel: `Wissenschaftsraetsel.md`.
+
+## Grenze — so bleibt es
+
+Das Prinzip garantiert Ordnung, Herkunft und Prüfbarkeit — **keine fachliche Richtigkeit.** Ein sauber geführter Zettelkasten kann falsche Behauptungen genauso sauber führen wie richtige; deshalb trennt er sie mit Statusmarken, und deshalb stehen die Grenzen in jedem Dokument mit Absicht.
+
+## Herkunft
+
+Zusammengetragen aus dem Bestand: Zettelregister (12.12.2026, siehe Luna-Nachtrag „Warum die sieben Rätsel"), Werkausgabe-Zählung (14.12.2026, „Drei Bücher, ein Register"), Ablage- und Arbeitsregeln (Mathematik-Arbeitsregister 16.12.2026, Abschnitt 4), Nachtrag „Gegenseitige Registereingänge" (18.12.2026). Aufnahme und Ordnung dieser Seite: 23.12.2026. Originale blieben unverändert (R5).
