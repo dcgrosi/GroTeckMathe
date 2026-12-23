@@ -9,6 +9,9 @@ Forschungsstand: 23. Dezember 2026
 ## Die Sprache von vorn
 Neu hier? Das [Glossar](Glossar.md) erklärt in ein bis zwei Sätzen jeden Begriff der Sprache — von Unterschied, Bezug und Wechselwirkung über Kugel, Kette, Schatten und Bausteine bis zu FORM, TÜR und R5, jeweils mit dem Ort des Beweises.
 
+## Hausordnung
+Dieses Haus hat zwei Ansichten, und beide müssen angenehm passen: die **Menschenansicht** — diese Seite, das Glossar, die Startseite, alles zum Lesen — und die **Maschinenansicht** — Zweige, Beweisläufe, Freigaben, alles zum Nachrechnen. Der Hauptschalter (`main`) bleibt tief: Nichts kommt direkt hinein, alles nur über eine Freigabe. Die Freigabe-Sprache ist einfach — der Hausmeister sagt, was er gebaut hat, und Dennis sagt „gib frei".
+
 ## Gegenstand
 Untersuchung mathematischer Beziehungen, Spiegelungen, geschlossener Wege und der Rekonstruktion von Ausgangszuständen.
 
