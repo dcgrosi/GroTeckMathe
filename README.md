@@ -18,6 +18,9 @@ Acht Kugel-Sätze (Kugel.lean): Die Kugel liegt auf der 5, der Mitte des Zahlenr
 ## Dritte Forschungseinheit
 Sechs Ring-Sätze (Ringpruefung.lean): Die Ringprüfung vom 14.12.2026 ist nicht nur nachgerechnet, sondern als Beweis formalisiert. Maschinell geprüft in Lean: der Ringschluss an allen 24 Plätzen, die genau vier Paare (2/2, 3/6, 5/8, 9/9), alle 24 Drehstellungen der Treffer-Tabelle, die zwei lückenlosen Spiegelachsen 4/16 und 10/22 mit entgegengesetzter Phase, und die Schattenprobe mit Treffern bei Schritt 1, 19, 25 und 43. Alle sechs Sätze ohne Grundaxiome bewiesen.
 
+## Vierte Forschungseinheit
+Vierzehn Schattenkugel-Sätze (Schattenkugel.lean): Die Negative Welt als Spiegelbild der Lichtwelt. Zwei Kugeln, +5 und −5, ruhen je in ihrer Welt; jede Seite spiegelt in sich, kein Zahl verlässt seine Welt. Der Gegensatz-Satz: die Schattenwelt spiegelt überall das Entgegen­gesetzte, S−(−x) = −S+(x). Der Naht-Befund: an der Grenze bricht die Eindeutigkeit — +10 und −10 spiegeln beide auf die Null (Bruch-Satz), und die Null hat zwei widersprüchliche Spiegelpartner (Doppeltür-Satz). Die Schattenwelt ist vollwertig, aber die Nahtstelle verliert die Rückfrage „woher kommst du?". Alle Sätze mit Lean bewiesen (23. Dezember 2026), nur die Grundaxiome.
+
 ## Unabhängige Nachprüfungen
 [Nachpruefung-Ringpruefung-2026-12-23.md](Nachpruefung-Ringpruefung-2026-12-23.md): Die Ringprüfung vom 14.12.2026 (24er-Ring, vier Paare, Dreh-Tabelle, Spiegelachsen, Schattenprobe, Schattenbewegung) wurde am 23.12.2026 mit eigenem Prüfprogramm unabhängig nachgerechnet. Alle Werte bestätigt, keine Abweichung.
 
