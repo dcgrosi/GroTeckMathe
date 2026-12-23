@@ -49,6 +49,8 @@ Alle Einheiten: nur die Grundaxiome von Lean (propext, Classical.choice, Quot.so
 | Die Collatz-Vermutung | Die Kette, die ihren Schritt vom Unterschied nimmt | 23.12.2026 | `Millennium/Collatz-Vermutung.md` | Übersetzung + Probe, kein Beweis |
 | Die Goldbach-Vermutung | Der Rückweg der Addition mit unteilbaren Bausteinen | 23.12.2026 | `Millennium/Goldbach-Vermutung.md` | Übersetzung + Probe, kein Beweis |
 | Die Primzahlzwillinge | Das Lücken-Rätsel; die Mitte der Lücke gehört der 6 | 23.12.2026 | `Millennium/Primzahlzwillinge.md` | Übersetzung + Probe + 1 bewiesener Lücken-Satz; Unendlichkeit offen |
+| Die Wissenschafts-Rätsel | Das Kreuznetz: 351 Fachpaare, 27 Fachknoten, 10 Suchgruppen, 31 offene Querfragen | 09.12.2026 | `Wissenschaftsraetsel.md` | Dokumentation der Karte; Suchbezüge, keine Wirknachweise |
+| Das Zettelkasten-Prinzip | Kennung und Datum je Zettel, R5, Lücken benennen; sechs Querwege zu den anderen Wissenschaften | Bestand 12.–18.12.2026 | `Zettelkasten.md` | Dokumentation des Arbeitsprinzips |
 
 ## Was bewusst draußen bleibt
 
