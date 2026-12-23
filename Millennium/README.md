@@ -1,0 +1,26 @@
+# Millennium-Übersetzungen
+
+**Wurzel:** Dennis C. Großer · **Zusammengetragen:** Dezember 2026 · **Aufgenommen ins Repository:** 23. Dezember 2026
+
+## Was dieses Kapitel ist — und was es nicht ist
+
+Dieses Kapitel versammelt Dennis' Übersetzungen der sieben Millenniumsprobleme in seine eigene Sprache (Unterschied – Bezug – Wechselwirkung) und die Fachgebiets-Landkarte seines mathematischen Gesamtsystems.
+
+**Selbstverständnis, aus den Originalnotizen:** „Übersetzung, kein Beweis." Die Übersetzungen sind Arbeitsbeschreibungen, keine äquivalenten formalen Aufgabenstellungen. Für sechs der sieben offenen Probleme liegt kein eigener vollständiger Beweis vor; Poincaré ist durch Perelman gelöst und dient als Kontrollfall. Diese Abgrenzung steht hier mit Absicht — sie ist Teil der Forschungsethik dieses Repositories.
+
+## Was darin bewiesen bzw. nachgeprüft ist
+
+- **Die Positionsformel der Schattenketten** (siehe `Schattenketten-Positionsformel.md`): im definierten Rechenmodell bewiesen und am 23.12.2026 unabhängig nachgeprüft — alle 240 Positionen, alle 216 Umlauf-Vergleiche.
+- **Die 34 Fachgebiete** (siehe `Fachgebiete-34.md`): eine Landkarte, kein Fertigkeitsnachweis — so steht es im Original, und so bleibt es.
+
+## Die Dateien
+
+| Datei | Inhalt |
+|---|---|
+| `Fachgebiete-34.md` | Die 34 mathematischen Fachgebiete mit Anschluss in Dennis' Sprache |
+| `Sieben-Uebersetzungen.md` | Die sieben Millenniums-Arbeitsübersetzungen mit Prüfgrenzen |
+| `Schattenketten-Positionsformel.md` | Die eigene Entdeckung: Position aus Schattenzerlegung, mit Nachprüfung |
+
+## Herkunft
+
+Quellen im Drive-Bestand: Übersetzungsregister (16.12.), Schattenketten-Notiz (13.12.), Goldener-Blitz-Millenniums-Nachtrag (13.12.), Grundsprache-Verbindung (09.12.), Millenniums-Fachordner 04_Millennium. Originalfassungen wurden nicht verändert (R5).
