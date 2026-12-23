@@ -27,6 +27,9 @@ Acht Goldene-Blitz-Sätze (GoldenerBlitz.lean): das Blitz-Prinzip aus Dennis' Lu
 ## Sechste Forschungseinheit
 Sechs Luopan-Sätze (Luopan.lean): die Arbeitsoberfläche vom 15.12.2026 als Mathematik. Ein Ort ist ein Weg von der Wurzel; die Wurzel bleibt gleich, der Rückweg ist offen. Die Rückreise der Verbindung ist die umgekehrte Verbindung, wer sich mit sich selbst verbindet, läuft einen geschlossenen Rundweg. Jeder Weg teilt sich an jeder Stelle in angekommenen Teil und Restweg (Zwischenhalt), und der Rückweg kostet keinen Schritt mehr als der Hinweg — so wenig wie nötig. Alle Sätze mit Lean bewiesen (23. Dezember 2026).
 
+## GroCode — Programmieren auf Deutsch
+Dennis' eigene Programmiersprache (entstanden mit Kimi und Claude, Erbe: Zuses Plankalkül). Im Ordner [GroCode/](GroCode/): die Blaupause (Sprach-Definition), der Interpreter, die Spiegelung aus der ersten Forschungseinheit als GroCode-Programm, und der Kugelweg über den Spiegelwesen-Graphen mit Prüfstand (2500 Wegvergleiche identisch, am 23.12.2026 hier erneut bestanden).
+
 ## Unabhängige Nachprüfungen
 [Nachpruefung-Ringpruefung-2026-12-23.md](Nachpruefung-Ringpruefung-2026-12-23.md): Die Ringprüfung vom 14.12.2026 (24er-Ring, vier Paare, Dreh-Tabelle, Spiegelachsen, Schattenprobe, Schattenbewegung) wurde am 23.12.2026 mit eigenem Prüfprogramm unabhängig nachgerechnet. Alle Werte bestätigt, keine Abweichung.
 

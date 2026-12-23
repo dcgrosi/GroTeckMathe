@@ -1,0 +1,25 @@
+# Wegentscheidung: Datenanschluss liefert geordnete Nachbarn und Warteschlange.
+FUNKTION vorhanden(x):GIB FALSCH.
+FUNKTION beginnen(x):GIB FALSCH.
+FUNKTION offen():GIB FALSCH.
+FUNKTION naechster():GIB NICHTS.
+FUNKTION anzahl(x):GIB 0.
+FUNKTION nachbar(x,i):GIB NICHTS.
+FUNKTION besucht(x):GIB FALSCH.
+FUNKTION einreihen(x,y):GIB FALSCH.
+FUNKTION kugelweg(wurzel,start,ziel,erlaubt):(
+ durchlass(wurzel,WAHR,vorhanden(start) UND vorhanden(ziel),erlaubt,WAHR)⇒tor.
+ WENN NICHTtor=„WEITER“:GIB tor.
+ beginnen(start).
+ SOLANGE offen():(
+ naechster()⇒punkt.
+ WENN punkt=ziel:GIB„FUND“.
+ 0⇒nummer.
+ SOLANGE nummer<anzahl(punkt):(
+ nachbar(punkt,nummer)⇒gegen.
+ WENN NICHTbesucht(gegen):einreihen(gegen,punkt).
+ nummer+1⇒nummer.
+ ).
+ ).
+ GIB„LUECKE“.
+).
