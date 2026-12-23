@@ -1,0 +1,17 @@
+# Spiegelung S(x) = 10 - x, Raum 1 bis 9, Kugel auf der 5.
+# Erste Forschungseinheit von GroTeckMathe, hier in GroCode.
+
+FUNKTION spiegel(x):GIB 10-x.
+
+DRUCKE„Spiegel von 1: “+spiegel(1).
+DRUCKE„Spiegel von 5: “+spiegel(5).
+DRUCKE„Spiegel von 9: “+spiegel(9).
+
+# Rückweg: zweimal spiegeln gibt den Ausgangspunkt
+FUNKTION rueckweg(x):GIB spiegel(spiegel(x)).
+DRUCKE„Rückweg von 3: “+rueckweg(3).
+
+# Die Kugel: die 5 bleibt stehen
+WENN spiegel(5)=5:DRUCKE„Die Kugel liegt auf der 5 und bleibt liegen.“.SONST:DRUCKE„Fehler.“.
+
+GROTECK.
