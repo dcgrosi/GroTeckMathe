@@ -28,6 +28,8 @@ Alle Einheiten: nur die Grundaxiome von Lean (propext, Classical.choice, Quot.so
 | GroCode-Probe | 2500 Wegvergleiche, 3 Sperr-/Lückenproben | Identisch bestanden | 18.12.2026, erneut am 23.12.2026 |
 | Kette.gro | 48 Schritte der Kette bei 9 | Paar (2,3) kehrt genau bei 24 und 48 zurück | 23.12.2026 |
 | Collatz-Probe | Alle Startwerte 1 bis 1.000.000 | Alle erreichen die 1; längste Kette 524 Schritte bei 837799 | 23.12.2026 (Probe, kein Beweis) |
+| Goldbach-Probe | Alle geraden Zahlen 4 bis 1.000.000 | Alle als Summe zweier Primzahlen | 23.12.2026 (Probe, kein Beweis) |
+| Zwillinge-Probe | Alle Paare mit Lücke 2 unter 1.000.000 | 8.169 Paare; alle Mittenzahlen durch 6 teilbar | 23.12.2026 (Probe + bewiesener Lücken-Satz) |
 
 ## Die Übersetzungen und Dokumente (Übersetzung, kein Beweis)
 
@@ -45,6 +47,8 @@ Alle Einheiten: nur die Grundaxiome von Lean (propext, Classical.choice, Quot.so
 | GroCode-Gegencheck | GroCode gegen die Fachliteratur | 16.11.2026 | `GroCode/Wissenschaftlicher-Gegencheck.md` | Urteil B: Kern bestätigt, nichts im Widerspruch |
 | Grundsprache als Sprachregister | Jeder Begriff in ein bis zwei Sätzen | 23.12.2026 | `Glossar.md` | Register |
 | Die Collatz-Vermutung | Die Kette, die ihren Schritt vom Unterschied nimmt | 23.12.2026 | `Millennium/Collatz-Vermutung.md` | Übersetzung + Probe, kein Beweis |
+| Die Goldbach-Vermutung | Der Rückweg der Addition mit unteilbaren Bausteinen | 23.12.2026 | `Millennium/Goldbach-Vermutung.md` | Übersetzung + Probe, kein Beweis |
+| Die Primzahlzwillinge | Das Lücken-Rätsel; die Mitte der Lücke gehört der 6 | 23.12.2026 | `Millennium/Primzahlzwillinge.md` | Übersetzung + Probe + 1 bewiesener Lücken-Satz; Unendlichkeit offen |
 
 ## Was bewusst draußen bleibt
 
