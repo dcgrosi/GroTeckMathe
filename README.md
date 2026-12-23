@@ -50,6 +50,8 @@ Rätsel 9 (Datei `Collatz.lean` und [Millennium/Collatz-Vermutung.md](Millennium
 
 ## Die kleinen Rätsel
 Neben den großen stehen die klassischen kleinen: die **Goldbach-Vermutung** (der Rückweg der Addition: jede gerade Zahl ab 4 als Summe zweier Primzahlen — Übersetzung und Probe bis 1.000.000, siehe [Millennium/Goldbach-Vermutung.md](Millennium/Goldbach-Vermutung.md)) und die **Primzahlzwillinge** (das Lücken-Rätsel — Übersetzung, Probe mit 8.169 Paaren unter 1.000.000, und als Beweis der Lücken-Satz `zwilling_mitte_sechs` in `Zwillinge.lean`: die Mitte der Lücke gehört der 6; siehe [Millennium/Primzahlzwillinge.md](Millennium/Primzahlzwillinge.md)). Die Vermutungen selbst bleiben offen und werden nicht beansprucht.
+## Die Wissenschafts-Rätsel
+Neben den Mathe-Rätseln der Kreuznetz-Flügel: [Wissenschaftsraetsel.md](Wissenschaftsraetsel.md) — das Wissenschaftskreuznetz vom 09.12.2026: 351 Fachpaare über 27 Fachknoten (Physik, Biologie, Musik, Psychologie, Recht, Astronomie …), verdichtet zu zehn Suchgruppen, mit den Frageformulierungen als Rätseln („Rhythmus, Zeichen und Bedeutung", „Schall und musikalische Wahrnehmung", „Neuronale Rückmeldung und Gedächtnismodelle", „Falsifikation und Software-Gegenprobe" …) und 31 offenen Querfragen. Dokumentation der Karte — Suchbezüge, keine bewiesenen Wirkungen; die 31 offenen Fragen bleiben offene Fragen.
 
 ## Unabhängige Nachprüfungen
 **Nicht glauben, nachrechnen:** [Nachpruefen.md](Nachpruefen.md) zeigt, wie jeder alle Beweise und Proben in fünf Minuten selbst laufen lässt. Alles auf einen Blick mit Datum und ehrlichem Status: [Forschungsregister.md](Forschungsregister.md).
