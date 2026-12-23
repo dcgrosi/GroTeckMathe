@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>GroCode | Programmieren auf Deutsch</title><style>
+*{box-sizing:border-box}body{margin:0;background:#101820;color:#eef5fa;font:17px system-ui,sans-serif}main{max-width:760px;margin:auto;padding:28px 20px}h1{font-size:clamp(36px,8vw,64px);color:#69c8ff;margin:20px 0}a{color:#89d5ff}p{line-height:1.6}textarea,pre,button,select{width:100%;font:inherit;padding:14px;border-radius:10px}textarea,pre,select{background:#203247;color:#fff;border:1px solid #55728b}textarea{font-family:monospace;min-height:180px}pre{white-space:pre-wrap;overflow-wrap:anywhere;min-height:90px}button{background:#ffad55;color:#152333;border:0;font-weight:bold;margin:12px 0;cursor:pointer}button:disabled{opacity:.6}label{display:block;margin:16px 0 8px}small{color:#b4c8db}header{font-weight:bold;color:#69c8ff}header span{color:#ff9b32}
+</style></head><body><main><header>Gro<span>Teck</span> · KiBi Spezial</header><p><a href="../index.html">Zurück zur Forschung</a></p><h1>GroCode</h1><h2>Programmieren auf Deutsch</h2><p>Schreibe dein eigenes Programm und führe es direkt im Browser aus. Der vorhandene GroCode-Interpreter wird unverändert verwendet.</p>
+<label for="beispiel">Beispiel auswählen</label><select id="beispiel"><option value="0">Rechnen und goldener Schnitt</option><option value="1">Punkt vor Strich</option><option value="2">Wiederholung</option><option value="3">Fehlerprobe: Teilen durch null</option></select>
+<label for="eingabe">Dein GroCode-Programm</label><textarea id="eingabe" spellcheck="false" autocapitalize="off" autocomplete="off">DRUCKE 2+3.
+DRUCKE 1000*0.381966.</textarea><button id="start">Programm ausführen</button><button id="stopp" hidden>Ausführung abbrechen</button><h2>Ausgabe</h2><pre id="ausgabe" aria-live="polite">Bereit. Beim ersten Start ist eine Internetverbindung erforderlich.</pre><p><small>Die Programme werden auf deinem Gerät ausgeführt. Die Seite lädt die Python-Laufzeit Pyodide und den festgelegten öffentlichen GroCode-Quellstand. Sie sendet deine Programme nicht an einen Ausführungsserver. Die ursprüngliche Browserprobe wurde auf Android erprobt; diese überarbeitete Fassung muss noch im Browser nachgeprüft werden.</small></p><p><a href="https://github.com/dcgrosi/GroTeckMathe/blob/a3790e49679e62175deccee79832ba05f0080adc/GroCode/grocode-interpreter-2026-12-09.py">Verwendeter Originalquellcode</a></p></main>
+<script>
+const beispiele=["DRUCKE 2+3.\nDRUCKE 1000*0.381966.","DRUCKE 2+3+3*1888+9325.","1⇒zaehler.\nSOLANGE zaehler<=3:DRUCKE zaehler,zaehler+1⇒zaehler.","DRUCKE 1/0."];
+const eingabe=document.getElementById("eingabe"), ausgabe=document.getElementById("ausgabe"), start=document.getElementById("start"), stopp=document.getElementById("stopp");
+document.getElementById("beispiel").onchange=e=>eingabe.value=beispiele[Number(e.target.value)];
+let arbeiter,frist;
+function ende(){clearTimeout(frist);start.disabled=false;stopp.hidden=true;}
+function abbruch(text){if(arbeiter)arbeiter.terminate();arbeiter=null;ausgabe.textContent+="\n"+text;ende();}
+stopp.onclick=()=>abbruch("Ausführung abgebrochen.");
+const quelltext=`
+let py;
+self.onmessage=async e=>{
+try{
+if(!py){
+importScripts("https://cdn.jsdelivr.net/pyodide/v0.27.7/full/pyodide.js");
+const p=await loadPyodide({indexURL:"https://cdn.jsdelivr.net/pyodide/v0.27.7/full/"});
+const r=await fetch("https://raw.githubusercontent.com/dcgrosi/GroTeckMathe/a3790e49679e62175deccee79832ba05f0080adc/GroCode/grocode-interpreter-2026-12-09.py");
+if(!r.ok)throw Error();
+p.globals.set("original",await r.text());
+await p.runPythonAsync("gro = {'__name__': 'grocode_browser'}\\nexec(compile(original, 'grocode-original.py', 'exec'), gro)");
+py=p;
+}
+self.postMessage({art:"bereit"});
+py.setStdout({batched:s=>self.postMessage({art:"ausgabe",text:s})});
+py.globals.set("eingabe",e.data);
+await py.runPythonAsync("try:\\n gro['ausführen'](eingabe)\\nexcept gro['GroFehler'] as fehler:\\n print('Fehler: '+str(fehler))");
+self.postMessage({art:"ende"});
+}catch(e){self.postMessage({art:"fehler"});}
+};
+`;
+start.onclick=()=>{
+start.disabled=true;stopp.hidden=false;ausgabe.textContent="Laufzeit und Programm werden vorbereitet…";
+try{
+if(!arbeiter){const adresse=URL.createObjectURL(new Blob([quelltext],{type:"text/javascript"}));arbeiter=new Worker(adresse);URL.revokeObjectURL(adresse);}
+arbeiter.onmessage=e=>{const d=e.data;if(d.art==="bereit")ausgabe.textContent="";else if(d.art==="ausgabe"){if(ausgabe.textContent.length>30000){abbruch("Ausgabegrenze erreicht.");return;}ausgabe.textContent+=d.text+"\n";}else if(d.art==="ende"){ausgabe.textContent+="\nAusführung beendet.";ende();}else abbruch("Die Ausführung ist fehlgeschlagen. Prüfe die Eingabe und die Internetverbindung.");};
+arbeiter.onerror=()=>abbruch("Die Browserlaufzeit konnte nicht gestartet werden.");
+frist=setTimeout(()=>abbruch("Zeitgrenze erreicht. Das Programm wurde angehalten."),90000);
+arbeiter.postMessage(eingabe.value);
+}catch(e){abbruch("Die Browserlaufzeit konnte nicht gestartet werden.");}
+};
+</script></body></html>
