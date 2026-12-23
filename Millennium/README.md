@@ -21,6 +21,7 @@ Dieses Kapitel versammelt Dennis' Übersetzungen der sieben Millenniumsprobleme 
 | Datei | Inhalt |
 |---|---|
 | `Universalformel.md` | Die Universalformel C = F(A,B): Formel, Reihenfolge, kleinste Rechenprobe, Grenzen |
+| `Grundsprache-Modulverbindung.md` | Die Grundsprache als Verbindung der Module: FORM in jeder Box, Fachsprache im Inhalt (09.12.2026) |
 | `ABC-Vermutung.md` | Die ABC-Vermutung im Beziehungsnetzwerk: Referat vom 9.12.2026 |
 | `Fachgebiete-34.md` | Die 34 mathematischen Fachgebiete mit Anschluss in Dennis' Sprache |
 | `Fachgebiete-Nachtrag.md` | Übersetzung der sechs S-Gebiete und der fünf offenen Anschlüsse (23.12.2026) |
