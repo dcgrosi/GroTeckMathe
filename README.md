@@ -39,4 +39,7 @@ Millennium-Übersetzungen (Ordner [Millennium/](Millennium/)): die sieben Millen
 ## Wissenschaftlicher Anspruch
 Originalaussagen, mathematische Beweise, Rechenproben, Interpretationen und offene Forschungsfragen werden getrennt. Keine Lösung offener Millenniumsprobleme wird beansprucht.
 
+## GroTeck auf YouTube
+Erklärungen, Einblicke und Videos zum Projekt gibt es auf dem [GroTeck-YouTube-Kanal @GroTube84](https://www.youtube.com/@GroTube84).
+
 GroTeck · Unterschied · Bezug · Wechselwirkung
