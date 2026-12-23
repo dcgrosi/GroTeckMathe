@@ -53,6 +53,9 @@ Neben den großen stehen die klassischen kleinen: die **Goldbach-Vermutung** (de
 ## Die Wissenschafts-Rätsel
 Neben den Mathe-Rätseln der Kreuznetz-Flügel: [Wissenschaftsraetsel.md](Wissenschaftsraetsel.md) — das Wissenschaftskreuznetz vom 09.12.2026: 351 Fachpaare über 27 Fachknoten (Physik, Biologie, Musik, Psychologie, Recht, Astronomie …), verdichtet zu zehn Suchgruppen, mit den Frageformulierungen als Rätseln („Rhythmus, Zeichen und Bedeutung", „Schall und musikalische Wahrnehmung", „Neuronale Rückmeldung und Gedächtnismodelle", „Falsifikation und Software-Gegenprobe" …) und 31 offenen Querfragen. Dokumentation der Karte — Suchbezüge, keine bewiesenen Wirkungen; die 31 offenen Fragen bleiben offene Fragen.
 
+## Das Zettelkasten-Prinzip
+Die Ordnung hinter allem: [Zettelkasten.md](Zettelkasten.md) — Kennung und Datum je Zettel, Originale nie überschrieben (R5), Lücken benannt statt gefüllt, und die Regel: nicht alles wissen, sondern wissen, wo es steht. 20.365 Kennungen aus 48 Quelldateien im Zettelregister, 7 Bände mit 3.789 Seiten — und die sechs fachlichen Querwege zu den anderen Wissenschaften (Wissenschaft, Mathematik, Quellen, Buchwege, Parallelverarbeitung, Blitz) als dokumentarische Suchbeziehungen.
+
 ## Unabhängige Nachprüfungen
 **Nicht glauben, nachrechnen:** [Nachpruefen.md](Nachpruefen.md) zeigt, wie jeder alle Beweise und Proben in fünf Minuten selbst laufen lässt. Alles auf einen Blick mit Datum und ehrlichem Status: [Forschungsregister.md](Forschungsregister.md).
 [Nachpruefung-Ringpruefung-2026-12-23.md](Nachpruefung-Ringpruefung-2026-12-23.md): Die Ringprüfung vom 14.12.2026 (24er-Ring, vier Paare, Dreh-Tabelle, Spiegelachsen, Schattenprobe, Schattenbewegung) wurde am 23.12.2026 mit eigenem Prüfprogramm unabhängig nachgerechnet. Alle Werte bestätigt, keine Abweichung.
