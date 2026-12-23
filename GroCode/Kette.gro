@@ -1,0 +1,22 @@
+# Die Kette 2,3,5,8,... und ihr 24er-Rhythmus, hier in GroCode.
+# Nach Ringpruefung.lean: die Reste bei 9 kehren nach 24 Schritten zurueck.
+# Ohne Modulo: zwei Reste sind je hoechstens 9, ihre Summe hoechstens 18,
+# also reicht ein einziges Wegnehmen von 9.
+
+2⇒a.
+3⇒b.
+0⇒schritt.
+0⇒treffer.
+DRUCKE„Die Kette bei 9, 48 Schritte: “.
+SOLANGE schritt<48:(
+ DRUCKE a.
+ WENN a=2 UND b=3:treffer+1⇒treffer.
+ a+b⇒z.
+ WENN z>9:z-9⇒z.
+ b⇒a.
+ z⇒b.
+ schritt+1⇒schritt.
+).
+DRUCKE„Paare (2,3) getroffen in 48 Schritten: “+treffer.
+WENN treffer=2:DRUCKE„Der 24er-Rhythmus laeuft: nach 24 Schritten steht wieder 2,3.“.SONST:DRUCKE„Abweichung gefunden!“.
+GROTECK.
