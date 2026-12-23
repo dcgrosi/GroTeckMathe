@@ -27,6 +27,7 @@ Dieses Kapitel versammelt Dennis' Übersetzungen der sieben Millenniumsprobleme 
 | `Fachgebiete-Nachtrag.md` | Übersetzung der sechs S-Gebiete und der fünf offenen Anschlüsse (23.12.2026) |
 | `Sieben-Uebersetzungen.md` | Die sieben Millenniums-Arbeitsübersetzungen mit Prüfgrenzen |
 | `Schattenketten-Positionsformel.md` | Die eigene Entdeckung: Position aus Schattenzerlegung, mit Nachprüfung |
+| `Collatz-Vermutung.md` | Rätsel 9: die Kette, die ihren Schritt vom Unterschied nimmt — Übersetzung, Rechenprobe (1.000.000 Startwerte), Lean-Probe; offen bleibt offen |
 
 ## Herkunft
 

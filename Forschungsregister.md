@@ -27,6 +27,7 @@ Alle Einheiten: nur die Grundaxiome von Lean (propext, Classical.choice, Quot.so
 | Positionsformel | Alle 240 Positionen, alle 216 Umlauf-Vergleiche (+12) | Alles bestätigt | 23.12.2026 (Abschnitt 6 der Notiz) |
 | GroCode-Probe | 2500 Wegvergleiche, 3 Sperr-/Lückenproben | Identisch bestanden | 18.12.2026, erneut am 23.12.2026 |
 | Kette.gro | 48 Schritte der Kette bei 9 | Paar (2,3) kehrt genau bei 24 und 48 zurück | 23.12.2026 |
+| Collatz-Probe | Alle Startwerte 1 bis 1.000.000 | Alle erreichen die 1; längste Kette 524 Schritte bei 837799 | 23.12.2026 (Probe, kein Beweis) |
 
 ## Die Übersetzungen und Dokumente (Übersetzung, kein Beweis)
 
@@ -43,6 +44,7 @@ Alle Einheiten: nur die Grundaxiome von Lean (propext, Classical.choice, Quot.so
 | GroCode | Die Programmiersprache (Erbe: Zuses Plankalkül) | 01.10.2026 | `GroCode/Blaupause.md` | Sprache, wissenschaftlich gegengecheckt (Urteil B) |
 | GroCode-Gegencheck | GroCode gegen die Fachliteratur | 16.11.2026 | `GroCode/Wissenschaftlicher-Gegencheck.md` | Urteil B: Kern bestätigt, nichts im Widerspruch |
 | Grundsprache als Sprachregister | Jeder Begriff in ein bis zwei Sätzen | 23.12.2026 | `Glossar.md` | Register |
+| Die Collatz-Vermutung | Die Kette, die ihren Schritt vom Unterschied nimmt | 23.12.2026 | `Millennium/Collatz-Vermutung.md` | Übersetzung + Probe, kein Beweis |
 
 ## Was bewusst draußen bleibt
 

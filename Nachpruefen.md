@@ -27,9 +27,10 @@ lean Schattenkugel.lean
 lean GoldenerBlitz.lean
 lean Luopan.lean
 lean Positionen.lean
+lean Collatz.lean
 ```
 
-**Bestanden = stille Ausgabe.** Kein Text, kein Fehler: Lean hat jeden Satz geprüft und nichts zu beanstanden. Ein einziger `sorry` oder ein Fehler würde ausgegeben.
+**Bestanden = stille Ausgabe.** Kein Text, kein Fehler: Lean hat jeden Satz geprüft und nichts zu beanstanden. Ein einziger `sorry` oder ein Fehler würde ausgegeben. (In `Collatz.lean` steht bewusst keine Vermutung als bewiesener Satz — nur die Probe: die ersten acht Startwerte. Die Vermutung selbst bleibt offen, wie es die Datei selbst sagt.)
 
 ## 4. Die Axiome ansehen
 
