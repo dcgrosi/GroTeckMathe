@@ -18,6 +18,7 @@ So viel wie nötig, so wenig wie möglich. Kein Leerzeichen.**
 | `grocode-interpreter-2026-12-09.py` | Der Interpreter: führt GroCode direkt aus (unverändert aus dem Drive-Bestand) |
 | `Spiegelung.gro` | Erste Forschungseinheit von GroTeckMathe in GroCode: Spiegelung, Rückweg, Kugel |
 | `Kugelweg.gro` | Wegfindung über den Spiegelwesen-Kugel-Graphen (Breitensuche) in GroCode |
+| `Kette.gro` | Die Kette 2, 3, 5, 8 … bei 9 und ihr 24er-Rhythmus: 48 Schritte, das Paar (2,3) kehrt genau bei Schritt 24 und 48 zurück (geprüft am 23.12.2026) |
 | `GroDenKiModulwahl08.gro` / `GroDenKiSuchwahl07.gro` | DenKi-Module, vom Weglauf geladen |
 | `probe.py` | Prüfstand: GroCode-Weg gegen Python-Nachbildung der originalen JS-Breitensuche |
 | `Pruefung.txt` | Prüfergebnis vom 18.12.2026 |
