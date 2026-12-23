@@ -33,6 +33,9 @@ Dennis' eigene Programmiersprache (entstanden mit Kimi und Claude, Erbe: Zuses P
 ## Siebte Forschungseinheit
 Millennium-Übersetzungen (Ordner [Millennium/](Millennium/)): die Universalformel C = F(A,B) als kleinster Baustein der Sprache (dokumentiert, kein Beweis), die sieben Millenniumsprobleme in Dennis' Sprache übersetzt (Übersetzung, kein Beweis — so steht es im Original, und so bleibt es), die ABC-Vermutung als zweiter großer Prüfpfad (Referat vom 9.12.2026, kein Beweis), die Landkarte der 34 Fachgebiete, der Nachtrag mit den sechs noch offenen Gebieten und fünf Anschlüssen (23.12.2026), und als eigene Entdeckung die Positionsformel der Schattenketten: die Position in der Kette aus der Zerlegung des Schattens zurückrechnen — im definierten Modell bewiesen und am 23.12.2026 unabhängig nachgeprüft, alle 240 Positionen und alle 216 Umlauf-Vergleiche bestätigt.
 
+## Schattenbewegung und Doppelhelix (Dokumentation)
+[Doppelhelix.md](Doppelhelix.md): die zwei Forschungsnachträge vom 14.12.2026 — der Blick aus der Kugel durch die Beziehungsstrahlen, die Animation Rohrdrall (drill.py, Winkel als Modellannahmen), die Gegenprobe mit den Schatten (deren Treffer bei 1, 19, 25 und 43 inzwischen als `schatten_probe` bewiesen sind), die Lücken und die drei Rückwege. Dokumentation, kein Beweis: die Helix-Geometrie ist nicht hergeleitet, physikalische Fragen bleiben als offene Fragen benannt.
+
 ## Unabhängige Nachprüfungen
 [Nachpruefung-Ringpruefung-2026-12-23.md](Nachpruefung-Ringpruefung-2026-12-23.md): Die Ringprüfung vom 14.12.2026 (24er-Ring, vier Paare, Dreh-Tabelle, Spiegelachsen, Schattenprobe, Schattenbewegung) wurde am 23.12.2026 mit eigenem Prüfprogramm unabhängig nachgerechnet. Alle Werte bestätigt, keine Abweichung.
 
