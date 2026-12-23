@@ -24,6 +24,9 @@ Vierzehn Schattenkugel-Sätze (Schattenkugel.lean): Die Negative Welt als Spiege
 ## Fünfte Forschungseinheit
 Acht Goldene-Blitz-Sätze (GoldenerBlitz.lean): das Blitz-Prinzip aus Dennis' Luna-Berichten vom 17.12.2026 als Mathematik. Der Blitz lernt über seinen Speicher: vor dem ersten Durchgang kostet der Weg Aufwand 1, nach der Bestätigung 0. Der Speicher-Satz: einmal bestätigt, bleibt bestätigt, egal wie oft der Blitz läuft. Warten ohne Durchgang ändert den Aufwand nicht. Ein künstlicher Widerspruch sperrt den direkten Weg; der Umweg kostet 2, bleibt aber begehbar. Dies ist das Prinzip als Beweis, nicht die Werkstatt-Software. Alle Sätze ohne Grundaxiome bewiesen (23. Dezember 2026).
 
+## Sechste Forschungseinheit
+Sechs Luopan-Sätze (Luopan.lean): die Arbeitsoberfläche vom 15.12.2026 als Mathematik. Ein Ort ist ein Weg von der Wurzel; die Wurzel bleibt gleich, der Rückweg ist offen. Die Rückreise der Verbindung ist die umgekehrte Verbindung, wer sich mit sich selbst verbindet, läuft einen geschlossenen Rundweg. Jeder Weg teilt sich an jeder Stelle in angekommenen Teil und Restweg (Zwischenhalt), und der Rückweg kostet keinen Schritt mehr als der Hinweg — so wenig wie nötig. Alle Sätze mit Lean bewiesen (23. Dezember 2026).
+
 ## Unabhängige Nachprüfungen
 [Nachpruefung-Ringpruefung-2026-12-23.md](Nachpruefung-Ringpruefung-2026-12-23.md): Die Ringprüfung vom 14.12.2026 (24er-Ring, vier Paare, Dreh-Tabelle, Spiegelachsen, Schattenprobe, Schattenbewegung) wurde am 23.12.2026 mit eigenem Prüfprogramm unabhängig nachgerechnet. Alle Werte bestätigt, keine Abweichung.
 
