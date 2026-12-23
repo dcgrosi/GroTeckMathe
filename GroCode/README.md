@@ -21,6 +21,7 @@ So viel wie nötig, so wenig wie möglich. Kein Leerzeichen.**
 | `GroDenKiModulwahl08.gro` / `GroDenKiSuchwahl07.gro` | DenKi-Module, vom Weglauf geladen |
 | `probe.py` | Prüfstand: GroCode-Weg gegen Python-Nachbildung der originalen JS-Breitensuche |
 | `Pruefung.txt` | Prüfergebnis vom 18.12.2026 |
+| `Wissenschaftlicher-Gegencheck.md` | GroCode gegen die Fachliteratur gelegt (16.11.2026): Urteil B — Kern bestätigt, nichts im Widerspruch |
 
 ## Benutzung
 
