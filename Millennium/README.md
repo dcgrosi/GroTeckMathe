@@ -13,11 +13,13 @@ Dieses Kapitel versammelt Dennis' Übersetzungen der sieben Millenniumsprobleme 
 - **Die Positionsformel der Schattenketten** (siehe `Schattenketten-Positionsformel.md`): im definierten Rechenmodell bewiesen und am 23.12.2026 unabhängig nachgeprüft — alle 240 Positionen, alle 216 Umlauf-Vergleiche.
 - **Die 34 Fachgebiete** (siehe `Fachgebiete-34.md`): eine Landkarte, kein Fertigkeitsnachweis — so steht es im Original, und so bleibt es.
 - **Der Nachtrag** (siehe `Fachgebiete-Nachtrag.md`): die sechs bislang nur aufgelisteten Gebiete (Stand S) und die fünf ausdrücklich offenen Anschlüsse, jetzt ebenfalls übersetzt — weiterhin Übersetzung, kein Beweis.
+- **Die Universalformel** (siehe `Universalformel.md`): C = F(A,B) mit Erhaltungs-, Minimalitäts- und Wiederholungsprinzip — der kleinste Baustein unter allen Übersetzungen, dokumentiert im Wortlaut der Quelle vom 11.12.2026, mit ihren Grenzen.
 
 ## Die Dateien
 
 | Datei | Inhalt |
 |---|---|
+| `Universalformel.md` | Die Universalformel C = F(A,B): Formel, Reihenfolge, kleinste Rechenprobe, Grenzen |
 | `Fachgebiete-34.md` | Die 34 mathematischen Fachgebiete mit Anschluss in Dennis' Sprache |
 | `Fachgebiete-Nachtrag.md` | Übersetzung der sechs S-Gebiete und der fünf offenen Anschlüsse (23.12.2026) |
 | `Sieben-Uebersetzungen.md` | Die sieben Millenniums-Arbeitsübersetzungen mit Prüfgrenzen |

@@ -1,0 +1,47 @@
+# GroTeck – Die Universalformel
+
+**Wurzel:** Dennis C. Großer · Nachtrag vom 11.12.2026, aufgenommen ins Repository am 23. Dezember 2026 · **Dokumentation und Übersetzung, kein Beweis.**
+
+Die Universalformel ist der kleinste gemeinsame Baustein der ganzen Sprache: sie steht unter den sieben Millenniums-Übersetzungen (`Sieben-Uebersetzungen.md`) und unter dem Nachtrag zu den Fachgebieten (`Fachgebiete-Nachtrag.md`). Diese Seite stellt sie auf die Liste, im Wortlaut der Quelle, mit ihren Grenzen.
+
+## 1. Die Originalaussage [B]
+
+> „Und dann guck mal, ich habe mal gesagt, die größten Rechnungen müssen sich in die kleinsten Teile aufspalten lassen. Dass selbst das schwerste Millenniumsrätsel für jeden Idioten ausrechenbar wird, weil mit acht Zahlen zu rechnen, also nur, also es ist nicht schwer. Das kriegen die in der Grundschule hin. Man muss halt nur die Formel nach unten hin so aufgliedern, dass das die kleinste Formel wird."
+
+Die Zahlordnung dazu: 1 Anfang, 2 bis 9 acht innere Positionen, 10 neuer Anfang. Zugeordnete Bedeutungen (datiert, keine weiteren geraten): 2 Unterschied, 3 Bezug, 4 Änderung, 5 Ordnung.
+
+## 2. Die Formel [P/M]
+
+Quelle: Band 2, `universalprinzip-2026-10-28-original.md`:
+
+- **C = F(A,B)** — Ein Ergebnis entsteht aus zwei Eingaben und einer Regel.
+- **C\* = argmin K(C\|A,B) über C in Z(A,B)** — Gewählt wird der zulässige Weg mit den kleinsten Kosten.
+- **Die drei Prinzipien:** Erhaltungsprinzip, Minimalitätsprinzip, Wiederholungsprinzip.
+
+Z (die zulässige Menge) und K (die Kosten) müssen je Aufgabe festgelegt werden. Keine automatische Auswahl ist bewiesen.
+
+Konkrete Instanzen: F+(2,3)=5, Fmal(2,3)=6, Fgeteilt(3,2)=1,5, Fdifferenz(3,2)=1, Fquer(2,6)=q(2+6)=8. Die Zerlegung von Fquer: Addition, gefolgt von der Quersummen-Rückführung — 5,15 → 20 → 2 und 13,40 → 53 → 8; das ist gleich der Quersumme der zusammen betrachteten Ziffern.
+
+## 3. Die Reihenfolge des Arbeitens [P]
+
+Aus Band 1 Zuwachs, Teil 88 — Dennis' Korrektur der Reihenfolge: **GESUCHT → GEGEBEN → FORMEL.** Original:
+
+> „Und erst nachdem ich weiß, was ich gesucht habe, kann ich doch überhaupt irgendeine Formel nehmen."
+
+Das Gesuchte wählt die Formel, das Gegebene füllt die Einträge. Zerlegt wird nur, solange es sinnvoll ist; die Stopp-Regel (Band 2 Zuwachs, 28.11., Rekursion 2) gegen die Endlosschleife gehört dazu. Acht Formen 2 bis 9 im Hefter; die acht Meistersätze sind nicht mit den acht Zahlenpositionen gleichzusetzen.
+
+## 4. Die kleinste Rechenprobe [M]
+
+- Gesucht: die dritte Querverbindung. Gegeben: 2, 3.
+- Rechenweg: 2+3=5; 3+5=8; 5+8=13; 5·8=40; 13+40=53; 5+3=8. **Ergebnis: 8.**
+- Rückwärts ohne Originale nicht eindeutig: Die Quersumme 8 kann 17, 26, 35 und mehr bedeuten (die Quersumme ist verlustbehaftet, R09). Vorwärts und rückwärts müssen die Abhängigkeiten erhalten bleiben.
+
+Der Flaschenhals als Frage: Welche bereits vorhandene Verbindungsregel liefert den noch fehlenden Schritt, wenn Gesuchtes und Gegebenes bekannt sind? Nicht das ganze Mathematikfeld öffnen.
+
+## 5. Die Grenze — so bleibt es
+
+Die Fähigkeit, bekannte Berechnungen in einfache Schritte zu zerlegen, beweist **nicht**, dass die offenen Millennium-Probleme lösbar oder effizient berechenbar sind. Die fehlende mathematische Begründung bleibt fehlend. Keine Zuordnung neuer Zahlenpositionen, kein Beweis einer biologischen Helix, keine automatische Formelauswahl. Quellen sind Buchfundstellen, keine neuen externen Bestätigungen.
+
+## Herkunft
+
+Quelle im Drive-Bestand: [Universalformel, Ringketten und Formelzerlegung, 11.12.2026](https://drive.google.com/file/d/1Tgx_hDZZqUEcZQOCeUi2eM0lttsAOuyG/view) (dort Abschnitt 3 mit Verweis auf `universalprinzip-2026-10-28-original.md`, Band 2). Weiteres Material: Mathematik-Arbeitsregister vom 16.12.2026 (R06–R15, R19), Winzling-Bestandsabgleich 16.12. Die Originalfassungen wurden nicht verändert; dieser Nachtrag zur Ablage wurde 1:1 übernommen und hier lesbar geordnet.
