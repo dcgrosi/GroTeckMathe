@@ -21,6 +21,9 @@ Sechs Ring-Sätze (Ringpruefung.lean): Die Ringprüfung vom 14.12.2026 ist nicht
 ## Vierte Forschungseinheit
 Vierzehn Schattenkugel-Sätze (Schattenkugel.lean): Die Negative Welt als Spiegelbild der Lichtwelt. Zwei Kugeln, +5 und −5, ruhen je in ihrer Welt; jede Seite spiegelt in sich, kein Zahl verlässt seine Welt. Der Gegensatz-Satz: die Schattenwelt spiegelt überall das Entgegen­gesetzte, S−(−x) = −S+(x). Der Naht-Befund: an der Grenze bricht die Eindeutigkeit — +10 und −10 spiegeln beide auf die Null (Bruch-Satz), und die Null hat zwei widersprüchliche Spiegelpartner (Doppeltür-Satz). Die Schattenwelt ist vollwertig, aber die Nahtstelle verliert die Rückfrage „woher kommst du?". Alle Sätze mit Lean bewiesen (23. Dezember 2026), nur die Grundaxiome.
 
+## Fünfte Forschungseinheit
+Acht Goldene-Blitz-Sätze (GoldenerBlitz.lean): das Blitz-Prinzip aus Dennis' Luna-Berichten vom 17.12.2026 als Mathematik. Der Blitz lernt über seinen Speicher: vor dem ersten Durchgang kostet der Weg Aufwand 1, nach der Bestätigung 0. Der Speicher-Satz: einmal bestätigt, bleibt bestätigt, egal wie oft der Blitz läuft. Warten ohne Durchgang ändert den Aufwand nicht. Ein künstlicher Widerspruch sperrt den direkten Weg; der Umweg kostet 2, bleibt aber begehbar. Dies ist das Prinzip als Beweis, nicht die Werkstatt-Software. Alle Sätze ohne Grundaxiome bewiesen (23. Dezember 2026).
+
 ## Unabhängige Nachprüfungen
 [Nachpruefung-Ringpruefung-2026-12-23.md](Nachpruefung-Ringpruefung-2026-12-23.md): Die Ringprüfung vom 14.12.2026 (24er-Ring, vier Paare, Dreh-Tabelle, Spiegelachsen, Schattenprobe, Schattenbewegung) wurde am 23.12.2026 mit eigenem Prüfprogramm unabhängig nachgerechnet. Alle Werte bestätigt, keine Abweichung.
 
