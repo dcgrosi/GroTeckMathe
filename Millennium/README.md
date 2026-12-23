@@ -10,7 +10,7 @@ Dieses Kapitel versammelt Dennis' Übersetzungen der sieben Millenniumsprobleme 
 
 ## Was darin bewiesen bzw. nachgeprüft ist
 
-- **Die Positionsformel der Schattenketten** (siehe `Schattenketten-Positionsformel.md`): im definierten Rechenmodell bewiesen und am 23.12.2026 unabhängig nachgeprüft — alle 240 Positionen, alle 216 Umlauf-Vergleiche.
+- **Die Positionsformel der Schattenketten** (siehe `Schattenketten-Positionsformel.md`): im definierten Rechenmodell bewiesen und am 23.12.2026 unabhängig nachgeprüft — alle 240 Positionen, alle 216 Umlauf-Vergleiche. Seit dem 23.12.2026 zusätzlich als Lean-Beweis formalisiert (siehe `Positionen.lean` im Hauptverzeichnis): Zerlegung, Positionsformel, Umlauf-Takt und die Gegenproben — nur die Grundaxiome von Lean.
 - **Die 34 Fachgebiete** (siehe `Fachgebiete-34.md`): eine Landkarte, kein Fertigkeitsnachweis — so steht es im Original, und so bleibt es.
 - **Der Nachtrag** (siehe `Fachgebiete-Nachtrag.md`): die sechs bislang nur aufgelisteten Gebiete (Stand S) und die fünf ausdrücklich offenen Anschlüsse, jetzt ebenfalls übersetzt — weiterhin Übersetzung, kein Beweis.
 - **Die Universalformel** (siehe `Universalformel.md`): C = F(A,B) mit Erhaltungs-, Minimalitäts- und Wiederholungsprinzip — der kleinste Baustein unter allen Übersetzungen, dokumentiert im Wortlaut der Quelle vom 11.12.2026, mit ihren Grenzen.
