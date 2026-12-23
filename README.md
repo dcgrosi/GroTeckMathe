@@ -48,6 +48,9 @@ Die Positionsformel der Schattenketten als Lean-Beweis (Positionen.lean): Der li
 ## Die Collatz-Kette
 Rätsel 9 (Datei `Collatz.lean` und [Millennium/Collatz-Vermutung.md](Millennium/Collatz-Vermutung.md)): die Kette, die ihren Schritt vom Unterschied nimmt — gerade halbieren, ungerade verdreifachen und eins dazugeben. Die Vermutung (jede Kette kehrt zur 1 zurück) ist offen und wird nicht beansprucht. Im Haus stehen: die Übersetzung, die Rechenprobe (alle 1.000.000 Startwerte bis zur Million erreichen die 1, längste Kette 524 Schritte bei Start 837799), und die Lean-Probe der ersten acht Startwerte — darunter der Weg des Anfangspaares: 3 → 10 → 5 → 16 → 8 → 4 → 2 → 1, über die Kugel. Probe ist nicht Beweis — genau darum geht es.
 
+## Die kleinen Rätsel
+Neben den großen stehen die klassischen kleinen: die **Goldbach-Vermutung** (der Rückweg der Addition: jede gerade Zahl ab 4 als Summe zweier Primzahlen — Übersetzung und Probe bis 1.000.000, siehe [Millennium/Goldbach-Vermutung.md](Millennium/Goldbach-Vermutung.md)) und die **Primzahlzwillinge** (das Lücken-Rätsel — Übersetzung, Probe mit 8.169 Paaren unter 1.000.000, und als Beweis der Lücken-Satz `zwilling_mitte_sechs` in `Zwillinge.lean`: die Mitte der Lücke gehört der 6; siehe [Millennium/Primzahlzwillinge.md](Millennium/Primzahlzwillinge.md)). Die Vermutungen selbst bleiben offen und werden nicht beansprucht.
+
 ## Unabhängige Nachprüfungen
 **Nicht glauben, nachrechnen:** [Nachpruefen.md](Nachpruefen.md) zeigt, wie jeder alle Beweise und Proben in fünf Minuten selbst laufen lässt. Alles auf einen Blick mit Datum und ehrlichem Status: [Forschungsregister.md](Forschungsregister.md).
 [Nachpruefung-Ringpruefung-2026-12-23.md](Nachpruefung-Ringpruefung-2026-12-23.md): Die Ringprüfung vom 14.12.2026 (24er-Ring, vier Paare, Dreh-Tabelle, Spiegelachsen, Schattenprobe, Schattenbewegung) wurde am 23.12.2026 mit eigenem Prüfprogramm unabhängig nachgerechnet. Alle Werte bestätigt, keine Abweichung.

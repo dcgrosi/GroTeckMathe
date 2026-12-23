@@ -28,6 +28,8 @@ Dieses Kapitel versammelt Dennis' Übersetzungen der sieben Millenniumsprobleme 
 | `Sieben-Uebersetzungen.md` | Die sieben Millenniums-Arbeitsübersetzungen mit Prüfgrenzen |
 | `Schattenketten-Positionsformel.md` | Die eigene Entdeckung: Position aus Schattenzerlegung, mit Nachprüfung |
 | `Collatz-Vermutung.md` | Rätsel 9: die Kette, die ihren Schritt vom Unterschied nimmt — Übersetzung, Rechenprobe (1.000.000 Startwerte), Lean-Probe; offen bleibt offen |
+| `Goldbach-Vermutung.md` | Rätsel 10: der Rückweg der Addition — Zerlegung in zwei Primzahlen; Probe bis 1.000.000; offen |
+| `Primzahlzwillinge.md` | Rätsel 11: das Lücken-Rätsel — inklusive bewiesenem Lücken-Satz (die Mitte gehört der 6, `Zwillinge.lean`); die Unendlichkeit bleibt offen |
 
 ## Herkunft
 
