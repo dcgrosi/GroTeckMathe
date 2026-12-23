@@ -43,6 +43,7 @@ Millennium-Übersetzungen (Ordner [Millennium/](Millennium/)): die Universalform
 Die Positionsformel der Schattenketten als Lean-Beweis (Positionen.lean): Der linke Schatten L(n) = a(n) − 1 zerfällt in verschiedene, nicht benachbarte Bausteine der Liste 1, 2, 3, 5, 8, …, jeweils der größte zuerst. Bewiesen: die Zerlegung selbst (Summe, Anzahl, kleinster Baustein), die Eindeutigkeit der Position aus dem Hauptwert, die Positionsformel — b = 1 ergibt n = 2k − 1, b = 2 ergibt n = 2k —, der Umlauf-Takt (24 Schritte weiter: genau 12 Bausteine mehr), und die Gegenproben aus der Notiz (232 → Platz 11, 376 → Platz 12, Rundreise über alle 24 Plätze des ersten Umlaufs). Nur die Grundaxiome von Lean (23. Dezember 2026).
 
 ## Unabhängige Nachprüfungen
+**Nicht glauben, nachrechnen:** [Nachpruefen.md](Nachpruefen.md) zeigt, wie jeder alle Beweise und Proben in fünf Minuten selbst laufen lässt. Alles auf einen Blick mit Datum und ehrlichem Status: [Forschungsregister.md](Forschungsregister.md).
 [Nachpruefung-Ringpruefung-2026-12-23.md](Nachpruefung-Ringpruefung-2026-12-23.md): Die Ringprüfung vom 14.12.2026 (24er-Ring, vier Paare, Dreh-Tabelle, Spiegelachsen, Schattenprobe, Schattenbewegung) wurde am 23.12.2026 mit eigenem Prüfprogramm unabhängig nachgerechnet. Alle Werte bestätigt, keine Abweichung.
 
 ## Wissenschaftlicher Anspruch

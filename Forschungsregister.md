@@ -1,0 +1,53 @@
+# Das Forschungsregister
+
+**Wurzel:** Dennis C. Großer · Stand: 23. Dezember 2026 · Alles auf einen Blick, mit ehrlichem Status.
+
+Der Status sagt, was jedes Stück ist — **bewiesen** (maschinell in Lean geprüft), **nachgeprüft** (unabhängig gerechnet), **dokumentiert** (Notiz oder Referat aus dem Bestand) oder **Übersetzung** (Arbeitsbeschreibung, kein Beweis). Kein Status verschleiert den anderen.
+
+## Die bewiesenen Einheiten (Lean, ohne Mathlib)
+
+| Einheit | Inhalt | Quelltext | Sätze | Beobachtet seit |
+|---|---|---|---|---|
+| 1. Die Spiegelung | S(x) = 10 − x auf 1 bis 9, die 5 bleibt stehen | `Wegsaetze.lean` | 15 | Originalnotizen |
+| 2. Die Kugel | Die 5 als einzige Ruhestelle, alle Wege über die Mitte | `Kugel.lean` | 8 | Originalnotizen |
+| 3. Die Ringprüfung | 24 Plätze, vier Paare, zwei Achsen, Schattenprobe | `Ringpruefung.lean` | 6 | Ringprüfung vom 14.12.2026 |
+| 3a. Der 24er-Rhythmus | Quersummen der Kette kehren nach 24 Schritten zurück (Reste bei 9, Pisano-Sprung) | `Ringpruefung.lean` | 3 | Notiz vom 11.12.2026 |
+| 4. Die Schattenkugel | Die Negative Welt: −5 ruht, die Naht an der Null bricht die Eindeutigkeit | `Schattenkugel.lean` | 14 | Luna-Berichte, Dezember 2026 |
+| 5. Der Goldene Blitz | Speicher: erster Durchgang kostet 1, danach 0; bestätigt bleibt bestätigt | `GoldenerBlitz.lean` | 8 | Luna-Berichte vom 17.12.2026 |
+| 6. Luopan | Orte als Wege von der Wurzel; der Rückweg kostet nie mehr als der Hinweg | `Luopan.lean` | 6 | Arbeitsoberfläche vom 15.12.2026 |
+| 8. Die Positionsformel | b = 1 ergibt n = 2k − 1, b = 2 ergibt n = 2k; Umlauf-Takt +12 | `Positionen.lean` | 7 | Eigene Entdeckung vom 13.12.2026 |
+
+Alle Einheiten: nur die Grundaxiome von Lean (propext, Classical.choice, Quot.sound), kein sorry. Die 6 Sätze der Ringprüfung stehen sogar ganz ohne Axiome.
+
+## Die nachgeprüften Rechnungen
+
+| Stück | Was geprüft wurde | Ergebnis | Datum |
+|---|---|---|---|
+| Ringprüfung | 24er-Ring, vier Paare, Dreh-Tabelle, Achsen, Schattenbewegung | Alle Werte bestätigt, keine Abweichung | 23.12.2026 (`Nachpruefung-Ringpruefung-2026-12-23.md`) |
+| Positionsformel | Alle 240 Positionen, alle 216 Umlauf-Vergleiche (+12) | Alles bestätigt | 23.12.2026 (Abschnitt 6 der Notiz) |
+| GroCode-Probe | 2500 Wegvergleiche, 3 Sperr-/Lückenproben | Identisch bestanden | 18.12.2026, erneut am 23.12.2026 |
+| Kette.gro | 48 Schritte der Kette bei 9 | Paar (2,3) kehrt genau bei 24 und 48 zurück | 23.12.2026 |
+
+## Die Übersetzungen und Dokumente (Übersetzung, kein Beweis)
+
+| Stück | Inhalt | Datum | Ort | Status |
+|---|---|---|---|---|
+| Die sieben Millenniums-Übersetzungen | Finden/Überprüfen, Bezug mathematischer Strukturen, … | 28.11.–16.12.2026 | `Millennium/Sieben-Uebersetzungen.md` | Übersetzung |
+| Die Universalformel | C = F(A,B), C* = argmin K(C\|A,B), drei Prinzipien | 11.12.2026 | `Millennium/Universalformel.md` | Dokumentiert, kein Beweis |
+| Die ABC-Vermutung | Das Triplett (2,3,5) erklärt die Form, nicht die Vermutung | 9.12.2026 | `Millennium/ABC-Vermutung.md` | Suchrichtung, kein Beweis |
+| Die 34 Fachgebiete | Landkarte, kein Fertigkeitsnachweis | 16.12.2026 | `Millennium/Fachgebiete-34.md` | Landkarte |
+| Fachgebiete-Nachtrag | 6 S-Gebiete und 5 offene Anschlüsse übersetzt | 23.12.2026 | `Millennium/Fachgebiete-Nachtrag.md` | Übersetzung |
+| Grundsprache-Modulverbindung | FORM in jeder Box, Fachsprache im Inhalt | 9.12.2026 | `Millennium/Grundsprache-Modulverbindung.md` | Arbeitsdokument |
+| Schattenketten-Positionsformel | Herkunft, Herleitung, Gegenproben, Prüfung | 13.12.2026 | `Millennium/Schattenketten-Positionsformel.md` | Im Modell bewiesen + nachgeprüft |
+| Schattenbewegung und Doppelhelix | Blick aus der Kugel, Rohrdrall, Lücken | 14.12.2026 | `Doppelhelix.md` | Dokumentation, Winkel sind Modellannahmen |
+| GroCode | Die Programmiersprache (Erbe: Zuses Plankalkül) | 01.10.2026 | `GroCode/Blaupause.md` | Sprache, wissenschaftlich gegengecheckt (Urteil B) |
+| GroCode-Gegencheck | GroCode gegen die Fachliteratur | 16.11.2026 | `GroCode/Wissenschaftlicher-Gegencheck.md` | Urteil B: Kern bestätigt, nichts im Widerspruch |
+| Grundsprache als Sprachregister | Jeder Begriff in ein bis zwei Sätzen | 23.12.2026 | `Glossar.md` | Register |
+
+## Was bewusst draußen bleibt
+
+Werkstatt-Fassungen (Winzling, La-Ola, GroDenKi, GroWissen, GroNetz), Gewichtsstände, persönliche Texte und Roheinkäufe bleiben im Drive-Bestand und in der Werkstatt — nach der Freigabe-Regel: Beweise, Prüfungen und fertige Dokumente öffentlich; Werkstatt und Persönliches privat.
+
+## Wie alles geprüft wird
+
+Siehe [Nachpruefen.md](Nachpruefen.md): nicht glauben, nachrechnen.
