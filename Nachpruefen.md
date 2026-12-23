@@ -50,6 +50,26 @@ python3 GroCode/probe.py                                                   # 250
 
 Erwartet: bei `Kette.gro` kehrt das Paar (2, 3) genau bei Schritt 24 und 48 zurück (Trefferzählung 2); bei `probe.py` „2500 Wegvergleiche identisch; 3 Sperr-/Lueckenproben bestanden".
 
-## 6. Was das bedeutet
+## 6. Das Schloss (der Zweig-Schutz für main)
+
+Der wichtigste Schalter des Hauses. Stand: **offen** (main ist noch nicht geschützt — geprüft am 23.12.2026).
+
+**Warum:** Mit dem Schloss kommt nichts direkt auf `main` — jede Änderung muss über einen Vorschlag und die Freigabe. Versehen, kaputte Skripte und fremde Hände können den Hauptbestand nicht mehr überschreiben. Es ist kein Misstrauen — es ist die Regel des Hauses: nichts glauben, alles prüfen können.
+
+**So setzt du das Schloss (am Computer, ca. zwei Minuten):**
+
+1. Öffne github.com/dcgrosi/GroTeckMathe
+2. Oben rechts: **Settings** (das Zahnrad — nur der Besitzer sieht es)
+3. Links: **Branches**
+4. **Add branch protection rule** (bzw. "Add classic branch protection rule")
+5. Branch name pattern: `main`
+6. Häkchen bei **Require a pull request before merging**
+7. Ganz nach unten: **Create** / **Save changes** — ohne diesen letzten Knopf ist nichts gespeichert
+
+**So löst du das Schloss wieder:** Gleicher Weg — Settings → Branches → bei der Regel auf den Stift (Bearbeiten) → **Delete rule**. Ausgeschlossen ist niemand: Als Besitzer kannst du die Regel jederzeit ändern oder löschen; sie sperrt nur den *direkten* Weg auf `main`, nie den Zugriff auf das Haus.
+
+**Hinweis:** Die Hausmeister-KI darf Haus-Einstellungen nicht ändern (nur Lesen) — das Schloss setzt und löst daher immer der Besitzer. Und weil man so einen Knopf vergisst: Diese Anleitung steht hier, man muss sich nichts merken, nur wissen, wo es steht.
+
+## 7. Was das bedeutet
 
 Diese Befehle sind die unabhängige Instanz: Sie brauchen kein Vertrauen in einen Text — der Beweis trägt sich selbst vor. Genau das ist der Unterschied zwischen „ich habe es nachgerechnet" und „jeder kann es nachrechnen".
