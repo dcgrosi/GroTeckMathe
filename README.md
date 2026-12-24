@@ -67,3 +67,5 @@ Originalaussagen, mathematische Beweise, Rechenproben, Interpretationen und offe
 Erklärungen, Einblicke und Videos zum Projekt gibt es auf dem [GroTeck-YouTube-Kanal @GroTube84](https://www.youtube.com/@GroTube84).
 
 GroTeck · Unterschied · Bezug · Wechselwirkung
+
+GroCode-Browserprobe: [Quelltext der interaktiven Probe](GroCode/browserprobe.html).
