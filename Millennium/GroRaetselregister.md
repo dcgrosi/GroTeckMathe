@@ -1,0 +1,61 @@
+# GroRaetselregister — die Rätsel und Forschungsfragen
+
+**Wurzel:** Dennis C. Großer · **Quellen:** Rätselregister RR-01 vom 06.12.2026 und Wiederaufnahme vom 16.12.2026 (Drive, Ordner 07_Raetsel_und_Forschungsfragen) · **Aufgenommen ins Repository:** 24. Dezember 2026
+
+**Ampel:** Status = Register wortgetreu aufgenommen, keine neue Prüfung · Nächster Schritt = Kataloge (Hilbert, Smale, Landau …) einzeln aufnehmen · Wartet auf = nichts
+
+Motto: So wenig wie nötig, so viel wie benötigt.
+
+## Was dieses Register ist
+
+Das Rätselregister RR-01 wurde am 06.12.2026 über das Beziehungsnetzwerk erreicht (BN-P001 → Landkarte → Rätselraum). Es ist ein **Startbestand, keine vollständige Einzelinventur** (wortgetreu aus RR-01): „Die Zahl 316 ist eine Bruttosumme von Katalogpositionen (inkl. gelöster Fragen, Überschneidungen und Vergleichsmodellen), nicht Anzahl ungelöster Rätsel."
+
+Hier stehen nur die **mathematischen** Teile. Die Physik-Fragen (P01–P07) und die Lebens/Geist-Fragen (L01–L04) des Registers bleiben im Drive-Original — dieses Repository ist der Mathe-Flügel.
+
+## Die Millennium-Aufgaben (RR-01, Mathe-Kern)
+
+Fachliche Originalformulierungen sind maßgeblich; die Kurztexte sind Orientierung, keine vollständigen Übersetzungen. Offizielle Quelle: [Clay Mathematics Institute](https://www.claymath.org/millennium-problems/).
+
+| Nr. | Aufgabe | Kurzform aus RR-01 | Status |
+|---|---|---|---|
+| M01 | P vs NP | Ist jedes effizient überprüfbare Entscheidungsproblem effizient lösbar? | offen |
+| M02 | Riemann | Liegen alle nichttrivialen Nullstellen der Zetafunktion auf Re(s)=1/2? | offen |
+| M03 | Navier–Stokes | Existieren für die definierte 3D-Aufgabe global glatte Lösungen oder kann Singularität entstehen? | offen |
+| M04 | Hodge | Sind rationale Hodge-Klassen rationale Linearkombinationen algebraischer Zyklenklassen? | offen |
+| M05 | Birch–Swinnerton-Dyer | Wie hängt der Rang einer elliptischen Kurve über Q mit der Nullstellenordnung ihrer L-Funktion bei s=1 zusammen? Vollständige Vermutung in Originalquelle beachten. | offen; siehe [BSD-Uebersetzungswoerterbuch.md](BSD-Uebersetzungswoerterbuch.md) |
+| M06 | Yang–Mills | Existenz einer nichttrivialen quantisierten Yang–Mills-Theorie in vier Dimensionen mit positiver Massenlücke | offen |
+| M-K01 | Poincaré | gelöst durch Perelman | **gelöster Kontrollfall, kein offenes Rätsel** |
+
+## Die eigenen Mathe-Fragen (Wiederaufnahme 16.12.2026, wortgetreu)
+
+Die R-Nummern sind neu vergebene Arbeitsverweise, keine historischen Rätsel-IDs. Keine mathematische Neuprüfung in diesem Ablageschritt.
+
+| Arbeitsbezug | Frage / Ansatz | Stand |
+|---|---|---|
+| R-01 | Lässt sich Addition aus U-B-U und Erhaltung ableiten? | offen; Gegenmodelle vorhanden |
+| R-02 | Entsteht die Fünfeckform aus dem Prinzip ohne geometrische Vorgabe? | offen; Identitäten bei gegebenem Fünfeck bekannt |
+| R-03 | Welche Beziehungen haben die übersprungenen Zahlen, insbesondere 4 zwischen 3 und 5? | symmetrische Zwischenpaare untersucht; keine allgemeine Lernregel |
+| R-04 | Wann ist eine Beziehung eindeutig rückführbar? | Bedingungen und Gegenbeispiele dokumentiert |
+| R-05 | Was ist der kürzeste Rückweg im Acht-Positionen-Modell? | STS im definierten Modell dokumentiert; nicht allgemeine Umkehrbarkeit |
+| R-06 | Wie entstehen Lernspiralen, Achten und Doppelhelix aus den Bezügen? | räumliche Modelle; Lernwirkung und Berührung offen |
+| R-07 | Welche Verbindungen zu Primzahlen und ABC tragen über Beispiele hinaus? | kein Beweis der ABC-Vermutung |
+| R-08 | Welche Bedeutung haben die Positionen 2 Unterschied, 3 Bezug, 4 Änderung, 5 Ordnung? | Dennis' Zuordnung dokumentiert; weitere Positionen offen |
+
+## Die offenen Teilfragen des eigenen Modells (RR-01, wortgetreu)
+
+- **U01** Wann ist eine Beziehung nicht nur vorhanden, sondern hinreichend? (Band 2 Zuwachs Runde 12; UP-O-05/Entfernbarkeit als Suchbezug)
+- **U02** Welche Erhaltungsbedingungen der Addition lassen sich tatsächlich aus dem Minimalprinzip ableiten? (UP-O-09; Mathematik von unten)
+- **U03** Wann liefert die Zerlegung eine eindeutige Rekonstruktion, wann mehrere oder keine? (Mathematik von unten; FORM)
+- **U04** Können fachübergreifend gleiche Beziehungsstrukturen von bloßen Analogien unterschieden werden? (Band 2 Runde 5, 12–14, 24–27)
+
+Anfangsbestand laut RR-01: 21 konkrete offene Arbeitsfragen (6+7+4+4), darunter vier eigene Modellfragen; einzelne Fragestellungen können Teilergebnisse und Überschneidungen aufweisen.
+
+## Weitere Kataloge — zur Einzelaufnahme, nicht pauschal gezählt
+
+Hilbert 23 (1900); Smale 18 (1998); Landau 4 (1912); 11 Fragen Kosmologie/Teilchenphysik (2003); 100 Fragen Ökologie (2013); 125 Wissenschaftsfragen (SJTU/Science 2021). Vergleichsbestand getrennt: sieben hermetische Prinzipien (1908; philosophisch), sieben Welträtsel (1880; historisch, teils beantwortet), sieben Säulen des Lebens (2002; Modellmerkmale), Poincaré (gelöster Kontrollfall), 21 Denkrichtungen in Band 2 (bereits angearbeitet). **Keine dieser Gruppen wird pauschal als ungelöste Rätsel gezählt** — Status je Eintrag erst prüfen.
+
+## Grenzen
+
+- Wiederaufnahme vom 16.12.: historische RR-01-Datei und der Rätselraum lieferten am Prüftag 404; Ursache offen, kein Datenverlust behauptet. Dieses Register ist eine Wiederaufnahme aus erhaltenen Quellen, keine vollständige Wiederherstellung des Originals.
+- Weitere eigene Rätsel im historischen Rätselraum sind noch nicht vollständig erschlossen. Originale, Gegenbeispiele und verworfene Ideen erhalten.
+- Kein Millenniumsproblem ist durch dieses Register bearbeitet — es ist die Fragenliste, nicht die Antwort.
