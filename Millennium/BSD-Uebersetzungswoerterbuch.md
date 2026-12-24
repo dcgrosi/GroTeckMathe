@@ -50,3 +50,34 @@ Kurve 37a1 (Rang 1, Erzeuger (0, 0)) in beide Sprachen zerlegen: algebraisch den
 - Rechenregister und Prüfregister (Drive, 16.12.2026) · Bezugregister „Goldener Blitz", Eintrag MAT-MILL-M05-PR (Drive, 24.12.2026) · Millennium-Fassung vom 13.12.2026
 - Fremdbefund: [OpenAI-Preprint, 19.12.2026](https://github.com/openai/math/tree/main/preprints/On-the-Birch-and-Swinnerton-Dyer-Conjecture-for-elliptic-curves-over-Q-December-19-2026) · [Clay-Mitteilung, 23.12.2026](https://www.claymath.org/news/millennium-prize-problems-update-2/)
 - Auftrag: [Notion, BSD-Lean-4-Aufbau 001](https://app.notion.com/p/44028c72a4208199bf3cdacacb172407) · [Zettel BSD-Übersetzungsvorhaben (Drive)](https://docs.google.com/document/d/1afMgOZ_1mxJarlyTzI0sb2XiZMZ_wUbpklpjZPzwseQ/edit)
+
+## Nachtrag 24.12.2026 — Die ersten beiden Übersetzungsproben: 37a1 und 389a1
+
+Nachgerechnet von Vibe Code (Mistral) im Mistral-Chat, auf Dennis' Auftrag; Bruchrechnung exakt, lokale Zählungen exakt, Integrale numerisch; alle Werte gegen LMFDB/Cremona gegengeprüft. Modellproben an zwei Kurven — keine Behauptung über alle Kurven, kein Beweis.
+
+### Probe 1 — 37a1 (Rang 1): eine Startung
+
+- Kette aus der einen Startung P = (0, 0): 40 Glieder exakt erzeugt, alle auf der Kurve, alle verschieden — keine Wiederholung, keine sichtbare Torsion. 2P = (1, 0), 3P = (−1, −1), 4P = (2, −3), 5P = (1/4, −5/8), 6P = (6, 14).
+- Lokale Zählungen exakt: a₂ = −2, a₃ = −3, a₅ = −2, a₇ = −1 — passt zur bekannten q-Reihe q − 2q² − 3q³ + 2q⁴ − 2q⁵ + 6q⁶ − q⁷.
+- Spiegelprobe: Λ(1+u) = −Λ(1−u), Spiegelzeichen w = −1 → L(E,1) = 0 (Nullstelle durch die Spiegelung erzwungen). **w = −1 ist die Welt ohne Ruhestelle: die 11−x-Welt, die Achse liegt in der Lücke.**
+- L′(E,1) = 0.30599977 (eigene Nachrechnung, gegen direkte Summen bei s = 3, 4 gegengeprüft) — Fremdstand 0.3059997738: identisch auf 8 Stellen. Ordnung 1 = Rang 1.
+- Verfeinert: eigene Wege-Integration W₁ = 2.993428, W₂ = 2.993460 (Verhältnis 0.99999 — zwei Wege, eine Periode), Ω = 5.986888 (Fremdstand 5.986917); Höhe aus 40P: 0.051040 (Fremdstand 0.051111). Ω·h(P) gegen L′: Übereinstimmung auf 0.2 %.
+
+### Probe 2 — 389a1 (Rang 2): zwei Startungen
+
+- Zwei Startungen P = (0, 0), Q = (1, 0); 24 Glieder je Kette exakt, alle verschieden; keine Beziehung mP + nQ = O für |m|,|n| ≤ 3. In der Kettensprache: der Rang 2 ist kein Kettenstrang, sondern ein **Gitter aus Ketten** (mP + nQ).
+- Höhen-Paarung ⟨P,Q⟩ = 0.058321 → Regulator (Determinante) = 0.152189 (Fremdstand 0.152460, 0.18 %).
+- L(E,1) = −0.0000000000 aus der schnellen Anzeige — hier gültig (w = +1) und echte Nullstelle, nicht paritätisch erzwungen. Spiegelprobe: Λ(1+u) = +Λ(1−u) — **w = +1 ist die Welt mit Ruhestelle: die 10−x-Welt mit der 5 in der Mitte.**
+- L″(E,1)/2 = 0.75931641 (Fremdstand 0.75931650, 1.2·10⁻⁷). Ordnung 2 = Rang 2.
+- Verfeinert: Ω = 4.981107 (Fremdstand 4.980425); Ω·Regulator = 0.758068 gegen L″/2: Übereinstimmung auf 0.17 % mit Sha = 1, ∏c_p = 1, Torsion 1. Grenze: für Rang 2 ist die Endlichkeit von Sha nicht bewiesen; der Wert 1 ist analytisch berechnet.
+
+### Was der Nachtrag am Wörterbuch ändert
+
+- **Zeile Spiegelung (gestärkt):** w = ±1 ist Dennis' Unterscheidung der zwei Spiegelwelten: w = +1 — 10−x mit Ruhestelle (die 5 bleibt, gerade); w = −1 — 11−x mit der Achse in der Lücke (kein Fixpunkt, ungerade). 389a1 gehört zur 10−x-Welt, 37a1 zur 11−x-Welt — und der Rang paritätisch dazu: 2 gerade, 1 ungerade.
+- **Zeile Rang (gefüllt als Modell):** „Anzahl unabhängiger Kettenspitzen" trägt in beiden Proben: eine Startung (37a1), ein Gitter aus zwei Startungen (389a1). Die allgemeine Definition bleibt Baustein 1.
+- **Zeile verfeinerte Formel (präzisiert):** in beiden Beispielen bestätigt; für analytischen Rang 1 theoretisch abgesichert (Kolyvagin/Gross–Zagier-Umfeld), im Allgemeinen offen — Baustein 4 bleibt auf der Einkaufsliste, jetzt mit zwei bewährten Proben.
+
+### Quellen des Nachtrags
+
+- LMFDB: [37.a1](https://www.lmfdb.org/EllipticCurve/Q/37a1/) · [389.a1](https://www.lmfdb.org/EllipticCurve/Q/389/a/1) · PARI-Dokumentation (ellanalyticrank)
+- Ablage: [Zettel 37a1 in beiden Sprachen](https://docs.google.com/document/d/1gjrv7znDvrUj5AXQYSpZ2nm7guumDi1x69f4zSF3gVQ/edit) · [Zettel 389a1 zwei Startungen](https://docs.google.com/document/d/1QG6gkxxeMGlPfHz_8RL_2lEClDCtxKu_9Dx3xhnxjpo/edit) (Drive)
