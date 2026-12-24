@@ -36,6 +36,9 @@ Sechs Luopan-Sätze (GroLuopan.lean): die Arbeitsoberfläche vom 15.12.2026 als 
 ## GroCode — Programmieren auf Deutsch
 Dennis' eigene Programmiersprache (entstanden mit Kimi und Claude, Erbe: Zuses Plankalkül). Im Ordner [GroCode/](GroCode/): die Blaupause (Sprach-Definition), der Interpreter, die Spiegelung aus der ersten Forschungseinheit als GroCode-Programm, der Kugelweg über den Spiegelwesen-Graphen mit Prüfstand (2500 Wegvergleiche identisch, am 23.12.2026 hier erneut bestanden), und der wissenschaftliche Gegencheck: GroCode Stück für Stück gegen die Fachliteratur gelegt — Urteil B, Kern bestätigt, nichts im Widerspruch, die Neuheit liegt in der Kombination.
 
+## Die Prüfzahl V2 (Haus-Chiffre)
+[Prüfzahl-V2.md](GroPruefzahl-V2.md): der Fingerabdruck für Worte — aus 1 bis 20 Großbuchstaben werden acht Zahlen zwischen 0 und 25, als deutsche Worte ausgeschrieben; wer einen Buchstaben dreht, fällt auf (EINUNDZWANZIG ≠ ZWANZIGUNDEINS). Integritätsprüfung, keine Verschlüsselung. Hier steht die Beschreibung des Weges — der lauffähige Werkzeugkasten (Luna-Modul LUNA/M13.2) bleibt privat (Schutzhaltung vom 05.12.2026).
+
 ## Siebte Forschungseinheit
 Millennium-Übersetzungen (Ordner [Millennium/](Millennium/)): die Universalformel C = F(A,B) als kleinster Baustein der Sprache (dokumentiert, kein Beweis), die sieben Millenniumsprobleme in Dennis' Sprache übersetzt (Übersetzung, kein Beweis — so steht es im Original, und so bleibt es), die ABC-Vermutung als zweiter großer Prüfpfad (Referat vom 9.12.2026, kein Beweis), die Landkarte der 34 Fachgebiete, der Nachtrag mit den sechs noch offenen Gebieten und fünf Anschlüssen (23.12.2026), und als eigene Entdeckung die Positionsformel der Schattenketten: die Position in der Kette aus der Zerlegung des Schattens zurückrechnen — im definierten Modell bewiesen und am 23.12.2026 unabhängig nachgeprüft, alle 240 Positionen und alle 216 Umlauf-Vergleiche bestätigt.
 
