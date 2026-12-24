@@ -1,0 +1,26 @@
+# Die Neunerachse und die Ringverbindung
+
+**Wurzel:** Dennis C. Großer · Nachtrag vom 14. Dezember 2026, aufgenommen ins Repository am 26. Dezember 2026 · **Dokumentation, kein Beweis.** Zwischenschritt, noch nicht der Goldene Blitz. Kein Eingriff in die Originale.
+
+## [B] Dennis' Überlegungen
+
+- Fünf versuchsweise als Bezugsmitte der Spiegelung; keine Festlegung einer absoluten Null.
+- Die beiden gegenüberliegenden Neunen könnten Drehpunkte zum Ebenenwechsel sein (9 = 3 × 3, 9 + 9 = 18).
+- An einer Neun ein gleiches Ringsystem andocken, versuchsweise um 90 Grad drehen, an der jeweils weiteren Neun fortsetzen; Rückkehr zur gegenüberliegenden Neun untersuchen. Andere Drehwinkel bleiben möglich.
+- Die Neunen zusätzlich diagonal durch die Mitte verbinden. Dies ist ein Zwischenschritt, noch nicht der Goldene Blitz.
+
+## [P] Rechen- und Geometrieprüfung
+
+Vorhandener 24er-Ring: 2, 3, 5, 8, 4, 3, 7, 1, 8, 9, 8, 8, 7, 6, 4, 1, 5, 6, 2, 8, 1, 9, 1, 1.
+
+Position 10 und 22 sind die beiden Neunen; Abstand in der Positionsfolge 12 von 24. Elf Gegenüberpaare summieren sich zu 9, das Paar 9/9 zu 18.
+
+Bei gleichmäßigem Kreis und gleicher Radiuslänge liegen die Neunen diametral gegenüber; die Gerade zwischen ihnen verläuft durch die Kreismitte. In der bisherigen Versuchsdarstellung ist diese mit 5 bezeichnet. Die Verbindung 9 – 5 – 9 ist eine geometrische Bezugslinie, keine neue Rechenoperation. Die 5 in der Mitte ist eine zusätzliche Bezugsmarkierung und ersetzt nicht die ursprünglichen Ringpositionen.
+
+## [M/OFFEN] Weitere Prüfung
+
+Eine Drehung um jeweils 90 Grad ergibt nach vier gleichgerichteten Drehungen um dieselbe feste Achse eine volle Orientierung (360 Grad). Das allein garantiert keine räumliche Schließung einer Kette an Andockpunkten; dafür sind Drehachse, Lage und Übergangsvorschrift zu bestimmen. Die vorherige Vier-Ring-Zeichnung war eine schematische Anordnung, kein allgemeiner Nachweis. Die Neunerachse ist als möglicher Dreh-/Verbindungsbezug zu untersuchen, nicht als festgelegte Funktion. Keine fertige Blitzstruktur behauptet.
+
+## Rückweg
+
+GroTeck-Ringentfaltung-Lernschleifen-2026-12-11.md; GroTeck_Zahlenbeziehungsnetz_2026-12-14.html; aktuelles Gespräch.
