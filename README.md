@@ -69,3 +69,10 @@ Erklärungen, Einblicke und Videos zum Projekt gibt es auf dem [GroTeck-YouTube-
 GroTeck · Unterschied · Bezug · Wechselwirkung
 
 GroCode-Browserprobe: [Quelltext der interaktiven Probe](GroCode/browserprobe.html).
+
+## Lizenz
+Der Quelltext steht unter der [MIT-Lizenz](LICENSE): Benutzen, kopieren, verändern und weitergeben – auch in eigenen Projekten und eigener Richtung – ist ausdrücklich erlaubt, solange die Urheberzeile erhalten bleibt.
+
+© 2026 Dennis C. Großer · GroTeck
+
+Wenn du damit baust oder etwas Eigenes daraus machst, sag gern Bescheid – ich freu mich über deine Version.
