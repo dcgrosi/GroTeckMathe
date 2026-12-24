@@ -31,7 +31,7 @@ const fachdateien={};let fachzaehler=4;
 function fachdateiEinbinden(name,text){fachdateien[fachzaehler]=text;const o=document.createElement('option');o.value=fachzaehler;o.textContent='Fachdatei: '+name;document.getElementById('beispiel').appendChild(o);fachzaehler++;}
 document.getElementById("beispiel").onchange=e=>{const v=Number(e.target.value);eingabe.value=v<4?beispiele[v]:fachdateien[v];};
 const fachquellen=[['GroDenKiModulwahl08.gro','Modulwahl'],['GroDenKiSuchwahl07.gro','Suchwahl'],['Kugelweg.gro','Kugelweg (Datenanschluss offen)']];
-for(const [datei,anzeige] of fachquellen)fetch('https://raw.githubusercontent.com/dcgrosi/GroTeckMathe/main/GroCode/'+datei).then(r=>{if(r.ok)return r.text();throw 0}).then(t=>fachdateiEinbinden(anzeige,t)).catch(()=>{});
+for(const [datei,anzeige] of fachquellen)fetch('https://raw.githubusercontent.com/dcgrosi/GroTeckMathe/main/GroCode/'+datei).then(r=>{if(r.ok)return r.text();throw 0}).then(t=>fachdateiEinbinden(anzeige,t)).catch(()=>{const o=document.createElement('option');o.disabled=true;o.textContent='Fachdatei: '+anzeige+' (nicht geladen)';document.getElementById('beispiel').appendChild(o);});
 let arbeiter,frist;
 document.getElementById('verbinden').onclick=()=>{const a=document.getElementById('moda').value.trim(),b=document.getElementById('modb').value.trim();if(start.disabled)return;if(!a||!b){ausgabe.textContent='Bitte beide Module eingeben.';return;}ausfuehren(a+'\n'+b);};
 function ende(){clearTimeout(frist);start.disabled=false;document.getElementById('ueben').disabled=false;stopp.hidden=true;}
