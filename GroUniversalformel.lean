@@ -10,7 +10,7 @@
    universelle Regeln, eine Lösung offener Millennium-Probleme.
    Kompiliert mit Lean 4.37.1, nur Kern, keine Zusatzpakete. -/
 
-namespace Universalformel
+namespace GroUniversalformel
 
 -- Wiederholte Quersumme: Ziffern addieren, bis eine Ziffer übrig bleibt
 def qsF : Nat → Nat → Nat
@@ -218,4 +218,4 @@ theorem GroKleinsteProbe :
     (2 + 3 = 5) ∧ (3 + 5 = 8) ∧ (5 + 8 = 13) ∧ (5 * 8 = 40) ∧ (13 + 40 = 53) ∧ (5 + 3 = 8) := by
   decide
 
-end Universalformel
+end GroUniversalformel
