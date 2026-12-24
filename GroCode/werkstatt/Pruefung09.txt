@@ -1,0 +1,27 @@
+PASS | 32 Durchlasskombinationen in GroCode
+PASS | GroCode Reichweite durch Kreis, Ursprung bleibt lokal
+PASS | Fehlende Abgabe oder Annahme blockiert auch nachgelagerte Stationen
+PASS | Nicht benoetigte und nicht angebotene Module bleiben still
+PASS | Rueckweg ueber Kreis endet
+PASS | Isolierte Station bleibt still
+PASS | Falsche Wurzel abgelehnt
+PASS | Nicht synthetische Daten abgelehnt
+PASS | Freier Text als Zustand abgelehnt
+PASS | Neuer Zustand liefert nur Station und Zustand
+PASS | Identische Ereignis-ID bleibt still
+PASS | Neue ID ohne Zustandsunterschied bleibt still
+PASS | Widerspruechliche gleiche Kennung bleibt Fehler
+PASS | Neuer Zustand weckt nur betroffene Stationen
+PASS | Doppelte Bezugskante abgelehnt
+PASS | Unechte Wahrheitswerte abgelehnt
+PASS | Unbekannte Station abgelehnt
+PASS | 64 deterministische Graph-Gegenproben gegen Python-Referenz
+PASS | Vorhandener Suchkern und Modul-Modul unveraendert angeschlossen
+PASS | Ohne Annahme keine Welle zum Lernpuffer
+PASS | Lernpuffer erreichbar, aber keine automatische Futterfreigabe
+PASS | Ohne Ja kein Lernfutter
+PASS | Simuliertes Ja erlaubt ausschliesslich Testfutter
+MESSUNG | {'schritte': 24, 'parameter': 8544, 'vorher': 3.1880807516198018, 'nachher': 3.0309590928736547, 'status': 'RAM-KANDIDAT', 'gewichte_gespeichert': False}
+PASS | Original-Winzling trainiert auf freigegebener Suchspur im RAM
+PASS | Kein Eingriff in Wissen
+25 neue Pruefpunkte PASS; 32 Durchlasskombinationen und 64 Graphfaelle enthalten.
