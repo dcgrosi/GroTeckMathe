@@ -20,18 +20,18 @@ cd GroTeckMathe
 ## 3. Die sieben Beweise laufen lassen (je ein Befehl, je Sekunden)
 
 ```bash
-lean Wegsaetze.lean
-lean Kugel.lean
-lean Ringpruefung.lean
-lean Schattenkugel.lean
-lean GoldenerBlitz.lean
-lean Luopan.lean
-lean Positionen.lean
-lean Collatz.lean
-lean Zwillinge.lean
+lean GroWegsaetze.lean
+lean GroKugel.lean
+lean GroRingpruefung.lean
+lean GroSchattenkugel.lean
+lean GroGoldenerBlitz.lean
+lean GroLuopan.lean
+lean GroPositionen.lean
+lean GroCollatz.lean
+lean GroZwillinge.lean
 ```
 
-**Bestanden = stille Ausgabe.** Kein Text, kein Fehler: Lean hat jeden Satz geprüft und nichts zu beanstanden. Ein einziger `sorry` oder ein Fehler würde ausgegeben. (In `Collatz.lean` steht bewusst keine Vermutung als bewiesener Satz — nur die Probe: die ersten acht Startwerte. Die Vermutung selbst bleibt offen, wie es die Datei selbst sagt.)
+**Bestanden = stille Ausgabe.** Kein Text, kein Fehler: Lean hat jeden Satz geprüft und nichts zu beanstanden. Ein einziger `sorry` oder ein Fehler würde ausgegeben. (In `GroCollatz.lean` steht bewusst keine Vermutung als bewiesener Satz — nur die Probe: die ersten acht Startwerte. Die Vermutung selbst bleibt offen, wie es die Datei selbst sagt.)
 
 ## 4. Die Axiome ansehen
 

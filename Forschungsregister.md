@@ -1,6 +1,6 @@
 # Das Forschungsregister
 
-**Wurzel:** Dennis C. Großer · Stand: 23. Dezember 2026 · Alles auf einen Blick, mit ehrlichem Status.
+**Wurzel:** Dennis C. Großer · Stand: 24. Dezember 2026 · Alles auf einen Blick, mit ehrlichem Status.
 
 Der Status sagt, was jedes Stück ist — **bewiesen** (maschinell in Lean geprüft), **nachgeprüft** (unabhängig gerechnet), **dokumentiert** (Notiz oder Referat aus dem Bestand) oder **Übersetzung** (Arbeitsbeschreibung, kein Beweis). Kein Status verschleiert den anderen.
 
@@ -8,14 +8,15 @@ Der Status sagt, was jedes Stück ist — **bewiesen** (maschinell in Lean gepr�
 
 | Einheit | Inhalt | Quelltext | Sätze | Beobachtet seit |
 |---|---|---|---|---|
-| 1. Die Spiegelung | S(x) = 10 − x auf 1 bis 9, die 5 bleibt stehen | `Wegsaetze.lean` | 15 | Originalnotizen |
-| 2. Die Kugel | Die 5 als einzige Ruhestelle, alle Wege über die Mitte | `Kugel.lean` | 8 | Originalnotizen |
-| 3. Die Ringprüfung | 24 Plätze, vier Paare, zwei Achsen, Schattenprobe | `Ringpruefung.lean` | 6 | Ringprüfung vom 14.12.2026 |
-| 3a. Der 24er-Rhythmus | Quersummen der Kette kehren nach 24 Schritten zurück (Reste bei 9, Pisano-Sprung) | `Ringpruefung.lean` | 3 | Notiz vom 11.12.2026 |
-| 4. Die Schattenkugel | Die Negative Welt: −5 ruht, die Naht an der Null bricht die Eindeutigkeit | `Schattenkugel.lean` | 14 | Luna-Berichte, Dezember 2026 |
-| 5. Der Goldene Blitz | Speicher: erster Durchgang kostet 1, danach 0; bestätigt bleibt bestätigt | `GoldenerBlitz.lean` | 8 | Luna-Berichte vom 17.12.2026 |
-| 6. Luopan | Orte als Wege von der Wurzel; der Rückweg kostet nie mehr als der Hinweg | `Luopan.lean` | 6 | Arbeitsoberfläche vom 15.12.2026 |
-| 8. Die Positionsformel | b = 1 ergibt n = 2k − 1, b = 2 ergibt n = 2k; Umlauf-Takt +12 | `Positionen.lean` | 7 | Eigene Entdeckung vom 13.12.2026 |
+| 1. Die Spiegelung | S(x) = 10 − x auf 1 bis 9, die 5 bleibt stehen | `GroWegsaetze.lean` | 15 | Originalnotizen |
+| 2. Die Kugel | Die 5 als einzige Ruhestelle, alle Wege über die Mitte | `GroKugel.lean` | 8 | Originalnotizen |
+| 3. Die Ringprüfung | 24 Plätze, vier Paare, zwei Achsen, Schattenprobe | `GroRingpruefung.lean` | 6 | Ringprüfung vom 14.12.2026 |
+| 3a. Der 24er-Rhythmus | Quersummen der Kette kehren nach 24 Schritten zurück (Reste bei 9, Pisano-Sprung) | `GroRingpruefung.lean` | 3 | Notiz vom 11.12.2026 |
+| 4. Die Schattenkugel | Die Negative Welt: −5 ruht, die Naht an der Null bricht die Eindeutigkeit | `GroSchattenkugel.lean` | 14 | Luna-Berichte, Dezember 2026 |
+| 5. Der Goldene Blitz | Speicher: erster Durchgang kostet 1, danach 0; bestätigt bleibt bestätigt | `GroGoldenerBlitz.lean` | 8 | Luna-Berichte vom 17.12.2026 |
+| 6. Luopan | Orte als Wege von der Wurzel; der Rückweg kostet nie mehr als der Hinweg | `GroLuopan.lean` | 6 | Arbeitsoberfläche vom 15.12.2026 |
+| 8. Die Positionsformel | b = 1 ergibt n = 2k − 1, b = 2 ergibt n = 2k; Umlauf-Takt +12 | `GroPositionen.lean` | 7 | Eigene Entdeckung vom 13.12.2026 |
+| 9. Das Paar-Modell | Kette (2,3)→(3,5)→…, Periode 24, Fixpunkte 1/9/81, Spiegelgrenze am Anfangspaar (Korrektur: der alte Satz schattenweg wurde am 22.12.2026 von decide widerlegt und steht nicht drin) | `GroPaarmodell.lean` | 11 | Korrektur vom 22.12.2026 |
 
 Alle Einheiten: nur die Grundaxiome von Lean (propext, Classical.choice, Quot.sound), kein sorry. Die 6 Sätze der Ringprüfung stehen sogar ganz ohne Axiome.
 

@@ -1,7 +1,7 @@
 
-/- ================= Einheit: GoldenerBlitz ================= -/
+/- ================= Einheit: GroGoldenerBlitz ================= -/
 
-namespace GoldenerBlitz
+namespace GroGoldenerBlitz
 
 def Zustand : Type := Bool
 
@@ -48,11 +48,11 @@ theorem GroUmwegBleibtTeurer (z : Zustand) : (2 : Nat) > aufwand z := by
 theorem GroUmwegErsatz (z : Zustand) : direkt true z = none ∧ umweg z = some 2 := by
   exact ⟨rfl, rfl⟩
 
-end GoldenerBlitz
+end GroGoldenerBlitz
 
-/- ================= Einheit: Kugel ================= -/
+/- ================= Einheit: GroKugel ================= -/
 
-namespace Kugel
+namespace GroKugel
 
 def raum (x : Nat) : Prop := 1 ≤ x ∧ x ≤ 9
 
@@ -94,11 +94,11 @@ theorem GroAnkunft (x : Nat) (h : raum x) : S x = x ↔ x = kugel := by
   unfold raum kugel S at *
   omega
 
-end Kugel
+end GroKugel
 
-/- ================= Einheit: Luopan ================= -/
+/- ================= Einheit: GroLuopan ================= -/
 
-namespace Luopan
+namespace GroLuopan
 
 abbrev weg : Type := List Nat
 
@@ -129,11 +129,11 @@ theorem GroTeilungGanz (k : Nat) (p : weg) : halt k p ++ p.drop k = p := by
 
 theorem GroHaltIstWeg (k : Nat) (p : weg) : GroRueckweg (halt k p) = (halt k p).reverse := rfl
 
-end Luopan
+end GroLuopan
 
-/- ================= Einheit: Positionen ================= -/
+/- ================= Einheit: GroPositionen ================= -/
 
-namespace Positionen
+namespace GroPositionen
 
 def fibIt : Nat → Nat → Nat → Nat
   | 0, a, _ => a
@@ -376,11 +376,11 @@ theorem GroProbeRundreise :
       else 2 * (stuecke (i + 3)).length) =
       (List.range 24).map (fun i => i + 1) := by decide
 
-end Positionen
+end GroPositionen
 
-/- ================= Einheit: Ringpruefung ================= -/
+/- ================= Einheit: GroRingpruefung ================= -/
 
-namespace Ringpruefung
+namespace GroRingpruefung
 
 def zsF : Nat → Nat → Nat
   | 0, _ => 0
@@ -624,11 +624,11 @@ theorem GroRhythmus24 :
   rw [h27, GroNeunerprobe _ ha (GroKetteGrenze _ (by omega)), GroNeunerprobe _ hb (GroKetteGrenze _ (by omega))]
   omega
 
-end Ringpruefung
+end GroRingpruefung
 
-/- ================= Einheit: Schattenkugel ================= -/
+/- ================= Einheit: GroSchattenkugel ================= -/
 
-namespace Schattenkugel
+namespace GroSchattenkugel
 
 def licht (x : Int) : Prop := 1 ≤ x ∧ x ≤ 9
 
@@ -689,7 +689,7 @@ theorem GroEindeutigkeitBruch : Slicht 10 = Sschatten (-10) ∧ (10 : Int) ≠ -
 theorem GroNullZweideutig : Slicht 0 = 10 ∧ Sschatten 0 = -10 ∧ (10 : Int) ≠ -10 := by
   exact ⟨rfl, rfl, by omega⟩
 
-end Schattenkugel
+end GroSchattenkugel
 
 /- ================= Einheit: GroWegsaetze ================= -/
 
@@ -776,9 +776,9 @@ theorem GroRekonstruktion (k x y d e : Nat) (hx : raum k x) (hy : raum k y)
 
 end GroWegsaetze
 
-/- ================= Einheit: Zwillinge ================= -/
+/- ================= Einheit: GroZwillinge ================= -/
 
-namespace Zwillinge
+namespace GroZwillinge
 
 def prim (n : Nat) : Prop := 2 ≤ n ∧ ∀ d, 2 ≤ d → d < n → n % d ≠ 0
 
@@ -820,7 +820,7 @@ theorem GroProbeZwillinge50 :
     (List.range 50).filter (fun p => primB p && primB (p + 2)) = [3, 5, 11, 17, 29, 41] := by
   decide
 
-end Zwillinge
+end GroZwillinge
 
 
 /- ================= Einheit: GroUniversalformel ================= -/
