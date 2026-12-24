@@ -691,80 +691,90 @@ theorem GroNullZweideutig : Slicht 0 = 10 ∧ Sschatten 0 = -10 ∧ (10 : Int) �
 
 end Schattenkugel
 
-/- ================= Einheit: Wegsaetze ================= -/
+/- ================= Einheit: GroWegsaetze ================= -/
 
-namespace Wegsaetze
+namespace GroWegsaetze
 
-def raum (x : Nat) : Prop := 1 ≤ x ∧ x ≤ 9
+/- GroTeck Weg-Sätze, vereinigt: der Sockel k ist frei.
+   k = 10 ist die Zehnerwelt mit Kugel (Fixpunkt 5, bisher Einheit Wegsaetze),
+   k = 11 ist Milmeinsyippi (Raum 1 bis 10, kein Fixpunkt).
+   Der Satz GroAbstand hing in einer alten Fassung an sorryAx;
+   in dieser Fassung ist er bewiesen. -/
 
-def S (x : Nat) : Nat := 10 - x
+def raum (k x : Nat) : Prop := 1 ≤ x ∧ x + 1 ≤ k
 
-theorem GroGrenzen (x : Nat) (h : raum x) : 1 ≤ S x ∧ S x ≤ 9 := by
+def S (k x : Nat) : Nat := k - x
+
+theorem GroGrenzen (k x : Nat) (h : raum k x) : 1 ≤ S k x ∧ S k x ≤ k - 1 := by
   unfold raum S at *
   omega
 
-theorem GroRaumerhaltung (x : Nat) (h : raum x) : raum (S x) := by
+theorem GroRaumerhaltung (k x : Nat) (h : raum k x) : raum k (S k x) := by
   unfold raum S at *
   omega
 
-theorem GroAktiverhaltung (x : Nat) (h : raum x) : S x + x = 10 := by
+theorem GroAktiverhaltung (k x : Nat) (h : raum k x) : S k x + x = k := by
   unfold raum S at *
   omega
 
-theorem GroRueckweg (x : Nat) (h : raum x) : S (S x) = x := by
+theorem GroRueckweg (k x : Nat) (h : raum k x) : S k (S k x) = x := by
   unfold raum S at *
   omega
 
-theorem GroOrdnungsumkehr (x y : Nat) (_hx : raum x) (_hy : raum y) (h : x ≤ y) :
-    S y ≤ S x := by
+theorem GroOrdnungsumkehr (k x y : Nat) (_hx : raum k x) (_hy : raum k y) (h : x ≤ y) :
+    S k y ≤ S k x := by
   unfold raum S at *
   omega
 
-theorem GroAbstand (x y : Nat) (_hx : raum x) (_hy : raum y) (h : x ≤ y) :
-    S x - S y = y - x := by
+theorem GroAbstand (k x y : Nat) (_hx : raum k x) (_hy : raum k y) (h : x ≤ y) :
+    S k x - S k y = y - x := by
   unfold raum S at *
   omega
 
-theorem GroFixpunkt : S 5 = 5 := by
-  unfold S
+theorem GroFixpunkt (k x : Nat) (h : raum k x) (h2 : k = 2 * x) : S k x = x := by
+  unfold raum S at *
   omega
 
-theorem GroNurFixpunkt (x : Nat) (_h : raum x) (h : S x = x) : x = 5 := by
-  unfold S at *
+theorem GroNurFixpunkt (k x : Nat) (h : raum k x) (h2 : S k x = x) : 2 * x = k := by
+  unfold raum S at *
   omega
 
-theorem GroEindeutigkeit (x y : Nat) (hx : raum x) (hy : raum y) (h : S x = S y) :
+theorem GroKeinFixpunkt (k x : Nat) (h : raum k x) (h2 : k = 2 * x + 1) : S k x ≠ x := by
+  unfold raum S at *
+  omega
+
+theorem GroEindeutigkeit (k x y : Nat) (hx : raum k x) (hy : raum k y) (h : S k x = S k y) :
     x = y := by
   unfold raum S at *
   omega
 
-theorem GroGeschlossenerWeg (x : Nat) (h : raum x) : S (S x) = x := GroRueckweg x h
+theorem GroGeschlossenerWeg (k x : Nat) (h : raum k x) : S k (S k x) = x := GroRueckweg k x h
 
-theorem GroErhaltung (x : Nat) (h : raum x) : S x + x = 10 := GroAktiverhaltung x h
+theorem GroErhaltung (k x : Nat) (h : raum k x) : S k x + x = k := GroAktiverhaltung k x h
 
-theorem GroRichtungswechsel (x d : Nat) (_hx : raum x) (hd : x + d ≤ 9) :
-    S x - S (x + d) = d := by
+theorem GroRichtungswechsel (k x d : Nat) (_hx : raum k x) (hd : x + d + 1 ≤ k) :
+    S k x - S k (x + d) = d := by
   unfold raum S at *
   omega
 
-theorem GroSchrittweite (x : Nat) (_hx : raum x) (_hd : x + 1 ≤ 9) :
-    S (x + 1) = S x - 1 := by
+theorem GroSchrittweite (k x : Nat) (_hx : raum k x) (_hd : x + 2 ≤ k) :
+    S k (x + 1) = S k x - 1 := by
   unfold raum S at *
   omega
 
-theorem GroPosition (x d : Nat) (_hx : raum x) (hd : x + d ≤ 9) :
-    x + d = 10 - S (x + d) := by
+theorem GroPosition (k x d : Nat) (_hx : raum k x) (hd : x + d + 1 ≤ k) :
+    x + d = k - S k (x + d) := by
   unfold raum S at *
   omega
 
-theorem GroRekonstruktion (x y d e : Nat) (hx : raum x) (hy : raum y)
-    (hd : x + d ≤ 9) (he : y + e ≤ 9)
-    (h1 : S x = S y) (h2 : S (x + d) = S (y + e)) :
+theorem GroRekonstruktion (k x y d e : Nat) (hx : raum k x) (hy : raum k y)
+    (hd : x + d + 1 ≤ k) (he : y + e + 1 ≤ k)
+    (h1 : S k x = S k y) (h2 : S k (x + d) = S k (y + e)) :
     x = y ∧ d = e := by
   unfold raum S at *
   omega
 
-end Wegsaetze
+end GroWegsaetze
 
 /- ================= Einheit: Zwillinge ================= -/
 
@@ -812,83 +822,8 @@ theorem GroProbeZwillinge50 :
 
 end Zwillinge
 
-/- ================= Einheit: GroMilmeinsyippi ================= -/
 
-namespace GroMilmeinsyippi
-
-/- GroTeck Weg-Sätze zu S(x) = 11 − x, Raum 1 bis 10.
-   Die Schwesterwelt zur 10er-Welt: keine Kugel, kein Fixpunkt.
-   Der Satz GroAbstand hing in einer alten Fassung an sorryAx;
-   in dieser Fassung ist er bewiesen. -/
-
-def raum (x : Nat) : Prop := 1 ≤ x ∧ x ≤ 10
-
-def S (x : Nat) : Nat := 11 - x
-
-theorem GroGrenzen (x : Nat) (h : raum x) : 1 ≤ S x ∧ S x ≤ 10 := by
-  unfold raum S at *
-  omega
-
-theorem GroRaumerhaltung (x : Nat) (h : raum x) : raum (S x) := by
-  unfold raum S at *
-  omega
-
-theorem GroAktiverhaltung (x : Nat) (h : raum x) : S x + x = 11 := by
-  unfold raum S at *
-  omega
-
-theorem GroRueckweg (x : Nat) (h : raum x) : S (S x) = x := by
-  unfold raum S at *
-  omega
-
-theorem GroOrdnungsumkehr (x y : Nat) (_hx : raum x) (_hy : raum y) (h : x ≤ y) :
-    S y ≤ S x := by
-  unfold raum S at *
-  omega
-
-theorem GroAbstand (x y : Nat) (_hx : raum x) (_hy : raum y) (h : x ≤ y) :
-    S x - S y = y - x := by
-  unfold raum S at *
-  omega
-
-theorem GroKeinFixpunkt (x : Nat) (_h : raum x) : S x ≠ x := by
-  unfold raum S at *
-  omega
-
-theorem GroEindeutigkeit (x y : Nat) (hx : raum x) (hy : raum y) (h : S x = S y) :
-    x = y := by
-  unfold raum S at *
-  omega
-
-theorem GroGeschlossenerWeg (x : Nat) (h : raum x) : S (S x) = x := GroRueckweg x h
-
-theorem GroErhaltung (x : Nat) (h : raum x) : S x + x = 11 := GroAktiverhaltung x h
-
-theorem GroRichtungswechsel (x d : Nat) (_hx : raum x) (hd : x + d ≤ 10) :
-    S x - S (x + d) = d := by
-  unfold raum S at *
-  omega
-
-theorem GroSchrittweite (x : Nat) (_hx : raum x) (_hd : x + 1 ≤ 10) :
-    S (x + 1) = S x - 1 := by
-  unfold raum S at *
-  omega
-
-theorem GroPosition (x d : Nat) (_hx : raum x) (hd : x + d ≤ 10) :
-    x + d = 11 - S (x + d) := by
-  unfold raum S at *
-  omega
-
-theorem GroRekonstruktion (x y d e : Nat) (hx : raum x) (hy : raum y)
-    (hd : x + d ≤ 10) (he : y + e ≤ 10)
-    (h1 : S x = S y) (h2 : S (x + d) = S (y + e)) :
-    x = y ∧ d = e := by
-  unfold raum S at *
-  omega
-
-end GroMilmeinsyippi
-
-/- ================= Einheit: Universalformel ================= -/
+/- ================= Einheit: GroUniversalformel ================= -/
 
 /- GroTeck – Die Universalformel C = F(A,B): die prüfbaren Kerne als Lean-Beweis.
    Belegt wird (nach Dennis' Dokumentation vom 11.12.2026):
@@ -902,7 +837,7 @@ end GroMilmeinsyippi
    universelle Regeln, eine Lösung offener Millennium-Probleme.
    Kompiliert mit Lean 4.37.1, nur Kern, keine Zusatzpakete. -/
 
-namespace Universalformel
+namespace GroUniversalformel
 
 -- Wiederholte Quersumme: Ziffern addieren, bis eine Ziffer übrig bleibt
 def qsF : Nat → Nat → Nat
@@ -1110,4 +1045,4 @@ theorem GroKleinsteProbe :
     (2 + 3 = 5) ∧ (3 + 5 = 8) ∧ (5 + 8 = 13) ∧ (5 * 8 = 40) ∧ (13 + 40 = 53) ∧ (5 + 3 = 8) := by
   decide
 
-end Universalformel
+end GroUniversalformel
