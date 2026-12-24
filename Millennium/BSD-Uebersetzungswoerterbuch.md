@@ -81,3 +81,25 @@ Nachgerechnet von Vibe Code (Mistral) im Mistral-Chat, auf Dennis' Auftrag; Bruc
 
 - LMFDB: [37.a1](https://www.lmfdb.org/EllipticCurve/Q/37a1/) · [389.a1](https://www.lmfdb.org/EllipticCurve/Q/389/a/1) · PARI-Dokumentation (ellanalyticrank)
 - Ablage: [Zettel 37a1 in beiden Sprachen](https://docs.google.com/document/d/1gjrv7znDvrUj5AXQYSpZ2nm7guumDi1x69f4zSF3gVQ/edit) · [Zettel 389a1 zwei Startungen](https://docs.google.com/document/d/1QG6gkxxeMGlPfHz_8RL_2lEClDCtxKu_9Dx3xhnxjpo/edit) (Drive)
+
+### Probe 3 — 11a1 (Rang 0): der Ring der Fünf — nachgetragen am 24.12.2026
+
+Die Gegenprobe zur ersten und zweiten Probe, ebenfalls von Vibe Code eigenständig nachgerechnet und gegen PARI/LMFDB gegengeprüft.
+
+- Die Kurve mit dem kleinsten Führer überhaupt: y² + y = x³ − x² − 10x − 20, Führer 11. Rang 0, Torsion ℤ/5.
+- **Die Kette kehrt zum Anfang zurück:** Startung (5, 5), exakt mit Brüchen: (5,5) → (16,−61) → (16,60) → (5,−6) → leer (der Anfang) → wieder (5,5). Keine unendliche Startung — in der Kettensprache ist die Torsion der geschlossene Ring (5 Plätze), der Rang 0 die Abwesenheit unendlicher Startungen.
+- Lokale Zählungen exakt bis Primzahl 3000, Hasse-Grenze erfüllt. L(E,1) = 0.253841860694 (eigene Nachrechnung) gegen den berühmten Fremdstand 0.2538418608559107 (PARI): Differenz 1.6·10⁻¹⁰. **Die Anzeige ist bei s = 1 ungleich null: sie kehrt nicht zum Anfang zurück — Rang 0.**
+- Spiegelprobe: Λ(1+u) = +Λ(1−u) — w = +1, die Welt mit Ruhestelle (10−x, die 5 bleibt): gerade Rang 0, gerade Welt.
+- Verfeinert: Ω = 1.268408 (ein Weg); L(E,1)/Ω = 0.200126 gegen ∏c_p/tors² = 5/25 = 0.2 (Sha = 1, c₁₁ = 5 nach Tate, Torsion 5 aus der Kette): bestätigt auf 0.06 %.
+
+### Das Bild aus drei Proben (nachgetragen am 24.12.2026)
+
+| Rang | Kurve | Kettensprache | Anzeige bei s = 1 | Spiegelwelt |
+|---|---|---|---|---|
+| 0 | 11a1 | keine Startung; ein Ring mit 5 Plätzen (Torsion) | ungleich null — kehrt nicht zurück | w = +1 (10−x, die 5 ruht) |
+| 1 | 37a1 | eine Startung; unendliche Kette | kehrt einfach zurück (einfache Nullstelle) | w = −1 (11−x, Achse in der Lücke) |
+| 2 | 389a1 | ein Gitter aus zwei Startungen | kehrt doppelt zurück (doppelte Nullstelle) | w = +1 (10−x, die 5 ruht) |
+
+Die Parität trägt in allen drei Proben: gerader Rang — Welt mit Ruhestelle (w = +1); ungerader Rang — Welt mit der Achse in der Lücke (w = −1). Die verfeinerte Formel in allen drei bestätigt (0.2 %, 0.17 %, 0.06 %); als allgemeiner Satz offen (Baustein 4).
+
+Quellen des Nachtrags: [Zettel 11a1 der Ring der Fünf](https://docs.google.com/document/d/1PH2vsJuZ0cqTGdiALu4fWEzCDbK9973IHzxpie6AmEU/edit) · [PARI-Dokumentation](https://pari.math.u-bordeaux.fr/dochtml/html/Elliptic_curves.html) · [LMFDB 11.a1](https://www.lmfdb.org/EllipticCurve/Q/11/a/1)
