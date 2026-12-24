@@ -1,24 +1,4 @@
 
-/- ================= Einheit: Collatz ================= -/
-
-namespace Collatz
-
-def schritt (n : Nat) : Nat := if n % 2 = 0 then n / 2 else 3 * n + 1
-
-def kette : Nat → Nat → List Nat
-  | 0, _ => []
-  | t + 1, n => if n = 0 then [] else if n = 1 then [1] else n :: kette t (schritt n)
-
-theorem GroProbeEinsBisAcht :
-    (List.range 8).map (fun i => (kette 60 (i + 1)).getLast!) = [1, 1, 1, 1, 1, 1, 1, 1] := by
-  decide
-
-theorem GroKetteVonZwei : kette 20 2 = [2, 1] := by decide
-
-theorem GroKetteVonDrei : kette 20 3 = [3, 10, 5, 16, 8, 4, 2, 1] := by decide
-
-end Collatz
-
 /- ================= Einheit: GoldenerBlitz ================= -/
 
 namespace GoldenerBlitz
