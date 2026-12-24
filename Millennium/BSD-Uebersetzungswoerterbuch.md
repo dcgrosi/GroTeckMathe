@@ -103,3 +103,7 @@ Die Gegenprobe zur ersten und zweiten Probe, ebenfalls von Vibe Code eigenständ
 Die Parität trägt in allen drei Proben: gerader Rang — Welt mit Ruhestelle (w = +1); ungerader Rang — Welt mit der Achse in der Lücke (w = −1). Die verfeinerte Formel in allen drei bestätigt (0.2 %, 0.17 %, 0.06 %); als allgemeiner Satz offen (Baustein 4).
 
 Quellen des Nachtrags: [Zettel 11a1 der Ring der Fünf](https://docs.google.com/document/d/1PH2vsJuZ0cqTGdiALu4fWEzCDbK9973IHzxpie6AmEU/edit) · [PARI-Dokumentation](https://pari.math.u-bordeaux.fr/dochtml/html/Elliptic_curves.html) · [LMFDB 11.a1](https://www.lmfdb.org/EllipticCurve/Q/11/a/1)
+
+### Nachtrag 24.12.2026 — Die Brücke ist ausgearbeitet
+
+Baustein 3 hat jetzt ein eigenes Dokument: [Die-Bruecke.md](Die-Bruecke.md) — der Stand: **gebaut bis eins, offen ab zwei.** Bewiesene Brückenstücke in unserer Sprache: die Spiegel kennt die Parität (für alle Kurven), die Bremse (Anzeige kehrt nicht zurück → keine Startung), die einfache Rückkehr (einfache Rückkehr → genau eine Startung). Vierte Probe ergänzt: 571.b1 — keine Startung, aber die Anzeige viermal so tief (Sha = 4): **eine eigene Brückenregel muss den Geister-Faktor erklären können, sonst ist sie falsch.**
