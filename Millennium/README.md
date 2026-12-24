@@ -32,6 +32,7 @@ Dieses Kapitel versammelt Dennis' Übersetzungen der sieben Millenniumsprobleme 
 | `Goldbach-Vermutung.md` | Rätsel 10: der Rückweg der Addition — Zerlegung in zwei Primzahlen; Probe bis 1.000.000; offen |
 | `Primzahlzwillinge.md` | Rätsel 11: das Lücken-Rätsel — inklusive bewiesenem Lücken-Satz (die Mitte gehört der 6, `Zwillinge.lean`); die Unendlichkeit bleibt offen |
 | `BSD-Uebersetzungswoerterbuch.md` | Wort-für-Wort-Wörterbuch zwischen Dennis' Begriffen und der BSD-Aussage, mit Status T/M/O und Einkaufsliste der fehlenden Bausteine (24.12.2026) |
+| `Die-Bruecke.md` | Baustein 3: der Stand der Brücke zwischen Startungen und Vertiefung — gebaut bis eins (Parität, Bremse, einfache Rückkehr), offen ab zwei, mit der Sha-Messlatte (24.12.2026) |
 | `GroNeunerachse.md` | Zwischenschritt vom 14.12.2026: die Neunerachse — Drehpunkte zum Ebenenwechsel, Ring-Andocken um 90 Grad, diagonale 9–5–9-Linie; Versuchsgeometrie, kein Beweis |
 
 ## Herkunft
