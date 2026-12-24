@@ -18,7 +18,7 @@ def fib (k : Nat) : Nat := fibIt k 0 1
 
 theorem fibIt_step (k a b : Nat) : fibIt (k + 1) a b = fibIt k b (a + b) := rfl
 
-theorem fibIt_rec (k : Nat) : ∀ a b : Nat, fibIt (k + 2) a b = fibIt (k + 1) a b + fibIt k a b := by
+theorem GroKette (k : Nat) : ∀ a b : Nat, fibIt (k + 2) a b = fibIt (k + 1) a b + fibIt k a b := by
   induction k with
   | zero =>
     intro a b
@@ -28,7 +28,7 @@ theorem fibIt_rec (k : Nat) : ∀ a b : Nat, fibIt (k + 2) a b = fibIt (k + 1) a
     have st1 : fibIt (k + 1 + 2) a b = fibIt (k + 2) b (a + b) := rfl
     rw [st1, ih b (a + b), fibIt_step (k + 1) a b, fibIt_step k a b]
 
-theorem fib_succ_succ (n : Nat) : fib (n + 2) = fib (n + 1) + fib n := fibIt_rec n 0 1
+theorem GroDreier (n : Nat) : fib (n + 2) = fib (n + 1) + fib n := GroKette n 0 1
 
 theorem fib_pos (n : Nat) (h : 0 < n) : 0 < fib n := by
   induction n with
@@ -37,7 +37,7 @@ theorem fib_pos (n : Nat) (h : 0 < n) : 0 < fib n := by
     cases m with
     | zero => decide
     | succ p =>
-      have e : fib (p + 1 + 1) = fib (p + 1) + fib p := fib_succ_succ p
+      have e : fib (p + 1 + 1) = fib (p + 1) + fib p := GroDreier p
       have h1 : 0 < fib (p + 1) := ih (by omega)
       omega
 
@@ -46,7 +46,7 @@ theorem fib_waechst (m : Nat) (h : 2 ≤ m) : fib m < fib (m + 1) := by
   induction m with
   | zero => omega
   | succ m _ =>
-    have e : fib (m + 1 + 1) = fib (m + 1) + fib m := fib_succ_succ m
+    have e : fib (m + 1 + 1) = fib (m + 1) + fib m := GroDreier m
     have h1 : 1 ≤ fib m := fib_pos m (by omega)
     omega
 
@@ -87,7 +87,7 @@ theorem summe_ungerade (k : Nat) : (stuecke (2 * k + 3)).sum + 1 = fib (2 * k + 
   | succ k ih =>
     have h : 2 * (k + 1) + 3 = 2 * k + 5 := by omega
     have hstep : stuecke (2 * k + 5) = fib (2 * k + 4) :: stuecke (2 * k + 3) := rfl
-    have e : fib (2 * k + 5) = fib (2 * k + 4) + fib (2 * k + 3) := fib_succ_succ (2 * k + 3)
+    have e : fib (2 * k + 5) = fib (2 * k + 4) + fib (2 * k + 3) := GroDreier (2 * k + 3)
     rw [h, hstep, List.sum_cons]
     omega
 
@@ -97,7 +97,7 @@ theorem summe_gerade (k : Nat) : (stuecke (2 * k + 4)).sum + 1 = fib (2 * k + 4)
   | succ k ih =>
     have h : 2 * (k + 1) + 4 = 2 * k + 6 := by omega
     have hstep : stuecke (2 * k + 6) = fib (2 * k + 5) :: stuecke (2 * k + 4) := rfl
-    have e : fib (2 * k + 6) = fib (2 * k + 5) + fib (2 * k + 4) := fib_succ_succ (2 * k + 4)
+    have e : fib (2 * k + 6) = fib (2 * k + 5) + fib (2 * k + 4) := GroDreier (2 * k + 4)
     rw [h, hstep, List.sum_cons]
     omega
 
@@ -272,7 +272,7 @@ theorem probe_rundreise :
       else 2 * (stuecke (i + 3)).length) =
       (List.range 24).map (fun i => i + 1) := by decide
 
-#print axioms fib_succ_succ
+#print axioms GroDreier
 #print axioms position_eindeutig
 #print axioms positionsformel_ungerade
 #print axioms positionsformel_gerade
