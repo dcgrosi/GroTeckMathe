@@ -20,7 +20,7 @@ def ring : Nat → Nat
   | _ => 0
 
 -- RING-SCHLUSS: an allen 24 Plätzen gilt Q(Vorgänger + Vorvorheriger) = nächster Wert
-theorem ring_schliesst :
+theorem GroRing24 :
     (List.range 24).all (fun i =>
       ring ((i + 2) % 24) = q (ring i + ring ((i + 1) % 24))) = true := by rfl
 
@@ -67,7 +67,7 @@ def fib (k : Nat) : Nat := fibIt k 0 1
 
 theorem fibIt_step (k a b : Nat) : fibIt (k + 1) a b = fibIt k b (a + b) := rfl
 
-theorem fibIt_rec (k : Nat) : ∀ a b : Nat, fibIt (k + 2) a b = fibIt (k + 1) a b + fibIt k a b := by
+theorem GroKette (k : Nat) : ∀ a b : Nat, fibIt (k + 2) a b = fibIt (k + 1) a b + fibIt k a b := by
   induction k with
   | zero =>
     intro a b
@@ -207,8 +207,8 @@ theorem q_neun (n : Nat) (hn : 0 < n) (hb : n < 100000000000) :
   omega
 
 -- Die Kette: nächstes Glied ist Summe der beiden vorherigen
-theorem fib_succ_succ (n : Nat) : fib (n + 2) = fib (n + 1) + fib n :=
-  fibIt_rec n 0 1
+theorem GroDreier (n : Nat) : fib (n + 2) = fib (n + 1) + fib n :=
+  GroKette n 0 1
 
 -- Die Kette ist nie Null (vom ersten Glied an)
 theorem fib_pos (n : Nat) (h : 0 < n) : 0 < fib n := by
@@ -220,7 +220,7 @@ theorem fib_pos (n : Nat) (h : 0 < n) : 0 < fib n := by
       show (0 : Nat) < 1
       omega
     | succ k ih =>
-      have h2 : fib (k + 1 + 1) = fib (k + 1) + fib k := fib_succ_succ k
+      have h2 : fib (k + 1 + 1) = fib (k + 1) + fib k := GroDreier k
       omega
 
 -- Die Kette wächst stetig
@@ -228,7 +228,7 @@ theorem fib_mono (n : Nat) : fib n ≤ fib (n + 1) := by
   induction n with
   | zero => exact Nat.zero_le _
   | succ m ih =>
-    have h2 : fib (m + 1 + 1) = fib (m + 1) + fib m := fib_succ_succ m
+    have h2 : fib (m + 1 + 1) = fib (m + 1) + fib m := GroDreier m
     omega
 
 theorem fib_le (n : Nat) : ∀ m, n ≤ m → fib n ≤ fib m := by
@@ -247,7 +247,7 @@ theorem fib_bound (n : Nat) (h : n ≤ 52) : fib n < 100000000000 := by
   exact Nat.lt_of_le_of_lt (fib_le n 52 (by omega)) h52
 
 -- DER PISANO-SPRUNG: nach 24 Schritten kehren die Reste bei 9 zurück
-theorem pisano_aux (n : Nat) :
+theorem GroErhaltungssatz (n : Nat) :
     (fib (n + 24) % 9 = fib n % 9) ∧ (fib (n + 1 + 24) % 9 = fib (n + 1) % 9) := by
   induction n with
   | zero => constructor <;> decide
@@ -256,12 +256,12 @@ theorem pisano_aux (n : Nat) :
     constructor
     · exact h2
     · have e1 : fib (n + 1 + 1 + 24) = fib (n + 1 + 24) + fib (n + 24) :=
-        fib_succ_succ (n + 24)
-      have e2 : fib (n + 1 + 1) = fib (n + 1) + fib n := fib_succ_succ n
+        GroDreier (n + 24)
+      have e2 : fib (n + 1 + 1) = fib (n + 1) + fib n := GroDreier n
       rw [e1, e2, Nat.add_mod (fib (n + 1 + 24)) (fib (n + 24)) 9,
         Nat.add_mod (fib (n + 1)) (fib n) 9, h2, h1]
 
-theorem pisano (n : Nat) : fib (n + 24) % 9 = fib n % 9 := (pisano_aux n).1
+theorem GroUnendlich (n : Nat) : fib (n + 24) % 9 = fib n % 9 := (GroErhaltungssatz n).1
 
 -- DER 24ER-RHYTHMUS: 24 Schritte weiter, gleiche Quersummen
 theorem kette_24er_rhythmus :
@@ -273,16 +273,16 @@ theorem kette_24er_rhythmus :
   have h27 : fib (k + 27) = fib (k + 3 + 24) := rfl
   have ha : 0 < fib (k + 3 + 24) := fib_pos _ (by omega)
   have hb : 0 < fib (k + 3) := fib_pos _ (by omega)
-  have hp := pisano (k + 3)
+  have hp := GroUnendlich (k + 3)
   rw [h27, q_neun _ ha (fib_bound _ (by omega)), q_neun _ hb (fib_bound _ (by omega))]
   omega
 
-#print axioms ring_schliesst
+#print axioms GroRing24
 #print axioms vier_paare
 #print axioms dreh_tabelle
 #print axioms achsen
 #print axioms achsen_phase
 #print axioms schatten_probe
 #print axioms q_neun
-#print axioms pisano
+#print axioms GroUnendlich
 #print axioms kette_24er_rhythmus
