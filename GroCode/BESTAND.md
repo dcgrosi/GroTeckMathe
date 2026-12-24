@@ -11,7 +11,7 @@ Regel: Fachlich öffentlich möglich; persönlich immer privat.
 
 | Teil | Zweck | Ort | Stand |
 | --- | --- | --- | --- |
-| `browserprobe.html` | Bedienoberfläche (00/01 sichtbar, 02–05 verborgen) | GitHub `main` | Interpreter lädt von `main`, Fachdateien eingebunden, sichtbare Ladefehler-Rückmeldung; Handytest offen |
+| `browserprobe.html` | Bedienoberfläche (00/01 sichtbar, 02–05 verborgen) | GitHub `main` | Interpreter lädt von `main`, Fachdateien eingebunden, sichtbare Ladefehler-Rückmeldung; Handytest am 24.12.2026 bestanden (Bericht privat auf Drive) |
 | `grocode-interpreter-2026-12-09.py` | Originalinterpreter, unverändert | GitHub `main` + privat | belegt geprüft am 24.12.2026 (Handy): Addition, Goldener Schnitt, Punkt vor Strich, SOLANGE, Division durch null |
 
 ## Fachdateien (GroCode)
@@ -44,6 +44,6 @@ Vollständige Kopie des Werkstands in `GroCode/werkstatt/` (nachgezogen am 24.12
 
 ## Offene Posten
 
-- Handytest der laufenden Browserseite (wartet auf GitHub Pages).
+- Handytest der laufenden Browserseite: bestanden am 24.12.2026 (Bericht privat auf Drive).
 - 02–05 fachlich und technisch prüfen, dann gemeinsame Abschlussprüfung.
 - Auftragsblatt „Menschen-Ansicht und KI-Ansicht“: angelegt, Arbeit nicht begonnen.
