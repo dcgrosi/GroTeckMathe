@@ -43,6 +43,8 @@ Alle Einheiten: nur die Grundaxiome von Lean (propext, Classical.choice, Quot.so
 | Fachgebiete-Nachtrag | 6 S-Gebiete und 5 offene Anschlüsse übersetzt | 23.12.2026 | `Millennium/Fachgebiete-Nachtrag.md` | Übersetzung |
 | Grundsprache-Modulverbindung | FORM in jeder Box, Fachsprache im Inhalt | 9.12.2026 | `Millennium/Grundsprache-Modulverbindung.md` | Arbeitsdokument |
 | Schattenketten-Positionsformel | Herkunft, Herleitung, Gegenproben, Prüfung | 13.12.2026 | `Millennium/Schattenketten-Positionsformel.md` | Im Modell bewiesen + nachgeprüft |
+| Das Rätselregister (RR-01 + Wiederaufnahme) | M01–M06 + M-K01, eigene Fragen R-01–R-08 und U01–U04; Physik/Leben bleiben im Drive | 24.12.2026 | `Millennium/GroRaetselregister.md` | Fragenliste, keine Prüfung |
+| Goldener Blitz: Zwischenpaare und sieben Aufgaben | Mittlere Paarsumme, Rückweg mit Startziffer, Gegenvergleich aller sieben | 13.12.2026 (Bericht), 24.12.2026 (aufgenommen) | `Millennium/GroZwischenpaare-Millennium.md` | Bericht zusammengetragen, nichts gelöst |
 | Schattenbewegung und Doppelhelix | Blick aus der Kugel, Rohrdrall, Lücken | 14.12.2026 | `Doppelhelix.md` | Dokumentation, Winkel sind Modellannahmen |
 | Die Ringentfaltung | Drei Linien (E, O, P) aus einer Kette, Übergänge und Rückweg auf 1..9 | 11.12.2026 | `Millennium/GroRingentfaltung.md` | Dokumentiert + nachgerechnet (10/10, 24.12.2026), Lean offen |
 | Die zwei Grundbausteine | Unterschied und Bezug auf jeder Ebene; Wechselwirkung entsteht | 11.12.2026 | `Millennium/GroGrundbausteine.md` | Dokumentation, kein Beweis |
