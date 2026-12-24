@@ -4,7 +4,7 @@
 
 ## Was gemacht wurde
 
-Am 24.12.2026 wurden die GroCode-Module mit dem eigenen Interpreter ausgeführt und die Ausgaben den bewiesenen Sätzen in `AllesInEinem.lean` (Lean 4.37.1, kompiliert mit Exit-Code 0) direkt gegenübergestellt:
+Am 24.12.2026 wurden die GroCode-Module mit dem eigenen Interpreter ausgeführt und die Ausgaben den bewiesenen Sätzen in `GroAllesPro.lean` (Lean 4.37.1, kompiliert mit Exit-Code 0) direkt gegenübergestellt:
 
 ```bash
 python3 grocode-interpreter-2026-12-09.py Spiegelung.gro
