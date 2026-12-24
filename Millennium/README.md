@@ -30,6 +30,7 @@ Dieses Kapitel versammelt Dennis' Übersetzungen der sieben Millenniumsprobleme 
 | `Collatz-Vermutung.md` | Rätsel 9: die Kette, die ihren Schritt vom Unterschied nimmt — Übersetzung, Rechenprobe (1.000.000 Startwerte), Lean-Probe; offen bleibt offen |
 | `Goldbach-Vermutung.md` | Rätsel 10: der Rückweg der Addition — Zerlegung in zwei Primzahlen; Probe bis 1.000.000; offen |
 | `Primzahlzwillinge.md` | Rätsel 11: das Lücken-Rätsel — inklusive bewiesenem Lücken-Satz (die Mitte gehört der 6, `Zwillinge.lean`); die Unendlichkeit bleibt offen |
+| `BSD-Uebersetzungswoerterbuch.md` | Wort-für-Wort-Wörterbuch zwischen Dennis' Begriffen und der BSD-Aussage, mit Status T/M/O und Einkaufsliste der fehlenden Bausteine (24.12.2026) |
 
 ## Herkunft
 
