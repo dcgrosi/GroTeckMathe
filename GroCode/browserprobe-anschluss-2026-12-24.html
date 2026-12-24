@@ -1,0 +1,130 @@
+<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>GroCode</title><style>
+*{box-sizing:border-box}[hidden]{display:none!important}body{margin:0;background:#080f19;color:#eef5fa;font:16px system-ui,sans-serif}main{max-width:760px;margin:auto;padding:20px;min-height:100dvh;display:flex;flex-direction:column;gap:18px}header,footer,nav{display:flex;align-items:center;justify-content:space-between;gap:8px}header{font-weight:bold;color:#63b8e8;font-size:1.2rem}span.orange{color:#f39540}hr{border:0;height:1px;background:linear-gradient(90deg,#63b8e8,#f39540);width:100%;margin:0}h1{text-align:center;margin:0;color:#63b8e8;font-size:2.5rem}h1 button{font:inherit;border:0;padding:0;background:none;color:inherit}button,a{cursor:pointer;color:#63b8e8}button{background:#101d2a;border:1px solid #294559;border-radius:7px;padding:12px;font:inherit}button:disabled{opacity:.5}nav button{flex:1;font-weight:bold}nav button[aria-current=true]{border-color:#f39540;color:#f39540}section{flex:1}svg{display:block;width:100%;max-height:380px}textarea,input,select,pre{background:#101d2a;color:#eef5fa;border:1px solid #294559;border-radius:6px;padding:10px;font:inherit;width:100%}textarea{min-height:100px;font-family:monospace}pre{white-space:pre-wrap;overflow-wrap:anywhere}label{display:block;margin:12px 0 6px}details{padding:12px 0;border-bottom:1px solid #294559}summary{cursor:pointer;color:#63b8e8}summary b{float:right;color:#f39540}footer{font-size:.8rem;color:#63b8e8}footer div{text-align:center}footer a{color:#eef5fa}h2{font-size:1.2rem}small{color:#b4c8db}#start,#ueben{color:#f39540;margin:8px 0}#ausgabe{min-height:70px}#stopp{color:#f39540}#startseite{display:grid;place-items:center}.ring{transform-origin:170px 160px;animation:dreh 24s linear infinite}@keyframes dreh{to{transform:rotate(360deg)}}.spirale{stroke-dasharray:900;animation:wachsen 12s ease-in-out infinite alternate}@keyframes wachsen{from{stroke-dashoffset:900}to{stroke-dashoffset:0}}@media(prefers-reduced-motion:reduce){.ring,.spirale{animation:none}}
+.rechenzeile{display:flex;align-items:center;gap:8px}.rechenzeile input{min-width:0;flex:1}.rechenzeile output{min-width:2em}nav button{min-width:0;padding:12px 4px}@media(max-width:380px){main{padding:12px}header{font-size:1rem}}
+</style></head><body><main><header><div>Gro<span class="orange">Teck</span></div><div>Ki<span class="orange">Bi</span> Spe<span class="orange">zial</span></div></header><hr><h1><button id="heim" aria-label="Zur Startseite">Gro<span class="orange">Code</span></button></h1>
+<section id="startseite" data-seite="0"><svg viewBox="0 0 340 320" role="img" aria-label="Schematische Entstehungsanimation"><g id="bild"></g></svg></section>
+<section data-seite="1" hidden><h2>01 Ausprobieren</h2><label for="beispiel">Beispiel auswählen</label><select id="beispiel"><option value="0">Rechnen und goldener Schnitt</option><option value="1">Punkt vor Strich</option><option value="2">Wiederholung</option><option value="3">Fehlerprobe: Teilen durch null</option></select>
+<label for="eingabe">Dein GroCode-Programm</label><textarea id="eingabe" spellcheck="false" autocapitalize="off" autocomplete="off">DRUCKE 2+3.
+DRUCKE 1000*0.381966.</textarea><button id="start" aria-label="Programm ausführen">=</button></section>
+<section data-seite="2" hidden><h2>02 Verbinden</h2><label>Modul A</label><textarea id="moda" spellcheck="false" aria-label="Modul A"></textarea><label>Modul B</label><textarea id="modb" spellcheck="false" aria-label="Modul B"></textarea><p>Gesamtprogramm</p><pre id="verbindung"></pre><button id="verbinden" aria-label="Gesamtprogramm ausführen">=</button><small>Freie Programme werden als gemeinsamer GroCode-Quelltext ausgeführt.</small><hr>
+<h3>Vorhandene Fachmodule verbinden</h3>
+<p>Suchwahl → Kugelweg → Durchlass; Datenanschluss an den Suchkern. Prüfnetz A–AB–B–BC–C, D ohne Fachweg. Nur künstliche Daten im Arbeitsspeicher.</p>
+<label for="wegstart">Startpunkt</label><select id="wegstart"><option>A</option><option>B</option><option>C</option><option>D</option><option>FEHLT</option></select>
+<label for="wegziel">Zielpunkt</label><select id="wegziel"><option selected>C</option><option>A</option><option>B</option><option>D</option><option>FEHLT</option></select>
+<label><input id="wurzelprobe" type="checkbox" checked style="width:auto"> Test-Wurzel vorhanden</label>
+<label><input id="erlaubtprobe" type="checkbox" checked style="width:auto"> Test-Durchlass erlaubt (keine echte Freigabe)</label>
+<button id="wegprobe">Weg prüfen</button>
+<small>Arbeitsfassung GT-GROCODE-ANSCHLUSS-01. Kein Zugriff auf private Daten. Originalinterpreter und Fachquellen unverändert.</small></section>
+<section data-seite="3" hidden><h2>03 Entdecken</h2><p>Fiktiver Übungsauftrag: Nach einer Feier sind zwei Tische zusammengebrochen. Schraubenschäden werden vermutet.</p><details><summary>Auftragsinformation</summary>Materialbedarf ermitteln, keine Reparaturfreigabe.</details><details><summary>Auftragsgrundlage</summary>Für die Übung vorgegeben: zwei Tische, jeweils vier Schrauben. Drei passende Schrauben vorhanden.</details><details><summary>Materialbedarf</summary><p>Wie viele Schrauben werden benötigt?</p><div class="rechenzeile"><input id="bedarf" placeholder="Rechnung" aria-label="Materialbedarf" inputmode="text" autocomplete="off"><button type="button" id="bedarfgleich" aria-label="Materialbedarf berechnen">=</button></div></details><details><summary>Bestandsabgleich</summary><p>Wie viele Schrauben fehlen?</p><div class="rechenzeile"><input id="fehl" placeholder="Rechnung" aria-label="Fehlmenge" inputmode="text" autocomplete="off"><button type="button" id="fehlgleich" aria-label="Fehlmenge berechnen">=</button></div></details><details open><summary>Materialermittlung</summary><pre id="gesamt"></pre></details><button id="ueben">Gesamtprogramm ausführen</button></section>
+<section data-seite="4" hidden><h2>04 Erforschen</h2>
+<p>aₙ₊₂ = aₙ₊₁ + aₙ · Startpaar 2, 3 · wiederholte Quersumme Q</p>
+<svg viewBox="0 0 340 320" role="img" aria-label="Berechneter 24er-Ring mit Drehvergleich"><g id="forschung"></g></svg>
+<label for="drehung">Drehung (0–23 Plätze): <output id="drehwert">0</output></label>
+<input id="drehung" type="range" min="0" max="23" value="0">
+<p id="ringbefund" aria-live="polite"></p>
+<pre id="ringwerte"></pre>
+<details><summary>Quellen und Prüfungen</summary><p><a href="https://github.com/dcgrosi/GroTeckMathe/blob/main/GroRingpruefung.lean">GroRingpruefung.lean</a> · GroRing24, GroDrehTabelle und GroAchsen.</p><p><a href="https://github.com/dcgrosi/GroTeckMathe/blob/main/GroPositionen.lean">GroPositionen.lean</a> · Schattenpositionen.</p></details>
+<small>Rechnerische Darstellung des definierten Zahlenrings. Vektoren sind schematische Zeichenkoordinaten, kein Nachweis einer räumlichen Herleitung oder eines Millenniums-Beweises.</small></section>
+<section data-seite="5" hidden><h2>05 KI-Ansicht</h2>
+<p>Dieselben berechneten Ringdaten wie in 04, als maschinenlesbarer Zettel mit Herkunft und Prüfgrenze.</p>
+<pre id="kizettel"></pre><button id="kieport">JSON speichern</button>
+<details><summary>Originalquellen / Module</summary><ul>
+<li><a href="https://github.com/dcgrosi/GroTeckMathe/blob/main/GroCode/grocode-interpreter-2026-12-09.py">Originalinterpreter</a></li>
+<li><a href="https://github.com/dcgrosi/GroTeckMathe/blob/main/GroCode/GroDenKiSuchwahl07.gro">Suchwahl</a></li>
+<li><a href="https://github.com/dcgrosi/GroTeckMathe/blob/main/GroCode/GroDenKiModulwahl08.gro">Durchlass</a></li>
+<li><a href="https://github.com/dcgrosi/GroTeckMathe/blob/main/GroCode/Kugelweg.gro">Kugelweg</a></li>
+<li><a href="https://github.com/dcgrosi/GroTeckMathe/blob/main/GroCode/werkstatt/GroDenKiBeziehungsSuchkern.py">BeziehungsSuchkern</a></li>
+<li><a href="https://github.com/dcgrosi/GroTeckMathe/blob/main/Nachpruefen.md">Nachprüfen</a></li>
+</ul></details><small>Lokaler JSON-Abruf, keine automatische KI-Anbindung, keine Schreibrechte oder privaten Daten.</small></section>
+<div id="ergebnis" hidden><h2>Ausgabe</h2><pre id="ausgabe" aria-live="polite">Bereit. Beim ersten Start ist eine Internetverbindung erforderlich.</pre><small>Ausführung auf deinem Gerät mit Pyodide und dem festgelegten öffentlichen Originalinterpreter.</small></div><button id="stopp" hidden>Ausführung abbrechen</button>
+<nav aria-label="Module"><button data-ziel="0" hidden aria-label="Startseite">⌂</button><button data-ziel="1" aria-label="Ausprobieren">01</button><button data-ziel="2" aria-label="Verbinden">02</button><button data-ziel="3" aria-label="Entdecken">03</button><button data-ziel="4" aria-label="Erforschen">04</button><button data-ziel="5" aria-label="KI-Ansicht">05</button></nav><hr><footer><span>2026</span><div>Programmieren auf Gro<br><span class="orange">Viel Spaß!</span></div><a href="https://github.com/dcgrosi/GroTeckMathe" aria-label="GitHub" title="GitHub"><svg viewBox="0 0 16 16" aria-hidden="true" style="width:24px;height:24px;fill:currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82A7.65 7.65 0 0 1 8 3.86c.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg></a></footer></main><script>
+const zahlen=[9,8,8,7,6,4,1,5,6,2,8,1,9,1,1,2,3,5,8,4,3,7,1,8];
+function zeichne(id,anim){let s='';for(const r of [40,80,120])s+='<circle cx="170" cy="160" r="'+r+'" fill="none" stroke="#28485e"/>';let ring='';zahlen.forEach((v,j)=>{let x=170+120*Math.sin(j*Math.PI/12),y=160-120*Math.cos(j*Math.PI/12);ring+='<line x1="170" y1="160" x2="'+x+'" y2="'+y+'" stroke="#28485e"/><circle cx="'+x+'" cy="'+y+'" r="10" fill="#080f19" stroke="#63b8e8"/><text x="'+x+'" y="'+(y+4)+'" fill="'+(v===9?'#f39540':'#63b8e8')+'" text-anchor="middle" font-size="11">'+v+'</text>';});s+='<g class="'+(anim?'ring':'')+'">'+ring+'</g>';for(let k=0;k<2;k++){let p=[];for(let j=0;j<=120;j++){let q=j/120,a=q*7+k*Math.PI;p.push((170+120*q*Math.cos(a))+','+(160+120*q*Math.sin(a)));}s+='<polyline class="'+(anim?'spirale':'')+'" points="'+p.join(' ')+'" fill="none" stroke="'+(k?'#f39540':'#63b8e8')+'" stroke-width="2"/>';}s+='<circle cx="170" cy="160" r="13" fill="#080f19" stroke="#f39540"/><text x="170" y="166" fill="#f39540" text-anchor="middle">5</text>';document.getElementById(id).innerHTML=s;}
+zeichne('bild',true);
+let aktuelleSeite=0;const ausgaben={1:'Bereit. Beim ersten Start ist eine Internetverbindung erforderlich.',2:'Bereit.',3:'Bereit.'};
+function zeige(n){if(![0,1,2,3,4,5].includes(n))return;if(n!==aktuelleSeite && document.getElementById('start').disabled)return;if(n!==aktuelleSeite){const a=document.getElementById('ausgabe');if(aktuelleSeite===1||aktuelleSeite===2||aktuelleSeite===3)ausgaben[aktuelleSeite]=a.textContent;if(n===1||n===2||n===3)a.textContent=ausgaben[n];aktuelleSeite=n;}document.querySelectorAll('[data-seite]').forEach(e=>e.hidden=Number(e.dataset.seite)!==n);document.querySelectorAll('[data-ziel]').forEach(e=>{e.hidden=Number(e.dataset.ziel)===0&&n===0;e.setAttribute('aria-current',String(Number(e.dataset.ziel)===n));});document.getElementById('ergebnis').hidden=!(n===1||n===2||n===3);}
+document.querySelectorAll('[data-ziel]').forEach(e=>e.onclick=()=>zeige(Number(e.dataset.ziel)));document.getElementById('heim').onclick=()=>zeige(0);zeige(0);
+for(const id of ['moda','modb'])document.getElementById(id).oninput=()=>document.getElementById('verbindung').textContent=document.getElementById('moda').value+'\n'+document.getElementById('modb').value;
+
+const beispiele=["DRUCKE 2+3.\nDRUCKE 1000*0.381966.","DRUCKE 2+3+3*1888+9325.","1⇒zaehler.\nSOLANGE zaehler<=3:DRUCKE zaehler,zaehler+1⇒zaehler.","DRUCKE 1/0."];
+const eingabe=document.getElementById("eingabe"), ausgabe=document.getElementById("ausgabe"), start=document.getElementById("start"), stopp=document.getElementById("stopp");
+const fachdateien={};let fachzaehler=4;
+function fachdateiEinbinden(name,text){fachdateien[fachzaehler]=text;const o=document.createElement('option');o.value=fachzaehler;o.textContent='Fachdatei: '+name;document.getElementById('beispiel').appendChild(o);fachzaehler++;}
+document.getElementById("beispiel").onchange=e=>{const v=Number(e.target.value);eingabe.value=v<4?beispiele[v]:fachdateien[v];};
+const fachquellen=[['GroDenKiModulwahl08.gro','Modulwahl'],['GroDenKiSuchwahl07.gro','Suchwahl'],['Kugelweg.gro','Kugelweg (Datenanschluss offen)']];
+for(const [datei,anzeige] of fachquellen)fetch('https://raw.githubusercontent.com/dcgrosi/GroTeckMathe/a15f303a624ef85ffe5f1c299db5508bdc642bfc/GroCode/'+datei).then(r=>{if(r.ok)return r.text();throw 0}).then(t=>fachdateiEinbinden(anzeige,t)).catch(()=>{const o=document.createElement('option');o.disabled=true;o.textContent='Fachdatei: '+anzeige+' (nicht geladen)';document.getElementById('beispiel').appendChild(o);});
+let arbeiter,frist;
+const anschlussAdresse=new URL('Anschlussprobe-2026-12-24.py',location.href).href;
+document.getElementById('wegprobe').onclick=()=>{
+ if(start.disabled)return;
+ ausfuehren({art:'anschluss',adapter:anschlussAdresse,start:document.getElementById('wegstart').value,ziel:document.getElementById('wegziel').value,wurzel:document.getElementById('wurzelprobe').checked,erlaubt:document.getElementById('erlaubtprobe').checked});
+};
+document.getElementById('verbinden').onclick=()=>{const a=document.getElementById('moda').value.trim(),b=document.getElementById('modb').value.trim();if(start.disabled)return;if(!a||!b){ausgabe.textContent='Bitte beide Module eingeben.';return;}ausfuehren(a+'\n'+b);};
+function ende(){clearTimeout(frist);start.disabled=false;document.getElementById('ueben').disabled=false;document.getElementById('verbinden').disabled=false;document.getElementById('wegprobe').disabled=false;stopp.hidden=true;}
+function abbruch(text){if(arbeiter)arbeiter.terminate();arbeiter=null;ausgabe.textContent+="\n"+text;ende();}
+stopp.onclick=()=>abbruch("Ausführung abgebrochen.");
+const quelltext=`
+let py;
+self.onmessage=async e=>{
+try{
+if(!py){
+importScripts("https://cdn.jsdelivr.net/pyodide/v0.27.7/full/pyodide.js");
+const p=await loadPyodide({indexURL:"https://cdn.jsdelivr.net/pyodide/v0.27.7/full/"});
+const r=await fetch("https://raw.githubusercontent.com/dcgrosi/GroTeckMathe/a15f303a624ef85ffe5f1c299db5508bdc642bfc/GroCode/grocode-interpreter-2026-12-09.py");
+if(!r.ok)throw Error();
+p.globals.set("original",await r.text());
+await p.runPythonAsync("gro = {'__name__': 'grocode_browser'}\\nexec(compile(original, 'grocode-original.py', 'exec'), gro)");
+py=p;
+}
+self.postMessage({art:"bereit"});
+py.setStdout({batched:s=>self.postMessage({art:"ausgabe",text:s})});
+if(e.data && e.data.art==="anschluss"){
+ await py.loadPackage("sqlite3");
+ const basis="https://raw.githubusercontent.com/dcgrosi/GroTeckMathe/a15f303a624ef85ffe5f1c299db5508bdc642bfc/GroCode/";
+ const lesen=async url=>{const r=await fetch(url);if(!r.ok)throw Error("Quelle nicht geladen");return r.text()};
+ const [adapter,kern,...module]=await Promise.all([lesen(e.data.adapter),lesen(basis+"werkstatt/GroDenKiBeziehungsSuchkern.py"),...["GroDenKiModulwahl08.gro","GroDenKiSuchwahl07.gro","Kugelweg.gro"].map(n=>lesen(basis+n))]);
+ py.globals.set("adaptertext",adapter);py.globals.set("kerntext",kern);
+ py.globals.set("anschlussdaten",JSON.stringify({module,start:e.data.start,ziel:e.data.ziel,wurzel:e.data.wurzel,erlaubt:e.data.erlaubt}));
+ await py.runPythonAsync("import json\\nD=json.loads(anschlussdaten)\\nK={'__name__':'gro_suchkern'}\\nA={'__name__':'gro_anschluss'}\\nexec(compile(kerntext,'Suchkern-original.py','exec'),K)\\nexec(compile(adaptertext,'Anschlussprobe.py','exec'),A)\\nE=A['pruefanschluss'](gro,K,D['module'],D['start'],D['ziel'],D['wurzel'],D['erlaubt'])\\nprint('Suchwahl: '+E['richtung'])\\nprint('Ergebnis: '+E['status'])\\nprint('Weg: '+' → '.join(E['weg']) if E['weg'] else 'Kein Weg ausgegeben.')");
+ self.postMessage({art:"ende"});return;
+}
+py.globals.set("eingabe",e.data);
+await py.runPythonAsync("try:\\n gro['ausführen'](eingabe)\\nexcept gro['GroFehler'] as fehler:\\n print('Fehler: '+str(fehler))");
+self.postMessage({art:"ende"});
+}catch(e){self.postMessage({art:"fehler"});}
+};
+`;
+function programm(){const a=document.getElementById('bedarf').value.trim(),b=document.getElementById('fehl').value.trim();return a&&b?a+'⇒Bedarf.\n'+b+'⇒Fehlmenge.\nDRUCKE Bedarf.\nDRUCKE Fehlmenge.':'';}for(const id of ['bedarf','fehl'])document.getElementById(id).oninput=()=>document.getElementById('gesamt').textContent=programm();document.getElementById('ueben').onclick=()=>{const p=programm();if(!p){ausgabe.textContent='Bitte beide Rechnungen eingeben.';return;}if(!start.disabled)ausfuehren(p);};for(const id of ['bedarf','fehl'])document.getElementById(id+'gleich').onclick=()=>{const v=document.getElementById(id).value.trim();if(!v){ausgabe.textContent='Bitte eine Rechnung eingeben.';return;}if(!start.disabled){const a=document.getElementById('bedarf').value.trim();ausfuehren((id==='fehl'&&a?a+'⇒Bedarf.\n':'')+'DRUCKE '+v+'.');}};start.onclick=()=>{if(!start.disabled)ausfuehren(eingabe.value);};function ausfuehren(programmtext){
+const laufseite=aktuelleSeite;const schreibe=(t,anhaengen=false)=>{ausgaben[laufseite]=(anhaengen?ausgaben[laufseite]:'')+t;if(aktuelleSeite===laufseite)ausgabe.textContent=ausgaben[laufseite];};
+start.disabled=true;stopp.hidden=false;document.getElementById('ueben').disabled=true;document.getElementById('verbinden').disabled=true;document.getElementById('wegprobe').disabled=true;schreibe("Laufzeit und Programm werden vorbereitet…");
+try{
+if(!arbeiter){const adresse=URL.createObjectURL(new Blob([quelltext],{type:"text/javascript"}));arbeiter=new Worker(adresse);URL.revokeObjectURL(adresse);}
+arbeiter.onmessage=e=>{const d=e.data;if(d.art==="bereit")schreibe("");else if(d.art==="ausgabe"){if(ausgaben[laufseite].length>30000){abbruch("Ausgabegrenze erreicht.");return;}schreibe(d.text+"\n",true);}else if(d.art==="ende"){schreibe("\nAusführung beendet.",true);ende();}else abbruch("Die Ausführung ist fehlgeschlagen. Prüfe die Eingabe und die Internetverbindung.");};
+arbeiter.onerror=()=>abbruch("Die Browserlaufzeit konnte nicht gestartet werden.");
+frist=setTimeout(()=>abbruch("Zeitgrenze erreicht. Das Programm wurde angehalten."),90000);
+arbeiter.postMessage(programmtext);
+}catch(e){abbruch("Die Browserlaufzeit konnte nicht gestartet werden.");}
+};
+
+// Übertragung aus GroRingpruefung.lean: ring, q, treffer, achse_ok.
+function q(n){while(n>9)n=String(n).split('').reduce((s,z)=>s+Number(z),0);return n;}
+const ring=[2,3];while(ring.length<24)ring.push(q(ring.at(-2)+ring.at(-1)));
+const treffer=k=>ring.flatMap((a,i)=>q(a+ring[(i+k)%24])===q(a*ring[(i+k)%24])?[i]:[]);
+const drehtabelle=Array.from({length:24},(_,i)=>treffer(i).length);
+const achsen=Array.from({length:12},(_,p)=>p).filter(p=>Array.from({length:11},(_,d)=>d+1).every(d=>{const l=ring[(p+d)%24],r=ring[(p+24-d)%24];return l===r||l+r===9;}));
+const schluss=ring.every((a,i)=>ring[(i+2)%24]===q(a+ring[(i+1)%24]));
+const quelle='https://github.com/dcgrosi/GroTeckMathe/blob/a15f303a624ef85ffe5f1c299db5508bdc642bfc/GroRingpruefung.lean';
+function punkt(i){let w=i*Math.PI/12;return [170+120*Math.sin(w),160-120*Math.cos(w)];}
+function ringzettel(k){return {kennung:'GT-GROCODE-RING-01',datum:'2026-12-24',autor_der_grundlage:'Dennis C. Großer',bearbeitung:'Navi; Darstellung',status:'Rechenprobe',quelle,definition:'Q(a+b); Start [2,3]; Positionen 0–23',ring,drehtabelle,achsen_nullbasiert:achsen,ringschluss:schluss,drehung:k,trefferpositionen:treffer(k),vektoren_positionen:ring.map((wert,i)=>({position:i,wert,vektor:'Zeichenkoordinate',xy:punkt(i)})),grenze:'Keine räumliche Herleitung, kein Millenniums-Beweis, keine privaten Daten.'};}
+function ringanzeige(){const k=Number(document.getElementById('drehung').value),z=ringzettel(k),hits=new Set(z.trefferpositionen);
+ document.getElementById('drehwert').textContent=k;let svg='<circle cx="170" cy="160" r="120" fill="none" stroke="#28485e"/>';
+ for(const p of achsen){const [x,y]=punkt(p),[a,b]=punkt(p+12);svg+='<line x1="'+x+'" y1="'+y+'" x2="'+a+'" y2="'+b+'" stroke="#63b8e8" stroke-dasharray="4 4"/>';}
+ for(let i=0;i<24;i++){let [x,y]=punkt(i),[u,v]=punkt((i+k)%24);if(hits.has(i))svg+='<line x1="'+x+'" y1="'+y+'" x2="'+u+'" y2="'+v+'" stroke="#f39540" stroke-opacity=".65"/>';svg+='<line x1="170" y1="160" x2="'+x+'" y2="'+y+'" stroke="#28485e"/><circle cx="'+x+'" cy="'+y+'" r="10" fill="#080f19" stroke="'+(hits.has(i)?'#f39540':'#63b8e8')+'"/><text x="'+x+'" y="'+(y+4)+'" text-anchor="middle" fill="#eef5fa" font-size="11">'+ring[i]+'</text>';}
+ document.getElementById('forschung').innerHTML=svg;
+ document.getElementById('ringbefund').textContent=(schluss?'24/24 Ringschluss':'Abweichung im Ringschluss')+' · '+hits.size+' Treffer bei Drehung '+k+' · Spiegelachsen '+achsen.map(p=>p+1+'/'+(p+13)).join(', ');
+ document.getElementById('ringwerte').textContent='Ring: '+ring.join(', ')+'\nDrehtabelle: '+drehtabelle.join(', ');
+ document.getElementById('kizettel').textContent=JSON.stringify(z,null,2);
+}
+document.getElementById('drehung').oninput=ringanzeige;ringanzeige();
+document.getElementById('kieport').onclick=()=>{const text=document.getElementById('kizettel').textContent;const url=URL.createObjectURL(new Blob([text],{type:'application/json'}));const a=document.createElement('a');a.href=url;a.download='GT-GROCODE-RING-01.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);};
+</script></body></html>
