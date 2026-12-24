@@ -10,7 +10,7 @@ Dieses Kapitel versammelt Dennis' Übersetzungen der sieben Millenniumsprobleme 
 
 ## Was darin bewiesen bzw. nachgeprüft ist
 
-- **Die Positionsformel der Schattenketten** (siehe `Schattenketten-Positionsformel.md`): im definierten Rechenmodell bewiesen und am 23.12.2026 unabhängig nachgeprüft — alle 240 Positionen, alle 216 Umlauf-Vergleiche. Seit dem 23.12.2026 zusätzlich als Lean-Beweis formalisiert (siehe `Positionen.lean` im Hauptverzeichnis): Zerlegung, Positionsformel, Umlauf-Takt und die Gegenproben — nur die Grundaxiome von Lean.
+- **Die Positionsformel der Schattenketten** (siehe `Schattenketten-Positionsformel.md`): im definierten Rechenmodell bewiesen und am 23.12.2026 unabhängig nachgeprüft — alle 240 Positionen, alle 216 Umlauf-Vergleiche. Seit dem 23.12.2026 zusätzlich als Lean-Beweis formalisiert (siehe `GroPositionen.lean` im Hauptverzeichnis): Zerlegung, Positionsformel, Umlauf-Takt und die Gegenproben — nur die Grundaxiome von Lean.
 - **Die 34 Fachgebiete** (siehe `Fachgebiete-34.md`): eine Landkarte, kein Fertigkeitsnachweis — so steht es im Original, und so bleibt es.
 - **Der Nachtrag** (siehe `Fachgebiete-Nachtrag.md`): die sechs bislang nur aufgelisteten Gebiete (Stand S) und die fünf ausdrücklich offenen Anschlüsse, jetzt ebenfalls übersetzt — weiterhin Übersetzung, kein Beweis.
 - **Die Universalformel** (siehe `Universalformel.md`): C = F(A,B) mit Erhaltungs-, Minimalitäts- und Wiederholungsprinzip — der kleinste Baustein unter allen Übersetzungen, dokumentiert im Wortlaut der Quelle vom 11.12.2026, mit ihren Grenzen.
@@ -32,7 +32,7 @@ Dieses Kapitel versammelt Dennis' Übersetzungen der sieben Millenniumsprobleme 
 | `Schattenketten-Positionsformel.md` | Die eigene Entdeckung: Position aus Schattenzerlegung, mit Nachprüfung |
 | `Collatz-Vermutung.md` | Rätsel 9: die Kette, die ihren Schritt vom Unterschied nimmt — Übersetzung, Rechenprobe (1.000.000 Startwerte), Lean-Probe; offen bleibt offen |
 | `Goldbach-Vermutung.md` | Rätsel 10: der Rückweg der Addition — Zerlegung in zwei Primzahlen; Probe bis 1.000.000; offen |
-| `Primzahlzwillinge.md` | Rätsel 11: das Lücken-Rätsel — inklusive bewiesenem Lücken-Satz (die Mitte gehört der 6, `Zwillinge.lean`); die Unendlichkeit bleibt offen |
+| `Primzahlzwillinge.md` | Rätsel 11: das Lücken-Rätsel — inklusive bewiesenem Lücken-Satz (die Mitte gehört der 6, `GroZwillinge.lean`); die Unendlichkeit bleibt offen |
 | `BSD-Uebersetzungswoerterbuch.md` | Wort-für-Wort-Wörterbuch zwischen Dennis' Begriffen und der BSD-Aussage, mit Status T/M/O und Einkaufsliste der fehlenden Bausteine (24.12.2026) |
 | `Die-Bruecke.md` | Baustein 3: der Stand der Brücke zwischen Startungen und Vertiefung — gebaut bis eins (Parität, Bremse, einfache Rückkehr), offen ab zwei, mit der Sha-Messlatte (24.12.2026) |
 | `GroNeunerachse.md` | Zwischenschritt vom 14.12.2026: die Neunerachse — Drehpunkte zum Ebenenwechsel, Ring-Andocken um 90 Grad, diagonale 9–5–9-Linie; Versuchsgeometrie, kein Beweis |

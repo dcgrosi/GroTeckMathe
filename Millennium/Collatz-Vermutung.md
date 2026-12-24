@@ -35,7 +35,7 @@ Eigene Prüfung mit Python (mit Zwischenspeicher, exakte ganze Zahlen):
 - Längste Kette darunter: **524 Schritte** (525 Werte) beim Startwert **837799**.
 - Zum Vergleich der Stand der Fachwelt: Rechenprojekte haben Startwerte jenseits von 2^68 geprüft — alles erreicht die 1. **Ein Beweis für alle Zahlen fehlt.**
 
-## Die Lean-Probe (Collatz.lean)
+## Die Lean-Probe (GroCollatz.lean)
 
 Die ersten acht Startwerte, maschinell geprüft in Lean (ohne Mathlib):
 
@@ -51,4 +51,4 @@ Die Collatz-Vermutung ist offen. Keine Lösung wird beansprucht, keine Herleitun
 
 ## Herkunft
 
-Bekannte Mathematik: Lothar Collatz, 1937. Übersetzung in Dennis' Sprache: im Gespräch am 23.12.2026. Rechenprobe: eigene Ausführung, exakte ganze Zahlen. Siehe auch `Glossar.md` (Kette, Rückweg, Unterschied), `Millennium/Schattenketten-Positionsformel.md` (die 1 als Anfangsbezug) und `Schattenkugel.lean` (die Mehrdeutigkeit von Urbildern an f(x) = x²).
+Bekannte Mathematik: Lothar Collatz, 1937. Übersetzung in Dennis' Sprache: im Gespräch am 23.12.2026. Rechenprobe: eigene Ausführung, exakte ganze Zahlen. Siehe auch `Glossar.md` (Kette, Rückweg, Unterschied), `Millennium/Schattenketten-Positionsformel.md` (die 1 als Anfangsbezug) und `GroSchattenkugel.lean` (die Mehrdeutigkeit von Urbildern an f(x) = x²).

@@ -54,7 +54,7 @@ Vorschlag für eine Zuordnung je Zahlenpaar A, B des Strahls: verglichen werden 
 
 Die exakte Gleichheit verlangt B−A = 2. Die Abstände wachsen hier als 1, 2, 3, 5, 8 … und erreichen 2 nur einmal. Die Quersummen stimmen überein, wenn B−A beim Teilen durch 9 den Rest 2 hat. Das wiederholt sich im 24er-Ring bei den Schritten 1 und 19 jedes Umlaufs; die Tabelle enthält alle solchen Fälle von Schritt 0 bis 48.
 
-**Stand heute:** Genau diese Probe ist inzwischen ein bewiesener Satz dieses Repositorys — `GroSchattenProbe` in `Ringpruefung.lean` zeigt die Treffer bei Schritt 1, 19, 25 und 43, maschinell geprüft.
+**Stand heute:** Genau diese Probe ist inzwischen ein bewiesener Satz dieses Repositorys — `GroSchattenProbe` in `GroRingpruefung.lean` zeigt die Treffer bei Schritt 1, 19, 25 und 43, maschinell geprüft.
 
 ## 6. Die Lücken
 

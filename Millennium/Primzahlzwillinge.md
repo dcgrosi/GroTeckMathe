@@ -12,7 +12,7 @@ Zwillinge sind Primzahlen mit der Lücke 2: (3, 5), (5, 7), (11, 13), (17, 19), 
 
 **Das ist die Lücken-Forschung wörtlich.** Dennis untersucht die Lücken der Kette seit der ausgelassenen 4 zwischen 3 und 5 — und (3, 5) ist selbst ein Zwillingspaar: Die Lücke zwischen ihnen fällt exakt in die 4. Die Zwillings-Vermutung fragt: Kommen solche Lücken mit der Weite 2 immer wieder, ohne Ende?
 
-**Die Lücken-Zahl gehört der 6 — bewiesen.** Zwischen jedem Zwillingspaar steht genau eine Zahl: die Mitte der Lücke. Die Beobachtung aus der Rechenprobe: Bei allen Paaren über (3, 5) ist diese Mitte durch 6 teilbar. Und das ist **beweisbar** — Satz `GroZwillingMitteSechs` in `Zwillinge.lean`: Sind p und p+2 Primzahlen mit p > 3, dann ist p+1 durch 6 teilbar. Der Weg des Beweises ist reine Reste-Arbeit: p kann keinen Rest 0 bei 2 haben (sonst wäre es durch 2 teilbar) und keinen Rest 0 oder 1 bei 3 (sonst wäre p oder p+2 durch 3 teilbar) — also trägt p den Rest 2 bei 3 und den Rest 1 bei 2, und die Mitte p+1 trägt den Rest 0 bei beiden, also bei 6. Die Lücke zwischen den Zwillingen **gehört der 6** — nicht als Vermutung, als Satz.
+**Die Lücken-Zahl gehört der 6 — bewiesen.** Zwischen jedem Zwillingspaar steht genau eine Zahl: die Mitte der Lücke. Die Beobachtung aus der Rechenprobe: Bei allen Paaren über (3, 5) ist diese Mitte durch 6 teilbar. Und das ist **beweisbar** — Satz `GroZwillingMitteSechs` in `GroZwillinge.lean`: Sind p und p+2 Primzahlen mit p > 3, dann ist p+1 durch 6 teilbar. Der Weg des Beweises ist reine Reste-Arbeit: p kann keinen Rest 0 bei 2 haben (sonst wäre es durch 2 teilbar) und keinen Rest 0 oder 1 bei 3 (sonst wäre p oder p+2 durch 3 teilbar) — also trägt p den Rest 2 bei 3 und den Rest 1 bei 2, und die Mitte p+1 trägt den Rest 0 bei beiden, also bei 6. Die Lücke zwischen den Zwillingen **gehört der 6** — nicht als Vermutung, als Satz.
 
 **Die Quersummen sehen die Lücke auch.** Für Zwillinge p und p+2 unterscheiden sich die reduzierten Quersummen um genau 2 (bei 9 gespiegelt) — die Lücke 2 wandert in die Quersummen. Auch das ist reine Reste-Arbeit (q(n) = 1+((n−1) mod 9), R09); vermerkt als Beobachtung.
 
@@ -26,7 +26,7 @@ Eigene Prüfung mit Python (Sieb des Eratosthenes, exakte ganze Zahlen):
 - Die ersten Paare: (3,5), (5,7), (11,13), (17,19), (29,31), (41,43) — (3,5) ist Dennis' erste Lücke.
 - Zum Vergleich der Fachwelt: Das größte bekannte Zwillingspaar hat fast 400.000 Stellen (PrimeGrid, 2016). Ob es unendlich viele gibt: **offen**.
 
-## Die Lean-Sätze (Zwillinge.lean)
+## Die Lean-Sätze (GroZwillinge.lean)
 
 - `GroZwillingMitteSechs` — **bewiesen**: die Mitte der Lücke ist durch 6 teilbar (nur die Grundaxiome von Lean).
 - `GroProbeZwillinge50` — die Zwillings-Anfänge unter 50, maschinell geprüft, ganz ohne Axiome: [3, 5, 11, 17, 29, 41].
