@@ -43,6 +43,8 @@ Alle Einheiten: nur die Grundaxiome von Lean (propext, Classical.choice, Quot.so
 | Grundsprache-Modulverbindung | FORM in jeder Box, Fachsprache im Inhalt | 9.12.2026 | `Millennium/Grundsprache-Modulverbindung.md` | Arbeitsdokument |
 | Schattenketten-Positionsformel | Herkunft, Herleitung, Gegenproben, Prüfung | 13.12.2026 | `Millennium/Schattenketten-Positionsformel.md` | Im Modell bewiesen + nachgeprüft |
 | Schattenbewegung und Doppelhelix | Blick aus der Kugel, Rohrdrall, Lücken | 14.12.2026 | `Doppelhelix.md` | Dokumentation, Winkel sind Modellannahmen |
+| Die Ringentfaltung | Drei Linien (E, O, P) aus einer Kette, Übergänge und Rückweg auf 1..9 | 11.12.2026 | `Millennium/GroRingentfaltung.md` | Dokumentiert + nachgerechnet (10/10, 24.12.2026), Lean offen |
+| Die zwei Grundbausteine | Unterschied und Bezug auf jeder Ebene; Wechselwirkung entsteht | 11.12.2026 | `Millennium/GroGrundbausteine.md` | Dokumentation, kein Beweis |
 | GroCode | Die Programmiersprache (Erbe: Zuses Plankalkül) | 01.10.2026 | `GroCode/Blaupause.md` | Sprache, wissenschaftlich gegengecheckt (Urteil B) |
 | GroCode-Gegencheck | GroCode gegen die Fachliteratur | 16.11.2026 | `GroCode/Wissenschaftlicher-Gegencheck.md` | Urteil B: Kern bestätigt, nichts im Widerspruch |
 | Grundsprache als Sprachregister | Jeder Begriff in ein bis zwei Sätzen | 23.12.2026 | `Glossar.md` | Register |

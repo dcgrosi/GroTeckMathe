@@ -16,6 +16,8 @@ Dieses Kapitel versammelt Dennis' Übersetzungen der sieben Millenniumsprobleme 
 - **Die Universalformel** (siehe `Universalformel.md`): C = F(A,B) mit Erhaltungs-, Minimalitäts- und Wiederholungsprinzip — der kleinste Baustein unter allen Übersetzungen, dokumentiert im Wortlaut der Quelle vom 11.12.2026, mit ihren Grenzen.
 - **Die ABC-Vermutung** (siehe `ABC-Vermutung.md`): kein Millenniumsproblem, aber der zweite große Prüfpfad der Zahlentheorie — das Referat vom 9.12.2026 mit dem 2-3-5-Triplett, den Buchspuren und der Grenze: Suchrichtung, kein Beweis.
 - **Die Neunerachse** (siehe `GroNeunerachse.md`): der Zwischenschritt vom 14.12.2026 — die beiden Neunen des 24er-Rings als mögliche Drehpunkte, ausdrücklich als Versuchsgeometrie gekennzeichnet, ohne Festlegung einer absoluten Null.
+- **Die Ringentfaltung** (siehe `GroRingentfaltung.md`): die Notiz vom 11.12.2026 — drei Linien (E, O, P) aus derselben Kette, beide Übergänge und der Rückweg auf 1 bis 9 (die 0 gehört zur 9), am 24.12.2026 unabhängig nachgerechnet (10/10); in Lean noch nicht formalisiert.
+- **Die zwei Grundbausteine** (siehe `GroGrundbausteine.md`): die Notiz vom 11.12.2026 — es gibt nur Unterschied und Bezug auf jeder Ebene; U-B-U sind drei Positionen, die Wechselwirkung entsteht daraus.
 
 ## Die Dateien
 
@@ -34,6 +36,8 @@ Dieses Kapitel versammelt Dennis' Übersetzungen der sieben Millenniumsprobleme 
 | `BSD-Uebersetzungswoerterbuch.md` | Wort-für-Wort-Wörterbuch zwischen Dennis' Begriffen und der BSD-Aussage, mit Status T/M/O und Einkaufsliste der fehlenden Bausteine (24.12.2026) |
 | `Die-Bruecke.md` | Baustein 3: der Stand der Brücke zwischen Startungen und Vertiefung — gebaut bis eins (Parität, Bremse, einfache Rückkehr), offen ab zwei, mit der Sha-Messlatte (24.12.2026) |
 | `GroNeunerachse.md` | Zwischenschritt vom 14.12.2026: die Neunerachse — Drehpunkte zum Ebenenwechsel, Ring-Andocken um 90 Grad, diagonale 9–5–9-Linie; Versuchsgeometrie, kein Beweis |
+| `GroRingentfaltung.md` | Die Ringentfaltung vom 11.12.2026: drei Linien (E, O, P) aus einer Kette, beide Übergänge, der Rückweg auf 1..9 (0 gehört zur 9), unabhängig nachgerechnet (10/10, 24.12.2026); in Lean noch nicht formalisiert |
+| `GroGrundbausteine.md` | Die Notiz vom 11.12.2026: nur zwei Grundbausteine auf jeder Ebene (Unterschied und Bezug), U-B-U sind drei Positionen, die Wechselwirkung entsteht daraus |
 
 ## Herkunft
 
