@@ -1,0 +1,26 @@
+PASS | 32 GroCode-Durchlasskombinationen
+PASS | Vorhandener Suchkern wirklich benutzt
+PASS | Kleinster Plan statt Umweg
+PASS | Fuenf unnoetige Module schlafen
+PASS | Keine fremde Erreichbarkeit erfunden
+PASS | Keine Ausfuehrung bei fehlender Voraussetzung
+PASS | Wurzelpflicht
+PASS | Nur betroffene Stationen trotz Kreis
+PASS | Wiederholung bleibt still
+PASS | Gleicher Zustand mit neuer ID bleibt still
+PASS | Zustandswechsel loest Welle aus
+PASS | Konflikt erkannt
+PASS | Lernmodul ohne Freigabedaten nicht aufrufbar
+PASS | Ohne Ja kein Lernfutter
+PASS | Nicht als synthetisch markiertes Futter abgewiesen
+PASS | Freigegebene kuenstliche Lernspur
+PASS | Kein doppeltes Lernen aus Wiederholung
+PASS | Lernhistorie append-only
+PASS | Lernspur nach erneutem Oeffnen
+PASS | Winzling allein geweckt fuer freigegebene Suchspur
+MESSUNG | {"schritte": 24, "parameter": 8544, "vorher": 3.1880807516198018, "nachher": 3.0309590928736547, "status": "RAM-KANDIDAT", "gewichte_gespeichert": false}
+PASS | Original-Winzling trainiert endlich und Verlust sinkt
+PASS | Keine selbststaendige Gewichtsfreigabe
+PASS | Wissensspeicher unveraendert
+23 Pruefpunkte PASS
+Original Winzling und GroCode bytegleich
