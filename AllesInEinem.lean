@@ -124,30 +124,30 @@ abbrev weg : Type := List Nat
 
 def wurzel : weg := []
 
-def rueckweg (p : weg) : weg := p.reverse
+def GroRueckweg (p : weg) : weg := p.reverse
 
 def verbinde (a b : weg) : weg := a ++ b.reverse
 
 def halt (k : Nat) (p : weg) : weg := p.take k
 
-theorem GroWurzelBleibt : rueckweg wurzel = wurzel := rfl
+theorem GroWurzelBleibt : GroRueckweg wurzel = wurzel := rfl
 
-theorem GroRueckwegDesRueckwegs (p : weg) : rueckweg (rueckweg p) = p := by
-  simp [rueckweg]
+theorem GroRueckwegDesRueckwegs (p : weg) : GroRueckweg (GroRueckweg p) = p := by
+  simp [GroRueckweg]
 
-theorem GroGleicheLaenge (p : weg) : (rueckweg p).length = p.length := by
-  simp [rueckweg]
+theorem GroGleicheLaenge (p : weg) : (GroRueckweg p).length = p.length := by
+  simp [GroRueckweg]
 
-theorem GroRueckwegVerbindung (a b : weg) : rueckweg (verbinde a b) = verbinde b a := by
-  simp [rueckweg, verbinde]
+theorem GroRueckwegVerbindung (a b : weg) : GroRueckweg (verbinde a b) = verbinde b a := by
+  simp [GroRueckweg, verbinde]
 
-theorem GroRundweg (p : weg) : rueckweg (verbinde p p) = verbinde p p := by
-  simp [rueckweg, verbinde]
+theorem GroRundweg (p : weg) : GroRueckweg (verbinde p p) = verbinde p p := by
+  simp [GroRueckweg, verbinde]
 
 theorem GroTeilungGanz (k : Nat) (p : weg) : halt k p ++ p.drop k = p := by
   simp [halt]
 
-theorem GroHaltIstWeg (k : Nat) (p : weg) : rueckweg (halt k p) = (halt k p).reverse := rfl
+theorem GroHaltIstWeg (k : Nat) (p : weg) : GroRueckweg (halt k p) = (halt k p).reverse := rfl
 
 end Luopan
 
@@ -838,68 +838,68 @@ namespace GroMilmeinsyippi
 
 /- GroTeck Weg-Sätze zu S(x) = 11 − x, Raum 1 bis 10.
    Die Schwesterwelt zur 10er-Welt: keine Kugel, kein Fixpunkt.
-   Der Satz abstand hing in einer alten Fassung an sorryAx;
+   Der Satz GroAbstand hing in einer alten Fassung an sorryAx;
    in dieser Fassung ist er bewiesen. -/
 
 def raum (x : Nat) : Prop := 1 ≤ x ∧ x ≤ 10
 
 def S (x : Nat) : Nat := 11 - x
 
-theorem grenzen (x : Nat) (h : raum x) : 1 ≤ S x ∧ S x ≤ 10 := by
+theorem GroGrenzen (x : Nat) (h : raum x) : 1 ≤ S x ∧ S x ≤ 10 := by
   unfold raum S at *
   omega
 
-theorem raumerhaltung (x : Nat) (h : raum x) : raum (S x) := by
+theorem GroRaumerhaltung (x : Nat) (h : raum x) : raum (S x) := by
   unfold raum S at *
   omega
 
-theorem aktiverhaltung (x : Nat) (h : raum x) : S x + x = 11 := by
+theorem GroAktiverhaltung (x : Nat) (h : raum x) : S x + x = 11 := by
   unfold raum S at *
   omega
 
-theorem rueckweg (x : Nat) (h : raum x) : S (S x) = x := by
+theorem GroRueckweg (x : Nat) (h : raum x) : S (S x) = x := by
   unfold raum S at *
   omega
 
-theorem ordnungsumkehr (x y : Nat) (_hx : raum x) (_hy : raum y) (h : x ≤ y) :
+theorem GroOrdnungsumkehr (x y : Nat) (_hx : raum x) (_hy : raum y) (h : x ≤ y) :
     S y ≤ S x := by
   unfold raum S at *
   omega
 
-theorem abstand (x y : Nat) (_hx : raum x) (_hy : raum y) (h : x ≤ y) :
+theorem GroAbstand (x y : Nat) (_hx : raum x) (_hy : raum y) (h : x ≤ y) :
     S x - S y = y - x := by
   unfold raum S at *
   omega
 
-theorem kein_fixpunkt (x : Nat) (_h : raum x) : S x ≠ x := by
+theorem GroKeinFixpunkt (x : Nat) (_h : raum x) : S x ≠ x := by
   unfold raum S at *
   omega
 
-theorem eindeutigkeit (x y : Nat) (hx : raum x) (hy : raum y) (h : S x = S y) :
+theorem GroEindeutigkeit (x y : Nat) (hx : raum x) (hy : raum y) (h : S x = S y) :
     x = y := by
   unfold raum S at *
   omega
 
-theorem geschlossener_weg (x : Nat) (h : raum x) : S (S x) = x := rueckweg x h
+theorem GroGeschlossenerWeg (x : Nat) (h : raum x) : S (S x) = x := GroRueckweg x h
 
-theorem erhaltung (x : Nat) (h : raum x) : S x + x = 11 := aktiverhaltung x h
+theorem GroErhaltung (x : Nat) (h : raum x) : S x + x = 11 := GroAktiverhaltung x h
 
-theorem richtungswechsel (x d : Nat) (_hx : raum x) (hd : x + d ≤ 10) :
+theorem GroRichtungswechsel (x d : Nat) (_hx : raum x) (hd : x + d ≤ 10) :
     S x - S (x + d) = d := by
   unfold raum S at *
   omega
 
-theorem schrittweite (x : Nat) (_hx : raum x) (_hd : x + 1 ≤ 10) :
+theorem GroSchrittweite (x : Nat) (_hx : raum x) (_hd : x + 1 ≤ 10) :
     S (x + 1) = S x - 1 := by
   unfold raum S at *
   omega
 
-theorem position (x d : Nat) (_hx : raum x) (hd : x + d ≤ 10) :
+theorem GroPosition (x d : Nat) (_hx : raum x) (hd : x + d ≤ 10) :
     x + d = 11 - S (x + d) := by
   unfold raum S at *
   omega
 
-theorem rekonstruktion (x y d e : Nat) (hx : raum x) (hy : raum y)
+theorem GroRekonstruktion (x y d e : Nat) (hx : raum x) (hy : raum y)
     (hd : x + d ≤ 10) (he : y + e ≤ 10)
     (h1 : S x = S y) (h2 : S (x + d) = S (y + e)) :
     x = y ∧ d = e := by
