@@ -9,7 +9,7 @@
 def prim (n : Nat) : Prop := 2 ≤ n ∧ ∀ d, 2 ≤ d → d < n → n % d ≠ 0
 
 -- Die Lücken-Zahl: bei jedem Zwilling p, p+2 mit p > 3 ist (p+1) durch 6 teilbar
-theorem zwilling_mitte_sechs (p : Nat) (hf : 5 ≤ p)
+theorem GroZwillingMitteSechs (p : Nat) (hf : 5 ≤ p)
     (hp : prim p) (hp2 : prim (p + 2)) : (p + 1) % 6 = 0 := by
   have hodd : p % 2 = 1 := by
     rcases Nat.mod_two_eq_zero_or_one p with h | h
@@ -44,9 +44,9 @@ def teilerfrei : Nat → Nat → Bool
 
 def primB (n : Nat) : Bool := if n < 2 then false else teilerfrei (n - 1) n
 
-theorem probe_zwillinge_50 :
+theorem GroProbeZwillinge50 :
     (List.range 50).filter (fun p => primB p && primB (p + 2)) = [3, 5, 11, 17, 29, 41] := by
   decide
 
-#print axioms zwilling_mitte_sechs
-#print axioms probe_zwillinge_50
+#print axioms GroZwillingMitteSechs
+#print axioms GroProbeZwillinge50

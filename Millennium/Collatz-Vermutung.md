@@ -39,9 +39,9 @@ Eigene Prüfung mit Python (mit Zwischenspeicher, exakte ganze Zahlen):
 
 Die ersten acht Startwerte, maschinell geprüft in Lean (ohne Mathlib):
 
-- `probe_eins_bis_acht`: Startwerte 1 bis 8 kehren alle zur 1 zurück.
-- `kette_von_2`: 2 → 1 — der Hauptketten-Anfang geht direkt.
-- `kette_von_3`: 3 → 10 → 5 → 16 → 8 → 4 → 2 → 1 — der Weg über die Kugel, als Beweis festgehalten.
+- `GroProbeEinsBisAcht`: Startwerte 1 bis 8 kehren alle zur 1 zurück.
+- `GroKetteVonZwei`: 2 → 1 — der Hauptketten-Anfang geht direkt.
+- `GroKetteVonDrei`: 3 → 10 → 5 → 16 → 8 → 4 → 2 → 1 — der Weg über die Kugel, als Beweis festgehalten.
 
 **Und das ist der Lehrmoment des Hauses:** Die Probe zeigt, dass acht Ketten ankommen. Die Vermutung behauptet, dass *alle* ankommen. Der Abstand zwischen beidem ist der Abstand zwischen Nachrechnen und Beweisen — genau den unterscheidet dieses Repository seit dem ersten Tag.
 

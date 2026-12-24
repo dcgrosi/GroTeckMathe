@@ -21,36 +21,36 @@ def verbinde (a b : weg) : weg := a ++ b.reverse
 def halt (k : Nat) (p : weg) : weg := p.take k
 
 -- WURZEL BLEIBT: am Anfang ist der Rückweg der leere Weg
-theorem wurzel_bleibt : rueckweg wurzel = wurzel := rfl
+theorem GroWurzelBleibt : rueckweg wurzel = wurzel := rfl
 
 -- RÜCKWEG OFFEN: jeder Ort hat seinen Rückweg, und zweimal rückwärts ist man wieder da
-theorem rueckweg_des_rueckwegs (p : weg) : rueckweg (rueckweg p) = p := by
+theorem GroRueckwegDesRueckwegs (p : weg) : rueckweg (rueckweg p) = p := by
   simp [rueckweg]
 
 -- SO WENIG WIE NÖTIG: der Rückweg kostet keinen Schritt mehr als der Hinweg
-theorem gleiche_laenge (p : weg) : (rueckweg p).length = p.length := by
+theorem GroGleicheLaenge (p : weg) : (rueckweg p).length = p.length := by
   simp [rueckweg]
 
 -- VERBINDUNG: die Rückreise der Verbindung ist die umgekehrte Verbindung
-theorem rueckweg_verbindung (a b : weg) : rueckweg (verbinde a b) = verbinde b a := by
+theorem GroRueckwegVerbindung (a b : weg) : rueckweg (verbinde a b) = verbinde b a := by
   simp [rueckweg, verbinde]
 
 -- GESCHLOSSENER WEG: wer zu sich selbst verbindet, läuft einen geschlossenen Rundweg -
 -- sein Rückweg kommt bei sich selbst wieder an
-theorem rundweg (p : weg) : rueckweg (verbinde p p) = verbinde p p := by
+theorem GroRundweg (p : weg) : rueckweg (verbinde p p) = verbinde p p := by
   simp [rueckweg, verbinde]
 
 -- ZWISCHENHALT: jeder Weg teilt sich an jeder Stelle in angekommenen Teil und Restweg
 -- und fügt sich dahinter wieder zu einem Ganzen
-theorem teilung_ganz (k : Nat) (p : weg) : halt k p ++ p.drop k = p := by
+theorem GroTeilungGanz (k : Nat) (p : weg) : halt k p ++ p.drop k = p := by
   simp [halt]
 
 -- ZWISCHENHALT IST ORT: auch der Teilweg ist ein vollwertiger Ort mit eigenem Rückweg
-theorem halt_ist_weg (k : Nat) (p : weg) : rueckweg (halt k p) = (halt k p).reverse := rfl
+theorem GroHaltIstWeg (k : Nat) (p : weg) : rueckweg (halt k p) = (halt k p).reverse := rfl
 
-#print axioms wurzel_bleibt
-#print axioms rueckweg_des_rueckwegs
-#print axioms gleiche_laenge
-#print axioms rueckweg_verbindung
-#print axioms rundweg
-#print axioms teilung_ganz
+#print axioms GroWurzelBleibt
+#print axioms GroRueckwegDesRueckwegs
+#print axioms GroGleicheLaenge
+#print axioms GroRueckwegVerbindung
+#print axioms GroRundweg
+#print axioms GroTeilungGanz

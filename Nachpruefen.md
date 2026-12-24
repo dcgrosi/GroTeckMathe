@@ -37,7 +37,7 @@ lean Zwillinge.lean
 
 Am Ende jeder Datei steht `#print axioms <Satz>`. Das zeigt ehrlich, was jeder Beweis benutzt:
 
-- `does not depend on any axioms` — ganz ohne Axiome (so stehen z. B. die 6 Ringprüfungs-Sätze da, und `probe_rundreise`).
+- `does not depend on any axioms` — ganz ohne Axiome (so stehen z. B. die 6 Ringprüfungs-Sätze da, und `GroProbeRundreise`).
 - `[propext]`, `[propext, Classical.choice, Quot.sound]` — nur die drei Grundaxiome von Lean, dieselben, die jeder übliche Beweis benutzt. propext: gleiche Wahrheitswerte = gleiche Menge. Classical.choice: das Auswahlaxiom. Quot.sound: Gleichheit bleibt über Quotienten.
 
 Erwartet wird genau das. Taucht `sorryAx` auf, ist etwas unbewiesen — das darf nicht passieren, und es passiert in diesen Dateien nicht.
