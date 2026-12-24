@@ -1,0 +1,48 @@
+name: Lean-Gegenprüfung
+
+on:
+  push:
+    paths:
+      - '**.lean'
+      - 'lean-toolchain'
+      - '.github/workflows/lean-gegenpruefung.yml'
+  pull_request:
+    paths:
+      - '**.lean'
+      - 'lean-toolchain'
+      - '.github/workflows/lean-gegenpruefung.yml'
+
+jobs:
+  gegenpruefung:
+    name: Jede Lean-Datei beweisen lassen (kein sorry)
+    runs-on: ubuntu-latest
+    steps:
+      - name: Bestand holen
+        uses: actions/checkout@v4
+
+      - name: Lean in der Version aus lean-toolchain laden
+        run: |
+          curl -sSfL https://elan.lean-lang.org/elan-init.sh | sh -s -- -y
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+
+      - name: Jede Lean-Datei selbst beweisen lassen
+        run: |
+          set -e
+          status=0
+          for datei in $(git ls-files '*.lean'); do
+            echo "::group::lean $datei"
+            ausgabe=$(lean "$datei" 2>&1) || {
+              echo "$ausgabe"
+              echo "::endgroup::"
+              echo "::error file=$datei::Lean-Lauf fehlgeschlagen"
+              status=1
+              continue
+            }
+            echo "$ausgabe"
+            if echo "$ausgabe" | grep -q "declaration uses 'sorry'"; then
+              echo "::error file=$datei::Ein Beweis nutzt sorry"
+              status=1
+            fi
+            echo "::endgroup::"
+          done
+          exit $status
