@@ -14,16 +14,16 @@ def kette : Nat → Nat → List Nat
   | t + 1, n => if n = 0 then [] else if n = 1 then [1] else n :: kette t (schritt n)
 
 -- Die Probe: die ersten acht Startwerte kehren alle zur 1 zurück
-theorem probe_eins_bis_acht :
+theorem GroProbeEinsBisAcht :
     (List.range 8).map (fun i => (kette 60 (i + 1)).getLast!) = [1, 1, 1, 1, 1, 1, 1, 1] := by
   decide
 
 -- Der Anfangspaar-Weg: 2 geht direkt zum Anfang
-theorem kette_von_2 : kette 20 2 = [2, 1] := by decide
+theorem GroKetteVonZwei : kette 20 2 = [2, 1] := by decide
 
 -- 3 geht über die 10 und die Kugel 5 zum Anfang
-theorem kette_von_3 : kette 20 3 = [3, 10, 5, 16, 8, 4, 2, 1] := by decide
+theorem GroKetteVonDrei : kette 20 3 = [3, 10, 5, 16, 8, 4, 2, 1] := by decide
 
-#print axioms probe_eins_bis_acht
-#print axioms kette_von_2
-#print axioms kette_von_3
+#print axioms GroProbeEinsBisAcht
+#print axioms GroKetteVonZwei
+#print axioms GroKetteVonDrei

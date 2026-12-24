@@ -36,42 +36,42 @@ def direkt : Bool → Zustand → Option Nat
 def umweg (_z : Zustand) : Option Nat := some 2
 
 -- START: ohne Kenntnis kostet der Weg 1
-theorem blitz_startet_offen : aufwand false = 1 := rfl
+theorem GroBlitzStartetOffen : aufwand false = 1 := rfl
 
 -- DER ERSTE DURCHGANG: danach kostet der Weg 0
-theorem erster_weg_macht_kostenlos (z : Zustand) : aufwand (bestaetige z) = 0 := rfl
+theorem GroErsterWegMachtKostenlos (z : Zustand) : aufwand (bestaetige z) = 0 := rfl
 
 -- SPEICHER-SATZ: einmal bestätigt, bleibt bestätigt - egal wie oft der Blitz läuft
-theorem bestaetigt_bleibt (n : Nat) (z : Zustand) :
+theorem GroBestaetigtBleibt (n : Nat) (z : Zustand) :
     wiederhole n (bestaetige z) = bestaetige z := by
   induction n with
   | zero => rfl
   | succ _n _ih => simp only [wiederhole, bestaetige]; rfl
 
-theorem speicher_satz (n : Nat) (z : Zustand) :
+theorem GroSpeicher (n : Nat) (z : Zustand) :
     aufwand (wiederhole n (bestaetige z)) = 0 := by
-  rw [bestaetigt_bleibt]
+  rw [GroBestaetigtBleibt]
   rfl
 
 -- KEIN LERNEN IM LEERGANG: warten ändert den Aufwand nicht
-theorem ohne_weg_kein_lernen (n : Nat) (z : Zustand) : aufwand (wartet n z) = aufwand z := rfl
+theorem GroOhneWegKeinLernen (n : Nat) (z : Zustand) : aufwand (wartet n z) = aufwand z := rfl
 
 -- WIDERSPRUCH SPERRT: bei Blockade gibt es keinen direkten Weg
-theorem widerspruch_sperrt (z : Zustand) : direkt true z = none := rfl
+theorem GroWiderspruchSperrt (z : Zustand) : direkt true z = none := rfl
 
 -- UMWEG: er kostet 2, mehr als der Weg in jedem Zustand
-theorem umweg_bleibt_teurer (z : Zustand) : (2 : Nat) > aufwand z := by
+theorem GroUmwegBleibtTeurer (z : Zustand) : (2 : Nat) > aufwand z := by
   cases z <;> decide
 
 -- UND DOCH OFFEN: der Umweg bleibt begehbar, wenn der direkte Weg gesperrt ist
-theorem umweg_ersatz (z : Zustand) : direkt true z = none ∧ umweg z = some 2 := by
+theorem GroUmwegErsatz (z : Zustand) : direkt true z = none ∧ umweg z = some 2 := by
   exact ⟨rfl, rfl⟩
 
-#print axioms blitz_startet_offen
-#print axioms erster_weg_macht_kostenlos
-#print axioms bestaetigt_bleibt
-#print axioms speicher_satz
-#print axioms ohne_weg_kein_lernen
-#print axioms widerspruch_sperrt
-#print axioms umweg_bleibt_teurer
-#print axioms umweg_ersatz
+#print axioms GroBlitzStartetOffen
+#print axioms GroErsterWegMachtKostenlos
+#print axioms GroBestaetigtBleibt
+#print axioms GroSpeicher
+#print axioms GroOhneWegKeinLernen
+#print axioms GroWiderspruchSperrt
+#print axioms GroUmwegBleibtTeurer
+#print axioms GroUmwegErsatz

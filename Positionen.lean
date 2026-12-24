@@ -16,7 +16,7 @@ def fibIt : Nat → Nat → Nat → Nat
 
 def fib (k : Nat) : Nat := fibIt k 0 1
 
-theorem fibIt_step (k a b : Nat) : fibIt (k + 1) a b = fibIt k b (a + b) := rfl
+theorem GroSchritt (k a b : Nat) : fibIt (k + 1) a b = fibIt k b (a + b) := rfl
 
 theorem GroKette (k : Nat) : ∀ a b : Nat, fibIt (k + 2) a b = fibIt (k + 1) a b + fibIt k a b := by
   induction k with
@@ -26,11 +26,11 @@ theorem GroKette (k : Nat) : ∀ a b : Nat, fibIt (k + 2) a b = fibIt (k + 1) a 
   | succ k ih =>
     intro a b
     have st1 : fibIt (k + 1 + 2) a b = fibIt (k + 2) b (a + b) := rfl
-    rw [st1, ih b (a + b), fibIt_step (k + 1) a b, fibIt_step k a b]
+    rw [st1, ih b (a + b), GroSchritt (k + 1) a b, GroSchritt k a b]
 
 theorem GroDreier (n : Nat) : fib (n + 2) = fib (n + 1) + fib n := GroKette n 0 1
 
-theorem fib_pos (n : Nat) (h : 0 < n) : 0 < fib n := by
+theorem GroKettePositiv (n : Nat) (h : 0 < n) : 0 < fib n := by
   induction n with
   | zero => omega
   | succ m ih =>
@@ -42,30 +42,30 @@ theorem fib_pos (n : Nat) (h : 0 < n) : 0 < fib n := by
       omega
 
 -- Die Kette wächst ab Platz 2 streng
-theorem fib_waechst (m : Nat) (h : 2 ≤ m) : fib m < fib (m + 1) := by
+theorem GroKetteWaechst (m : Nat) (h : 2 ≤ m) : fib m < fib (m + 1) := by
   induction m with
   | zero => omega
   | succ m _ =>
     have e : fib (m + 1 + 1) = fib (m + 1) + fib m := GroDreier m
-    have h1 : 1 ≤ fib m := fib_pos m (by omega)
+    have h1 : 1 ≤ fib m := GroKettePositiv m (by omega)
     omega
 
-theorem fib_lt : ∀ a b : Nat, 2 ≤ a → a < b → fib a < fib b := by
+theorem GroKetteWeniger : ∀ a b : Nat, 2 ≤ a → a < b → fib a < fib b := by
   intro a b
   induction b with
   | zero => intro _ hb; omega
   | succ b ih =>
     intro ha hab
     rcases Nat.lt_or_eq_of_le (Nat.le_of_lt_succ hab) with hlt | heq
-    · exact Nat.lt_trans (ih ha hlt) (fib_waechst b (by omega))
-    · subst heq; exact fib_waechst a ha
+    · exact Nat.lt_trans (ih ha hlt) (GroKetteWaechst b (by omega))
+    · subst heq; exact GroKetteWaechst a ha
 
 -- Dieselbe Größe hat nur einen Platz: die Position ist eindeutig aus dem Hauptwert
-theorem fib_eindeutig (a b : Nat) (ha : 2 ≤ a) (hb : 2 ≤ b) (h : fib a = fib b) : a = b := by
+theorem GroKetteEindeutig (a b : Nat) (ha : 2 ≤ a) (hb : 2 ≤ b) (h : fib a = fib b) : a = b := by
   rcases Nat.lt_trichotomy a b with hlt | heq | hgt
-  · exact absurd h (Nat.ne_of_lt (fib_lt a b ha hlt))
+  · exact absurd h (Nat.ne_of_lt (GroKetteWeniger a b ha hlt))
   · exact heq
-  · exact absurd h (Nat.ne_of_gt (fib_lt b a hb hgt))
+  · exact absurd h (Nat.ne_of_gt (GroKetteWeniger b a hb hgt))
 
 /- ===== Die Bausteine =====
    stuecke m ist die Zerlegung von fib m - 1 (m ≥ 3), groesster Baustein zuerst:
@@ -81,7 +81,7 @@ def stuecke : Nat → List Nat
   | m + 5 => fib (m + 4) :: stuecke (m + 3)
 
 -- Die ungerade Zeile: Position 2k+1, linker Schatten fib (2k+3) - 1
-theorem summe_ungerade (k : Nat) : (stuecke (2 * k + 3)).sum + 1 = fib (2 * k + 3) := by
+theorem GroSummeUngerade (k : Nat) : (stuecke (2 * k + 3)).sum + 1 = fib (2 * k + 3) := by
   induction k with
   | zero => decide
   | succ k ih =>
@@ -91,7 +91,7 @@ theorem summe_ungerade (k : Nat) : (stuecke (2 * k + 3)).sum + 1 = fib (2 * k + 
     rw [h, hstep, List.sum_cons]
     omega
 
-theorem summe_gerade (k : Nat) : (stuecke (2 * k + 4)).sum + 1 = fib (2 * k + 4) := by
+theorem GroSummeGerade (k : Nat) : (stuecke (2 * k + 4)).sum + 1 = fib (2 * k + 4) := by
   induction k with
   | zero => decide
   | succ k ih =>
@@ -101,7 +101,7 @@ theorem summe_gerade (k : Nat) : (stuecke (2 * k + 4)).sum + 1 = fib (2 * k + 4)
     rw [h, hstep, List.sum_cons]
     omega
 
-theorem laenge_ungerade (k : Nat) : (stuecke (2 * k + 3)).length = k + 1 := by
+theorem GroLaengeUngerade (k : Nat) : (stuecke (2 * k + 3)).length = k + 1 := by
   induction k with
   | zero => decide
   | succ k ih =>
@@ -109,7 +109,7 @@ theorem laenge_ungerade (k : Nat) : (stuecke (2 * k + 3)).length = k + 1 := by
     have hstep : stuecke (2 * k + 5) = fib (2 * k + 4) :: stuecke (2 * k + 3) := rfl
     rw [h, hstep, List.length_cons, ih]
 
-theorem laenge_gerade (k : Nat) : (stuecke (2 * k + 4)).length = k + 1 := by
+theorem GroLaengeGerade (k : Nat) : (stuecke (2 * k + 4)).length = k + 1 := by
   induction k with
   | zero => decide
   | succ k ih =>
@@ -118,7 +118,7 @@ theorem laenge_gerade (k : Nat) : (stuecke (2 * k + 4)).length = k + 1 := by
     rw [h, hstep, List.length_cons, ih]
 
 -- Der kleinste Baustein steht am Ende: 1 in der ungeraden Zeile, 2 in der geraden
-theorem ende_ungerade (k : Nat) : ∃ v : List Nat, stuecke (2 * k + 3) = v ++ [1] := by
+theorem GroEndeUngerade (k : Nat) : ∃ v : List Nat, stuecke (2 * k + 3) = v ++ [1] := by
   induction k with
   | zero => exact ⟨[], rfl⟩
   | succ k ih =>
@@ -128,7 +128,7 @@ theorem ende_ungerade (k : Nat) : ∃ v : List Nat, stuecke (2 * k + 3) = v ++ [
     refine ⟨fib (2 * k + 4) :: v, ?_⟩
     rw [h, hstep, hv, List.cons_append]
 
-theorem ende_gerade (k : Nat) : ∃ v : List Nat, stuecke (2 * k + 4) = v ++ [2] := by
+theorem GroEndeGerade (k : Nat) : ∃ v : List Nat, stuecke (2 * k + 4) = v ++ [2] := by
   induction k with
   | zero => exact ⟨[], rfl⟩
   | succ k ih =>
@@ -141,7 +141,7 @@ theorem ende_gerade (k : Nat) : ∃ v : List Nat, stuecke (2 * k + 4) = v ++ [2]
 -- Die Bausteine sind Kettenglieder, und in jeder Zeile nur jedes zweite:
 -- die ungerade Zeile nimmt die geraden Plätze der Kette, die gerade Zeile die ungeraden.
 -- Verschiedene Bausteine und die Nicht-Nachbarschaft folgen daraus.
-theorem glieder_ungerade (k : Nat) : ∀ x ∈ stuecke (2 * k + 3), ∃ i, x = fib (2 * i + 2) ∧ i ≤ k := by
+theorem GroGliederUngerade (k : Nat) : ∀ x ∈ stuecke (2 * k + 3), ∃ i, x = fib (2 * i + 2) ∧ i ≤ k := by
   induction k with
   | zero =>
     intro x hx
@@ -161,7 +161,7 @@ theorem glieder_ungerade (k : Nat) : ∀ x ∈ stuecke (2 * k + 3), ∃ i, x = f
     · obtain ⟨i, hi, hle⟩ := ih x hx'
       exact ⟨i, hi, Nat.le_trans hle (Nat.le_succ k)⟩
 
-theorem glieder_gerade (k : Nat) : ∀ x ∈ stuecke (2 * k + 4), ∃ i, x = fib (2 * i + 3) ∧ i ≤ k := by
+theorem GroGliederGerade (k : Nat) : ∀ x ∈ stuecke (2 * k + 4), ∃ i, x = fib (2 * i + 3) ∧ i ≤ k := by
   induction k with
   | zero =>
     intro x hx
@@ -188,16 +188,16 @@ theorem glieder_gerade (k : Nat) : ∀ x ∈ stuecke (2 * k + 4), ∃ i, x = fib
 
 def schatten (n : Nat) : Nat := fib (n + 2) - 1
 
-theorem position_eindeutig (x y : Nat) (hx : 1 ≤ x) (hy : 1 ≤ y)
+theorem GroPositionEindeutig (x y : Nat) (hx : 1 ≤ x) (hy : 1 ≤ y)
     (h : schatten x = schatten y) : x = y := by
   unfold schatten at h
-  have hpx : 1 ≤ fib (x + 2) := fib_pos _ (by omega)
-  have hpy : 1 ≤ fib (y + 2) := fib_pos _ (by omega)
+  have hpx : 1 ≤ fib (x + 2) := GroKettePositiv _ (by omega)
+  have hpy : 1 ≤ fib (y + 2) := GroKettePositiv _ (by omega)
   have h2 : fib (x + 2) = fib (y + 2) := by omega
-  have h3 := fib_eindeutig (x + 2) (y + 2) (by omega) (by omega) h2
+  have h3 := GroKetteEindeutig (x + 2) (y + 2) (by omega) (by omega) h2
   omega
 
-theorem positionsformel_ungerade (k : Nat) :
+theorem GroPositionsformelUngerade (k : Nat) :
     schatten (2 * k + 1) = (stuecke (2 * k + 1 + 2)).sum
       ∧ (stuecke (2 * k + 1 + 2)).length = (2 * k + 1 + 1) / 2
       ∧ 2 * k + 1 = 2 * (stuecke (2 * k + 1 + 2)).length - 1 := by
@@ -206,12 +206,12 @@ theorem positionsformel_ungerade (k : Nat) :
   refine ⟨?_, ?_, ?_⟩
   · unfold schatten
     rw [h]
-    have hs := summe_ungerade k
+    have hs := GroSummeUngerade k
     omega
-  · rw [laenge_ungerade k]; omega
-  · rw [laenge_ungerade k]; omega
+  · rw [GroLaengeUngerade k]; omega
+  · rw [GroLaengeUngerade k]; omega
 
-theorem positionsformel_gerade (k : Nat) :
+theorem GroPositionsformelGerade (k : Nat) :
     schatten (2 * k + 2) = (stuecke (2 * k + 2 + 2)).sum
       ∧ (stuecke (2 * k + 2 + 2)).length = (2 * k + 2 + 1) / 2
       ∧ 2 * k + 2 = 2 * (stuecke (2 * k + 2 + 2)).length := by
@@ -220,12 +220,12 @@ theorem positionsformel_gerade (k : Nat) :
   refine ⟨?_, ?_, ?_⟩
   · unfold schatten
     rw [h]
-    have hs := summe_gerade k
+    have hs := GroSummeGerade k
     omega
-  · rw [laenge_gerade k]; omega
-  · rw [laenge_gerade k]; omega
+  · rw [GroLaengeGerade k]; omega
+  · rw [GroLaengeGerade k]; omega
 
-theorem positionsformel (n : Nat) (h : 1 ≤ n) :
+theorem GroPositionsformel (n : Nat) (h : 1 ≤ n) :
     schatten n = (stuecke (n + 2)).sum
       ∧ (stuecke (n + 2)).length = (n + 1) / 2
       ∧ (n % 2 = 1 → n = 2 * (stuecke (n + 2)).length - 1)
@@ -235,17 +235,17 @@ theorem positionsformel (n : Nat) (h : 1 ≤ n) :
     · exact ⟨n / 2 - 1, Or.inr (by omega)⟩
     · exact ⟨(n - 1) / 2, Or.inl (by omega)⟩
   rcases hk with rfl | rfl
-  · have hp := positionsformel_ungerade k
+  · have hp := GroPositionsformelUngerade k
     refine ⟨hp.1, hp.2.1, ?_, ?_⟩
     · intro _; exact hp.2.2
     · intro h0; omega
-  · have hp := positionsformel_gerade k
+  · have hp := GroPositionsformelGerade k
     refine ⟨hp.1, hp.2.1, ?_, ?_⟩
     · intro h1; omega
     · intro _; exact hp.2.2
 
 -- Der Umlauf-Takt: 24 Schritte weiter sind es genau zwoelf Bausteine mehr
-theorem umlauftakt (n : Nat) (h : 1 ≤ n) :
+theorem GroUmlauftakt (n : Nat) (h : 1 ≤ n) :
     (stuecke (n + 2 + 24)).length = (stuecke (n + 2)).length + 12 := by
   obtain ⟨k, hk⟩ : ∃ k, n = 2 * k + 1 ∨ n = 2 * k + 2 := by
     rcases Nat.mod_two_eq_zero_or_one n with hm | hm
@@ -253,29 +253,29 @@ theorem umlauftakt (n : Nat) (h : 1 ≤ n) :
     · exact ⟨(n - 1) / 2, Or.inl (by omega)⟩
   rcases hk with rfl | rfl
   · rw [show 2 * k + 1 + 2 + 24 = 2 * (k + 12) + 1 + 2 from by omega,
-      laenge_ungerade (k + 12), laenge_ungerade k]
+      GroLaengeUngerade (k + 12), GroLaengeUngerade k]
   · rw [show 2 * k + 2 + 2 + 24 = 2 * (k + 12) + 2 + 2 from by omega,
-      laenge_gerade (k + 12), laenge_gerade k]
+      GroLaengeGerade (k + 12), GroLaengeGerade k]
 
 /- ===== Die Gegenproben aus der Notiz ===== -/
 
 -- 232 = 144 + 55 + 21 + 8 + 3 + 1: sechs Teile, kleinster Teil 1, also Platz 11
-theorem probe_232 : stuecke 13 = [144, 55, 21, 8, 3, 1] := by decide
+theorem GroProbe232 : stuecke 13 = [144, 55, 21, 8, 3, 1] := by decide
 
 -- 376 = 233 + 89 + 34 + 13 + 5 + 2: sechs Teile, kleinster Teil 2, also Platz 12
-theorem probe_376 : stuecke 14 = [233, 89, 34, 13, 5, 2] := by decide
+theorem GroProbe376 : stuecke 14 = [233, 89, 34, 13, 5, 2] := by decide
 
 -- Die Rundreise: aus jedem Schatten der ersten 24 Plätze kommt der Platz zurück
-theorem probe_rundreise :
+theorem GroProbeRundreise :
     (List.range 24).map (fun i =>
       if (i + 1) % 2 = 1 then 2 * (stuecke (i + 3)).length - 1
       else 2 * (stuecke (i + 3)).length) =
       (List.range 24).map (fun i => i + 1) := by decide
 
 #print axioms GroDreier
-#print axioms position_eindeutig
-#print axioms positionsformel_ungerade
-#print axioms positionsformel_gerade
-#print axioms positionsformel
-#print axioms umlauftakt
-#print axioms probe_rundreise
+#print axioms GroPositionEindeutig
+#print axioms GroPositionsformelUngerade
+#print axioms GroPositionsformelGerade
+#print axioms GroPositionsformel
+#print axioms GroUmlauftakt
+#print axioms GroProbeRundreise
