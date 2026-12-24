@@ -1,22 +1,7 @@
-/- ===== GroTeck: alle Prüfungen in einem Stück =====
-   Diese Datei vereint die neun Prüfeinheiten des Repositories in einer
-   einzigen Lean-Datei. Der Inhalt jeder Einheit ist unverändert; nur
-   der Namensraum ist je Einheit gesetzt, damit sich gleiche Namen
-   (z. B. fib, schatten, raum) nicht in die Quere kommen.
-   Kompiliert mit Lean 4.37.1, nur Kern, keine Zusatzpakete. -/
 
 /- ================= Einheit: Collatz ================= -/
 
 namespace Collatz
-
-/- ===== Die Collatz-Kette: die Probe =====
-   Die Kette, die ihren Schritt vom Unterschied nimmt:
-   gerade (kein Unterschied) -> nimm die Hälfte,
-   ungerade (Unterschied) -> verdreifache und gib eins dazu.
-   Die Vermutung: jede Kette kehrt zur 1 zurück. Offen seit den 1930ern.
-   Hier steht NICHT der Beweis (den gibt es nicht) - hier steht die Probe:
-   die ersten acht Startwerte, maschinell geprüft, plus der Weg des
-   Anfangspaares 2, 3 der Hauptkette. -/
 
 def schritt (n : Nat) : Nat := if n % 2 = 0 then n / 2 else 3 * n + 1
 
@@ -35,25 +20,11 @@ theorem GroKetteVonZwei : kette 20 2 = [2, 1] := by decide
 -- 3 geht über die 10 und die Kugel 5 zum Anfang
 theorem GroKetteVonDrei : kette 20 3 = [3, 10, 5, 16, 8, 4, 2, 1] := by decide
 
-#print axioms GroProbeEinsBisAcht
-#print axioms GroKetteVonZwei
-#print axioms GroKetteVonDrei
-
 end Collatz
 
 /- ================= Einheit: GoldenerBlitz ================= -/
 
 namespace GoldenerBlitz
-
-/- GroTeck Goldener Blitz: das Blitz-Prinzip als Mathematik.
-   Fünfte Forschungseinheit nach Dennis' Luna-Berichten vom 17.12.2026:
-   Der Blitz lernt über seinen Speicher. Vor dem ersten Durchgang kostet
-   der Weg Aufwand 1, nach der Bestätigung 0, und er bleibt dabei -
-   wiederholtes Training bringt keinen weiteren Fortschritt.
-   Ein künstlicher Widerspruch sperrt den direkten Weg, der Umweg kostet 2
-   und bleibt begehbar. Dies ist das Prinzip als Beweis, nicht die
-   Werkstatt-Software.
-   Kompiliert mit Lean 4.37.1, nur Kern, keine Zusatzpakete. -/
 
 -- Zustand des Blitzes: false = offen, true = bestätigt
 def Zustand : Type := Bool
@@ -114,25 +85,11 @@ theorem GroUmwegBleibtTeurer (z : Zustand) : (2 : Nat) > aufwand z := by
 theorem GroUmwegErsatz (z : Zustand) : direkt true z = none ∧ umweg z = some 2 := by
   exact ⟨rfl, rfl⟩
 
-#print axioms GroBlitzStartetOffen
-#print axioms GroErsterWegMachtKostenlos
-#print axioms GroBestaetigtBleibt
-#print axioms GroSpeicher
-#print axioms GroOhneWegKeinLernen
-#print axioms GroWiderspruchSperrt
-#print axioms GroUmwegBleibtTeurer
-#print axioms GroUmwegErsatz
-
 end GoldenerBlitz
 
 /- ================= Einheit: Kugel ================= -/
 
 namespace Kugel
-
-/- GroTeck Kugel-Sätze zu S(x) = 10 − x, Raum 1 bis 9.
-   Zweite Forschungseinheit: die Kugel liegt auf der 5, der Mitte.
-   Alle Sätze sind bewiesen (kein sorry).
-   Kompiliert mit Lean 4.37.1, nur Kern, keine Zusatzpakete. -/
 
 def raum (x : Nat) : Prop := 1 ≤ x ∧ x ≤ 9
 
@@ -182,27 +139,11 @@ theorem GroAnkunft (x : Nat) (h : raum x) : S x = x ↔ x = kugel := by
   unfold raum kugel S at *
   omega
 
-#print axioms GroKugelLiegtAufDerMitte
-#print axioms GroKugelRuht
-#print axioms GroKugelEinzigeRuhestelle
-#print axioms GroWeiteLinks
-#print axioms GroWeiteRechts
-#print axioms GroUeberDieKugel
-#print axioms GroKugelInDerMitte
-#print axioms GroAnkunft
-
 end Kugel
 
 /- ================= Einheit: Luopan ================= -/
 
 namespace Luopan
-
-/- GroTeck Luopan: die Arbeitsoberfläche als Mathematik.
-   Sechste Forschungseinheit nach Dennis' Luopan-Oberfläche (15.12.2026):
-   Ein Ort ist ein Weg von der Wurzel. Rückweg offen. So wenig wie nötig.
-   Wurzel bleibt gleich. Die Rückreise der Verbindung ist die umgekehrte
-   Verbindung. Jeder Weg teilt sich in angekommenen Teil und Restweg.
-   Kompiliert mit Lean 4.37.1, nur Kern, keine Zusatzpakete. -/
 
 -- Ein Weg: die Schritte von der Wurzel aus (z. B. [Dennis, GroTeck, Arbeit])
 abbrev weg : Type := List Nat
@@ -247,29 +188,11 @@ theorem GroTeilungGanz (k : Nat) (p : weg) : halt k p ++ p.drop k = p := by
 -- ZWISCHENHALT IST ORT: auch der Teilweg ist ein vollwertiger Ort mit eigenem Rückweg
 theorem GroHaltIstWeg (k : Nat) (p : weg) : rueckweg (halt k p) = (halt k p).reverse := rfl
 
-#print axioms GroWurzelBleibt
-#print axioms GroRueckwegDesRueckwegs
-#print axioms GroGleicheLaenge
-#print axioms GroRueckwegVerbindung
-#print axioms GroRundweg
-#print axioms GroTeilungGanz
-
 end Luopan
 
 /- ================= Einheit: Positionen ================= -/
 
 namespace Positionen
-
-/- ===== Die Positionen der Schattenketten =====
-   Achte Forschungseinheit, nach der Notiz vom 13.12.2026
-   (Millennium/Schattenketten-Positionsformel.md).
-
-   Die Kette ist 2, 3, 5, 8, ... mit a(n+2) = a(n+1) + a(n), also a(n) = fib (n+2).
-   Der linke Schatten ist L(n) = a(n) - 1. Der linke Schatten wird zerlegt in
-   verschiedene, nicht benachbarte Bausteine der Liste 1, 2, 3, 5, 8, ...,
-   jeweils der groesste zuerst. Es sei k ihre Anzahl und b der kleinste Baustein.
-   Dann gilt: b = 1 ergibt n = 2k - 1, und b = 2 ergibt n = 2k.
-   Nach 24 Schritten sind es genau zwoelf Bausteine mehr (Umlauf-Takt). -/
 
 -- Die schnelle Kette (wie in Ringpruefung.lean)
 def fibIt : Nat → Nat → Nat → Nat
@@ -328,11 +251,6 @@ theorem GroKetteEindeutig (a b : Nat) (ha : 2 ≤ a) (hb : 2 ≤ b) (h : fib a =
   · exact absurd h (Nat.ne_of_lt (GroKetteWeniger a b ha hlt))
   · exact heq
   · exact absurd h (Nat.ne_of_gt (GroKetteWeniger b a hb hgt))
-
-/- ===== Die Bausteine =====
-   stuecke m ist die Zerlegung von fib m - 1 (m ≥ 3), groesster Baustein zuerst:
-   die Bausteine sind fib (m-1), fib (m-3), ... bis 1 (ungerades m) oder 2 (gerades m).
-   Der Schritt um zwei haengt genau einen Baustein vor die vorhandene Zerlegung. -/
 
 def stuecke : Nat → List Nat
   | 0 => []
@@ -443,11 +361,6 @@ theorem GroGliederGerade (k : Nat) : ∀ x ∈ stuecke (2 * k + 4), ∃ i, x = f
     · obtain ⟨i, hi, hle⟩ := ih x hx'
       exact ⟨i, hi, Nat.le_trans hle (Nat.le_succ k)⟩
 
-/- ===== Die Positionsformel =====
-   Der linke Schatten des Platzes n zerlegt sich in k Bausteine mit kleinstem
-   Baustein b, und umgekehrt liefert (k, b) den Platz zuruck:
-   b = 1 ergibt n = 2k - 1, b = 2 ergibt n = 2k. -/
-
 def schatten (n : Nat) : Nat := fib (n + 2) - 1
 
 theorem GroPositionEindeutig (x y : Nat) (hx : 1 ≤ x) (hy : 1 ≤ y)
@@ -534,25 +447,11 @@ theorem GroProbeRundreise :
       else 2 * (stuecke (i + 3)).length) =
       (List.range 24).map (fun i => i + 1) := by decide
 
-#print axioms GroDreier
-#print axioms GroPositionEindeutig
-#print axioms GroPositionsformelUngerade
-#print axioms GroPositionsformelGerade
-#print axioms GroPositionsformel
-#print axioms GroUmlauftakt
-#print axioms GroProbeRundreise
-
 end Positionen
 
 /- ================= Einheit: Ringpruefung ================= -/
 
 namespace Ringpruefung
-
-/- GroTeck Ring-Sätze: die Ringprüfung vom 14.12.2026 als Beweis.
-   Kein Nachrechnen mehr, sondern maschinelle Prüfung in Lean:
-   Ringschluss, vier Paare, Dreh-Tabelle, Spiegelachsen, Schattenprobe,
-   und der 24er-Rhythmus der Kette, bewiesen über die Reste bei 9.
-   Kompiliert mit Lean 4.37.1, nur Kern, keine Zusatzpakete. -/
 
 -- Wiederholte Quersumme: Ziffern addieren, bis eine Ziffer übrig bleibt
 -- (drei Durchläufe genügen für alle hier vorkommenden Zahlen)
@@ -631,10 +530,6 @@ theorem GroKette (k : Nat) : ∀ a b : Nat, fibIt (k + 2) a b = fibIt (k + 1) a 
 theorem GroSchattenProbe :
     (List.range 49).filter (fun k =>
       q (fib (k + 3) + 1) = q (fib (k + 4) - 1)) = [1, 19, 25, 43] := by rfl
-
-/- ===== Der 24er-Rhythmus: der Beweis über die Reste =====
-   Idee: Die Ziffernsumme ändert den Rest bei Division durch 9 nicht,
-   und die Reste der Kette wiederholen sich nach 24 Schritten. -/
 
 theorem GroZsFNull (k : Nat) : zsF k 0 = 0 := by cases k <;> simp [zsF]
 
@@ -827,26 +722,11 @@ theorem GroRhythmus24 :
   rw [h27, GroNeunerprobe _ ha (GroKetteGrenze _ (by omega)), GroNeunerprobe _ hb (GroKetteGrenze _ (by omega))]
   omega
 
-#print axioms GroRing24
-#print axioms GroVierPaare
-#print axioms GroDrehTabelle
-#print axioms GroAchsen
-#print axioms GroAchsenPhase
-#print axioms GroSchattenProbe
-#print axioms GroNeunerprobe
-#print axioms GroUnendlich
-#print axioms GroRhythmus24
-
 end Ringpruefung
 
 /- ================= Einheit: Schattenkugel ================= -/
 
 namespace Schattenkugel
-
-/- GroTeck Schattenkugel-Sätze: die Negative Welt als Spiegelbild der Lichtwelt.
-   Vierte Forschungseinheit: zwei Kugeln (+5 und -5), jede Welt spiegelnd in sich,
-   und der Naht-Bruch: an der Grenze verlieren wir die Eindeutigkeit.
-   Kompiliert mit Lean 4.37.1, nur Kern, keine Zusatzpakete. -/
 
 def licht (x : Int) : Prop := 1 ≤ x ∧ x ≤ 9
 
@@ -917,31 +797,11 @@ theorem GroEindeutigkeitBruch : Slicht 10 = Sschatten (-10) ∧ (10 : Int) ≠ -
 theorem GroNullZweideutig : Slicht 0 = 10 ∧ Sschatten 0 = -10 ∧ (10 : Int) ≠ -10 := by
   exact ⟨rfl, rfl, by omega⟩
 
-#print axioms GroGegenstueck
-#print axioms GroKugelRuht
-#print axioms GroSchattenkugelRuht
-#print axioms GroKugelEinzigeRuhestelle
-#print axioms GroSchattenkugelEinzigeRuhestelle
-#print axioms GroRueckwegLicht
-#print axioms GroRueckwegSchatten
-#print axioms GroErhaltungLicht
-#print axioms GroErhaltungSchatten
-#print axioms GroKeinUebergangLicht
-#print axioms GroKeinUebergangSchatten
-#print axioms GroNahtBruch
-#print axioms GroEindeutigkeitBruch
-#print axioms GroNullZweideutig
-
 end Schattenkugel
 
 /- ================= Einheit: Wegsaetze ================= -/
 
 namespace Wegsaetze
-
-/- GroTeck Weg-Sätze zu S(x) = 10 − x, Raum 1 bis 9.
-   Die Mitte ist die 5: sie bleibt bei der Spiegelung stehen.
-   Vollständige Fassung: alle Sätze sind bewiesen (kein sorry).
-   Kompiliert mit Lean 4.37.1, nur Kern, keine Zusatzpakete. -/
 
 def raum (x : Nat) : Prop := 1 ≤ x ∧ x ≤ 9
 
@@ -1014,35 +874,11 @@ theorem GroRekonstruktion (x y d e : Nat) (hx : raum x) (hy : raum y)
   unfold raum S at *
   omega
 
-#print axioms GroGrenzen
-#print axioms GroRaumerhaltung
-#print axioms GroAktiverhaltung
-#print axioms GroRueckweg
-#print axioms GroOrdnungsumkehr
-#print axioms GroAbstand
-#print axioms GroFixpunkt
-#print axioms GroNurFixpunkt
-#print axioms GroEindeutigkeit
-#print axioms GroGeschlossenerWeg
-#print axioms GroErhaltung
-#print axioms GroRichtungswechsel
-#print axioms GroSchrittweite
-#print axioms GroPosition
-#print axioms GroRekonstruktion
-
 end Wegsaetze
 
 /- ================= Einheit: Zwillinge ================= -/
 
 namespace Zwillinge
-
-/- ===== Die Primzahlzwillinge: die Lücke gehört der 6 =====
-   Zwillinge sind Primzahlen mit der Lücke 2: (3,5), (5,7), (11,13), ...
-   Die Vermutung, dass es unendlich viele gibt, ist offen (seit 1849).
-   Hier steht NICHT der Beweis der Vermutung - hier steht ein bewiesener
-   Satz über die Lücke selbst: Bei jedem Zwilling über (3,5) fällt die
-   Zahl in der Mitte der Lücke in die 6. Genau die Beobachtung, die die
-   Rechenprobe bis 1.000.000 bestätigt (alle 8169 Paare). -/
 
 def prim (n : Nat) : Prop := 2 ≤ n ∧ ∀ d, 2 ≤ d → d < n → n % d ≠ 0
 
@@ -1085,9 +921,6 @@ def primB (n : Nat) : Bool := if n < 2 then false else teilerfrei (n - 1) n
 theorem GroProbeZwillinge50 :
     (List.range 50).filter (fun p => primB p && primB (p + 2)) = [3, 5, 11, 17, 29, 41] := by
   decide
-
-#print axioms GroZwillingMitteSechs
-#print axioms GroProbeZwillinge50
 
 end Zwillinge
 
