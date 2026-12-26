@@ -6,16 +6,19 @@ Autor: Dennis C. Großer
 
 Forschungsstand: 26. Dezember 2026
 
-**Letzter geprüfter Zuwachs (26.12.2026):** [GroModulbauplan.lean](GroModulbauplan.lean) — die kleinste sinnvollste Verbindung. Unabhängiger Lauf mit Lean 4.37.1 durch Navi: drei Sätze (`GroVierBedingungen`, `GroMinimum`, `GroKleinsteSinnvollsteVerbindung`) und fünf Originalbeispiele bestanden, kein `sorry`. Bewiesen ist die Existenz eines kostenminimalen zulässigen Kandidaten, sofern mindestens einer vorhanden ist; keine universelle Kostenfunktion, keine eindeutige Minimallösung und keine Prüfung realer Freigaben.
+**Letzter geprüfter Zuwachs (26.12.2026):** [GroModulbauplan.lean](GroModulbauplan.lean) — die kleinste sinnvollste Verbindung. Laut Prüfvermerk wurde der Stand unabhängig mit Lean 4.37.1 durch Navi ausgeführt: drei Sätze (`GroVierBedingungen`, `GroMinimum`, `GroKleinsteSinnvollsteVerbindung`) und fünf Originalbeispiele bestanden, kein `sorry`. Bewiesen ist die Existenz eines kostenminimalen zulässigen Kandidaten, sofern mindestens einer vorhanden ist; keine universelle Kostenfunktion, keine eindeutige Minimallösung und keine Prüfung realer Freigaben.
 
 ## Die Sprache von vorn
 Neu hier? Das [Glossar](Glossar.md) erklärt in ein bis zwei Sätzen jeden Begriff der Sprache — von Unterschied, Bezug und Wechselwirkung über Kugel, Kette, Schatten und Bausteine bis zu FORM, TÜR und R5, jeweils mit dem Ort des Beweises.
 
 ## Hausordnung
-Dieses Haus hat zwei Ansichten, und beide müssen angenehm passen: die **Menschenansicht** — diese Seite, das Glossar, die Startseite, alles zum Lesen — und die **Maschinenansicht** — Zweige, Beweisläufe, Freigaben, alles zum Nachrechnen. Der Hauptschalter (`main`) bleibt tief: Nichts kommt direkt hinein, alles nur über eine Freigabe. Die Freigabe-Sprache ist einfach — der Hausmeister sagt, was er gebaut hat, und Dennis sagt „gib frei".
+Dieses Haus hat zwei Ansichten, und beide müssen angenehm passen: die **Menschenansicht** — diese Seite, das Glossar, die Startseite, alles zum Lesen — und die **Maschinenansicht** — Zweige, Beweisläufe, Freigaben, alles zum Nachrechnen. Der Hauptschalter (`main`) soll tief bleiben: Änderungen sollen über einen Vorschlag und eine Freigabe laufen. Technisch ist der Zweigschutz am 26. Dezember 2026 noch nicht aktiviert; [Nachpruefen.md](Nachpruefen.md) dokumentiert den aktuellen Stand und den Weg dorthin. Die Freigabe-Sprache ist einfach — der Hausmeister sagt, was er gebaut hat, und Dennis sagt „gib frei".
 
 ## Gegenstand
 Untersuchung mathematischer Beziehungen, Spiegelungen, geschlossener Wege und der Rekonstruktion von Ausgangszuständen.
+
+## Neue Forschungseinheit: der Modulbauplan
+[GroModulbauplan.lean](GroModulbauplan.lean) formalisiert die kleinste sinnvollste Verbindung als Bool-Prüfer für vier Bedingungen: Erhaltung, Vollständigkeit, Freigabe und Eindeutigkeit. Laut Prüfvermerk wurde der Stand unabhängig mit Lean 4.37.1 geprüft: drei Sätze und fünf Originalbeispiele bestanden, kein `sorry`. Im Modell ist die Existenz eines kostenminimalen zulässigen Kandidaten bewiesen, sofern mindestens einer vorhanden ist. Die tatsächliche Erfüllung in einem realen Dokument, eine universelle Kostenfunktion, eine eindeutige Minimallösung und Manipulationssicherheit bleiben offen.
 
 ## Erste Forschungseinheit
 Fünfzehn formalisierte Sätze zur Spiegelung S(x) = 10 − x im natürlichen Zahlenraum von eins bis neun. Die Mitte ist die 5: sie bleibt bei der Spiegelung stehen und ist die einzige Zahl, die nicht wandert. Der Lean-Quelltext dient der unabhängigen Überprüfung. Unabhängiger Lean-Lauf: bestanden (23. Dezember 2026), kein sorry, nur die Grundaxiome von Lean.
