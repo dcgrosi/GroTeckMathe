@@ -1,5 +1,7 @@
 /- GroTeck – Kleinste sinnvollste Verbindung am Modulbauplan.
-26.12.2026. Prüfentwurf, noch nicht mit Lean ausgeführt.
+26.12.2026. Prüfentwurf; im Forschungsstand ist ein unabhängiger Lauf
+mit Lean 4.37.1 durch Navi dokumentiert: drei Sätze und fünf
+Originalbeispiele bestanden, kein `sorry`.
 Anschluss: GroUniversalformel.GroKleinsterExistiert.
 Vier Bedingungen werden als Bool-Prüfer modelliert; ihre tatsächliche
 Erfüllung in einem realen Dokument ist separat nachzuweisen.
