@@ -17,7 +17,7 @@ git clone https://github.com/dcgrosi/GroTeckMathe.git
 cd GroTeckMathe
 ```
 
-## 3. Die sieben Beweise laufen lassen (je ein Befehl, je Sekunden)
+## 3. Die Lean-Dateien und Proben laufen lassen (je ein Befehl, je Sekunden)
 
 ```bash
 lean GroWegsaetze.lean
@@ -27,6 +27,8 @@ lean GroSchattenkugel.lean
 lean GroGoldenerBlitz.lean
 lean GroLuopan.lean
 lean GroPositionen.lean
+lean GroPaarmodell.lean
+lean GroModulbauplan.lean
 lean GroCollatz.lean
 lean GroZwillinge.lean
 ```
@@ -54,9 +56,9 @@ Erwartet: bei `Kette.gro` kehrt das Paar (2, 3) genau bei Schritt 24 und 48 zur�
 
 ## 6. Das Schloss (der Zweig-Schutz für main)
 
-Der wichtigste Schalter des Hauses. Stand: **offen** (main ist noch nicht geschützt — geprüft am 23.12.2026).
+Der wichtigste Schalter des Hauses. Stand: **offen** (main ist am 26. Dezember 2026 weiterhin nicht geschützt; aktueller Branch-Check über die GitHub-API).
 
-**Warum:** Mit dem Schloss kommt nichts direkt auf `main` — jede Änderung muss über einen Vorschlag und die Freigabe. Versehen, kaputte Skripte und fremde Hände können den Hauptbestand nicht mehr überschreiben. Es ist kein Misstrauen — es ist die Regel des Hauses: nichts glauben, alles prüfen können.
+**Warum:** Wenn das Schloss gesetzt ist, kommt nichts direkt auf `main` — jede Änderung muss über einen Vorschlag und die Freigabe. Versehen, kaputte Skripte und fremde Hände können den Hauptbestand nicht mehr überschreiben. Es ist kein Misstrauen — es ist die Regel des Hauses: nichts glauben, alles prüfen können.
 
 **So setzt du das Schloss (am Computer, ca. zwei Minuten):**
 
