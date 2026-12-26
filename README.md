@@ -4,7 +4,9 @@
 
 Autor: Dennis C. Großer
 
-Forschungsstand: 24. Dezember 2026
+Forschungsstand: 26. Dezember 2026
+
+**Letzter geprüfter Zuwachs (26.12.2026):** [GroModulbauplan.lean](GroModulbauplan.lean) — die kleinste sinnvollste Verbindung. Unabhängiger Lauf mit Lean 4.37.1 durch Navi: drei Sätze (`GroVierBedingungen`, `GroMinimum`, `GroKleinsteSinnvollsteVerbindung`) und fünf Originalbeispiele bestanden, kein `sorry`. Bewiesen ist die Existenz eines kostenminimalen zulässigen Kandidaten, sofern mindestens einer vorhanden ist; keine universelle Kostenfunktion, keine eindeutige Minimallösung und keine Prüfung realer Freigaben.
 
 ## Die Sprache von vorn
 Neu hier? Das [Glossar](Glossar.md) erklärt in ein bis zwei Sätzen jeden Begriff der Sprache — von Unterschied, Bezug und Wechselwirkung über Kugel, Kette, Schatten und Bausteine bis zu FORM, TÜR und R5, jeweils mit dem Ort des Beweises.
