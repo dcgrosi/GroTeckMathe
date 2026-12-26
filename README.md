@@ -1,3 +1,5 @@
+26.12.2026	GroTeckMathe	Dennis C. Großer	GroTeck	GroTeckMathe
+
 # GroTeckMathe
 
 **Unabhängige mathematische Forschung**
@@ -13,6 +15,17 @@ Neu hier? Das [Glossar](Glossar.md) erklärt in ein bis zwei Sätzen jeden Begri
 
 ## Hausordnung
 Dieses Haus hat zwei Ansichten, und beide müssen angenehm passen: die **Menschenansicht** — diese Seite, das Glossar, die Startseite, alles zum Lesen — und die **Maschinenansicht** — Zweige, Beweisläufe, Freigaben, alles zum Nachrechnen. Der Hauptschalter (`main`) soll tief bleiben: Änderungen sollen über einen Vorschlag und eine Freigabe laufen. Technisch ist der Zweigschutz am 26. Dezember 2026 noch nicht aktiviert; [Nachpruefen.md](Nachpruefen.md) dokumentiert den aktuellen Stand und den Weg dorthin. Die Freigabe-Sprache ist einfach — der Hausmeister sagt, was er gebaut hat, und Dennis sagt „gib frei".
+
+## Dokumentstandard: Kopfzeile und gespiegelte Fußzeile
+Neue oder aktiv bearbeitete Zettel beginnen mit einer einzigen, tabgetrennten Kopfzeile ohne Feldbezeichnungen:
+
+`Erstelldatum	Überschrift	Ersteller	übergeordnetes Modul	bearbeitetes Modul`
+
+Die letzte Zeile ist die gespiegelte Fußzeile:
+
+`Änderungsdatum	Prüf-/Statusstand	Bearbeiter	übergeordnetes Modul	bearbeitetes Modul`
+
+Das Erstelldatum und die ursprüngliche Kopfzeile bleiben unverändert. Lesen allein ändert die Fußzeile nicht. Historische Originale bleiben wegen R5 unverändert; der Standard gilt für neue und aktiv bearbeitete Fassungen.
 
 ## Gegenstand
 Untersuchung mathematischer Beziehungen, Spiegelungen, geschlossener Wege und der Rekonstruktion von Ausgangszuständen.
@@ -87,3 +100,5 @@ Der Quelltext steht unter der [MIT-Lizenz](LICENSE): Benutzen, kopieren, veränd
 © 2026 Dennis C. Großer · GroTeck
 
 Wenn du damit baust oder etwas Eigenes daraus machst, sag gern Bescheid – ich freu mich über deine Version.
+
+26.12.2026	Prüfstatus: Dokumentation geprüft; main-Schutz offen	Dennis C. Großer	GroTeck	GroTeckMathe
