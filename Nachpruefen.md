@@ -1,3 +1,5 @@
+26.12.2026	Nachprüfen	Dennis C. Großer	GroTeckMathe	Nachpruefen
+
 # Nachprüfen — so prüfst du alles in fünf Minuten nach
 
 **Prinzip:** Nicht glauben, nachrechnen. Alles in diesem Repository ist so abgelegt, dass jeder es selbst laufen lassen kann — ohne Mathlib, ohne Sonderabhängigkeiten.
@@ -77,3 +79,9 @@ Der wichtigste Schalter des Hauses. Stand: **offen** (main ist am 26. Dezember 2
 ## 7. Was das bedeutet
 
 Diese Befehle sind die unabhängige Instanz: Sie brauchen kein Vertrauen in einen Text — der Beweis trägt sich selbst vor. Genau das ist der Unterschied zwischen „ich habe es nachgerechnet" und „jeder kann es nachrechnen".
+
+## 8. Dokumentstandard
+
+Bei neuen oder aktiv bearbeiteten Zetteln: oben eine tabgetrennte 5-Felder-Kopfzeile ohne Feldbezeichnungen; unten eine tabgetrennte 5-Felder-Fußzeile als Spiegel des aktuellen Standes. Die Fußzeile lautet in dieser Reihenfolge: Änderungsdatum, Prüf-/Statusstand, Bearbeiter, übergeordnetes Modul, bearbeitetes Modul. Lesen allein ändert sie nicht. Historische Originale bleiben unverändert; Abweichungen werden als Befund dokumentiert.
+
+26.12.2026	Prüfstatus: Prüfliste aktuell; main-Schutz offen	Dennis C. Großer	GroTeckMathe	Nachpruefen
