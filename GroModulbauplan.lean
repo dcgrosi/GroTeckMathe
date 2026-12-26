@@ -1,8 +1,19 @@
 /- GroTeck – Kleinste sinnvollste Verbindung am Modulbauplan.
-26.12.2026. Prüfentwurf, noch nicht mit Lean ausgeführt.
+26.12.2026. Ursprünglicher Prüfentwurf; die unveränderte Quellfassung
+(Git-Blob 2cd1af0e3b5af50bb53693026df4400ce9e30aef) wurde anschließend
+unabhängig mit Lean 4.37.1 geprüft.
+Originalkompilierung: Exit 0, drei Sätze und fünf Beispiele bestanden,
+ohne Fehler oder Warnungen. Separate Gegenprobe per Import: Exit 0,
+sieben zusätzliche Beispiele bestanden. Kein sorry und kein sorryAx.
+Die Gegenprobe meldet bei GroMinimum und
+GroKleinsteSinnvollsteVerbindung nur die Lean-Standardaxiome propext,
+Classical.choice und Quot.sound.
 Anschluss: GroUniversalformel.GroKleinsterExistiert.
 Vier Bedingungen werden als Bool-Prüfer modelliert; ihre tatsächliche
 Erfüllung in einem realen Dokument ist separat nachzuweisen.
+Der Prüfvermerk dokumentiert die Ausführung auf der unveränderten
+Quellfassung. Diese redaktionelle Notiz verändert keine Definition,
+keinen Satz und kein Beispiel.
 Keine universelle Kostenfunktion, keine eindeutige Minimallösung,
 keine Aussage über Manipulationssicherheit. -/
 namespace GroModulbauplan
