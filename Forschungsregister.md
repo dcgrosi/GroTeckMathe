@@ -1,3 +1,5 @@
+26.12.2026	Forschungsregister	Dennis C. Großer	GroTeckMathe	Forschungsregister
+
 # Das Forschungsregister
 
 **Wurzel:** Dennis C. Großer · Stand: 26. Dezember 2026 · Alles auf einen Blick, mit ehrlichem Status.
@@ -68,3 +70,5 @@ Werkstatt-Fassungen (Winzling, La-Ola, GroDenKi, GroWissen, GroNetz), Gewichtsst
 ## Wie alles geprüft wird
 
 Siehe [Nachpruefen.md](Nachpruefen.md): nicht glauben, nachrechnen.
+
+26.12.2026	Prüfstatus: Register aktuell; Modulbauplan eingetragen	Dennis C. Großer	GroTeckMathe	Forschungsregister
