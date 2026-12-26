@@ -1,6 +1,6 @@
 # Das Forschungsregister
 
-**Wurzel:** Dennis C. Großer · Stand: 24. Dezember 2026 · Alles auf einen Blick, mit ehrlichem Status.
+**Wurzel:** Dennis C. Großer · Stand: 26. Dezember 2026 · Alles auf einen Blick, mit ehrlichem Status.
 
 Der Status sagt, was jedes Stück ist — **bewiesen** (maschinell in Lean geprüft), **nachgeprüft** (unabhängig gerechnet), **dokumentiert** (Notiz oder Referat aus dem Bestand) oder **Übersetzung** (Arbeitsbeschreibung, kein Beweis). Kein Status verschleiert den anderen.
 
@@ -17,6 +17,9 @@ Der Status sagt, was jedes Stück ist — **bewiesen** (maschinell in Lean gepr�
 | 6. Luopan | Orte als Wege von der Wurzel; der Rückweg kostet nie mehr als der Hinweg | `GroLuopan.lean` | 6 | Arbeitsoberfläche vom 15.12.2026 |
 | 8. Die Positionsformel | b = 1 ergibt n = 2k − 1, b = 2 ergibt n = 2k; Umlauf-Takt +12 | `GroPositionen.lean` | 7 | Eigene Entdeckung vom 13.12.2026 |
 | 9. Das Paar-Modell | Kette (2,3)→(3,5)→…, Periode 24, Fixpunkte 1/9/81, Spiegelgrenze am Anfangspaar (Korrektur: der alte Satz schattenweg wurde am 22.12.2026 von decide widerlegt und steht nicht drin) | `GroPaarmodell.lean` | 11 | Korrektur vom 22.12.2026 |
+| 10. Der Modulbauplan | Vier Bedingungen als Bool-Prüfer; Existenz eines kostenminimalen zulässigen Kandidaten unter der Annahme eines vorhandenen Kandidaten | `GroModulbauplan.lean` | 3 | Prüfstand vom 26.12.2026 |
+
+Nachtrag vom 26. Dezember 2026: Für `GroModulbauplan.lean` ist ein unabhängiger Lauf mit Lean 4.37.1 durch Navi dokumentiert; drei Sätze und fünf Originalbeispiele bestanden, kein `sorry`. Bewiesen ist die Existenz im Modell unter der Voraussetzung, dass mindestens ein zulässiger Kandidat vorhanden ist. Eine universelle Kostenfunktion, eine eindeutige Minimallösung, die Prüfung realer Freigaben und Manipulationssicherheit sind nicht bewiesen.
 
 Alle Einheiten: nur die Grundaxiome von Lean (propext, Classical.choice, Quot.sound), kein sorry. Die 6 Sätze der Ringprüfung stehen sogar ganz ohne Axiome.
 
