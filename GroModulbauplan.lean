@@ -1,5 +1,6 @@
-/- GroTeck – Kleinste sinnvollste Verbindung am Modulbauplan.
-26.12.2026. Prüfentwurf; im Forschungsstand ist ein unabhängiger Lauf
+/- 26.12.2026	GroModulbauplan	Dennis C. Großer	GroTeckMathe	GroModulbauplan
+GroTeck – Kleinste sinnvollste Verbindung am Modulbauplan.
+Prüfentwurf; im Forschungsstand ist ein unabhängiger Lauf
 mit Lean 4.37.1 durch Navi dokumentiert: drei Sätze und fünf
 Originalbeispiele bestanden, kein `sorry`.
 Anschluss: GroUniversalformel.GroKleinsterExistiert.
@@ -66,3 +67,5 @@ example : GroZulaessig true true false true = false := by decide
 example : GroZulaessig true true true false = false := by decide
 
 end GroModulbauplan
+
+/- 26.12.2026	Prüfstatus: laut Prüfvermerk drei Sätze und fünf Beispiele dokumentiert; unabhängige Abnahme offen	Dennis C. Großer	GroTeckMathe	GroModulbauplan -/
