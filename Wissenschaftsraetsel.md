@@ -1,3 +1,5 @@
+23.12.2026	Die Wissenschafts-Rätsel – das Kreuznetz	Dennis C. Großer / Navi	GroTeck	Wissenschaftskreuznetz
+
 # Die Wissenschafts-Rätsel — das Kreuznetz
 
 **Wurzel:** Dennis C. Großer · Quelle: Wissenschaftskreuznetz vom 09.12.2026 (Dennis / Navi), aufgenommen ins Repository am 23.12.2026 · **Dokumentation einer Rätsel-Sammlung — Suchbezüge, keine bewiesenen Wirkungen.**
@@ -91,3 +93,14 @@ Keine der Fragen ist hier beantwortet, keine Beziehung ist hier bestätigt. Das 
 ## Herkunft
 
 Quellen im Drive-Bestand: [Gesamtwurzel mit Wissenschaftskompass](https://drive.google.com/file/d/1o3LVWkeulJbr5ZuTFzEjiY83_S5qAy34/view), [Wissenschaftskreuznetz](https://drive.google.com/file/d/1-toTScffxVpG0qg25wdhy5A5Ms4-fcqv/view), [Paarregister](https://drive.google.com/file/d/1WFIftMolMgn2YYhd1VY1g85hHZu8f_cf/view), [Prüfbericht](https://drive.google.com/file/d/1CcAP3_HvUtE02FgQqpIAkzF1_C5ee90t/view). Verdichtung vom 09.12.2026 (Dennis / Navi); Aufnahme ins Repository im Gespräch am 23.12.2026. Originale blieben unverändert (R5). Siehe auch `Doppelhelix.md` (physikalische offene Fragen: Zeitrichtung, Gravitation) und `Glossar.md` (die Sprache).
+
+## Nachtrag 26.12.2026 – Vom Fachpaarregister zur Abrufprüfung
+
+Der historische Kartenstand vom 23.12. bleibt oben erhalten. Aus den 351 Suchbeziehungen ist inzwischen die technische Prüfserie **GT-BIO-QUER-03** entstanden. Fragestellung und Fachregister: Dennis C. Großer / GroTeck. Umsetzung und erste Messung: ChatGPT. Unabhängige Nachrechnung: Navi.
+
+- [Aktueller Prüfbericht und ausführbare Prüfung in GroTest](https://github.com/dcgrosi/GroTest/blob/main/GT-BIO-QUER-03/README.md).
+- [Genau die geprüfte Fassung (26.12.2026)](https://github.com/dcgrosi/GroTest/tree/857ff03eeec4ee38edc1e0e3dc429f198e1e742b/GT-BIO-QUER-03). Der Prüfbericht verweist seinerseits auf die historische Fassung dieses Kreuznetzes.
+
+Navi hat die öffentlichen Merkmale und Fragen anhand einer getrennt implementierten TF-IDF-/Rangberechnung in JavaScript nachgerechnet. Alle 351 unterschiedlichen Fachpaare sind vorhanden. Sämtliche 1.404 Sollzeilen, einschließlich der umgestellten Fragen, stimmen ohne Abweichung überein: A 731, B 767, C 404 und D 777 Ersttreffer; unter den ersten drei 792, 840, 434 und 838. Damit ist die veröffentlichte Abrufmessung mit denselben Daten reproduziert, keine unabhängige Prüfung der privaten Textextraktion, keine Messung menschlichen oder maschinellen Verstehens und kein Beweis fachlicher Wirkungen. Die offenen Wissenschaftsfragen bleiben offen.
+
+26.12.2026	Abrufmessung reproduziert; fachliche Wirkungen offen	Navi	GroTeck	Wissenschaftskreuznetz
