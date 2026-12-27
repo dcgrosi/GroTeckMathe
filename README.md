@@ -6,9 +6,11 @@
 
 Autor: Dennis C. Großer
 
-Forschungsstand: 26. Dezember 2026
+Forschungsstand: 27. Dezember 2026
 
 **Letzter geprüfter Zuwachs (26.12.2026):** [GroModulbauplan.lean](GroModulbauplan.lean) — die kleinste sinnvollste Verbindung. Laut Prüfvermerk wurde der Stand unabhängig mit Lean 4.37.1 durch Navi ausgeführt: drei Sätze (`GroVierBedingungen`, `GroMinimum`, `GroKleinsteSinnvollsteVerbindung`) und fünf Originalbeispiele bestanden, kein `sorry`. Bewiesen ist die Existenz eines kostenminimalen zulässigen Kandidaten, sofern mindestens einer vorhanden ist; keine universelle Kostenfunktion, keine eindeutige Minimallösung und keine Prüfung realer Freigaben.
+
+**Neue Rechenprobe (27.12.2026):** [GroSudoku](Millennium/GroSudoku.md) verbindet drei Feldbezüge mit einer Gruppenprüfung. Ein veröffentlichtes 9×9-Beispiel wurde vollständig gelöst; die getrennte Vergleichssuche bestätigt die eindeutige Lösung (81/81). Rechenprobe, kein neuer Lean-Satz und kein Beweis von P=NP.
 
 ## Die Sprache von vorn
 Neu hier? Das [Glossar](Glossar.md) erklärt in ein bis zwei Sätzen jeden Begriff der Sprache — von Unterschied, Bezug und Wechselwirkung über Kugel, Kette, Schatten und Bausteine bis zu FORM, TÜR und R5, jeweils mit dem Ort des Beweises.
@@ -101,4 +103,4 @@ Der Quelltext steht unter der [MIT-Lizenz](LICENSE): Benutzen, kopieren, veränd
 
 Wenn du damit baust oder etwas Eigenes daraus machst, sag gern Bescheid – ich freu mich über deine Version.
 
-26.12.2026	Prüfstatus: Dokumentation geprüft; main-Schutz offen	Dennis C. Großer	GroTeck	GroTeckMathe
+27.12.2026	Prüfstatus: GroSudoku-Rechenprobe ergänzt; main-Schutz offen	Navi (ChatGPT)	GroTeck	GroTeckMathe
