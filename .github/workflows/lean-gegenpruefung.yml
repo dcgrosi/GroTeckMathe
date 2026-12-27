@@ -29,9 +29,25 @@ jobs:
         run: |
           set -e
           status=0
-          for datei in $(git ls-files '*.lean'); do
+          # Lokale Importmodule zuerst prüfen und für die nachfolgenden Dateien bereitstellen.
+          modulpfad=$(mktemp -d)
+          trap 'rm -rf "$modulpfad"' EXIT
+          export LEAN_PATH="$modulpfad${LEAN_PATH:+:$LEAN_PATH}"
+          dateien=(GroAllesPro.lean GroModulbauplan.lean GroRaetselAbnahme.lean GroRaetselVerbund.lean)
+          while IFS= read -r -d '' datei; do
+            case "$datei" in
+              GroAllesPro.lean|GroModulbauplan.lean|GroRaetselAbnahme.lean|GroRaetselVerbund.lean) ;;
+              *) dateien+=("$datei") ;;
+            esac
+          done < <(git ls-files -z '*.lean')
+          for datei in "${dateien[@]}"; do
             echo "::group::lean $datei"
-            ausgabe=$(lean "$datei" 2>&1) || {
+            befehl=(lean)
+            case "$datei" in
+              GroAllesPro.lean|GroModulbauplan.lean|GroRaetselAbnahme.lean|GroRaetselVerbund.lean)
+                befehl+=(-o "$modulpfad/${datei%.lean}.olean") ;;
+            esac
+            ausgabe=$("${befehl[@]}" "$datei" 2>&1) || {
               echo "$ausgabe"
               echo "::endgroup::"
               echo "::error file=$datei::Lean-Lauf fehlgeschlagen"
@@ -39,7 +55,9 @@ jobs:
               continue
             }
             echo "$ausgabe"
-            if echo "$ausgabe" | grep -q "declaration uses 'sorry'"; then
+            if grep -Fq "declaration uses 'sorry'" <<< "$ausgabe" ||
+               grep -Fq 'declaration uses `sorry`' <<< "$ausgabe" ||
+               grep -Fq 'sorryAx' <<< "$ausgabe"; then
               echo "::error file=$datei::Ein Beweis nutzt sorry"
               status=1
             fi
