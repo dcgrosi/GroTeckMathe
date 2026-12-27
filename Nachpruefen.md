@@ -37,6 +37,10 @@ lean GroZwillinge.lean
 
 **Bestanden = stille Ausgabe.** Kein Text, kein Fehler: Lean hat jeden Satz geprüft und nichts zu beanstanden. Ein einziger `sorry` oder ein Fehler würde ausgegeben. (In `GroCollatz.lean` steht bewusst keine Vermutung als bewiesener Satz — nur die Probe: die ersten acht Startwerte. Die Vermutung selbst bleibt offen, wie es die Datei selbst sagt.)
 
+## 3a. Gemeinsamer GroRaetselVerbund (27.12.2026)
+
+Die 172 Sätze aus vier Modulen zusammen prüfen: genaue Befehle und Axiomabfragen siehe [GroRaetselVerbund](GroRaetselVerbund.md). Die Einzeldateien bleiben unverändert.
+
 ## 4. Die Axiome ansehen
 
 Am Ende jeder Datei steht `#print axioms <Satz>`. Das zeigt ehrlich, was jeder Beweis benutzt:
@@ -84,4 +88,4 @@ Diese Befehle sind die unabhängige Instanz: Sie brauchen kein Vertrauen in eine
 
 Bei neuen oder aktiv bearbeiteten Zetteln: oben eine tabgetrennte 5-Felder-Kopfzeile ohne Feldbezeichnungen; unten eine tabgetrennte 5-Felder-Fußzeile als Spiegel des aktuellen Standes. Die Fußzeile lautet in dieser Reihenfolge: Änderungsdatum, Prüf-/Statusstand, Bearbeiter, übergeordnetes Modul, bearbeitetes Modul. Lesen allein ändert sie nicht. Historische Originale bleiben unverändert; Abweichungen werden als Befund dokumentiert.
 
-26.12.2026	Prüfstatus: Prüfliste aktuell; main-Schutz offen	Dennis C. Großer	GroTeckMathe	Nachpruefen
+27.12.2026	Prüfstatus: Verbundlauf ergänzt; main-Schutz offen	Navi (ChatGPT)	GroTeckMathe	Nachpruefen

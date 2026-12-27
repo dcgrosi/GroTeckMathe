@@ -67,3 +67,11 @@ Hilbert 23 (1900); Smale 18 (1998); Landau 4 (1912); 11 Fragen Kosmologie/Teilch
 [GroSudoku](GroSudoku.md): Rechenprobe über Reihe, Spalte und Block und gruppenweise verschiedene Zuordnungen. Ein veröffentlichtes 9×9-Rätsel vollständig gelöst, alle 81 Felder mit der getrennten Vergleichssuche abgeglichen. Der historische Eintrag M01 bleibt offen; diese Probe ist keine Lösung des Millennium-Problems und wird nicht als zusätzliches ungelöstes Millennium-Rätsel gezählt.
 
 27.12.2026	Prüfbeispiel verknüpft; M01 offen	Navi (ChatGPT)	GroTeckMathe	GroRaetselregister
+
+## Nachtrag 27.12.2026 – eigene Fragen und formale Anschlussprobe
+
+27.12.2026	GroRaetselVerbund als formale Teilantwort	Navi (ChatGPT)	GroTeckMathe	GroRaetselregister
+
+[GroRaetselVerbund](../GroRaetselVerbund.md): 12 Abnahmesätze zu den konkret formulierten Fassungen von R-03, R-05, R-04, U03 und U01, plus 11 Verbindungssätze zum vorhandenen Modell. Gemeinsam mit den älteren Dateien 172 Theoreme in Lean 4.37.1 geprüft. R-08 bleibt eine dokumentierte Definition. Die Originalfragen wurden nicht gelöscht oder pauschal als gelöst umgezeichnet; der Geltungsbereich und die menschliche Abnahme bleiben separat. Kein neuer Millennium-Beweis.
+
+27.12.2026	Formale Teilantworten verknüpft; Abnahme offen	Navi (ChatGPT)	GroTeckMathe	GroRaetselregister
