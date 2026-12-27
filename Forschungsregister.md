@@ -2,7 +2,7 @@
 
 # Das Forschungsregister
 
-**Wurzel:** Dennis C. Großer · Stand: 26. Dezember 2026 · Alles auf einen Blick, mit ehrlichem Status.
+**Wurzel:** Dennis C. Großer · Stand: 27. Dezember 2026 · Alles auf einen Blick, mit ehrlichem Status.
 
 Der Status sagt, was jedes Stück ist — **bewiesen** (maschinell in Lean geprüft), **nachgeprüft** (unabhängig gerechnet), **dokumentiert** (Notiz oder Referat aus dem Bestand) oder **Übersetzung** (Arbeitsbeschreibung, kein Beweis). Kein Status verschleiert den anderen.
 
@@ -36,6 +36,8 @@ Alle Einheiten: nur die Grundaxiome von Lean (propext, Classical.choice, Quot.so
 | Collatz-Probe | Alle Startwerte 1 bis 1.000.000 | Alle erreichen die 1; längste Kette 524 Schritte bei 837799 | 23.12.2026 (Probe, kein Beweis) |
 | Goldbach-Probe | Alle geraden Zahlen 4 bis 1.000.000 | Alle als Summe zweier Primzahlen | 23.12.2026 (Probe, kein Beweis) |
 | Zwillinge-Probe | Alle Paare mit Lücke 2 unter 1.000.000 | 8.169 Paare; alle Mittenzahlen durch 6 teilbar | 23.12.2026 (Probe + bewiesener Lücken-Satz) |
+
+| [GroSudoku](Millennium/GroSudoku.md) | 9×9: Feld-, Zahlen- und Gruppenbezug, getrennte Vergleichssuche | 81/81, genau eine Lösung; kein allgemeiner Beweis | 27.12.2026 (`Millennium/GroSudoku.js`) |
 
 ## Die Übersetzungen und Dokumente (Übersetzung, kein Beweis)
 
@@ -71,4 +73,4 @@ Werkstatt-Fassungen (Winzling, La-Ola, GroDenKi, GroWissen, GroNetz), Gewichtsst
 
 Siehe [Nachpruefen.md](Nachpruefen.md): nicht glauben, nachrechnen.
 
-26.12.2026	Prüfstatus: Register aktuell; Modulbauplan eingetragen	Dennis C. Großer	GroTeckMathe	Forschungsregister
+27.12.2026	Prüfstatus: GroSudoku-Rechenprobe eingetragen; allgemeine Prüfung offen	Navi (ChatGPT)	GroTeckMathe	Forschungsregister

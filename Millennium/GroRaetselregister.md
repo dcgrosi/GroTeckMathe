@@ -59,3 +59,11 @@ Hilbert 23 (1900); Smale 18 (1998); Landau 4 (1912); 11 Fragen Kosmologie/Teilch
 - Wiederaufnahme vom 16.12.: historische RR-01-Datei und der Rätselraum lieferten am Prüftag 404; Ursache offen, kein Datenverlust behauptet. Dieses Register ist eine Wiederaufnahme aus erhaltenen Quellen, keine vollständige Wiederherstellung des Originals.
 - Weitere eigene Rätsel im historischen Rätselraum sind noch nicht vollständig erschlossen. Originale, Gegenbeispiele und verworfene Ideen erhalten.
 - Kein Millenniumsproblem ist durch dieses Register bearbeitet — es ist die Fragenliste, nicht die Antwort.
+
+## Nachtrag 27.12.2026 – M01: GroSudoku als Prüfbeispiel
+
+27.12.2026	GroSudoku als Prüfbeispiel	Navi (ChatGPT)	GroTeckMathe	GroRaetselregister
+
+[GroSudoku](GroSudoku.md): Rechenprobe über Reihe, Spalte und Block und gruppenweise verschiedene Zuordnungen. Ein veröffentlichtes 9×9-Rätsel vollständig gelöst, alle 81 Felder mit der getrennten Vergleichssuche abgeglichen. Der historische Eintrag M01 bleibt offen; diese Probe ist keine Lösung des Millennium-Problems und wird nicht als zusätzliches ungelöstes Millennium-Rätsel gezählt.
+
+27.12.2026	Prüfbeispiel verknüpft; M01 offen	Navi (ChatGPT)	GroTeckMathe	GroRaetselregister
