@@ -25,6 +25,10 @@ Nachtrag vom 26. Dezember 2026: Für `GroModulbauplan.lean` ist ein unabhängige
 
 Alle Einheiten: nur die Grundaxiome von Lean (propext, Classical.choice, Quot.sound), kein sorry. Die 6 Sätze der Ringprüfung stehen sogar ganz ohne Axiome.
 
+## Verbund der alten und neuen Beweise (27.12.2026)
+
+[GroRaetselAbnahme.lean](GroRaetselAbnahme.lean) (12) und [GroRaetselVerbund.lean](GroRaetselVerbund.lean) (11) mit GroAllesPro (146) und GroModulbauplan (3) in Lean 4.37.1 gemeinsam geprüft: 172 theorem-Deklarationen, 172 Axiomabfragen, 66 axiomfrei, 106 mit Lean-Grundaxiomen, kein `sorryAx`. [Prüfweg und Geltungsbereich](GroRaetselVerbund.md). Bestehende Einzel- und Sammeldarstellungen nicht doppelt zählen. Fachliche Abnahme der Rätselregister-Einträge separat.
+
 ## Die nachgeprüften Rechnungen
 
 | Stück | Was geprüft wurde | Ergebnis | Datum |
@@ -73,4 +77,4 @@ Werkstatt-Fassungen (Winzling, La-Ola, GroDenKi, GroWissen, GroNetz), Gewichtsst
 
 Siehe [Nachpruefen.md](Nachpruefen.md): nicht glauben, nachrechnen.
 
-27.12.2026	Prüfstatus: GroSudoku-Rechenprobe eingetragen; allgemeine Prüfung offen	Navi (ChatGPT)	GroTeckMathe	Forschungsregister
+27.12.2026	Prüfstatus: GroRaetselVerbund 172 Sätze; allgemeine Prüfung offen	Navi (ChatGPT)	GroTeckMathe	Forschungsregister
