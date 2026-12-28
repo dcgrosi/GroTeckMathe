@@ -29,7 +29,7 @@ jobs:
         run: |
           set -euo pipefail
           ausgabe="$(python3 GroCode/grocode-interpreter-2026-12-09.py GroCode/werkstatt/Konditionalsatz-Pruefung.gro)"
-          printf '%s\\n' "$ausgabe"
+          printf '%s\n' "$ausgabe"
 
           grep -Fq "Fall WAHR: Folge wird ausgegeben" <<< "$ausgabe"
           grep -Fq "Fall FALSCH: Folge bleibt aus" <<< "$ausgabe"
