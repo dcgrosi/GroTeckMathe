@@ -1,4 +1,4 @@
-26.12.2026	GroTeckMathe	Dennis C. Großer	GroTeck	GroTeckMathe
+28.12.2026	GroTeckMathe	Dennis C. Großer	GroTeck	GroTeckMathe
 
 # GroTeckMathe
 
@@ -6,7 +6,7 @@
 
 Autor: Dennis C. Großer
 
-Forschungsstand: 27. Dezember 2026
+Forschungsstand: 28. Dezember 2026
 
 **Geprüfter Zuwachs (26.12.2026):** [GroModulbauplan.lean](GroModulbauplan.lean) — die kleinste sinnvollste Verbindung. Laut Prüfvermerk wurde der Stand unabhängig mit Lean 4.37.1 durch Navi ausgeführt: drei Sätze (`GroVierBedingungen`, `GroMinimum`, `GroKleinsteSinnvollsteVerbindung`) und fünf Originalbeispiele bestanden, kein `sorry`. Bewiesen ist die Existenz eines kostenminimalen zulässigen Kandidaten, sofern mindestens einer vorhanden ist; keine universelle Kostenfunktion, keine eindeutige Minimallösung und keine Prüfung realer Freigaben.
 
