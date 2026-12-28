@@ -45,3 +45,20 @@ Dieses Kapitel versammelt Dennis' Übersetzungen der sieben Millenniumsprobleme 
 ## Herkunft
 
 Quellen im Drive-Bestand: Übersetzungsregister (16.12.), Schattenketten-Notiz (13.12.), Goldener-Blitz-Millenniums-Nachtrag (13.12.), Grundsprache-Verbindung (09.12.), Millenniums-Fachordner 04_Millennium. Originalfassungen wurden nicht verändert (R5).
+
+## Nachtrag 28.12.2026: Lean-Status nachgezogen
+
+28.12.2026	Dokumentationsabgleich	Vibe	GroTeckMathe	Millennium/README
+
+Die Angaben „in Lean noch nicht formalisiert“ bei der Ringentfaltung und der reine Dokumentationsstatus der Universalformel sind zu präzisieren. Vorhanden sind [`GroRingentfaltung.lean`](../GroRingentfaltung.lean) mit 15 Deklarationen und [`GroUniversalformel.lean`](../GroUniversalformel.lean) mit 17. Der [Bestandszettel](../Lean-Bestand-2026-12-28.md) trennt allgemeine Sätze von endlichen `decide`-Proben und nennt die Grenzen. Die ursprünglichen Einträge oben bleiben als historischer Stand erhalten. Keine Lösung eines Millennium-Problems wird beansprucht.
+
+28.12.2026	Lean-Status verlinkt; Originaltext unverändert	Vibe	GroTeckMathe	Millennium/README
+
+
+## Nachtrag 28.12.2026: Eingang zu den einzelnen Rätseln
+
+Die vorbereitete [Ablage GroTeckRaetsel](../GroTeckRaetsel/README.md) führt die vorhandenen Arbeits-IDs in eigenen Ordnern. Der direkte Eingang ist das [Rätselregister](../GroTeckRaetsel/Raetselregister.md).
+
+Die neuen Entwürfe zu R-02, R-06 und U04 sind öffentlich sichtbar, aber nicht fachlich abgenommen. Freigegebene kanonische Dateien bleiben in `GroTeckMathe` führend.
+
+28.12.2026	Rätsel-Eingänge verlinkt; Entwürfe weiter offen	Vibe	GroTeckMathe	Millennium
