@@ -53,3 +53,15 @@ Die drei Linien sind keine unabhängigen Datensätze, sondern aus derselben Ausg
 ## Rückweg
 
 Originale im Sitzungs- und Drive-Bestand: GroTeck-Ringentfaltung-Lernschleifen-2026-12-11.md; Ringverbindung 24/12 (Drive 1rrJseB6…); Universalformel/Ringketten (Drive 1Tgx_hDZZ…); Prüfbericht vom 24.12.2026 (Drive, GT-MAT-1112-PRUEF-01); die Neunerachse als Schwester-Betrachtung ([GroNeunerachse.md](GroNeunerachse.md)).
+
+## Nachtrag 28.12.2026: Lean-Formalisierung und ihr Umfang
+
+28.12.2026	Dokumentationsabgleich	Vibe	GroTeckMathe	GroRingentfaltung
+
+Der oben stehende Satz „In Lean noch nicht formalisiert“ ist durch den späteren [Commit vom 24.12.2026](https://github.com/dcgrosi/GroTeckMathe/commit/c260cf08a02e1eeb04dceeae317617dce5aa84f6) überholt. Vorhanden ist [`GroRingentfaltung.lean`](../GroRingentfaltung.lean) mit 15 statisch gezählten `theorem`-Deklarationen.
+
+Allgemein formuliert sind insbesondere `GroEUebergang` und `GroOUebergang`. Endliche Prüfungen über ausdrücklich angegebene Listen sind insbesondere `GroHauptkette24`, `GroProduktkette12`, `GroTabelle12`, `GroQSechs`, `GroQiP`, `GroPeriode12` und `GroRueckweg12`. Die beiden letzten verwenden `List.range 12`. Aus ihnen allein folgt weder eine allgemeine Periode noch ein allgemeiner Rückweg für alle `i`.
+
+Damit ist das Rechenmodell teilweise formalisiert. Räumliche Topologie und Lernfunktion bleiben offen. Allgemeine Perioden- und Rückwegsaussagen werden durch die genannten endlichen Proben nicht bewiesen. Kein Millennium-Beweis. Siehe auch den [Bestandszettel](../Lean-Bestand-2026-12-28.md).
+
+28.12.2026	Lean-Umfang präzisiert; Originaltext unverändert	Vibe	GroTeckMathe	GroRingentfaltung

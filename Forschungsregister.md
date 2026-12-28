@@ -78,3 +78,13 @@ Werkstatt-Fassungen (Winzling, La-Ola, GroDenKi, GroWissen, GroNetz), Gewichtsst
 Siehe [Nachpruefen.md](Nachpruefen.md): nicht glauben, nachrechnen.
 
 27.12.2026	Prüfstatus: GroRaetselVerbund 172 Sätze; allgemeine Prüfung offen	Navi (ChatGPT)	GroTeckMathe	Forschungsregister
+
+## Nachtrag 28.12.2026: aktuell gezählter Lean-Dateibestand
+
+28.12.2026	Dokumentationsabgleich	Vibe	GroTeckMathe	Forschungsregister
+
+Der [Lean-Bestand vom 28.12.2026](Lean-Bestand-2026-12-28.md) ergänzt die ältere Tabelle oben um eine eindeutige Zählweise. Die dortigen Zahlen wurden statisch als `theorem`-Deklarationen je Datei gezählt. Sie enthalten Hilfssätze und sind keine Zahl unabhängiger Entdeckungen. `GroAllesPro.lean` ist eine Sammeldatei und wird nicht zu den Einzeldateien addiert.
+
+Zwei Statusangaben sind zu präzisieren: `GroRingentfaltung.lean` mit 15 Deklarationen und `GroUniversalformel.lean` mit 17 Deklarationen sind vorhanden. Die Ringentfaltung ist damit nicht mehr „Lean offen“; die Universalformel ist in abgegrenzten Kernpunkten formalisiert. Allgemeine Perioden- und Rückwegsaussagen der Ringentfaltung werden durch die genannten endlichen Lean-Sätze nicht allgemein bewiesen. Die automatische Formelauswahl bleibt offen. Keine Lean-Datei wurde geändert.
+
+28.12.2026	Lean-Bestand verlinkt; Originaltext unverändert	Vibe	GroTeckMathe	Forschungsregister

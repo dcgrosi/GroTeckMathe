@@ -106,3 +106,13 @@ Der Quelltext steht unter der [MIT-Lizenz](LICENSE): Benutzen, kopieren, veränd
 Wenn du damit baust oder etwas Eigenes daraus machst, sag gern Bescheid – ich freu mich über deine Version.
 
 27.12.2026	Prüfstatus: GroRaetselVerbund 172 Sätze; main-Schutz offen	Navi (ChatGPT)	GroTeck	GroTeckMathe
+
+## Nachtrag 28.12.2026: Lean-Bestand und Zählweise
+
+28.12.2026	Dokumentationsabgleich	Vibe	GroTeckMathe	README
+
+Der neue [Bestandszettel](Lean-Bestand-2026-12-28.md) gleicht die Dokumentation mit den vorhandenen Lean-Dateien ab. Er weist die statisch gezählten `theorem`-Deklarationen je Datei aus, ohne daraus eine Entdeckungszahl zu machen.
+
+Zwei frühere Statusangaben sind überholt: Die Ringentfaltung ist in `GroRingentfaltung.lean` enthalten, und für die Universalformel liegen abgegrenzte Kernpunkte in `GroUniversalformel.lean` vor. Bei der Ringentfaltung sind Periode und Rückweg in den genannten Lean-Sätzen nur über endliche Listen geprüft; bei der Universalformel bleiben automatische Formelauswahl und universelle Regeln offen. Kein Millennium-Problem wird dadurch als gelöst beansprucht.
+
+28.12.2026	Lean-Bestand verlinkt; Originaltext unverändert	Vibe	GroTeckMathe	README

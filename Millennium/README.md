@@ -45,3 +45,11 @@ Dieses Kapitel versammelt Dennis' Übersetzungen der sieben Millenniumsprobleme 
 ## Herkunft
 
 Quellen im Drive-Bestand: Übersetzungsregister (16.12.), Schattenketten-Notiz (13.12.), Goldener-Blitz-Millenniums-Nachtrag (13.12.), Grundsprache-Verbindung (09.12.), Millenniums-Fachordner 04_Millennium. Originalfassungen wurden nicht verändert (R5).
+
+## Nachtrag 28.12.2026: Lean-Status nachgezogen
+
+28.12.2026	Dokumentationsabgleich	Vibe	GroTeckMathe	Millennium/README
+
+Die Angaben „in Lean noch nicht formalisiert“ bei der Ringentfaltung und der reine Dokumentationsstatus der Universalformel sind zu präzisieren. Vorhanden sind [`GroRingentfaltung.lean`](../GroRingentfaltung.lean) mit 15 Deklarationen und [`GroUniversalformel.lean`](../GroUniversalformel.lean) mit 17. Der [Bestandszettel](../Lean-Bestand-2026-12-28.md) trennt allgemeine Sätze von endlichen `decide`-Proben und nennt die Grenzen. Die ursprünglichen Einträge oben bleiben als historischer Stand erhalten. Keine Lösung eines Millennium-Problems wird beansprucht.
+
+28.12.2026	Lean-Status verlinkt; Originaltext unverändert	Vibe	GroTeckMathe	Millennium/README
