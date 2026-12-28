@@ -93,6 +93,6 @@ Zwei Statusangaben sind zu präzisieren: `GroRingentfaltung.lean` mit 15 Deklara
 
 28.12.2026	Nachtrag zu PR #64	Vibe	GroTeckMathe	Forschungsregister
 
-Der oben als „aktuell gezählter Lean-Dateibestand“ bezeichnete Abschnitt bleibt die Momentaufnahme von `f60534c` mit 18 Lean-Dateien im Hauptordner. Nach dem Merge von [PR #64](https://github.com/dcgrosi/GroTeckMathe/pull/64) enthält `main` bei `497fc9b` zusätzlich [`GroMengenerhaltung.lean`](GroMengenerhaltung.lean) mit fünf statisch gezählten `theorem`-Deklarationen, also 19 Lean-Dateien im Hauptordner. Für den späteren Stand ist der ältere Abschnitt daher als historischer Snapshot zu lesen. Keine neue Lean-Ausführung und keine fachliche Abnahme.
+Der oben als „aktuell gezählter Lean-Dateibestand“ bezeichnete Abschnitt bleibt die Momentaufnahme von `f60534c` mit 18 Lean-Dateien im Hauptordner. Nach dem Merge von [PR #64](https://github.com/dcgrosi/GroTeckMathe/pull/64) enthält `main` bei `497fc9b` zusätzlich [`GroMengenerhaltung.lean`](https://github.com/dcgrosi/GroTeckMathe/blob/497fc9b0a5382824ae50cd23377c6db5ee162e46/GroMengenerhaltung.lean) mit fünf statisch gezählten `theorem`-Deklarationen, also 19 Lean-Dateien im Hauptordner. Für den späteren Stand ist der ältere Abschnitt daher als historischer Snapshot zu lesen. Keine neue Lean-Ausführung und keine fachliche Abnahme.
 
 28.12.2026	PR #64 nachgetragen; Originaltext unverändert	Vibe	GroTeckMathe	Forschungsregister
