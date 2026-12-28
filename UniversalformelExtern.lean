@@ -1,3 +1,5 @@
+import GroUniversalformel
+
 /-!
 GroTeckMathe – Externer Gegencheck zur Universalformel
 Addon, 29.12.2026
@@ -16,8 +18,6 @@ Geprüft werden:
 Dies ist ein begrenzter Lean-Test, kein Beweis einer universellen
 Formelauswahl und keine Behauptung mathematischer Neuheit.
 -/
-
-import GroUniversalformel
 
 namespace GroUniversalformelExtern
 
