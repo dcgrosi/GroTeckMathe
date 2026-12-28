@@ -73,7 +73,7 @@ Der dokumentierte Verbund vom 27.12.2026 bleibt gerechnet als 146 + 3 + 12 + 11 
 
 28.12.2026	Nachtrag zu PR #64	Vibe	GroTeckMathe	Lean-Bestand-2026-12-28
 
-Die Tabelle oben bleibt die datierte Momentaufnahme von `main` bei [`f60534c`](https://github.com/dcgrosi/GroTeckMathe/commit/f60534c5bfd46e7e172d8a6bea736d3f5516112e) mit 18 Lean-Dateien im Hauptordner. Nach dem Merge von [PR #64](https://github.com/dcgrosi/GroTeckMathe/pull/64) steht `main` bei [`497fc9b`](https://github.com/dcgrosi/GroTeckMathe/commit/497fc9b0a5382824ae50cd23377c6db5ee162e46). Neu sind [`GroMengenerhaltung.lean`](GroMengenerhaltung.lean) mit fünf statisch gezählten `theorem`-Deklarationen und `GroMengenerhaltung.md`. Der Hauptordner enthält damit 19 Lean-Dateien.
+Die Tabelle oben bleibt die datierte Momentaufnahme von `main` bei [`f60534c`](https://github.com/dcgrosi/GroTeckMathe/commit/f60534c5bfd46e7e172d8a6bea736d3f5516112e) mit 18 Lean-Dateien im Hauptordner. Nach dem Merge von [PR #64](https://github.com/dcgrosi/GroTeckMathe/pull/64) steht `main` bei [`497fc9b`](https://github.com/dcgrosi/GroTeckMathe/commit/497fc9b0a5382824ae50cd23377c6db5ee162e46). Neu sind [`GroMengenerhaltung.lean`](https://github.com/dcgrosi/GroTeckMathe/blob/497fc9b0a5382824ae50cd23377c6db5ee162e46/GroMengenerhaltung.lean) mit fünf statisch gezählten `theorem`-Deklarationen und `GroMengenerhaltung.md`. Der Hauptordner enthält damit 19 Lean-Dateien.
 
 Für den späteren Stand nach PR #64 ist die Überschrift „Aktueller Dateibestand“ oben als historischer Snapshot zu lesen, nicht als vollständige Liste des heutigen `main`. Dieser Nachtrag ist eine statische Bestandsangabe, keine neue Lean-Ausführung und keine fachliche Abnahme. R-01 und U02 bleiben als Ganzes offen, ebenso UP-O-09.
 
