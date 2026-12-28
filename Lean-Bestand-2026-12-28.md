@@ -58,6 +58,8 @@ Die 146 Deklarationen in `GroAllesPro.lean` verteilen sich so auf ihre Namespace
 
 Der dokumentierte Verbund vom 27.12.2026 bleibt gerechnet als 146 + 3 + 12 + 11 = **172**. Das ist der Bestand aus [GroRaetselVerbund.md](GroRaetselVerbund.md), nicht der gesamte Repository-Bestand.
 
+**Gesamtzahl:** Roh gezählt enthält das Repository **339** theorem/lemma-Deklarationen (inkl. Sammeldatei `GroAllesPro.lean` mit 146, die Einzelsätze spiegeln). Die 172 sind der geprüfte zentrale Verbund ohne Doppelzählung.
+
 ## Geltungsgrenzen bei Ringentfaltung und Universalformel
 
 - **Ringentfaltung:** `GroEUebergang` und `GroOUebergang` sind für beliebiges `i` formuliert. `GroHauptkette24`, `GroProduktkette12`, `GroTabelle12`, `GroQSechs`, `GroQiP`, `GroPeriode12` und `GroRueckweg12` prüfen dagegen ausdrücklich endliche Listen. Bei `GroPeriode12` und `GroRueckweg12` ist das `List.range 12`. Aus diesen Sätzen allein folgen weder eine allgemeine Periode noch ein allgemeiner Rückweg für alle `i`.

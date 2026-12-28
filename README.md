@@ -8,6 +8,8 @@ Autor: Dennis C. Großer
 
 Forschungsstand: 28. Dezember 2026
 
+**Lean-Bestand:** 339 theorem/lemma-Deklarationen in 19 Lean-Dateien (rohe Zählung aller Deklarationen), davon 172 im zentralen Verbund GroRaetselVerbund geprüft (kein `sorry`). Siehe [Lean-Bestand-2026-12-28.md](Lean-Bestand-2026-12-28.md).
+
 **Geprüfter Zuwachs (26.12.2026):** [GroModulbauplan.lean](GroModulbauplan.lean) — die kleinste sinnvollste Verbindung. Laut Prüfvermerk wurde der Stand unabhängig mit Lean 4.37.1 durch Navi ausgeführt: drei Sätze (`GroVierBedingungen`, `GroMinimum`, `GroKleinsteSinnvollsteVerbindung`) und fünf Originalbeispiele bestanden, kein `sorry`. Bewiesen ist die Existenz eines kostenminimalen zulässigen Kandidaten, sofern mindestens einer vorhanden ist; keine universelle Kostenfunktion, keine eindeutige Minimallösung und keine Prüfung realer Freigaben.
 
 **Neue Rechenprobe (27.12.2026):** [GroSudoku](Millennium/GroSudoku.md) verbindet drei Feldbezüge mit einer Gruppenprüfung. Ein veröffentlichtes 9×9-Beispiel wurde vollständig gelöst; die getrennte Vergleichssuche bestätigt die eindeutige Lösung (81/81). Rechenprobe, kein neuer Lean-Satz und kein Beweis von P=NP.
