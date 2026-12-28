@@ -1,0 +1,11 @@
+# Prüfung: Bedingung und Folge
+# Fall 1: WAHR – die Folge soll ausgeführt werden.
+WAHR⇒regenWahr.
+WENNregenWahr:DRUCKE„Fall WAHR: Folge wird ausgegeben“.
+
+# Fall 2: FALSCH – die Folge darf nicht ausgeführt werden.
+# SONST zeigt, dass der falsche Fall erkannt wurde.
+FALSCH⇒regenFalsch.
+WENNregenFalsch:DRUCKE„FEHLER: Folge trotz FALSCH“.SONST:DRUCKE„Fall FALSCH: Folge bleibt aus“.
+
+GROTECK.
