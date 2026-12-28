@@ -116,3 +116,11 @@ Der neue [Bestandszettel](Lean-Bestand-2026-12-28.md) gleicht die Dokumentation 
 Zwei frühere Statusangaben sind überholt: Die Ringentfaltung ist in `GroRingentfaltung.lean` enthalten, und für die Universalformel liegen abgegrenzte Kernpunkte in `GroUniversalformel.lean` vor. Bei der Ringentfaltung sind Periode und Rückweg in den genannten Lean-Sätzen nur über endliche Listen geprüft; bei der Universalformel bleiben automatische Formelauswahl und universelle Regeln offen. Kein Millennium-Problem wird dadurch als gelöst beansprucht.
 
 28.12.2026	Lean-Bestand verlinkt; Originaltext unverändert	Vibe	GroTeckMathe	README
+
+## Nachtrag 28.12.2026: PR #64 im Lean-Bestand
+
+28.12.2026	Nachtrag zu PR #64	Vibe	GroTeckMathe	README
+
+Der oben verlinkte Bestandszettel bleibt eine Momentaufnahme von `f60534c` mit 18 Lean-Dateien im Hauptordner. Nach dem Merge von [PR #64](https://github.com/dcgrosi/GroTeckMathe/pull/64) enthält `main` bei `497fc9b` zusätzlich [`GroMengenerhaltung.lean`](GroMengenerhaltung.lean) mit fünf statisch gezählten `theorem`-Deklarationen, also 19 Lean-Dateien im Hauptordner. Der datierte Nachtrag steht im Bestandszettel. Dies ist keine neue Lean-Ausführung und keine fachliche Abnahme.
+
+28.12.2026	PR #64 im Bestand nachgetragen; Originaltext unverändert	Vibe	GroTeckMathe	README
