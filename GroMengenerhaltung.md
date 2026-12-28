@@ -48,3 +48,14 @@ Im übernommenen Quelltext stehen fünf theorem-Deklarationen und fünf #print-a
 Rückwege: [Rätselregister](Millennium/GroRaetselregister.md) · [GroRaetselVerbund](GroRaetselVerbund.md) · [Universalformel](GroUniversalformel.lean) · [Modulbauplan](GroModulbauplan.lean) · [Nachprüfen](Nachpruefen.md) · [Haupteingang](README.md).
 
 28.12.2026	Begrenzte Teilantwort dokumentiert; R-01/U02 als Ganzes und UP-O-09 offen	Vibe	GroTeckMathe	GT-MAT-RAETSEL-OFFEN-01
+
+
+## Übernahmenachtrag 28.12.2026
+
+Die frühere Formulierung, Vibe lege einen PR-Entwurf an, ist jetzt historischer Originaltext. [PR #64](https://github.com/dcgrosi/GroTeckMathe/pull/64) wurde am 28.12.2026 gemergt. Der Merge-Commit ist [`497fc9b`](https://github.com/dcgrosi/GroTeckMathe/commit/497fc9b0a5382824ae50cd23377c6db5ee162e46).
+
+Freigegeben und übernommen sind die Mathlib-freie Listenfassung und die begrenzte Teilantwort zu R-01/U02. Nicht freigegeben als gelöst sind R-01 und U02 als Ganzes sowie UP-O-09. Die allgemeine Vereinigungsformel mit Schnittterm bleibt ebenfalls offen.
+
+Die vorbereitete Rätselablage verweist auf diesen kanonischen Stand: [R-01](GroTeckRaetsel/R-01/README.md) und [U02](GroTeckRaetsel/U02/README.md).
+
+28.12.2026	PR #64 gemergt; begrenzte Teilantwort, Kernfragen offen	Vibe	GroTeckMathe	GT-MAT-RAETSEL-OFFEN-01

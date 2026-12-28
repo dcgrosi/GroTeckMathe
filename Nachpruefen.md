@@ -89,3 +89,26 @@ Diese Befehle sind die unabhängige Instanz: Sie brauchen kein Vertrauen in eine
 Bei neuen oder aktiv bearbeiteten Zetteln: oben eine tabgetrennte 5-Felder-Kopfzeile ohne Feldbezeichnungen; unten eine tabgetrennte 5-Felder-Fußzeile als Spiegel des aktuellen Standes. Die Fußzeile lautet in dieser Reihenfolge: Änderungsdatum, Prüf-/Statusstand, Bearbeiter, übergeordnetes Modul, bearbeitetes Modul. Lesen allein ändert sie nicht. Historische Originale bleiben unverändert; Abweichungen werden als Befund dokumentiert.
 
 27.12.2026	Prüfstatus: Verbundlauf ergänzt; main-Schutz offen	Navi (ChatGPT)	GroTeckMathe	Nachpruefen
+
+
+## Nachtrag 28.12.2026: Hauptstand und neuer Gesamt-PR
+
+Vor diesem PR steht `main` bei [`497fc9b`](https://github.com/dcgrosi/GroTeckMathe/commit/497fc9b0a5382824ae50cd23377c6db5ee162e46) mit 19 Lean-Dateien im Hauptordner. Die [Actions-Übersicht](https://github.com/dcgrosi/GroTeckMathe/actions) zeigt den Lean-Lauf #55 als erfolgreich. Der [Commit-Check](https://github.com/dcgrosi/GroTeckMathe/commit/497fc9b0a5382824ae50cd23377c6db5ee162e46/checks) zeigt zusätzlich einen Hinweis zu `actions/checkout@v4` und Node.js 20. Das vollständige Detailprotokoll war ohne GitHub-Anmeldung nicht lesbar.
+
+Dieser Gesamt-PR ergänzt zwei ausdrücklich gekennzeichnete Entwurfsdateien im Unterordner `GroTeckRaetsel/`. Die bisherigen Angaben mit 18 oder 19 Lean-Dateien beziehen sich auf den Hauptordner und sind keine rekursive Gesamtzahl nach diesem PR.
+
+Die 172 Axiomabfragen bleiben die zentrale Verbundkontrolle. Weitere dateieigene `#print axioms`-Aufrufe werden nicht still in eine neue Gesamtsumme gerechnet. Der Zählrahmen bleibt ein offener Punkt.
+
+Das Ergebnis des Lean-Laufs für diesen PR wird nach der Ausführung datiert in [GroTeckRaetsel/Pruefung.md](GroTeckRaetsel/Pruefung.md) und hier ergänzt.
+
+28.12.2026	Hauptstand dokumentiert; PR-Lauf und Gesamtzahl offen	Vibe	GroTeckMathe	Nachpruefen
+
+## Ergebnisnachtrag 28.12.2026, 12:34 UTC
+
+[P] Der Lean-Lauf für PR #65 ist erfolgreich abgeschlossen. [PR-Job](https://github.com/dcgrosi/GroTeckMathe/actions/runs/52295695515/job/161729821353) und [Push-Job](https://github.com/dcgrosi/GroTeckMathe/actions/runs/52295504062/job/161729187917) melden beide `success`.
+
+[P] GitHub meldete den PR danach als `clean` mergebar. Er bleibt ungemerge ein offener Entwurf. Die einzelnen Axiomausgaben und vollständigen Detailprotokolle wurden nicht gelesen.
+
+[O] Dieser Nachtrag ändert nur Markdown. Das erneute Auslösen des pfadgefilterten Workflows wird nach dem Push gesondert geprüft.
+
+28.12.2026	PR-Lauf erfolgreich; Markdown-Folgelauf und Detailprotokolle offen	Vibe	GroTeckMathe	Nachpruefen

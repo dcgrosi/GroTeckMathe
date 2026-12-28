@@ -106,3 +106,35 @@ Der Quelltext steht unter der [MIT-Lizenz](LICENSE): Benutzen, kopieren, veränd
 Wenn du damit baust oder etwas Eigenes daraus machst, sag gern Bescheid – ich freu mich über deine Version.
 
 27.12.2026	Prüfstatus: GroRaetselVerbund 172 Sätze; main-Schutz offen	Navi (ChatGPT)	GroTeck	GroTeckMathe
+
+## Nachtrag 28.12.2026: Lean-Bestand und Zählweise
+
+28.12.2026	Dokumentationsabgleich	Vibe	GroTeckMathe	README
+
+Der neue [Bestandszettel](Lean-Bestand-2026-12-28.md) gleicht die Dokumentation mit den vorhandenen Lean-Dateien ab. Er weist die statisch gezählten `theorem`-Deklarationen je Datei aus, ohne daraus eine Entdeckungszahl zu machen.
+
+Zwei frühere Statusangaben sind überholt: Die Ringentfaltung ist in `GroRingentfaltung.lean` enthalten, und für die Universalformel liegen abgegrenzte Kernpunkte in `GroUniversalformel.lean` vor. Bei der Ringentfaltung sind Periode und Rückweg in den genannten Lean-Sätzen nur über endliche Listen geprüft; bei der Universalformel bleiben automatische Formelauswahl und universelle Regeln offen. Kein Millennium-Problem wird dadurch als gelöst beansprucht.
+
+28.12.2026	Lean-Bestand verlinkt; Originaltext unverändert	Vibe	GroTeckMathe	README
+
+## Nachtrag 28.12.2026: PR #64 im Lean-Bestand
+
+28.12.2026	Nachtrag zu PR #64	Vibe	GroTeckMathe	README
+
+Der oben verlinkte Bestandszettel bleibt eine Momentaufnahme von `f60534c` mit 18 Lean-Dateien im Hauptordner. Nach dem Merge von [PR #64](https://github.com/dcgrosi/GroTeckMathe/pull/64) enthält `main` bei `497fc9b` zusätzlich [`GroMengenerhaltung.lean`](https://github.com/dcgrosi/GroTeckMathe/blob/497fc9b0a5382824ae50cd23377c6db5ee162e46/GroMengenerhaltung.lean) mit fünf statisch gezählten `theorem`-Deklarationen, also 19 Lean-Dateien im Hauptordner. Der datierte Nachtrag steht im Bestandszettel. Dies ist keine neue Lean-Ausführung und keine fachliche Abnahme.
+
+28.12.2026	PR #64 im Bestand nachgetragen; Originaltext unverändert	Vibe	GroTeckMathe	README
+
+
+## Gesamtabgleich und vorbereitete Rätselablage am 28.12.2026
+
+- [Gesamtabgleich Drive, Notion und GitHub](Abgleich-2026-12-28.md)
+- [Vorbereitete Ablage GroTeckRaetsel](GroTeckRaetsel/README.md)
+- [Rätselregister mit einem Eingang je Arbeits-ID](GroTeckRaetsel/Raetselregister.md)
+- [Aktualisierter kanonischer Rätselregister-Nachtrag](Millennium/GroRaetselregister.md)
+
+Dieser neue Gesamt-PR nimmt die geprüften Dokumentänderungen aus [PR #63](https://github.com/dcgrosi/GroTeckMathe/pull/63) auf und ergänzt die noch fehlenden Status-Nachträge. PR #63 bleibt vorerst offen. Auch dieser neue PR ist ein Entwurf und wird nicht ohne separate Freigabe gemergt.
+
+Paket B und Paket C sind in der vorbereiteten Ablage ausdrücklich als öffentliche Entwürfe gekennzeichnet. Dennis hat diese Veröffentlichung gewählt. Eine fachliche Abnahme, eine Freigabe von Modell B oder ein Abschluss von UP-O-10 ist damit nicht verbunden.
+
+28.12.2026	Gesamtabgleich verlinkt; neue Rätselablage als Entwurf	Vibe	GroTeckMathe	GroTeckMathe

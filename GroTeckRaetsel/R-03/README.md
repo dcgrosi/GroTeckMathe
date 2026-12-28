@@ -1,0 +1,19 @@
+28.12.2026	GroTeckRaetsel	Vibe	GroTeck / Forschung	GT-MAT-RAETSEL-OFFEN-01
+
+# R-03: Übersprungene Zahlen
+
+**Frage:** Welche Beziehungen haben die übersprungenen Zahlen, insbesondere 4 zwischen 3 und 5?
+
+**Status:** Begrenzte Antwort intern abgenommen und auf main. Die allgemeine Frage bleibt offen.
+
+**Begrenzter Stand:** Symmetrische Zwischenpaare und formale Sätze im abgegrenzten Modell.
+
+**Offen:** Eine allgemeine Lernregel.
+
+## Öffentliche Quellen
+
+- [GroRaetselAbnahme.lean](https://github.com/dcgrosi/GroTeckMathe/blob/497fc9b0a5382824ae50cd23377c6db5ee162e46/GroRaetselAbnahme.lean)
+- [GroRaetselVerbund.md](https://github.com/dcgrosi/GroTeckMathe/blob/497fc9b0a5382824ae50cd23377c6db5ee162e46/GroRaetselVerbund.md)
+- [Zwischenpaare](https://github.com/dcgrosi/GroTeckMathe/blob/497fc9b0a5382824ae50cd23377c6db5ee162e46/Millennium/GroZwischenpaare-Millennium.md)
+- [GroTeckRaetsel-Gesamtregister](../Raetselregister.md)
+- [Kanonisches GroTeckMathe-Register](https://github.com/dcgrosi/GroTeckMathe/blob/497fc9b0a5382824ae50cd23377c6db5ee162e46/Millennium/GroRaetselregister.md)

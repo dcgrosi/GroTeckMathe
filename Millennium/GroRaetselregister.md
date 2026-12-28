@@ -75,3 +75,36 @@ Hilbert 23 (1900); Smale 18 (1998); Landau 4 (1912); 11 Fragen Kosmologie/Teilch
 [GroRaetselVerbund](../GroRaetselVerbund.md): 12 Abnahmesätze zu den konkret formulierten Fassungen von R-03, R-05, R-04, U03 und U01, plus 11 Verbindungssätze zum vorhandenen Modell. Gemeinsam mit den älteren Dateien 172 Theoreme in Lean 4.37.1 geprüft. R-08 bleibt eine dokumentierte Definition. Die Originalfragen wurden nicht gelöscht oder pauschal als gelöst umgezeichnet; der Geltungsbereich und die menschliche Abnahme bleiben separat. Kein neuer Millennium-Beweis.
 
 27.12.2026	Formale Teilantworten verknüpft; Abnahme offen	Navi (ChatGPT)	GroTeckMathe	GroRaetselregister
+
+
+## Nachtrag 28.12.2026: Gesamtstand und vorbereitete Einzelablage
+
+Die Tabelle oben und die Fußzeilen davor bleiben als historische Originaltexte erhalten. Dieser Nachtrag führt den dokumentierten Stand zusammen, ohne eine allgemeine Fragestilllegung zu behaupten.
+
+| ID | Stand in diesem Nachtrag | Weiter offen |
+|---|---|---|
+| [M01](../GroTeckRaetsel/M01/README.md) | Offen. GroSudoku auf main; spätere private Proben nicht übernommen. | P vs NP und allgemeine Komplexitätsaussagen. |
+| [M02](../GroTeckRaetsel/M02/README.md) | Offen. | Riemann-Vermutung. |
+| [M03](../GroTeckRaetsel/M03/README.md) | Offen. | Navier-Stokes-Frage. |
+| [M04](../GroTeckRaetsel/M04/README.md) | Offen. | Hodge-Vermutung. |
+| [M05](../GroTeckRaetsel/M05/README.md) | Offen. BSD-Wörterbuch und Die-Bruecke auf main. | Allgemeine Vermutung und fehlende Bausteine. |
+| [M06](../GroTeckRaetsel/M06/README.md) | Offen. | Yang-Mills-Frage. |
+| [M-K01](../GroTeckRaetsel/M-K01/README.md) | Gelöster Kontrollfall. | Eigene Übertragungen bleiben separat. |
+| [R-01](../GroTeckRaetsel/R-01/README.md) | Begrenzte Teilantwort freigegeben und mit PR #64 gemergt. | Gesamtfrage und UP-O-09. |
+| [R-02](../GroTeckRaetsel/R-02/README.md) | Öffentlicher Entwurf Paket C in GroTeckRaetsel. Modell B nicht freigegeben. | Kernfrage und UP-O-10. |
+| [R-03](../GroTeckRaetsel/R-03/README.md) | Begrenzte Antwort intern abgenommen und auf main. | Allgemeine Lernregel. |
+| [R-04](../GroTeckRaetsel/R-04/README.md) | Begrenzte Antwort intern abgenommen und auf main. | Allgemeine eindeutige Rückführbarkeit. |
+| [R-05](../GroTeckRaetsel/R-05/README.md) | Begrenzte Antwort intern abgenommen und auf main. | Übertragbarkeit und allgemeine Umkehrbarkeit. |
+| [R-06](../GroTeckRaetsel/R-06/README.md) | Öffentlicher Entwurf Paket B in GroTeckRaetsel. | Berührung, Achten, Doppelhelix und Lernwirkung. |
+| [R-07](../GroTeckRaetsel/R-07/README.md) | Offen. Neuere private Arbeitsnotizen nicht veröffentlicht. | Verbindungen über Beispiele hinaus und ABC. |
+| [R-08](../GroTeckRaetsel/R-08/README.md) | Definition der Positionen 2 bis 5 intern abgenommen. | Weitere Positionen. |
+| [U01](../GroTeckRaetsel/U01/README.md) | Begrenzte Antwort intern abgenommen und auf main. | Allgemeine Hinreichendheitsfrage. |
+| [U02](../GroTeckRaetsel/U02/README.md) | Begrenzte Teilantwort mit R-01 freigegeben und gemergt. | Gesamtfrage und UP-O-09. |
+| [U03](../GroTeckRaetsel/U03/README.md) | Begrenzte Antwort intern abgenommen und auf main. | Allgemeine Rekonstruktionsfrage. |
+| [U04](../GroTeckRaetsel/U04/README.md) | Öffentlicher Entwurf Paket B in GroTeckRaetsel. | Fachübergreifende Eignung und Bedeutung. |
+
+Der direkte Eingang zur vorbereiteten Einzelablage ist [GroTeckRaetsel/Raetselregister.md](../GroTeckRaetsel/Raetselregister.md). Paket B und C sind dort auf Dennis' ausdrückliche Entscheidung öffentlich als Entwürfe abgelegt. Das ist keine fachliche Abnahme.
+
+[PR #64](https://github.com/dcgrosi/GroTeckMathe/pull/64) ist gemergt. PR #58 wurde ohne Merge geschlossen. [PR #63](https://github.com/dcgrosi/GroTeckMathe/pull/63) bleibt offen; der neue Gesamt-PR übernimmt seine Dokumentänderungen, ohne ihn selbst zu mergen oder zu schließen.
+
+28.12.2026	Gesamtstand nachgetragen; allgemeine Kernfragen bleiben offen	Vibe	GroTeckMathe	GroRaetselregister

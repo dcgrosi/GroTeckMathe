@@ -113,3 +113,12 @@ theorem gro_gegenmodell_quadrat :
 
 
 end GroMengenerhaltung
+
+
+/-
+Status-Nachtrag 28.12.2026, Vibe:
+Die obige Zeile "Noch nicht abgenommen, noch nicht im Repository" bleibt als historischer Originaltext erhalten.
+Dennis hat Option 1 und die begrenzte Teilantwort zu R-01/U02 freigegeben.
+PR #64 wurde am 28.12.2026 gemergt. Main steht bei 497fc9b0a5382824ae50cd23377c6db5ee162e46.
+R-01 und U02 bleiben als Ganzes offen. UP-O-09 bleibt ausdrücklich offen.
+-/

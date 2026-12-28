@@ -1,0 +1,44 @@
+28.12.2026	GroTeckRaetsel	Vibe	GroTeck / Forschung	GT-MAT-RAETSEL-OFFEN-01
+
+# Rätselregister
+
+Stand: 28.12.2026. Die Kurztexte ersetzen nicht den Originalwortlaut im kanonischen Register.
+
+Die R-Nummern sind laut dem bisherigen Register neue Arbeitsverweise, keine historischen Rätsel-IDs. U- und M-Nummern werden in ihrer vorhandenen Schreibweise geführt.
+
+| ID | Aktueller öffentlicher Stand | Offener Kern |
+|---|---|---|
+| [M01](M01/README.md) | Offen. | P vs NP und jede allgemeine Komplexitätsaussage. |
+| [M02](M02/README.md) | Offen. | Die Riemann-Vermutung. |
+| [M03](M03/README.md) | Offen. | Die Navier-Stokes-Frage. |
+| [M04](M04/README.md) | Offen. | Die Hodge-Vermutung. |
+| [M05](M05/README.md) | Offen. | Die allgemeine Vermutung und die dort benannten fehlenden Bausteine. |
+| [M06](M06/README.md) | Offen. | Die Yang-Mills-Frage. |
+| [M-K01](M-K01/README.md) | Gelöster Kontrollfall. | Keine offene Poincaré-Frage als Kontrollfall. Eigene Übertragungen bleiben separat. |
+| [R-01](R-01/README.md) | Begrenzte Teilantwort freigegeben und in GroTeckMathe gemergt. Die Gesamtfrage bleibt offen. | UP-O-09 und die Ableitung der Addition aus U-B-U und Minimalprinzip. |
+| [R-02](R-02/README.md) | Öffentlicher Entwurf aus Paket C. Modell B und UP-O-10 sind nicht freigegeben. | Die Kernfrage und die Zusatzannahmen 2*cos(pi/n)=phi sowie die regelmäßige Anordnung. |
+| [R-03](R-03/README.md) | Begrenzte Antwort intern abgenommen und auf main. Die allgemeine Frage bleibt offen. | Eine allgemeine Lernregel. |
+| [R-04](R-04/README.md) | Begrenzte Antwort intern abgenommen und auf main. Die allgemeine Frage bleibt offen. | Die allgemeine eindeutige Rückführbarkeit. |
+| [R-05](R-05/README.md) | Begrenzte Antwort intern abgenommen und auf main. Die allgemeine Frage bleibt offen. | Übertragbarkeit und allgemeine Umkehrbarkeit. |
+| [R-06](R-06/README.md) | Öffentlicher Entwurf aus Paket B als Modellstück. Nicht fachlich abgenommen. | Räumliche Berührung, Entstehung von Achten und Doppelhelix sowie eine nachgewiesene Lernwirkung. |
+| [R-07](R-07/README.md) | Offen. Kein neuer öffentlicher Entwurf in diesem Repository. | Tragende Verbindungen über Beispiele hinaus und die ABC-Vermutung. |
+| [R-08](R-08/README.md) | Die Definition der benannten Positionen ist intern abgenommen. Weitere Positionen bleiben offen. | Weitere Positionen und ihre allgemeine Bedeutung. |
+| [U01](U01/README.md) | Begrenzte Antwort intern abgenommen und auf main. Die allgemeine Frage bleibt offen. | Die allgemeine Hinreichendheitsfrage und UP-O-05 als Suchbezug. |
+| [U02](U02/README.md) | Begrenzte Teilantwort mit R-01 freigegeben und gemergt. Die Gesamtfrage bleibt offen. | UP-O-09 und die Herleitung aus dem Minimalprinzip. |
+| [U03](U03/README.md) | Begrenzte Antwort intern abgenommen und auf main. Die allgemeine Frage bleibt offen. | Die allgemeine Rekonstruktionsfrage. |
+| [U04](U04/README.md) | Öffentlicher Entwurf aus Paket B. Nicht fachlich abgenommen. | Die fachübergreifende Eignung und die Bedeutung der Beziehungen. |
+
+## Weitere vorhandene Prüffälle ohne neue ID
+
+Für diese Dokumente werden keine neuen Rätsel-IDs erfunden.
+
+- [ABC-Vermutung](https://github.com/dcgrosi/GroTeckMathe/blob/497fc9b0a5382824ae50cd23377c6db5ee162e46/Millennium/ABC-Vermutung.md)
+- [Collatz-Vermutung](https://github.com/dcgrosi/GroTeckMathe/blob/497fc9b0a5382824ae50cd23377c6db5ee162e46/Millennium/Collatz-Vermutung.md) und [GroCollatz.lean](https://github.com/dcgrosi/GroTeckMathe/blob/497fc9b0a5382824ae50cd23377c6db5ee162e46/GroCollatz.lean)
+- [Goldbach-Vermutung](https://github.com/dcgrosi/GroTeckMathe/blob/497fc9b0a5382824ae50cd23377c6db5ee162e46/Millennium/Goldbach-Vermutung.md)
+- [GroNeunRaetsel](https://github.com/dcgrosi/GroTeckMathe/blob/497fc9b0a5382824ae50cd23377c6db5ee162e46/Millennium/GroNeunRaetsel.md) und [GroNeunerachse](https://github.com/dcgrosi/GroTeckMathe/blob/497fc9b0a5382824ae50cd23377c6db5ee162e46/Millennium/GroNeunerachse.md)
+- [Primzahlzwillinge](https://github.com/dcgrosi/GroTeckMathe/blob/497fc9b0a5382824ae50cd23377c6db5ee162e46/Millennium/Primzahlzwillinge.md) und [GroZwillinge.lean](https://github.com/dcgrosi/GroTeckMathe/blob/497fc9b0a5382824ae50cd23377c6db5ee162e46/GroZwillinge.lean)
+- [Schattenketten-Positionsformel](https://github.com/dcgrosi/GroTeckMathe/blob/497fc9b0a5382824ae50cd23377c6db5ee162e46/Millennium/Schattenketten-Positionsformel.md)
+
+## Kanonischer Eingang
+
+[GroTeckMathe, Rätselregister bei Commit 497fc9b](https://github.com/dcgrosi/GroTeckMathe/blob/497fc9b0a5382824ae50cd23377c6db5ee162e46/Millennium/GroRaetselregister.md)

@@ -46,3 +46,14 @@ Quellstand der alten Dateien: GroAllesPro Blob 5046cd0df6f63bf7449dd908de76cc70b
 Rückwege: [Rätselregister](Millennium/GroRaetselregister.md) · [Forschungsregister](Forschungsregister.md) · [Universalformel](Millennium/Universalformel.md) · [Haupteingang](README.md).
 
 27.12.2026	172 Sätze im gemeinsamen Prüflauf; Gegenprüfung offen	Navi (ChatGPT)	GroTeckMathe	GroRaetselVerbund
+
+
+## Nachtrag 28.12.2026: Zählrahmen nach Paket A
+
+Die dokumentierten 172 Theorem-Deklarationen und 172 Axiomabfragen dieses Verbunds bleiben unverändert. Sie bezeichnen die zentrale Kontrolle aus `GroAllesPro`, `GroModulbauplan`, `GroRaetselAbnahme` und `GroRaetselVerbund`.
+
+`GroMengenerhaltung.lean` enthält separat fünf Theoreme und fünf `#print axioms`-Aufrufe. Die Datei ist nicht in diese zentrale Verbundkontrolle aufgenommen. Deshalb wird aus 172 plus fünf nicht ohne neuen Prüfrahmen eine neue Verbundsumme 177 behauptet.
+
+Weitere vorhandene Dateien besitzen eigene `#print axioms`-Aufrufe. Eine gesamtrepositoryweite Summe erfordert daher einen ausdrücklich benannten Zählrahmen und eine Logprüfung. Bis dahin bleibt die Gesamtzahl offen.
+
+28.12.2026	Zählrahmen präzisiert; keine neue Gesamtsumme behauptet	Vibe	GroTeckMathe	GroRaetselVerbund
