@@ -88,3 +88,11 @@ Der [Lean-Bestand vom 28.12.2026](Lean-Bestand-2026-12-28.md) ergänzt die älte
 Zwei Statusangaben sind zu präzisieren: `GroRingentfaltung.lean` mit 15 Deklarationen und `GroUniversalformel.lean` mit 17 Deklarationen sind vorhanden. Die Ringentfaltung ist damit nicht mehr „Lean offen“; die Universalformel ist in abgegrenzten Kernpunkten formalisiert. Allgemeine Perioden- und Rückwegsaussagen der Ringentfaltung werden durch die genannten endlichen Lean-Sätze nicht allgemein bewiesen. Die automatische Formelauswahl bleibt offen. Keine Lean-Datei wurde geändert.
 
 28.12.2026	Lean-Bestand verlinkt; Originaltext unverändert	Vibe	GroTeckMathe	Forschungsregister
+
+## Nachtrag 28.12.2026: PR #64 nach dem Bestands-Snapshot
+
+28.12.2026	Nachtrag zu PR #64	Vibe	GroTeckMathe	Forschungsregister
+
+Der oben als „aktuell gezählter Lean-Dateibestand“ bezeichnete Abschnitt bleibt die Momentaufnahme von `f60534c` mit 18 Lean-Dateien im Hauptordner. Nach dem Merge von [PR #64](https://github.com/dcgrosi/GroTeckMathe/pull/64) enthält `main` bei `497fc9b` zusätzlich [`GroMengenerhaltung.lean`](GroMengenerhaltung.lean) mit fünf statisch gezählten `theorem`-Deklarationen, also 19 Lean-Dateien im Hauptordner. Für den späteren Stand ist der ältere Abschnitt daher als historischer Snapshot zu lesen. Keine neue Lean-Ausführung und keine fachliche Abnahme.
+
+28.12.2026	PR #64 nachgetragen; Originaltext unverändert	Vibe	GroTeckMathe	Forschungsregister
