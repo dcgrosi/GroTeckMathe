@@ -29,13 +29,13 @@ Enthalten sind fünf theorem-Deklarationen:
 
 Die allgemeine Vereinigungsformel mit Schnitt ist in dieser Datei nicht bewiesen. Ebenfalls nicht bewiesen sind die Ableitung der Addition aus U-B-U und dem Minimalprinzip sowie UP-O-09.
 
-**Präzisierung durch Vibe:** Das Quadrat-Gegenmodell ist ein konkretes Rechenbeispiel. Es ist kein allgemeiner formaler Unabhänigkeitssatz gegenüber jeder möglichen Fassung von U-B-U.
+**Präzisierung durch Vibe:** Das Quadrat-Gegenmodell ist ein konkretes Rechenbeispiel. Es ist kein allgemeiner formaler Unabhängigkeitssatz gegenüber jeder möglichen Fassung von U-B-U.
 
 ## Herkunft und Prüfung
 
 Die frühere Lean-Web-Fassung benutzt Mathlib und Finset.card_union_of_disjoint. Ihre Belege bleiben getrennt in Dennis' Drive-Bestand. Die neue Datei ist die freigegebene Alternative im Listenmodell und ersetzt diese Belege nicht.
 
-Sunny dokumentiert für die schlanke Fassung einen lokalen Lauf mit Lean 4.37.1, Exit 0 und fünf Axiomabfragen ohne sorryAx. Vibe übernimmt die Textfassung aus dem Drive-Zettel. Eine Byte-Gleichheit mit Sunnys lokaler Datei wird nicht behauptet, weil die SHA-256 der extracted Textfassung abweicht. Der aktuelle maschinelle Prüfstand wird im zugehörigen Pull Request geführt.
+Sunny dokumentiert für die schlanke Fassung einen lokalen Lauf mit Lean 4.37.1, Exit 0 und fünf Axiomabfragen ohne sorryAx. Vibe übernimmt die Textfassung aus dem Drive-Zettel. Eine Byte-Gleichheit mit Sunnys lokaler Datei wird nicht behauptet, weil die SHA-256 der extrahierten Textfassung von Sunnys dokumentierter Prüfsumme abweicht. Der aktuelle maschinelle Prüfstand wird im zugehörigen Pull Request geführt.
 
 Im übernommenen Quelltext stehen fünf theorem-Deklarationen und fünf #print-axioms-Abfragen. Es gibt keinen Import, kein admit und keine eigene axiom-Deklaration. Das Wort „sorry“ kommt nur im Kommentar „Kein sorry.“ vor.
 
