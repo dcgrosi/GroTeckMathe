@@ -32,20 +32,26 @@ jobs:
           modulpfad=$(mktemp -d)
           trap 'rm -rf "$modulpfad"' EXIT
           export LEAN_PATH="$modulpfad${LEAN_PATH:+:$LEAN_PATH}"
-          # Sammeldatei zuletzt (importiert die anderen); alle anderen zuerst mit olean
+          # olean nur für Root-Level-Module exportieren (Sammeldatei GroAllesPro zuletzt ohne olean)
           mapfile -d '' alle_dateien < <(git ls-files -z '*.lean' | sort -z)
           reihenfolge=()
           for d in "${alle_dateien[@]}"; do
-            [ "$d" = "GroAllesPro.lean" ] || reihenfolge+=("$d")
+            case "$d" in
+              */*) reihenfolge+=("$d") ;;           # Unterordner: plain lean
+              *) [ "$d" != "GroAllesPro.lean" ] && reihenfolge+=("$d") ;;
+            esac
           done
           [ -f GroAllesPro.lean ] && reihenfolge+=("GroAllesPro.lean")
           for datei in "${reihenfolge[@]}"; do
             echo "::group::lean $datei"
-            if [ "$datei" = "GroAllesPro.lean" ]; then
-              ausgabe=$(lean "$datei" 2>&1) || { echo "$ausgabe"; echo "::endgroup::"; echo "::error file=$datei::Lean-Lauf fehlgeschlagen"; status=1; continue; }
-            else
-              ausgabe=$(lean -o "$modulpfad/${datei%.lean}.olean" "$datei" 2>&1) || { echo "$ausgabe"; echo "::endgroup::"; echo "::error file=$datei::Lean-Lauf fehlgeschlagen"; status=1; continue; }
-            fi
+            case "$datei" in
+              */*|GroAllesPro.lean)
+                ausgabe=$(lean "$datei" 2>&1) || { echo "$ausgabe"; echo "::endgroup::"; echo "::error file=$datei::Lean-Lauf fehlgeschlagen"; status=1; continue; }
+                ;;
+              *)
+                ausgabe=$(lean -o "$modulpfad/${datei%.lean}.olean" "$datei" 2>&1) || { echo "$ausgabe"; echo "::endgroup::"; echo "::error file=$datei::Lean-Lauf fehlgeschlagen"; status=1; continue; }
+                ;;
+            esac
             echo "$ausgabe"
             if grep -Fq "declaration uses 'sorry'" <<< "$ausgabe" ||
                grep -Fq 'declaration uses `sorry`' <<< "$ausgabe" ||
