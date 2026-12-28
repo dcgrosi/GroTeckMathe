@@ -29,7 +29,9 @@ theorem UnterschiedIstGegenseitig (a b : Zahl) :
     Unterschied a b ↔ a ≠ b := Iff.rfl
 
 theorem BeispielAbstand : Abstand 5 3 = 2 := by decide
-theorem BeispielUnterschied : Unterschied 5 3 := by decide
+theorem BeispielUnterschied : Unterschied 5 3 := by
+  unfold Unterschied
+  decide
 
 /- STUFE 2 – Bezug: geordnetes Paar zweier Zahlen -/
 def Bezug (a b : Zahl) : Zahl × Zahl := (a, b)
@@ -63,7 +65,9 @@ theorem OrdnungIstTransitiv (a b c : Zahl)
     (hab : Ordnung a b) (hbc : Ordnung b c) : Ordnung a c :=
   Nat.le_trans hab hbc
 
-theorem BeispielOrdnung : Ordnung 3 5 := by decide
+theorem BeispielOrdnung : Ordnung 3 5 := by
+  unfold Ordnung
+  decide
 
 /- STUFE 5 – Regel und Ergebnis: C = F(A,B) -/
 abbrev Regel := Zahl → Zahl → Zahl
@@ -156,7 +160,9 @@ theorem BeispielBesteRegel :
     Zulaessig BeispielRegeln Additionsregel ∧
     Bewertung BeispielKosten Additionsregel 2 3 ≤
       Bewertung BeispielKosten Multiplikationsregel 2 3 := by
-  decide
+  constructor
+  · simp [Zulaessig, BeispielRegeln]
+  · decide
 
 theorem BeispielAusgabe :
     Ergebnis Additionsregel 2 3 = 5 := by decide
