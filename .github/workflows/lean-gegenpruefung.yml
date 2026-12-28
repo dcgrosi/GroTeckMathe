@@ -33,7 +33,7 @@ jobs:
           trap 'rm -rf "$modulpfad"' EXIT
           export LEAN_PATH="$modulpfad${LEAN_PATH:+:$LEAN_PATH}"
           # Module, die von anderen importiert werden, zuerst mit olean bauen
-          basis_module=(GroAllesPro.lean GroModulbauplan.lean GroRaetselAbnahme.lean GroRaetselVerbund.lean)
+          basis_module=(GroUniversalformel.lean GroAllesPro.lean GroModulbauplan.lean GroRaetselAbnahme.lean GroRaetselVerbund.lean)
           for m in "${basis_module[@]}"; do
             [ -f "$m" ] || continue
             echo "::group::lean $m (basis, olean)"
