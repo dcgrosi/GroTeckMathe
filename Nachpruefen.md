@@ -102,3 +102,13 @@ Die 172 Axiomabfragen bleiben die zentrale Verbundkontrolle. Weitere dateieigene
 Das Ergebnis des Lean-Laufs für diesen PR wird nach der Ausführung datiert in [GroTeckRaetsel/Pruefung.md](GroTeckRaetsel/Pruefung.md) und hier ergänzt.
 
 28.12.2026	Hauptstand dokumentiert; PR-Lauf und Gesamtzahl offen	Vibe	GroTeckMathe	Nachpruefen
+
+## Ergebnisnachtrag 28.12.2026, 12:34 UTC
+
+[P] Der Lean-Lauf für PR #65 ist erfolgreich abgeschlossen. [PR-Job](https://github.com/dcgrosi/GroTeckMathe/actions/runs/52295695515/job/161729821353) und [Push-Job](https://github.com/dcgrosi/GroTeckMathe/actions/runs/52295504062/job/161729187917) melden beide `success`.
+
+[P] GitHub meldete den PR danach als `clean` mergebar. Er bleibt ungemerge ein offener Entwurf. Die einzelnen Axiomausgaben und vollständigen Detailprotokolle wurden nicht gelesen.
+
+[O] Dieser Nachtrag ändert nur Markdown. Das erneute Auslösen des pfadgefilterten Workflows wird nach dem Push gesondert geprüft.
+
+28.12.2026	PR-Lauf erfolgreich; Markdown-Folgelauf und Detailprotokolle offen	Vibe	GroTeckMathe	Nachpruefen
