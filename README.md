@@ -2,6 +2,8 @@
 
 # GroTeckMathe
 
+[![Lean-Gegenprüfung](https://github.com/dcgrosi/GroTeckMathe/actions/workflows/lean-gegenpruefung.yml/badge.svg)](https://github.com/dcgrosi/GroTeckMathe/actions/workflows/lean-gegenpruefung.yml)
+
 **Unabhängige mathematische Forschung**
 
 Autor: Dennis C. Großer

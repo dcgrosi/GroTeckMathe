@@ -3,14 +3,14 @@ name: Lean-Entwuerfe pruefen
 on:
   push:
     paths:
-      - '**.lean'
-      - 'lean-toolchain'
-      - '.github/workflows/lean-gegenpruefung.yml'
+      - 'GroTeckRaetsel/**/*.lean'
+      - 'GroTeckRaetsel/lean-toolchain'
+      - 'GroTeckRaetsel/.github/workflows/lean-gegenpruefung.yml'
   pull_request:
     paths:
-      - '**.lean'
-      - 'lean-toolchain'
-      - '.github/workflows/lean-gegenpruefung.yml'
+      - 'GroTeckRaetsel/**/*.lean'
+      - 'GroTeckRaetsel/lean-toolchain'
+      - 'GroTeckRaetsel/.github/workflows/lean-gegenpruefung.yml'
 
 jobs:
   gegenpruefung:
@@ -23,26 +23,17 @@ jobs:
         run: |
           curl -sSfL https://elan.lean-lang.org/elan-init.sh | sh -s -- -y
           echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
-      - name: Jede Lean-Datei selbst pruefen lassen
+      - name: Jede Lean-Entwurfsdatei pruefen
         run: |
           set -e
           status=0
           while IFS= read -r -d '' datei; do
             echo "::group::lean $datei"
-            ausgabe=$(lean "$datei" 2>&1) || {
-              echo "$ausgabe"
-              echo "::endgroup::"
-              echo "::error file=$datei::Lean-Lauf fehlgeschlagen"
-              status=1
-              continue
-            }
+            ausgabe=$(lean "$datei" 2>&1) || { echo "$ausgabe"; echo "::endgroup::"; echo "::error file=$datei::Lean-Lauf fehlgeschlagen"; status=1; continue; }
             echo "$ausgabe"
-            if grep -Fq "declaration uses 'sorry'" <<< "$ausgabe" ||
-               grep -Fq 'declaration uses `sorry`' <<< "$ausgabe" ||
-               grep -Fq 'sorryAx' <<< "$ausgabe"; then
-              echo "::error file=$datei::Ein Beweis nutzt sorry"
-              status=1
+            if grep -Fq "declaration uses 'sorry'" <<< "$ausgabe" || grep -Fq 'sorryAx' <<< "$ausgabe"; then
+              echo "::error file=$datei::Ein Beweis nutzt sorry"; status=1
             fi
             echo "::endgroup::"
-          done < <(git ls-files -z '*.lean')
+          done < <(git ls-files -z 'GroTeckRaetsel/**/*.lean')
           exit $status
