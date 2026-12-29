@@ -64,7 +64,8 @@ theorem GroSinnVorMinimum {α : Type}
 
 theorem GroLaengerKannNotwendigSein :
     ([1,3,5].filter (fun n : Nat => n ≥ 3)) = [3,5] ∧
-    Minimum ([1,3,5].filter (fun n : Nat => n ≥ 3)) id 3 := by decide
+    Minimum ([1,3,5].filter (fun n : Nat => n ≥ 3)) id 3 := by
+  simp [Minimum]
 
 #print axioms GroSinnVorMinimum
 #print axioms GroLaengerKannNotwendigSein
