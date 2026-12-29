@@ -34,3 +34,8 @@ Grundlage ist der GroWissen-Buchnachtrag vom 09.12.2026. Die Spalte Zeile verwei
 Projekt und Fragestellung von [Dennis C. Großer](https://orcid.org/0009-0001-0727-9505) · Übertragung und Gegenprobe mit ChatGPT.
 
 Register und Gegenprobe · 29.12.2026 · GroWissen · GroTeck Hausmeisterservice
+
+
+## Fachbezogener Einstieg
+
+[Alle 27 historischen Wissenschaften mit ihren 351 Paarbezügen](Fachregister.md) · [34 mathematische Teilgebiete](../Millennium/Fachgebiete-34.md). 31 ausdrücklich offene Querfragen; keine fachliche Gesamtbestätigung.
