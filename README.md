@@ -6,6 +6,8 @@
 
 **Unabhängige mathematische Forschung**
 
+Der [GroTeck Hausmeisterservice](https://groteck.de/) ist betrieblicher Ursprung und Auftraggeber der eigenen GroTeck-Projekte. Aus der Planung von Arbeitsabläufen entstand unter anderem die Frage, wie man unter zulässigen Lösungen die mit dem geringsten Aufwand findet. [GroWissen](GroWissen/README.md) verbindet Praxisbeispiele und Gegenproben.
+
 Autor: Dennis C. Großer
 Persönliche Forscherkennung: [ORCID 0009-0001-0727-9505](https://orcid.org/0009-0001-0727-9505)
 
