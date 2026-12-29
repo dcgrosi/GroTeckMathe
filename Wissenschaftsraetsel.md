@@ -6,6 +6,8 @@
 
 Neben den Mathe-Rätseln liegt im Bestand ein ganzer Flügel von **Wissenschafts-Rätseln**: das Wissenschaftskreuznetz. Es ist eine Sammlung von **Fachpaaren** — je zwei Fachknoten, ein Suchbezug, eine Frage und eine Gegenprobe. Es sind die Rätsel aus den anderen Ecken: Physik, Biologie, Musik, Psychologie, Recht, Astronomie.
 
+[GroWissen aufrufen](GroWissen/README.md) · 351 Fachpaare durchsuchen und eine absichtlich erzeugte Lücke nachprüfen.
+
 ## Das Netz in Zahlen
 
 - **176 Punkte**, **1.037 Beziehungen** im Grundnetz (BASE, unverändert), dazu 46 archivierte Beziehungen und 175 direkte Wurzelnachbarn.
