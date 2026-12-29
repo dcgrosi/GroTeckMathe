@@ -46,3 +46,8 @@ python3 probe.py                                                # Kugel-Wegprüf
 - Der Interpreter bleibt unverändert (R5: nichts wird überschrieben, nur angehängt).
 - Der Berührungspunkt: genau eine Stelle im Interpreter steht auf Englisch (die Wirtssprache Python); alles darüber ist deutsch.
 - Die Kugel-Daten stecken in `GroWurzelauskunft-Spiegelwesen-2026-12-18.html` (50 Knoten, 77 Beziehungen).
+
+
+## Querverweis: Winzling und Beziehungs-Suchkern
+
+Die Werkstattkopien von Winzling und Beziehungs-Suchkern sind repositoryübergreifend verglichen worden. Der zentrale GroTeck-GitHub-Referenzort und die Herkunftsgrenzen stehen im [Referenzregister der Modulwerkstatt](https://github.com/dcgrosi/Module/blob/dennis/referenznetz-2026-12-29/Modulwerkstatt/Originalablagen-und-Referenzorte-2026-12-29.md). GroCode-Sprache und Interpreter bleiben in diesem Repository dokumentiert; die Quellkopien in anderen Projekten sind keine automatisch synchronisierte Laufzeitbibliothek.
