@@ -1,6 +1,10 @@
-GroTeck · GroWissen · 29.12.2026 · Register und Gegenprobe
+GroTeck Hausmeisterservice · GroWissen · 29.12.2026 · Register und Gegenprobe
 
 # Wie erkennt man eine Lücke trotz richtiger Anzahl?
+
+**GroTeck Hausmeisterservice ist das Oberunternehmen und der Ursprung aller GroTeck-Projekte.** Aus dem Bedarf im eigenen Betrieb entstand der interne Entwicklungsauftrag an GroTeck KiBi Spezial. GroWissen ist das daraus hervorgegangene Forschungsprojekt.
+
+[Prüfung 04 · Zwei Auswahlmodule im Hausmeisterservice](Modulprobe.md)
 
 [Prüfung 03 · Sieben Fehlerfälle und zwei zulässige Umordnungen](Selbstpruefung.md) · Für die vollständige Prüfung inklusive Zeilenzuordnung `python3 Selbstpruefung.py` ausführen.
 
@@ -25,4 +29,4 @@ Grundlage ist der GroWissen-Buchnachtrag vom 09.12.2026. Die Spalte Zeile verwei
 
 Projekt und Fragestellung von [Dennis C. Großer](https://orcid.org/0009-0001-0727-9505) · Übertragung und Gegenprobe mit ChatGPT.
 
-Register und Gegenprobe · 29.12.2026 · GroWissen · GroTeck
+Register und Gegenprobe · 29.12.2026 · GroWissen · GroTeck Hausmeisterservice
