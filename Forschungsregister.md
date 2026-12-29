@@ -142,3 +142,6 @@ Die 15 neuen benannten Sätze des Ringverbunds und der Selbstprüfung sind vor �
 [Modularer Forschungsrahmen für Informationserhaltung, Beziehungen und dezentrale Systeme](Forschungsverbund/README.md). 398 bereits öffentlich gezählte Deklarationen im fixierten Ausgangsstand sowie neun zusätzliche lokal bestätigte Lean-Deklarationen; sieben Millennium-Arbeitsmodule, 34 Fachmodule, Satzmatrix, Ketten- und Zweiknotenmodell, reproduzierbare Python-Proben und Übersetzungstabelle aus Box 1. Keine eigene allgemeine Lösung eines offenen Millennium-Problems; Neuheit und produktive Netzimplementierung nicht nachgewiesen. Interne Werkstatt und Betriebsabläufe bleiben privat. Dennis Christian Großer · [ORCID 0009-0001-0727-9505](https://orcid.org/0009-0001-0727-9505) · [Zenodo-Basisbericht](https://doi.org/10.5281/zenodo.25754389) (fixierte frühere Fassung).
 
 29.12.2026	Öffentliche Forschungsfassung nach Freigabe	Navi	GroTeckMathe	Informationserhaltung
+
+
+[Persönlicher und betrieblicher Rückweg: öffentliche Projektübersicht von Dennis Christian Großer / GroTeck Hausmeisterservice](https://github.com/dcgrosi/dcgrosi/blob/main/Projekte.md) · [Zettelkasten-Prinzip](Zettelkasten.md). Gemeinsame Begriffe verbinden, Originalaussagen und Geltungsgrenzen getrennt erhalten.
