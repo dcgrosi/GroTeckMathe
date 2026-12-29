@@ -1,0 +1,26 @@
+GroTeck · GroWissen · 29.12.2026 · Register und Gegenprobe
+
+# Wie erkennt man eine Lücke trotz richtiger Anzahl?
+
+[Alle Fachpaare](Fachpaare.csv) · [Prüfprogramm](pruefen.py) · [Wissenschaftskreuznetz](../Wissenschaftsraetsel.md) · [Forschungsregister](../Forschungsregister.md)
+
+**351 Zeilen können ein unvollständiges Register verdecken.** Im Versuch ersetzen wir Informatik und Physik durch eine zweite Kopie von Informatik und Mathematik. Wer nur zählt, meldet weiter 351. Der Vergleich mit allen möglichen Paaren findet die Lücke.
+
+| Prüfung | Zeilen | Verschiedene Paare | Fehlende Paare |
+|---|---:|---:|---|
+| Übertragenes Register | 351 | 351 | keine |
+| Veränderte Kopie | 351 | 350 | Informatik und Physik |
+
+## Selbst prüfen
+
+Beide Dateien in denselben Ordner legen und dort `python3 pruefen.py` ausführen. Die Gegenprobe verändert nur eine Kopie im Arbeitsspeicher. Sie greift die Frage aus Zeile 19 auf, was ein erfolgreicher Softwaretest tatsächlich zeigt.
+
+27 Fachkennungen ergeben 27 × 26 ÷ 2 = 351 ungeordnete Paare. Das Programm bildet die Sollmenge aus den vorgefundenen Kennungen. Es prüft die Abdeckung innerhalb dieser Auswahl. Ob die Auswahl der Fächer sinnvoll ist oder zwei Fächer einen gemeinsamen Wirkmechanismus haben, bleibt offen.
+
+## Herkunft und Grenzen
+
+Grundlage ist der GroWissen-Buchnachtrag vom 09.12.2026. Die Spalte Zeile verweist auf das ursprüngliche Paarregister. Das Suchfeld enthält 26 verschiedene Formulierungen. 31 Paare sind ausdrücklich als offene Querfragen erfasst. Auch die übrigen Suchbezüge sind keine bestätigten Wirkungen.
+
+Projekt und Fragestellung von [Dennis C. Großer](https://orcid.org/0009-0001-0727-9505) · Übertragung und Gegenprobe mit ChatGPT.
+
+Register und Gegenprobe · 29.12.2026 · GroWissen · GroTeck
