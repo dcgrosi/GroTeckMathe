@@ -2,6 +2,8 @@ GroTeck · GroWissen · 29.12.2026 · Register und Gegenprobe
 
 # Wie erkennt man eine Lücke trotz richtiger Anzahl?
 
+[Prüfung 03 · Sieben Fehlerfälle und zwei zulässige Umordnungen](Selbstpruefung.md) · Für die vollständige Prüfung inklusive Zeilenzuordnung `python3 Selbstpruefung.py` ausführen.
+
 [Alle Fachpaare](Fachpaare.csv) · [Prüfprogramm](pruefen.py) · [Wissenschaftskreuznetz](../Wissenschaftsraetsel.md) · [Forschungsregister](../Forschungsregister.md)
 
 **351 Zeilen können ein unvollständiges Register verdecken.** Im Versuch ersetzen wir Informatik und Physik durch eine zweite Kopie von Informatik und Mathematik. Wer nur zählt, meldet weiter 351. Der Vergleich mit allen möglichen Paaren findet die Lücke.
