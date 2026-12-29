@@ -282,3 +282,29 @@ Beim Abgleich fiel auf, dass `werkstatt.py` den Interpreter und die beiden GroCo
 **M – Einordnung:** Die vorhandene Methode ist ein brauchbarer, bereits konkret geprüfter Grundkern für „kleinste sinnvolle Verbindung“ im Sinn von *wenigsten Modulschritten*. Sie ist aber noch keine vollständige Umsetzung des GroModulbauplans mit Kosten, mehreren gleich guten Kandidaten und einer einheitlichen menschlichen Freigabe.
 
 **Nächster sinnvoller Ausbau:** Erst die Gleichstände sichtbar machen und eine Kostenangabe ergänzen; danach die Suchwahl als eigenen vorgeschalteten Schritt anbinden. Vor einer Ausführung bleibt die Freigabe getrennt. Winzling bleibt bis dahin ein schlafendes Testmodul.
+
+
+## Gegenprüfung der Suchmethode im BeziehungsSuchkern
+
+**Quelle:** `GroCode/werkstatt/GroDenKiBeziehungsSuchkern.py`, Methode `Suchkern.suche`.  
+**Prüfdatei:** [`Suchkern-Pruefung.py`](Suchkern-Pruefung.py).
+
+### Was sie tatsächlich sucht
+
+- Sie normalisiert Groß-/Kleinschreibung und deutsche Umlaute (`ä → ae`, `ö → oe`, `ü → ue`, `ß → ss`).
+- Sie sucht einen eingegebenen Text als Teilzeichenfolge in Name/Kennung.
+- Wenn dort nichts passt, sucht sie in Beschreibung, Herkunft und Rückbezug.
+- Einträge mit Status `abgehakt` werden ausgelassen.
+- Treffer werden in Kennungsreihenfolge geliefert; eine Relevanzbewertung oder semantische Suche gibt es nicht.
+
+### Ergebnis der Gegenprobe
+
+**P – Prüfergebnis:** Die Suchlogik wurde isoliert mit acht synthetischen Fällen geprüft: leere Anfrage, Groß-/Kleinschreibung, Umlautschreibweise, Teilwort im Namen, Texttreffer in der Beschreibung, Ausschluss abgehakter Einträge, Nichttreffer bei einem Synonym und Vorrang des Namensfunds. **8/8 bestanden.**
+
+Die wiederholbare Prüfroutine liegt als `Suchkern-Pruefung.py` in der Werkstatt. Auch hier gilt: Der isolierte Test der übernommenen Suchlogik ersetzt noch keinen vollständigen Lauf des Repository-Prüfstands.
+
+### Bewertung
+
+**M – Einordnung:** Als schneller, nachvollziehbarer Fundstellen-Sucher ist die Methode gut geeignet. Sie behauptet nicht, Bedeutung zu verstehen. Die Bezeichnung `Sinn (Texttreffer)` sollte genau so verstanden werden: ein Treffer in Beschreibung/Herkunft/Rückbezug, kein semantisches Verstehen.
+
+**O – Offen:** Synonyme, Umschreibungen, Schreibfehler, Gewichtung nach Relevanz und fachliche Beziehungen zwischen Treffern werden nicht erkannt. Das ist eine klare Funktionsgrenze, nicht automatisch ein Fehler. Für die erste Modulwerkstatt reicht die einfache Suche, sofern ihre Treffer als Texttreffer gekennzeichnet bleiben.
