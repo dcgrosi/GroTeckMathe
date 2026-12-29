@@ -21,7 +21,7 @@ cd GroTeckMathe
 
 ## 3. Alle nachverfolgten Lean-Dateien prüfen
 
-Der Hauptordner enthält 21 Lean-Dateien; zwei weitere liegen unter `GroTeckRaetsel/`. Der folgende Lauf prüft rekursiv **alle von Git nachverfolgten `.lean`-Dateien** – wie der GitHub-Workflow. Die fünf Basisdateien werden zuerst als Module gebaut, damit abhängige Dateien sie importieren können.
+Der Hauptordner enthält 21 Lean-Dateien; zwei weitere liegen unter `GroTeckRaetsel/`. Der folgende Lauf prüft rekursiv **alle von Git nachverfolgten `.lean`-Dateien** – wie der GitHub-Workflow. Die neun Basisdateien werden zuerst als Module gebaut, damit abhängige Dateien sie importieren können.
 
 Im Repository-Hauptordner mit Bash ausführen:
 
@@ -37,6 +37,10 @@ basis_module=(
   GroModulbauplan.lean
   GroRaetselAbnahme.lean
   GroRaetselVerbund.lean
+  GroPaarmodell.lean
+  GroRingentfaltung.lean
+  GroMengenerhaltung.lean
+  GroEigeneRaetsel.lean
 )
 
 for m in "${basis_module[@]}"; do
@@ -57,7 +61,7 @@ done
 
 while IFS= read -r -d '' datei; do
   case "$datei" in
-    GroUniversalformel.lean|GroAllesPro.lean|GroModulbauplan.lean|GroRaetselAbnahme.lean|GroRaetselVerbund.lean)
+    GroUniversalformel.lean|GroAllesPro.lean|GroModulbauplan.lean|GroRaetselAbnahme.lean|GroRaetselVerbund.lean|GroPaarmodell.lean|GroRingentfaltung.lean|GroMengenerhaltung.lean|GroEigeneRaetsel.lean)
       continue ;;
   esac
   echo "Prüfe: $datei"

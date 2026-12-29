@@ -47,3 +47,8 @@ Für diese Dokumente werden keine neuen Rätsel-IDs erfunden.
 ## Rätsel in einer gemeinsamen Grundsprache
 
 [Grundsprache und Lösungswege](https://github.com/dcgrosi/GroTeckMathe/blob/main/GroTeckRaetsel/Grundsprache-und-Loesungswege.md) · [351 Fachpaarfragen](https://github.com/dcgrosi/GroTeckMathe/blob/main/GroWissen/Raetsel-Grundsprache.csv). Gesucht, gegeben, Bezug, Prüfung, Ergebnis und Rückweg. 19 vorhandene Arbeitskennungen und acht weitere Prüfdokumente übersetzt. Begrenzte Antworten und geprüfte Sätze sind mit ihren Originalen verknüpft; offene Fragen bleiben offen. Keine vollständige Einzelinventur der historischen Kataloge und kein neuer Millennium-Beweis.
+
+
+## Nachtrag 29.12.2026: formale Teilantworten zu eigenen Arbeitskennungen
+
+[Öffentlich freigegebene Lean-Dateien, Fachbegriffe und Prüfprotokoll](../Millennium/GroEigeneRaetsel-Lean.md) ergänzen R-01/U02, R-04/U01/U03, R-05, R-03, R-07 und U04 in den dort definierten Voraussetzungen. R-05 hat nun ein exaktes gewichtetes Minimum für die ursprüngliche Gut-Funktion; die Zusatzalphabetgrenze gilt bei vollständiger, unterscheidbarer Enumeration und erreichtem Maximum. Offene allgemeine Kerne, R-02, R-06, R-08 und Millennium-Fragen bleiben getrennt. Kein Status als allgemein gelöst oder extern anerkannt geändert.

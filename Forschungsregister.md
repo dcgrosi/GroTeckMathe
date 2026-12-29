@@ -145,3 +145,8 @@ Die 15 neuen benannten Sätze des Ringverbunds und der Selbstprüfung sind vor �
 
 
 [Persönlicher und betrieblicher Rückweg: öffentliche Projektübersicht von Dennis Christian Großer / GroTeck Hausmeisterservice](https://github.com/dcgrosi/dcgrosi/blob/main/Projekte.md) · [Zettelkasten-Prinzip](Zettelkasten.md). Gemeinsame Begriffe verbinden, Originalaussagen und Geltungsgrenzen getrennt erhalten.
+
+
+## Nachtrag 29.12.2026 – GroEigeneRaetsel: neue formale Teilantworten
+
+Dennis Christian Großer · [ORCID 0009-0001-0727-9505](https://orcid.org/0009-0001-0727-9505). [Vier freigegebene Lean-Dateien und Fachbegriffe](Millennium/GroEigeneRaetsel-Lean.md) (34 Theorem-Deklarationen inklusive Hilfssätze, lokal Lean 4.37.1 erfolgreich, kein sorryAx). Gewichtsminimum für inverse Permutation, Zusatzalphabet bei endlicher Enumeration, Inklusions-Exklusions-Prinzip und weitere abgegrenzte Aussagen. Historische Zählungen bleiben erhalten; keine 34 unabhängigen neuen Entdeckungen oder allgemeinen Millennium-Lösungen. [Prüfprotokoll](Millennium/GroEigeneRaetsel-Lean-Protokoll.log).
