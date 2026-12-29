@@ -243,3 +243,42 @@ Das ist eine Rollen-Skizze aus den gelesenen Dateien. Es ist **kein neu ausgefü
 | Eindeutigkeit | **Teilweise:** Herkunft und Rollen sind benannt; Laufzeitumgebungen und Versionsstände müssen bei der nächsten Runde weiter getrennt werden. |
 
 **Nächster kleinster Schritt:** Die vier Modulzettel mit konkreten Testfällen ergänzen und anschließend nur den Planungsweg zwischen Suchwahl, Luna-Modulkern und Durchlass als synthetischen Test prüfen. Winzling bleibt dabei zunächst schlafend.
+
+
+## Gegenprüfung der vorhandenen Modul-Modul-Methode
+
+**Quelle:** `GroCode/werkstatt/werkstatt.py`, Klasse `ModulModul`.  
+**Prüfdatei:** [`ModulModul-Pruefung.py`](ModulModul-Pruefung.py).
+
+### Was die Methode tatsächlich macht
+
+- Sie ermittelt rückwärts, welche Ausgänge und Eingänge für das Ziel relevant sind.
+- Danach sucht sie vorwärts mit Breitensuche einen Plan mit möglichst wenigen Modulen.
+- Module werden bei der Planung nach ihrem Namen sortiert. Bei gleich langen Wegen wird deshalb reproduzierbar der alphabetisch erste Weg gewählt.
+- Module mit `erlaubt=False` werden nicht in den Plan aufgenommen.
+- Die Planung selbst ruft die Arbeitsfunktionen der Module nicht auf.
+- Die Ausführung verlangt die Wurzelkennung `DENNIS` und meldet aktive sowie schlafende Module.
+
+### Ergebnis der gezielten Gegenprobe
+
+**P – Prüfergebnis:** Die Planungslogik wurde aus der vorhandenen Klasse übernommen und isoliert gegen 14 Fälle ausgeführt: direkter Weg, mehrstufiger Weg, kürzerer Weg statt Umweg, fehlende Eingabe, Zyklus ohne Startwert, gesperrtes Modul, bereits vorhandenes Ziel, keine Ausführung während der Planung, Gleichstand, Wurzelpflicht, Ausführung, aktive Module, doppelte Kennung und Umfangsgrenze. **14/14 bestanden.**
+
+Die reproduzierbare Prüfroutine liegt zusätzlich als `ModulModul-Pruefung.py` in dieser Werkstatt. Die isolierte Gegenprobe ist noch kein vollständiger Lauf des gesamten Repository-Prüfstands.
+
+### Gefundene Grenzen – nicht als Fehler verschweigen
+
+1. **Schrittzahl statt Kosten:** Die Methode minimiert die Anzahl der Module. Sie kennt noch kein Kostenfeld und beweist daher nicht den kostenminimalen Plan aus dem GroModulbauplan.
+2. **Ein Weg statt Alternativen:** Gleich gute Wege werden nicht gesammelt oder gemeinsam zur Auswahl vorgelegt. Der alphabetische Tie-Break ist eine technische Reihenfolge, keine fachliche Bewertung.
+3. **Suchwahl nicht eingebunden:** `GroDenKiSuchwahl07.gro` wird beim Laden des GroCode-Interpreters eingelesen; die Klasse `ModulModul` ruft die Suchwahl-Funktion aber nicht auf.
+4. **Freigabegrenze:** `ModulModul.ausfuehren` prüft Wurzel und das statische Feld `erlaubt`. Die ausdrückliche menschliche Freigabe wird im Luna-Aufrufer ergänzt. Der allgemeine Planer allein ist deshalb kein vollständiger Freigabewächter.
+5. **Ein Ausgang je Modul:** Die aktuelle Modulbeschreibung führt einen Ausgangsnamen. Typen, Versionen, Herkunft und mehrere Ausgänge sind noch keine Bestandteile des Planvertrags.
+
+### Werkstatt-Abhängigkeiten
+
+Beim Abgleich fiel auf, dass `werkstatt.py` den Interpreter und die beiden GroCode-Module im selben Werkstattordner erwartet. Diese drei unveränderten Dateien fehlten dort im geprüften Hauptstand. Für diesen getrennten Arbeitszweig wurden deshalb Kopien der vorhandenen Originaldateien in `GroCode/werkstatt/` ergänzt. Die Dateien unter `GroCode/` blieben unverändert.
+
+### Bewertung
+
+**M – Einordnung:** Die vorhandene Methode ist ein brauchbarer, bereits konkret geprüfter Grundkern für „kleinste sinnvolle Verbindung“ im Sinn von *wenigsten Modulschritten*. Sie ist aber noch keine vollständige Umsetzung des GroModulbauplans mit Kosten, mehreren gleich guten Kandidaten und einer einheitlichen menschlichen Freigabe.
+
+**Nächster sinnvoller Ausbau:** Erst die Gleichstände sichtbar machen und eine Kostenangabe ergänzen; danach die Suchwahl als eigenen vorgeschalteten Schritt anbinden. Vor einer Ausführung bleibt die Freigabe getrennt. Winzling bleibt bis dahin ein schlafendes Testmodul.
