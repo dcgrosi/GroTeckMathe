@@ -49,5 +49,25 @@ theorem GroKriterienAbhaengigkeit :
 #print axioms GroWiederholungOhneFixpunkt
 #print axioms GroStopp
 #print axioms GroKriterienAbhaengigkeit
+-- So wenig wie nötig, so viel wie benötigt.
+-- Sinnhaftigkeit ist ein expliziter aufgabenbezogener Prüfer, nicht Weglänge.
+theorem GroSinnVorMinimum {α : Type}
+    (l : List α) (kosten : α → Nat) (sinn : α → Bool)
+    (h : l.filter sinn ≠ []) :
+    ∃ x, x ∈ l ∧ sinn x = true ∧
+      ∀ y ∈ l, sinn y = true → kosten x ≤ kosten y := by
+  obtain ⟨x, hx, hm⟩ := GroModulbauplan.GroMinimum kosten (l.filter sinn) h
+  have hp := List.mem_filter.mp hx
+  refine ⟨x, hp.1, hp.2, ?_⟩
+  intro y hy hs
+  exact hm y (List.mem_filter.mpr ⟨hy, hs⟩)
+
+theorem GroLaengerKannNotwendigSein :
+    ([1,3,5].filter (fun n : Nat => n ≥ 3)) = [3,5] ∧
+    Minimum ([1,3,5].filter (fun n : Nat => n ≥ 3)) id 3 := by decide
+
+#print axioms GroSinnVorMinimum
+#print axioms GroLaengerKannNotwendigSein
+
 end GroUniversalSelbstpruefung
 /- 29.12.2026 | GroUniversalSelbstpruefung | Dennis C. Großer | GroTeckMathe | Compilerprüfung offen; keine universelle Gültigkeit behauptet -/
