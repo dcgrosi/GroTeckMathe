@@ -34,3 +34,7 @@ console.log(JSON.stringify(pruefe(),null,2))
 ```
 
 30.12.2026	GT-MILL-PRUEFSATZ-3012	Navi	GroTeck Hausmeisterservice / KiBi Spezial	Beweis im linearen Modell, Gegenprobe bestanden, Fachbrücken offen; öffentliche Forschungsdokumentation
+
+
+## Zweite geprüfte Runde · GT-MILL-PRUEFRUNDE-02-3012
+[Sieben weitere Fachanschlüsse mit Prüfcode](Millennium-Zweite-Pruefsatzrunde.md), öffentlich freigegeben am 30.12.2026: exakter Graphenrang, vollständige Klassifikation normierter Begleitmatrix-Drehphasen, uniforme skalierte Kreislücke und vier weitere Fachmodelle. 4.508 endliche Gegenproben; keine eigene allgemeine Millennium-Lösung. Dennis Christian Großer · ORCID 0009-0001-0727-9505.
