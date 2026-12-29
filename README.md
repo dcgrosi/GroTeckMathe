@@ -7,6 +7,7 @@
 **Unabhängige mathematische Forschung**
 
 Autor: Dennis C. Großer
+Persönliche Forscherkennung: [ORCID 0009-0001-0727-9505](https://orcid.org/0009-0001-0727-9505)
 
 Forschungsstand: 28. Dezember 2026
 
