@@ -117,3 +117,12 @@ Originalgrundsatz: die kleinste, sinnvollste Verbindung; so wenig wie nötig, so
 29.12.2026 | GroUniversalformel | Dennis C. Großer | GroTeckMathe | GT-UNIVERSAL-FACHGEBIETE-01
 Die [34 Fachgebiete](Fachgebiete-34.md), der [Nachtrag mit elf Arbeitsübersetzungen](Fachgebiete-Nachtrag.md) und die [sieben Millennium-Arbeitsübersetzungen](Sieben-Uebersetzungen.md) gehören als eigenständige Betrachtungsrichtungen zur Universalformel. Originale bleiben unverändert. Keine vollständige Herleitung aller Mathematik behauptet. Kompass wählt Fachfrage, Zoom die benötigte Auflösung. Konkreter Anschluss an [GroRaetselVerbund](../GroRaetselVerbund.lean): GroQuersummeFrageVerlust, GroSchattenHinreichend, GroSchattenRueckweg, GroKettenpaarAnschluss. Für Darstellung H und Zielfrage Q ist Q=g∘H genau dann möglich (auf dem Bild von H), wenn H(x)=H(y) stets Q(x)=Q(y) impliziert. Dies ist ein Hinreichendkeitskriterium, noch keine allgemeine Auswahl der kleinsten, sinnvollsten Verbindung. Poincaré Kontrollfall, sechs Millennium-Probleme offen. Fachoriginale und unabhängige Rückübersetzung je Gebiet erforderlich.
 29.12.2026 | GroUniversalformel | Dennis C. Großer | GroTeckMathe | GT-UNIVERSAL-FACHGEBIETE-01 – Originalregister gelesen, dokumentarisch verbunden, keine neue Compilerprüfung.
+
+
+## GroUniversalformel – veröffentlichter Forschungsverbund
+
+29.12.2026	GroUniversalformel – Forschungsverbund	Navi	GroTeckMathe	Informationserhaltung
+
+[Modularer Forschungsrahmen für Informationserhaltung, Beziehungen und dezentrale Systeme](../Forschungsverbund/README.md). 398 bereits öffentlich gezählte Deklarationen im fixierten Ausgangsstand sowie neun zusätzliche lokal bestätigte Lean-Deklarationen; sieben Millennium-Arbeitsmodule, 34 Fachmodule, Satzmatrix, Ketten- und Zweiknotenmodell, reproduzierbare Python-Proben und Übersetzungstabelle aus Box 1. Keine eigene allgemeine Lösung eines offenen Millennium-Problems; Neuheit und produktive Netzimplementierung nicht nachgewiesen. Interne Werkstatt und Betriebsabläufe bleiben privat. Dennis Christian Großer · [ORCID 0009-0001-0727-9505](https://orcid.org/0009-0001-0727-9505) · [Zenodo-Basisbericht](https://doi.org/10.5281/zenodo.25754389) (fixierte frühere Fassung).
+
+29.12.2026	Öffentliche Forschungsfassung nach Freigabe	Navi	GroTeckMathe	Informationserhaltung
