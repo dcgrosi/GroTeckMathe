@@ -5,6 +5,22 @@
 **Projektwurzel und fachliche Verantwortung:** Dennis C. Großer  
 **Arbeitsstand:** Bestandsabgleich auf Grundlage bereits ausgeführter und dokumentierter Werkstattprüfungen vom 24.12.2026. Für diesen Modulzettelplan wurden keine Quellmodule verändert. Die neu angelegten Gegenproben `ModulModul-Pruefung.py` und `Suchkern-Pruefung.py` sind davon getrennte zusätzliche Prüfdateien; ihre Ausführung ist noch nicht belegt.
 
+## Ergänzender Prüflauf – 29.12.2026
+
+**P – Tatsächlich ausgeführt:** GitHub Actions, Lauf [52423076953](https://github.com/dcgrosi/GroTeckMathe/actions/runs/52423076953), Commit `92c091a4d9e507687b0931489095792146877bd4`.
+
+| Prüfung | Ergebnis |
+|---|---:|
+| GroCode-Konditionalsatz-Prüfung | bestanden |
+| Modul-Modul-Gegenproben | 15/15 bestanden |
+| Suchkern-Gegenproben | 8/8 bestanden |
+
+Die Protokollausgabe bestätigt alle einzelnen PASS-Meldungen. Die Modul-Modul-Prüfung nutzt künstliche Testmodule; die Suchkern-Prüfung nutzt eine temporäre SQLite-Datei mit synthetischen Einträgen. Es wurden keine persönlichen Nutzerdaten verwendet und keine Originalmodule verändert.
+
+**M – Einordnung:** Die beiden neuen Prüfdateien laufen im vorhandenen Werkstattbestand und ihre beschriebenen Grundfunktionen bestehen die Gegenproben.
+
+**O – Offen:** Die Tests prüfen die ausgewählten Eigenschaften. Sie beweisen weder die vollständige fachliche Richtigkeit aller Module noch eine produktive Zusammenschaltung der vier katalogisierten Bausteine.
+
 ## Zweck
 
 Die vorhandenen Module werden mit einem gemeinsamen Zettel beschrieben, damit ihre Aufgaben, Ein- und Ausgänge, Voraussetzungen, Freigaben, Prüfstände und offenen Punkte vergleichbar werden.
