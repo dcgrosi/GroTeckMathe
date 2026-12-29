@@ -15,9 +15,9 @@ Persönliche Forscherkennung: [ORCID 0009-0001-0727-9505](https://orcid.org/0009
 
 Forschungsstand: 28. Dezember 2026
 
-**Lean-Bestand:** 339 theorem/lemma-Deklarationen in 19 Lean-Dateien (rohe Zählung aller Deklarationen), davon 172 im zentralen Verbund GroRaetselVerbund geprüft (kein `sorry`). Siehe [Lean-Bestand-2026-12-28.md](Lean-Bestand-2026-12-28.md).
+**Lean-Bestand (Stichtag 28.12.2026):** 339 theorem/lemma-Deklarationen in 19 Lean-Dateien (rohe Zählung aller Deklarationen), davon 172 im zentralen Verbund GroRaetselVerbund geprüft (kein `sorry`). Siehe [Lean-Bestand-2026-12-28.md](Lean-Bestand-2026-12-28.md).
 
-**Geprüfter Zuwachs (26.12.2026):** [GroModulbauplan.lean](GroModulbauplan.lean) — die kleinste sinnvollste Verbindung. Laut Prüfvermerk wurde der Stand unabhängig mit Lean 4.37.1 durch Navi ausgeführt: drei Sätze (`GroVierBedingungen`, `GroMinimum`, `GroKleinsteSinnvollsteVerbindung`) und fünf Originalbeispiele bestanden, kein `sorry`. Bewiesen ist die Existenz eines kostenminimalen zulässigen Kandidaten, sofern mindestens einer vorhanden ist; keine universelle Kostenfunktion, keine eindeutige Minimallösung und keine Prüfung realer Freigaben.
+**Geprüfter Zuwachs (26.12.2026):** [GroModulbauplan.lean](GroModulbauplan.lean) — die kleinste sinnvollste Verbindung. Laut Prüfvermerk wurde der Stand separat mit Lean 4.37.1 durch Navi ausgeführt: drei Sätze (`GroVierBedingungen`, `GroMinimum`, `GroKleinsteSinnvollsteVerbindung`) und fünf Originalbeispiele bestanden, kein `sorry`. Bewiesen ist die Existenz eines kostenminimalen zulässigen Kandidaten, sofern mindestens einer vorhanden ist; keine universelle Kostenfunktion, keine eindeutige Minimallösung und keine Prüfung realer Freigaben.
 
 **Neue Rechenprobe (27.12.2026):** [GroSudoku](Millennium/GroSudoku.md) verbindet drei Feldbezüge mit einer Gruppenprüfung. Ein veröffentlichtes 9×9-Beispiel wurde vollständig gelöst; die getrennte Vergleichssuche bestätigt die eindeutige Lösung (81/81). Rechenprobe, kein neuer Lean-Satz und kein Beweis von P=NP.
 
@@ -44,7 +44,7 @@ Das Erstelldatum und die ursprüngliche Kopfzeile bleiben unverändert. Lesen al
 Untersuchung mathematischer Beziehungen, Spiegelungen, geschlossener Wege und der Rekonstruktion von Ausgangszuständen.
 
 ## Neue Forschungseinheit: der Modulbauplan
-[GroModulbauplan.lean](GroModulbauplan.lean) formalisiert die kleinste sinnvollste Verbindung als Bool-Prüfer für vier Bedingungen: Erhaltung, Vollständigkeit, Freigabe und Eindeutigkeit. Laut Prüfvermerk wurde der Stand unabhängig mit Lean 4.37.1 geprüft: drei Sätze und fünf Originalbeispiele bestanden, kein `sorry`. Im Modell ist die Existenz eines kostenminimalen zulässigen Kandidaten bewiesen, sofern mindestens einer vorhanden ist. Die tatsächliche Erfüllung in einem realen Dokument, eine universelle Kostenfunktion, eine eindeutige Minimallösung und Manipulationssicherheit bleiben offen.
+[GroModulbauplan.lean](GroModulbauplan.lean) formalisiert die kleinste sinnvollste Verbindung als Bool-Prüfer für vier Bedingungen: Erhaltung, Vollständigkeit, Freigabe und Eindeutigkeit. Laut Prüfvermerk wurde der Stand separat mit Lean 4.37.1 geprüft: drei Sätze und fünf Originalbeispiele bestanden, kein `sorry`. Im Modell ist die Existenz eines kostenminimalen zulässigen Kandidaten bewiesen, sofern mindestens einer vorhanden ist. Die tatsächliche Erfüllung in einem realen Dokument, eine universelle Kostenfunktion, eine eindeutige Minimallösung und Manipulationssicherheit bleiben offen.
 
 ## Erste Forschungseinheit
 Fünfzehn formalisierte Sätze zur Spiegelung S(x) = 10 − x im natürlichen Zahlenraum von eins bis neun. Die Mitte ist die 5: sie bleibt bei der Spiegelung stehen und ist die einzige Zahl, die nicht wandert. Der Lean-Quelltext dient der unabhängigen Überprüfung. Unabhängiger Lean-Lauf: bestanden (23. Dezember 2026), kein sorry, nur die Grundaxiome von Lean.
@@ -155,3 +155,10 @@ Paket B und Paket C sind in der vorbereiteten Ablage ausdrücklich als öffentli
 Dennis C. Großer – ORCID iD: [0009-0001-0727-9505](https://orcid.org/0009-0001-0727-9505). Diese Kennung dient der Zuordnung zur Person, nicht als Nachweis einer fachlichen Abnahme.
 
 29.12.2026	ORCID-Verweis ergänzt; Original erhalten	Navi	GroTeck	GroTeckMathe
+
+
+## Nachtrag 29.12.2026: aktueller Lean-Prüfstand
+
+`main` enthält jetzt 23 nachverfolgte Lean-Dateien: 21 im Hauptordner und zwei in `GroTeckRaetsel/`. Der erfolgreiche [Lean-Lauf #74](https://github.com/dcgrosi/GroTeckMathe/actions/runs/52408045780) hat alle 23 Dateien mit Lean 4.37.1 geprüft. Die zentrale Axiomenkontrolle bleibt bei 172 Abfragen (66 ohne Axiome, 106 mit Lean-Standardaxiomen). Die Gesamtzahl der theorem-/lemma-Deklarationen wurde für diesen neueren Bestand noch nicht neu gezählt. Der Lauf meldete 26 veraltete `if_neg`-Verwendungen; deren rein namensbezogene Ersetzung durch `ite_eq_right` wird separat vorgeschlagen.
+
+29.12.2026	Aktueller Lean-Bestand und Lauf #74 nachgetragen; ältere Zählung als Stichtag markiert	ChatGPT	GroTeckMathe	README
