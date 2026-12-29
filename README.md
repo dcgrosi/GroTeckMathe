@@ -9,6 +9,7 @@
 Autor: Dennis C. Großer
 
 **Herkunft:** Dieses Forschungsprojekt gehört zum GroTeck-Projektweg und geht auf den GroTeck-Hausmeisterservice als betrieblichen Ausgangspunkt zurück. Die mathematische Arbeit ist fachlich eigenständig dokumentiert; das bedeutet keine unabhängige Herkunft.
+
 Persönliche Forscherkennung: [ORCID 0009-0001-0727-9505](https://orcid.org/0009-0001-0727-9505)
 
 Forschungsstand: 28. Dezember 2026
