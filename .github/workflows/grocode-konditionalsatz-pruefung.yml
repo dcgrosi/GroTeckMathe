@@ -10,6 +10,7 @@ on:
       - "GroCode/werkstatt/werkstatt.py"
       - "GroCode/werkstatt/winzling.py"
       - "GroCode/werkstatt/GroDenKiBeziehungsSuchkern.py"
+      - "GroCode/werkstatt/Beziehungsnetzwerk-Chemie-Anschlussprobe.py"
       - ".github/workflows/grocode-konditionalsatz-pruefung.yml"
   workflow_dispatch:
 
@@ -53,6 +54,7 @@ jobs:
           cd GroCode/werkstatt
           python3 ModulModul-Pruefung.py
           python3 Suchkern-Pruefung.py
+          python3 Beziehungsnetzwerk-Chemie-Anschlussprobe.py
       - name: Vollständige synthetische Modulwerkstatt ausführen
         shell: bash
         run: |
