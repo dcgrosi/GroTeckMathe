@@ -22,13 +22,13 @@ Eigene Prüfung mit Python (Sieb des Eratosthenes, exakte ganze Zahlen):
 
 - **8.169 Zwillingspaare unter 1.000.000** — kein Ende in Sicht.
 - Größtes Paar darunter: **(999959, 999961)**.
-- **Alle Mittenzahlen der Paare über (3,5) sind durch 6 teilbar** — 8.167 von 8.169, die Ausnahmen sind genau (3,5) und (5,7), bestätigt.
+- **8.168 von 8.169 Paaren haben eine durch 6 teilbare Mitte.** Einzige Ausnahme ist (3, 5) mit Mitte 4. Für (5, 7) ist die Mitte 6. Gegenprüfung am 29.12.2026 mit dem Sieb des Eratosthenes.
 - Die ersten Paare: (3,5), (5,7), (11,13), (17,19), (29,31), (41,43) — (3,5) ist Dennis' erste Lücke.
 - Zum Vergleich der Fachwelt: Das größte bekannte Zwillingspaar hat fast 400.000 Stellen (PrimeGrid, 2016). Ob es unendlich viele gibt: **offen**.
 
 ## Die Lean-Sätze (GroZwillinge.lean)
 
-- `GroZwillingMitteSechs` — **bewiesen**: die Mitte der Lücke ist durch 6 teilbar (nur die Grundaxiome von Lean).
+- `GroZwillingMitteSechs` — **bewiesen**: Für p ≥ 5 ist die Mitte der Lücke durch 6 teilbar (nur die Grundaxiome von Lean).
 - `GroProbeZwillinge50` — die Zwillings-Anfänge unter 50, maschinell geprüft, ganz ohne Axiome: [3, 5, 11, 17, 29, 41].
 
 Die Unendlichkeits-Vermutung steht in dieser Datei **nicht** als bewiesener Satz — es gibt keinen. Auch hier gilt: Probe und ein Satz über die Lücke sind nicht der Beweis der Vermutung.

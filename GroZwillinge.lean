@@ -4,7 +4,7 @@
    Hier steht NICHT der Beweis der Vermutung - hier steht ein bewiesener
    Satz über die Lücke selbst: Bei jedem Zwilling über (3,5) fällt die
    Zahl in der Mitte der Lücke in die 6. Genau die Beobachtung, die die
-   Rechenprobe bis 1.000.000 bestätigt (alle 8169 Paare). -/
+   Rechenprobe unter 1.000.000 bestätigt (8168 von 8169 Paaren, einzige Ausnahme (3,5)). -/
 
 def prim (n : Nat) : Prop := 2 ≤ n ∧ ∀ d, 2 ≤ d → d < n → n % d ≠ 0
 
