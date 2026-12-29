@@ -363,3 +363,10 @@ Die Gegenprobe prüft:
 **O – Grenze:** Der Test prüft die gespeicherte Verbindung und die Suchkern-Navigation, nicht den produktiven Import in DenKi. Die bestehende Datenstruktur modelliert die Kante für die Wegsuche ungerichtet; fachliche Richtung wird derzeit nur in Text und Rückbezug beschrieben. Für gerichtete Beziehungen braucht es später ein eigenes Richtungsfeld oder einen expliziten Beziehungstyp.
 
 **Erhaltungsregel:** Keine Originalmodule geändert, kein echter Speicher importiert, keine persönlichen Daten verwendet. Die Probe ist ein neuer, separater Werkstattzettel.
+
+
+### Tatsächlicher CI-Status dieser Anschlussprobe
+
+**P – Lauf:** GitHub Actions `52424518247` auf dem Arbeitszweig. Der Schritt **„Neue Werkstatt-Gegenproben ausführen“** wurde von GitHub mit `success` abgeschlossen; dieser Schritt führt nacheinander `ModulModul-Pruefung.py`, `Suchkern-Pruefung.py` und `Beziehungsnetzwerk-Chemie-Anschlussprobe.py` aus.
+
+**O – Gesamtworkflow:** Zum Zeitpunkt dieses Eintrags lief der Gesamtjob noch. Der anschließende separate LunaApp-Checkout war noch nicht abgeschlossen. Deshalb wird hier ausdrücklich nur der erfolgreiche Werkstatt-Prüfschritt festgehalten, nicht ein erfolgreicher Gesamtworkflow oder ein LunaApp-Prüfergebnis.
