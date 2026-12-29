@@ -44,3 +44,8 @@ Status: T = konkrete Instanz dokumentiert (keine allgemeine Herleitung), M = Ans
 ## Nächster Abgleich
 
 Je Gebiet konkrete Originalstelle, Herkunft [B/P/M/O], Formel, Bedingungen, Beispiel, Rückweg, Gegenbeispiel und unabhängige Prüfung nachtragen. S ist eine Suchlücke, nicht die Behauptung, dass Dennis nichts dazu erarbeitet hat. Insbesondere nicht aus einer Fachlandkarte eine Fertigstellungsquote ableiten.
+
+
+## Fachübergreifender Rückweg
+
+[Wissenschaften: 27 historische Fachkennungen und 351 Paarbezüge](../GroWissen/Fachregister.md) · [Universalformel](Universalformel.md). Die 34 mathematischen Teilgebiete sind eine andere Betrachtungsebene als die 27 Wissenschaftsknoten.
