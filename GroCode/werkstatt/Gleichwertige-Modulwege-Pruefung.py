@@ -6,13 +6,11 @@ kein Netz und kein Zugriff auf Nutzer- oder Originalspeicher.
 Start im Ordner GroCode/werkstatt:
     python3 Gleichwertige-Modulwege-Pruefung.py
 
-Wichtig:
-- PASS bedeutet: Die Gegenprobe hat den Sachverhalt korrekt geprueft.
-- LUECKE bedeutet: Der vorhandene Planer liefert weniger gleich gute
-  Alternativen, als im Testfall nachweislich vorhanden sind.
-- Der Test bleibt erfolgreich (Exitcode 0), damit die bekannte Luecke
-  sichtbar dokumentiert wird, statt den bisherigen CI-Lauf zu blockieren.
+Die unabhaengige Gegenprobe sammelt alle kuerzesten Wege. Der bestehende
+Planer liefert weiterhin nur einen Weg; die bekannte Luecke wird sichtbar
+gemeldet, ohne den bisherigen CI-Lauf absichtlich zu blockieren.
 """
+from collections import deque
 from werkstatt import ModulModul, mod
 
 
@@ -26,7 +24,53 @@ def names(plan):
     return tuple(m.name for m in plan)
 
 
+def alle_kuerzesten_wege(planer, gegeben, gesucht):
+    """Unabhaengige Gegenprobe: alle Wege mit minimaler Modulanzahl sammeln.
+
+    Gleiche Zielzustaende werden nicht verworfen, wenn sie in gleicher
+    Tiefe ueber unterschiedliche Modulfolgen erreicht werden.
+    """
+    start = frozenset(gegeben)
+    warteschlange = deque([(start, ())])
+    kuerzeste_tiefe = {start: 0}
+    ergebnisse = []
+    ziel_tiefe = None
+
+    while warteschlange:
+        hat, weg = warteschlange.popleft()
+        tiefe = len(weg)
+        if ziel_tiefe is not None and tiefe > ziel_tiefe:
+            break
+
+        if gesucht in hat:
+            ziel_tiefe = tiefe
+            ergebnisse.append(names(weg))
+            continue
+
+        for modul in sorted(planer.module, key=lambda m: m.name):
+            if not modul.erlaubt:
+                continue
+            if not modul.eingang <= hat or modul.ausgang in hat:
+                continue
+
+            neuer_zustand = hat | {modul.ausgang}
+            neue_tiefe = tiefe + 1
+            bekannte_tiefe = kuerzeste_tiefe.get(neuer_zustand)
+
+            # Gleiche Tiefe: weiteren Weg behalten.
+            # Groessere Tiefe: diesen Umweg nicht erneut verfolgen.
+            if bekannte_tiefe is None:
+                kuerzeste_tiefe[neuer_zustand] = neue_tiefe
+                warteschlange.append((neuer_zustand, weg + (modul,)))
+            elif bekannte_tiefe == neue_tiefe:
+                warteschlange.append((neuer_zustand, weg + (modul,)))
+
+    return sorted(set(ergebnisse))
+
+
 def main():
+    gegeben = {"frage"}
+
     # Fall 1: Zwei verschiedene Direktmodule erzeugen dasselbe Ziel.
     direkt = [
         mod("WEG_A", ["frage"], "antwort", "Direktweg A",
@@ -34,28 +78,18 @@ def main():
         mod("WEG_B", ["frage"], "antwort", "Direktweg B",
             lambda d: d["frage"]),
     ]
-    gegeben = {"frage"}
-    gueltige_direktwege = [
-        (m.name,) for m in direkt
-        if m.erlaubt and m.eingang <= gegeben and m.ausgang == "antwort"
-    ]
     planer = ModulModul(direkt)
+    bekannte_direktwege = alle_kuerzesten_wege(planer, gegeben, "antwort")
     gefunden = names(planer.plan(gegeben, "antwort"))
 
-    check("Zwei gleich kurze Direktwege sind unabhaengig gueltig",
-          len(gueltige_direktwege) == 2 and
-          all(len(weg) == 1 for weg in gueltige_direktwege))
-    check("Planer liefert einen gueltigen kuerzesten Direktweg",
-          gefunden in gueltige_direktwege)
-
-    if len((gefunden,)) < len(gueltige_direktwege):
-        print("LUECKE | Direktfall: 2 gleich gute Wege vorhanden, "
-              "Planer liefert nur 1.")
-    else:
-        print("PASS | Direktfall: Alle gleich guten Wege werden geliefert.")
+    erwartet_direkt = [("WEG_A",), ("WEG_B",)]
+    check("Unabhaengige Suche findet beide kuerzesten Direktwege",
+          bekannte_direktwege == erwartet_direkt)
+    check("Bestehender Planer liefert einen davon korrekt",
+          gefunden in bekannte_direktwege)
 
     # Fall 2: Zwei unterschiedliche zweistufige Wege treffen am selben
-    # Zielzustand ein. Der Planer merkt sich den Zustand nur einmal.
+    # Zielzustand ein.
     mehrstufig = [
         mod("A_START", ["frage"], "zwischen_a", "Weg A, Schritt 1",
             lambda d: d["frage"]),
@@ -66,39 +100,33 @@ def main():
         mod("B_ZIEL", ["zwischen_b"], "antwort", "Weg B, Schritt 2",
             lambda d: d["zwischen_b"]),
     ]
-    gueltige_mehrwege = (
-        ("A_START", "A_ZIEL"),
-        ("B_START", "B_ZIEL"),
-    )
     planer2 = ModulModul(mehrstufig)
+    bekannte_mehrwege = alle_kuerzesten_wege(planer2, gegeben, "antwort")
     gefunden2 = names(planer2.plan(gegeben, "antwort"))
 
-    check("Zwei gleich lange mehrstufige Wege sind vorhanden",
-          len(gueltige_mehrwege) == 2 and
-          len({len(weg) for weg in gueltige_mehrwege}) == 1)
-    check("Planer liefert einen gueltigen kuerzesten mehrstufigen Weg",
-          gefunden2 in gueltige_mehrwege)
+    erwartet_mehrwege = [
+        ("A_START", "A_ZIEL"),
+        ("B_START", "B_ZIEL"),
+    ]
+    check("Unabhaengige Suche findet beide kuerzesten Mehrfachwege",
+          bekannte_mehrwege == erwartet_mehrwege)
+    check("Bestehender Planer liefert einen davon korrekt",
+          gefunden2 in bekannte_mehrwege)
 
-    if len((gefunden2,)) < len(gueltige_mehrwege):
-        print("LUECKE | Mehrstufiger Fall: 2 gleich gute Wege vorhanden, "
-              "Planer liefert nur 1.")
-    else:
-        print("PASS | Mehrstufiger Fall: Alle gleich guten Wege werden geliefert.")
-
-    # Fall 3: Die bestehende Auswahl bleibt reproduzierbar, auch wenn
-    # die Module in anderer Reihenfolge uebergeben werden.
+    # Fall 3: Die bisherige Einzelauswahl bleibt reproduzierbar.
     umgekehrt = ModulModul(list(reversed(direkt)))
     gefunden_umgekehrt = names(umgekehrt.plan(gegeben, "antwort"))
     check("Bisherige Einzelauswahl bleibt reproduzierbar",
           gefunden_umgekehrt == gefunden)
 
-    luecken = 0
-    if len((gefunden,)) < len(gueltige_direktwege):
-        luecken += 1
-    if len((gefunden2,)) < len(gueltige_mehrwege):
-        luecken += 1
-
-    print(f"ERGEBNIS | 5 Gegenproben PASS; {luecken} bekannte "
+    # Die unabhaengige Suche weist die Alternativen konkret nach.
+    luecken = sum((
+        len(bekannte_direktwege) > 1 and len((gefunden,)) < len(bekannte_direktwege),
+        len(bekannte_mehrwege) > 1 and len((gefunden2,)) < len(bekannte_mehrwege),
+    ))
+    print("GEFUNDENE WEGE | direkt: " + repr(bekannte_direktwege))
+    print("GEFUNDENE WEGE | mehrstufig: " + repr(bekannte_mehrwege))
+    print(f"ERGEBNIS | 5 Gegenproben PASS; {luecken} konkrete "
           "Alternativen-Luecken erkannt.")
     print("HINWEIS | Der vorhandene Planer wurde nicht veraendert.")
 
