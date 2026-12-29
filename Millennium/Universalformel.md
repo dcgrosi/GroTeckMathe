@@ -55,3 +55,16 @@ Der oben stehende Gesamtstatus „Dokumentation und Übersetzung, kein Beweis“
 Nicht formalisiert oder bewiesen sind eine automatische Formelauswahl, universelle Regeln für Z und K und eine Lösung offener Millennium-Probleme. Der Originaltext oben bleibt unverändert. Siehe auch den [Bestandszettel](../Lean-Bestand-2026-12-28.md).
 
 28.12.2026	Lean-Umfang präzisiert; Originaltext unverändert	Vibe	GroTeckMathe	Universalformel
+
+
+## GroUniversalformel – veröffentlichter Forschungsbericht
+
+29.12.2026	GroUniversalformel – veröffentlichter Forschungsbericht	Navi	GroTeckMathe	Publikationsverweis
+
+**Dennis Christian Großer** · [ORCID 0009-0001-0727-9505](https://orcid.org/0009-0001-0727-9505)
+
+[GroUniversalformel – Ein modularer Arbeitsrahmen für zulässige Berechnungen, Erhaltung und endliche Minimierung](https://doi.org/10.5281/zenodo.25754389) (Zenodo, 29.12.2026, Bericht, CC BY 4.0). DOI: `10.5281/zenodo.25754389`.
+
+Der Bericht dokumentiert C = F(A,B), endliche Minimalität, explizite Rückwege und Mengenerhaltung mit abgegrenzten Beweisen. Neuere Lean-Formulierungen sind noch nicht formal kompiliert. Keine universelle Formelauswahl, keine Lösung eines Millenniumsproblems und keine externe Begutachtung behauptet. Codebezug: [fixierter Stand 115b8dd](https://github.com/dcgrosi/GroTeckMathe/tree/115b8dd2f06828415e511590d5a5a03e6f67a71f). Betrieblicher Ursprung: [GroTeck Hausmeisterservice](https://groteck.de/) / KiBi Spezial.
+
+29.12.2026	GroUniversalformel – veröffentlichter Forschungsbericht	Navi	GroTeckMathe	Publikationsverweis
