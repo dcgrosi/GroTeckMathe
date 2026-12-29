@@ -4,7 +4,9 @@
 
 [![Lean-Gegenprüfung](https://github.com/dcgrosi/GroTeckMathe/actions/workflows/lean-gegenpruefung.yml/badge.svg)](https://github.com/dcgrosi/GroTeckMathe/actions/workflows/lean-gegenpruefung.yml)
 
-**Unabhängige mathematische Forschung**
+**Mathematische Forschung bei GroTeck**
+
+[Öffentliche Projektübersicht](https://github.com/dcgrosi/dcgrosi/blob/main/Projekte.md) · [Forschungsregister](Forschungsregister.md) · [Prüfanleitung](Nachpruefen.md)
 
 Der am **01.09.2026** gegründete [GroTeck Hausmeisterservice](https://groteck.de/) ist betrieblicher Ursprung und Auftraggeber der eigenen GroTeck-Projekte. Aus der Planung von Arbeitsabläufen entstand unter anderem die Frage, wie man unter zulässigen Lösungen die mit dem geringsten Aufwand findet. [GroWissen](GroWissen/README.md) verbindet Praxisbeispiele und Gegenproben.
 
