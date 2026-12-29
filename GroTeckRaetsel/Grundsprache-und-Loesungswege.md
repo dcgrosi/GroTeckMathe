@@ -50,3 +50,8 @@ GESUCHT → GEGEBEN → BEZUG (Unterschied, Bezug, Änderung, Ordnung) → PRÜF
 [Lean-Rätselverbund](../GroRaetselVerbund.md), [Ringverbund](../GroUniversalRingverbund.lean), [Selbstprüfung](../GroUniversalSelbstpruefung.lean), [Lean-Hauptzweig-Prüflauf 25/25](https://github.com/dcgrosi/GroTeckMathe/actions/runs/52530423954), [Universalformel](../Millennium/Universalformel.md), [Forschungsbericht](https://doi.org/10.5281/zenodo.25754389) (ältere fixierte Fassung). Keine neue Lean-Ausführung in dieser reinen Übersetzung. [Originalregister](Raetselregister.md) · [Kanonischer Rückweg](../Millennium/GroRaetselregister.md) · [GroTeck-Projekte](https://github.com/dcgrosi/dcgrosi/blob/main/Projekte.md).
 
 29.12.2026 · Dennis Christian Großer · ORCID 0009-0001-0727-9505 · 19 Arbeitskennungen + 8 weitere Prüfdokumente + 351 Fachpaarzeilen, keine Summe unabhängiger Lösungen.
+
+
+## Aktueller Prüfanschluss 29.12.2026 (PR #81)
+
+[Freigegebener Ketten-Schatten-Nachtrag mit Fachbegriffen, Prüfgrenzen und Rückwegen](https://github.com/dcgrosi/GroR-tzel/blob/main/Raetselecke.md#nachtrag-29122026--ketten-und-schatten-pr-81). 34/34 Lean-Dateien im Hauptzweig geprüft; keine allgemeine Rätsellösung und kein geänderter Offenstatus. Dennis Christian Großer · ORCID 0009-0001-0727-9505 · GroTeck Hausmeisterservice / KiBi Spezial.
