@@ -53,3 +53,9 @@ jobs:
           cd GroCode/werkstatt
           python3 ModulModul-Pruefung.py
           python3 Suchkern-Pruefung.py
+      - name: Vollständige synthetische Modulwerkstatt ausführen
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd GroCode/werkstatt
+          python3 werkstatt.py
