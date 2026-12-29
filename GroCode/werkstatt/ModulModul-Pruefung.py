@@ -121,3 +121,5 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+# Zusatz: Der vollstaendige Verbundlauf liegt in werkstatt.py und wird separat in CI gestartet.
