@@ -229,3 +229,20 @@ Dieser Verbindungszettel ergänzt den Bestand. Er ändert keine Originaldateien,
 **Kurzregel:** Zwei Unterschiede. Ein genauer Bezug. Eine Quelle. Eine Gegenprobe. Keine erzwungene Verbindung.
 
 29.12.2026	Verbindungsregeln und Bestandsprüfung angelegt; Gesamtworkflow mit Luna-Checkout-Fehler getrennt dokumentiert	ChatGPT	GroTeckMathe	Beziehungsnetzwerk
+
+
+## 11. Erste Fachpaar-Gegenprobe – Biologie ↔ Elektrotechnik (29.12.2026)
+
+Das Kreuznetz selbst nennt „Biologischer Regelkreis ↔ Elektrotechnik“ als Beispiel-Rätsel. Die Original-Paarzeile aus dem externen Paarregister lag bei dieser Prüfung nicht vor; deshalb wird ausdrücklich nur der im GitHub-Kartendokument genannte Beispielbezug bearbeitet.
+
+- **Unterschied A:** biologischer Regelkreis (OpenStax: Sensor/Rezeptor, Kontrollzentrum, Effektor; negative und positive Rückkopplung).
+- **Unterschied B:** technischer/elektrischer Regelkreis (University of Texas: Messung des Ausgangs, Vergleich mit Referenz, Regler, Aktor/Anlage).
+- **Kleinster Bezug:** gemeinsame abstrakte Rückkopplungsstruktur – Zustand erfassen, mit Referenz vergleichen, Prozess beeinflussen und erneut messen.
+- **Status:** bestätigt als strukturelle Vergleichsbeziehung, nicht als Gleichheit der Bauteile oder Wirkmechanismen.
+- **Gegenproben:** offene Regelung ohne Rückmeldung; biologische positive Rückkopplung; unzulässige Gleichsetzung von Sensor/Rezeptor oder Aktor/Effektor; quantitative Aussagen ohne konkrete Systeme und Einheiten.
+- **Quellen:** OpenStax *Anatomy and Physiology 2e*, https://openstax.org/books/anatomy-and-physiology-2e/pages/1-5-homeostasis ; University of Texas at Austin, *Chapter 8: Control Systems*, https://users.ece.utexas.edu/~valvano/EE445L/ebook/Chapter8_ControlSystems.htm ; OpenStax *Biology 2e*, https://openstax.org/books/biology-2e/pages/33-3-homeostasis .
+- **Offen:** Stabilität, Verzögerung und Verstärkung können erst nach Auswahl konkreter biologischer und technischer Systeme mit passenden Größen/Einheiten verglichen werden.
+
+Ausführlicher Einzelzettel: `GroCode/werkstatt/Beziehungsnetzwerk-BIO-Elektrotechnik-Anschlussprobe-2026-12-29.md`.
+
+**Grenze:** Dies ist die erste ausgearbeitete Anschlussprobe zu einem ausdrücklich genannten Beispiel des Kreuznetzes. Die vollständige Liste aller 351 Paare und ihre Quellenzeilen liegen weiterhin im externen Paarregister und wurden nicht importiert oder ersetzt.
