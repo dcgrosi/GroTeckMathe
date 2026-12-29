@@ -1,0 +1,3 @@
+29.12.2026 | GroTeck | UBU-Modulbauplan-Gegenprobe
+Quelle GroModulbauplan.lean: Erhaltung, Vollständigkeit, Freigabe, Eindeutigkeit. Isolierter JavaScript-Test aller 16 Bool-Kombinationen, genau eine zugelassen. 48 Modellproben (12 Verschachtelungstiefen × 2 Eigentümer × 2 Anordnungen), Bezug R unverändert, genau ein Eigentümer, Gegenverweise und Wirkungsrichtung erhalten. Kein neuer Lean-Lauf, keine Originalmodule ausgeführt, keine Live-Plattformkommunikation. Bool-Werte synthetisch; reale Erfüllung separat prüfen. Rückweg: https://github.com/dcgrosi/GroTeckMathe/blob/main/GroModulbauplan.lean und UBU-Zuordnungsgegenprobe.md.
+29.12.2026 | GroTeck | UBU-Modulbauplan-Gegenprobe
