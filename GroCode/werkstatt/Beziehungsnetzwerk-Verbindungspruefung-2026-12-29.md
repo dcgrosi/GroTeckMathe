@@ -108,6 +108,55 @@ Diese Tabelle unterscheidet dokumentierte Projektzusammenhänge von fachlichen B
 | GroTeckMathe | Denki | README von Denki nennt GroTeckMathe als verwandtes mathematisches Forschungsprojekt | **Projektfamilie dokumentiert**; fachliche Einzelbezüge müssen separat belegt werden |
 | GroCode | BeziehungsSuchkern | Werkstatt verwendet den Python-Suchkern; GroCode-Suchwahl und Modulwahl sind separate GroCode-Module | **im selben Werkstattbestand dokumentiert**; noch keine vollständige semantische Einbindung der GroCode-Suchwahl in den Planer |
 
+
+
+## 5a. Erweiterter Repository-Abgleich – 29.12.2026
+
+Die zugänglichen Repository-Listen und README-Dateien wurden zusätzlich abgeglichen. Die folgende Ergänzung hält nur explizite Verweise und eindeutig beschriebene Rollen fest. Ein README-Verweis ist ein **dokumentierter Projektbezug**, keine automatisch bewiesene Laufzeitabhängigkeit.
+
+| Von | Nach | kleinster dokumentierter Bezug | Einordnung |
+|---|---|---|---|
+| Gro | Module | Gro bezeichnet Module als Leitprojekt des Grundsystems; Module beschreibt Gro als Grundsystem | **dokumentierte Architekturzuordnung** |
+| Gro | GroTeckMathe | Gro ordnet den Superverbindungspunkt diesem Leitprojekt zu | **dokumentierte Architekturzuordnung**, keine Behauptung, alle Komponenten seien verbunden |
+| Gro | LunaApp | Gro führt LunaApp als Spiegelwesen-Projekt | **dokumentierte Projektrolle** |
+| Gro | Denki | Gro führt Denki als Forschung lokaler KI | **dokumentierte Projektrolle** |
+| Gro | Denki-App | Gro nennt die Windows-/Android-App als verwandtes Projekt | **dokumentierter Projektverweis** |
+| Gro | GroTeck | Gro führt den Hausmeisterservice als Betriebszweig | **dokumentierte Projektrolle** |
+| Module | Anzeige | Module nennt Anzeige als Modulregister-Demo | **dokumentierter Anwendungsbezug**; keine automatische Verbindung im Betrieb nachgewiesen |
+| Anzeige | GroTeckMathe | Anzeige führt GroTeckMathe als verwandtes Projekt für Mathematik/Lean | **dokumentierter Projektverweis** |
+| Anzeige | Denki | Anzeige führt Denki als lokale-KI-Forschung | **dokumentierter Projektverweis** |
+| Anzeige | LunaApp | Anzeige führt LunaApp als Luna-v4-Projekt | **dokumentierter Projektverweis** |
+| Anzeige | Denki-App | Anzeige führt Denki-App als Windows-/Android-App | **dokumentierter Projektverweis** |
+| Denki | Denki-App | Denki nennt Denki-App als verwandtes Projekt | **dokumentierter Projektverweis**; keine automatische Speicher-Synchronisierung belegt |
+| Denki | LunaApp | Denki nennt LunaApp als verwandtes Projekt; LunaApp beschreibt sich als Luna-v4-Arbeitskopie/Prüfstand | **dokumentierter Projektverweis**; die konkrete Abstammungs- und Versionskette bleibt getrennt zu prüfen |
+| Denki | GroTeckMathe | Denki nennt GroTeckMathe als verwandtes mathematisches Forschungsprojekt | **dokumentierter Projektverweis** |
+| Winzling | LunaApp | Winzling-README sagt „Winzling in der App“; LunaApp grenzt Winzling-Lernen und Lerngewichte in der nativen Android-Fassung ausdrücklich als nicht portiert ab | **Bezug dokumentiert, aber Laufzeitumfang eingeschränkt**; kein vollständiger Lernverbund behaupten |
+| Winzling | GroTest | Winzling nennt GroTest als Prüfberichte-Projekt | **dokumentierter Prüfbezug** |
+| GroTeck | GroTeckFuerJeden | GroTeck für jeden beschreibt GroTeck als Musterbetrieb | **dokumentierte Geschäfts-/Vorlagenbeziehung** |
+| GroTeck | wifi-GroTeck | wifi-GroTeck dokumentiert Netzwerk-Konfiguration für GroTeck-Standorte | **dokumentierter Betriebsbezug** |
+| GroTeck | Wifi | Wifi dokumentiert denselben Standort-/Netzwerkbereich | **Überschneidung festgestellt**; mögliche Doppelablage, nicht zusammengeführt |
+| GroTeck | Denki | GroTeck führt Denki als verwandtes Forschungsprojekt; KiBi Spezial wird als KI-gestützter zweiter Zweig beschrieben | **dokumentierter organisatorischer Bezug**, technische Verknüpfung offen |
+
+### Bewusst nicht als Verbindung angelegt
+
+| Projekte / Dateien | Warum keine Kante angelegt wird |
+|---|---|
+| deutschlandGeoJSON ↔ datacenters-map | Beide behandeln Geodaten in Deutschland; die geprüften READMEs belegen keine direkte Datenübernahme oder gemeinsame Schnittstelle. deutschlandGeoJSON ist als archiviert gekennzeichnet. |
+| deutschland ↔ deutschlandGeoJSON | Gleiches Geografie-Thema reicht nicht; keine konkrete Abhängigkeit im geprüften README belegt. |
+| Simply Simplify Language ↔ GroCode / Denki | Es gibt einen sinnvollen Vergleich beim Erhalt von Bedingungen und Bedeutung. Das ist ein übertragbarer Gedanke, aber keine gemeinsame technische Abhängigkeit oder Datenbeziehung. |
+| codefor.de ↔ GroTeck-Projekte | Repository beschreibt die Code-for-Germany-Website auf Hugo/Markdown. Die thematische Nähe zu Open Source ist kein Projektbezug. |
+| Lean (QuantConnect-Fork) ↔ GroTeckMathe Lean-Beweise | Gleicher Name „Lean“ bezeichnet unterschiedliche Dinge: QuantConnect Lean ist eine Trading-Engine; Lean in GroTeckMathe ist der Theorem-Prover Lean 4. **Namensgleichheit, keine Verbindung.** |
+| Blitzbild, Propario, Mathesar | Die geprüften README-Dateien beschreiben eigenständige fremde Upstream-Projekte/Forks. Kein belastbarer funktionaler Bezug zu GroTeck/DenKi/Luna festgestellt. |
+| claude-fuer-deutsches-recht | Deutsches Rechts-Plugin-Projekt. Die bloße Nutzung von KI und deutscher Sprache ist kein ausreichender Bezug zu DenKi oder GroCode. |
+| GroR-tzel, pixel | README-/Einstiegsinformationen sind für eine fachliche Einordnung unzureichend bzw. verweisen auf eine nicht auffindbare Datei. Bleiben offen statt geraten. |
+
+### Umfang des Repository-Abgleichs
+
+Geprüfte README-/Einstiegsdateien (soweit vorhanden und zugänglich): `Gro`, `Module`, `Anzeige`, `GroTeck`, `GroTeckFuerJeden`, `Wifi`, `wifi-GroTeck`, `Denki`, `Denki-App`, `LunaApp`, `Winzling`, `GroTeckMathe`, `GroTest`, `Wissenschaftsraetsel.md`, `Zettelkasten.md`, `Forschungsregister.md`, `deutschlandGeoJSON`, `deutschland`, `datacenters-map`, `simply-simplify-language`, `codefor.de`, `claude-fuer-deutsches-recht`, `Lean`, `blitzbild-app`, `propario`, `mathesar`, `GroR-tzel` und `pixel`.
+
+**Vollständigkeitsgrenze:** Das ist ein README- und ausgewählter Quelltext-Abgleich der erreichbaren Repositories, keine vollständige Prüfung jeder Datei, jedes Branches, jeder privaten Drive-Quelle oder jedes externen Dienstes. Fehlende README-Dateien und private Außenlager wurden nicht durch Annahmen ersetzt.
+
+
 ## 6. Fachliche Bezüge – geprüft, offen oder bewusst nicht angelegt
 
 ### 6.1 Mathematik → Chemie
