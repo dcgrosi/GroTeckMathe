@@ -191,3 +191,8 @@ Der Bericht dokumentiert C = F(A,B), endliche Minimalität, explizite Rückwege 
 Die 15 neuen benannten Sätze des Ringverbunds und der Selbstprüfung sind vor Übernahme im [Lean-Prüflauf](https://github.com/dcgrosi/GroTeckMathe/actions/runs/52529964064) mit 25/25 Dateien ohne `sorryAx` geprüft worden. [Hauptzweig-Gegenprüfung](https://github.com/dcgrosi/GroTeckMathe/actions/runs/52530423954). Keine allgemeine Universalitäts- oder Millennium-Lösung und keine externe Fachabnahme beansprucht.
 
 29.12.2026	Lean-Bestand nach PR #76	Navi	GroTeckMathe	Bestandsprüfung
+
+
+## Rätsel in einer gemeinsamen Grundsprache
+
+[Grundsprache und Lösungswege](https://github.com/dcgrosi/GroTeckMathe/blob/main/GroTeckRaetsel/Grundsprache-und-Loesungswege.md) · [351 Fachpaarfragen](https://github.com/dcgrosi/GroTeckMathe/blob/main/GroWissen/Raetsel-Grundsprache.csv). Gesucht, gegeben, Bezug, Prüfung, Ergebnis und Rückweg. 19 vorhandene Arbeitskennungen und acht weitere Prüfdokumente übersetzt. Begrenzte Antworten und geprüfte Sätze sind mit ihren Originalen verknüpft; offene Fragen bleiben offen. Keine vollständige Einzelinventur der historischen Kataloge und kein neuer Millennium-Beweis.
