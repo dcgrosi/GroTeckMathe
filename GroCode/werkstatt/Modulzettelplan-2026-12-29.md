@@ -3,7 +3,7 @@
 **Stand:** 29.12.2026  
 **Ablage:** `GroCode/werkstatt/Modulzettelplan-2026-12-29.md`  
 **Projektwurzel und fachliche Verantwortung:** Dennis C. Großer  
-**Arbeitsstand:** Erster Bestandsabgleich; keine Quellmodule verändert oder ausgeführt.
+**Arbeitsstand:** Bestandsabgleich auf Grundlage bereits ausgeführter und dokumentierter Werkstattprüfungen vom 24.12.2026. Für diesen Modulzettelplan wurden keine Quellmodule verändert. Die neu angelegten Gegenproben `ModulModul-Pruefung.py` und `Suchkern-Pruefung.py` sind davon getrennte zusätzliche Prüfdateien; ihre Ausführung ist noch nicht belegt.
 
 ## Zweck
 
@@ -75,7 +75,7 @@ Fünf echte Wahrheitswerte in dieser Reihenfolge:
 
 ### Prüfung
 
-**P – Repository-Befund:** `werkstatt.py` prüft alle 32 Kombinationen der fünf Bool-Eingänge. `pruefe09.py` enthält ebenfalls 32 Durchlasskombinationen. Der Bestandszettel `GroCode/BESTAND.md` dokumentiert die Prüfungen vom 24.12.2026.
+**P – Repository-Befund:** Die Werkstattprüfung vom 24.12.2026 ist in `GroCode/BESTAND.md` dokumentiert: 25 neue und 23 bestehende Prüfpunkte, darunter 32 Durchlasskombinationen und 64 Graph-Gegenproben, reproduziert und bestanden. `pruefe09.py` enthält ebenfalls die 32 Durchlasskombinationen. Diese früheren Läufe sind von den neu angelegten Zusatzprüfdateien zu unterscheiden.
 
 **M – Einordnung:** Dieses Modul ist ein guter gemeinsamer Wächter vor der Ausführung anderer Module.
 
