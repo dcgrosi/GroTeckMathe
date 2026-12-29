@@ -47,7 +47,7 @@ jobs:
           # Alle übrigen Dateien einzeln prüfen
           while IFS= read -r -d '' datei; do
             case "$datei" in
-              GroAllesPro.lean|GroModulbauplan.lean|GroRaetselAbnahme.lean|GroRaetselVerbund.lean) continue ;;
+              GroUniversalformel.lean|GroAllesPro.lean|GroModulbauplan.lean|GroRaetselAbnahme.lean|GroRaetselVerbund.lean) continue ;;
             esac
             echo "::group::lean $datei"
             ausgabe=$(lean "$datei" 2>&1) || { echo "$ausgabe"; echo "::endgroup::"; echo "::error file=$datei::Lean-Lauf fehlgeschlagen"; status=1; continue; }

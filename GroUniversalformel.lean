@@ -39,7 +39,7 @@ theorem GroRestNeun : ∀ (k n : Nat), n < 10 ^ k → (qsF k n) % 9 = n % 9 := b
     by_cases hn0 : n = 0
     · subst hn0
       rw [GroQsFNull]
-    · rw [GroQsFSchritt, if_neg hn0, Nat.add_mod, ih _ hd]
+    · rw [GroQsFSchritt, ite_eq_right hn0, Nat.add_mod, ih _ hd]
       have hz : n % 9 = ((n / 10) % 9 + (n % 10) % 9) % 9 := by
         have h1 : n % 9 = (10 * (n / 10) + n % 10) % 9 := by congr 1; omega
         rw [h1]; simp [Nat.add_mod, Nat.mul_mod]
@@ -58,7 +58,7 @@ theorem GroSchranke : ∀ (k n : Nat), qsF k n ≤ 9 * k := by
     · subst hn0
       rw [GroQsFNull]
       omega
-    · rw [GroQsFSchritt, if_neg hn0]
+    · rw [GroQsFSchritt, ite_eq_right hn0]
       have h := ih (n / 10)
       omega
 
@@ -69,7 +69,7 @@ theorem GroFest (k n : Nat) (_h : 0 < k) (hy : n ≤ 9) : qsF k n = n := by
     cases n with
     | zero => rw [GroQsFNull]
     | succ m =>
-      rw [GroQsFSchritt, if_neg (by omega : ¬(m + 1 = 0))]
+      rw [GroQsFSchritt, ite_eq_right (by omega : ¬(m + 1 = 0))]
       have h1 : (m + 1) % 10 = m + 1 := by omega
       have h2 : (m + 1) / 10 = 0 := by omega
       rw [h1, h2, GroQsFNull]
@@ -92,7 +92,7 @@ theorem GroHoechstens : ∀ (d k n : Nat), n < 10 ^ d → d ≤ k → qsF k n �
     · subst hn0
       rw [GroQsFNull]
       omega
-    · rw [GroQsFSchritt, if_neg hn0]
+    · rw [GroQsFSchritt, ite_eq_right hn0]
       rw [Nat.pow_succ] at h
       have hd : n / 10 < 10 ^ d := by omega
       have hih := ih m (n / 10) hd (by omega)
@@ -110,7 +110,7 @@ theorem GroPositiv : ∀ (k n : Nat), 0 < n → n < 10 ^ k → 0 < qsF k n := by
     rw [Nat.pow_succ] at h2
     by_cases hn0 : n = 0
     · omega
-    · rw [GroQsFSchritt, if_neg hn0]
+    · rw [GroQsFSchritt, ite_eq_right hn0]
       by_cases hr : n % 10 = 0
       · have ha : 0 < n / 10 := by omega
         have hb := ih (n / 10) (by omega) (by omega)
@@ -128,7 +128,7 @@ theorem GroNeunerprobe (n : Nat) (hn : 0 < n) (hb : n < 100000000000) :
   have e2 : (qsF 40 (qsF 40 n)) % 9 = (qsF 40 n) % 9 := GroRestNeun 40 _ (by omega)
   have b2 : qsF 40 (qsF 40 n) ≤ 18 := by
     have hx : qsF 40 (qsF 40 n) = qsF (39 + 1) (qsF 40 n) := rfl
-    rw [hx, GroQsFSchritt, if_neg (by omega : ¬(qsF 40 n = 0))]
+    rw [hx, GroQsFSchritt, ite_eq_right (by omega : ¬(qsF 40 n = 0))]
     have hklein : qsF 39 ((qsF 40 n) / 10) = (qsF 40 n) / 10 :=
       GroFest 39 _ (by omega) (by omega)
     omega
@@ -136,7 +136,7 @@ theorem GroNeunerprobe (n : Nat) (hn : 0 < n) (hb : n < 100000000000) :
     GroRestNeun 40 _ (by omega)
   have b3 : qsF 40 (qsF 40 (qsF 40 n)) ≤ 9 := by
     have hx : qsF 40 (qsF 40 (qsF 40 n)) = qsF (39 + 1) (qsF 40 (qsF 40 n)) := rfl
-    rw [hx, GroQsFSchritt, if_neg (by omega : ¬(qsF 40 (qsF 40 n) = 0))]
+    rw [hx, GroQsFSchritt, ite_eq_right (by omega : ¬(qsF 40 (qsF 40 n) = 0))]
     have hklein : qsF 39 ((qsF 40 (qsF 40 n)) / 10) = (qsF 40 (qsF 40 n)) / 10 :=
       GroFest 39 _ (by omega) (by omega)
     omega
