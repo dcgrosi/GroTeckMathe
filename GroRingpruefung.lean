@@ -118,7 +118,7 @@ theorem GroZsRestNeun : ∀ (k n : Nat), n < 10 ^ k → (zsF k n) % 9 = n % 9 :=
     by_cases hn0 : n = 0
     · subst hn0
       rw [GroZsFNull]
-    · rw [GroZsFSchritt, if_neg hn0, Nat.add_mod, ih _ hd, GroNeunZerlegung n]
+    · rw [GroZsFSchritt, ite_eq_right hn0, Nat.add_mod, ih _ hd, GroNeunZerlegung n]
       simp [Nat.add_comm]
 
 -- Eine einstellige Zahl bleibt sich selbst
@@ -129,7 +129,7 @@ theorem GroZsFest (k n : Nat) (_h : 0 < k) (hy : n ≤ 9) : zsF k n = n := by
     cases n with
     | zero => rw [GroZsFNull]
     | succ m =>
-      rw [GroZsFSchritt, if_neg (by omega : ¬(m + 1 = 0))]
+      rw [GroZsFSchritt, ite_eq_right (by omega : ¬(m + 1 = 0))]
       have h1 : (m + 1) % 10 = m + 1 := by omega
       have h2 : (m + 1) / 10 = 0 := by omega
       rw [h1, h2, GroZsFNull]
@@ -152,7 +152,7 @@ theorem GroZsHoechstens : ∀ (d k n : Nat), n < 10 ^ d → d ≤ k → zsF k n 
     · subst hn0
       rw [GroZsFNull]
       omega
-    · rw [GroZsFSchritt, if_neg hn0]
+    · rw [GroZsFSchritt, ite_eq_right hn0]
       rw [Nat.pow_succ] at h
       have hd : n / 10 < 10 ^ d := by omega
       have hih := ih m (n / 10) hd (by omega)
@@ -170,7 +170,7 @@ theorem GroZsPositiv : ∀ (k n : Nat), 0 < n → n < 10 ^ k → 0 < zsF k n := 
     rw [Nat.pow_succ] at h2
     by_cases hn0 : n = 0
     · omega
-    · rw [GroZsFSchritt, if_neg hn0]
+    · rw [GroZsFSchritt, ite_eq_right hn0]
       by_cases hr : n % 10 = 0
       · have ha : 0 < n / 10 := by omega
         have hb := ih (n / 10) (by omega) (by omega)
@@ -190,7 +190,7 @@ theorem GroNeunerprobe (n : Nat) (hn : 0 < n) (hb : n < 100000000000) :
   have e2 : (zsF 40 (zsF 40 n)) % 9 = (zsF 40 n) % 9 := GroZsRestNeun 40 _ (by omega)
   have b2 : zsF 40 (zsF 40 n) ≤ 18 := by
     have hx : zsF 40 (zsF 40 n) = zsF (39 + 1) (zsF 40 n) := rfl
-    rw [hx, GroZsFSchritt, if_neg (by omega : ¬(zsF 40 n = 0))]
+    rw [hx, GroZsFSchritt, ite_eq_right (by omega : ¬(zsF 40 n = 0))]
     have hklein : zsF 39 ((zsF 40 n) / 10) = (zsF 40 n) / 10 :=
       GroZsFest 39 _ (by omega) (by omega)
     omega
@@ -198,7 +198,7 @@ theorem GroNeunerprobe (n : Nat) (hn : 0 < n) (hb : n < 100000000000) :
     GroZsRestNeun 40 _ (by omega)
   have b3 : zsF 40 (zsF 40 (zsF 40 n)) ≤ 9 := by
     have hx : zsF 40 (zsF 40 (zsF 40 n)) = zsF (39 + 1) (zsF 40 (zsF 40 n)) := rfl
-    rw [hx, GroZsFSchritt, if_neg (by omega : ¬(zsF 40 (zsF 40 n) = 0))]
+    rw [hx, GroZsFSchritt, ite_eq_right (by omega : ¬(zsF 40 (zsF 40 n) = 0))]
     have hklein : zsF 39 ((zsF 40 (zsF 40 n)) / 10) = (zsF 40 (zsF 40 n)) / 10 :=
       GroZsFest 39 _ (by omega) (by omega)
     omega
