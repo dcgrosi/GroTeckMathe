@@ -134,3 +134,7 @@ console.log(JSON.stringify(probe(),null,2))
 ```
 Keine neue Lean-Kompilierung. Öffentliche Fassung am 30.12.2026 durch Dennis Christian Großer freigegeben. Rückweg: [voriger Prüfsatzverbund](Millennium-Pruefsatzverbund.md) · [Forschungsübersicht](README.md) · [Zenodo-Basisbericht](https://doi.org/10.5281/zenodo.25754389) (frühere Fassung).
 30.12.2026	GT-MILL-PRUEFRUNDE-02-3012	Navi	GroTeck Hausmeisterservice / KiBi Spezial	Sieben Fachanschlüsse; drei Prüfprogramme erfolgreich, Modellbeweise begrenzt; öffentlich
+
+
+## Dauerhafte Archivierung · 30.12.2026
+Die zwei öffentlichen Millennium-Prüfrunden mit Beweisen und Gegenproben sowie Prüfsummen sind auf Zenodo archiviert: [DOI 10.5281/zenodo.25772695](https://doi.org/10.5281/zenodo.25772695), Forschungsbericht (CC BY 4.0), Dennis Christian Großer · [ORCID 0009-0001-0727-9505](https://orcid.org/0009-0001-0727-9505). Der Datensatz ist als Ergänzung zum [Basisbericht](https://doi.org/10.5281/zenodo.25754389) verknüpft. Keine eigene allgemeine Millennium-Lösung oder externe Begutachtung.
