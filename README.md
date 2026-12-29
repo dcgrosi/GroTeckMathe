@@ -142,3 +142,11 @@ Dieser neue Gesamt-PR nimmt die geprüften Dokumentänderungen aus [PR #63](http
 Paket B und Paket C sind in der vorbereiteten Ablage ausdrücklich als öffentliche Entwürfe gekennzeichnet. Dennis hat diese Veröffentlichung gewählt. Eine fachliche Abnahme, eine Freigabe von Modell B oder ein Abschluss von UP-O-10 ist damit nicht verbunden.
 
 28.12.2026	Gesamtabgleich verlinkt; neue Rätselablage als Entwurf	Vibe	GroTeckMathe	GroTeckMathe
+
+## Persönliche Forscherkennung
+
+29.12.2026	ORCID-Verknüpfung	Navi	GroTeck	GroTeckMathe
+
+Dennis C. Großer – ORCID iD: [0009-0001-0727-9505](https://orcid.org/0009-0001-0727-9505). Diese Kennung dient der Zuordnung zur Person, nicht als Nachweis einer fachlichen Abnahme.
+
+29.12.2026	ORCID-Verweis ergänzt; Original erhalten	Navi	GroTeck	GroTeckMathe
