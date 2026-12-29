@@ -17,8 +17,12 @@ theorem GroRueckweg (x : Int) : spiegel (spiegel x) = x := by
 theorem GroSpiegelraum (x : Int) (h : spiegelraum x) : spiegelraum (spiegel x) := by
   unfold spiegelraum spiegel at *
   omega
-theorem GroInnereGrenze : rechenraum 9 ∧ ¬ rechenraum (spiegel 9) := by decide
-theorem GroZweiDrei : rechenraum 2 ∧ rechenraum 3 ∧ (2 : Int) + 3 = 5 := by decide
+theorem GroInnereGrenze : rechenraum 9 ∧ ¬ rechenraum (spiegel 9) := by
+  unfold rechenraum spiegel
+  omega
+theorem GroZweiDrei : rechenraum 2 ∧ rechenraum 3 ∧ (2 : Int) + 3 = 5 := by
+  unfold rechenraum
+  omega
 theorem GroEindeutigeMitte (x : Int) (h : spiegel x = x) : x = 5 := by
   unfold spiegel at h
   omega
