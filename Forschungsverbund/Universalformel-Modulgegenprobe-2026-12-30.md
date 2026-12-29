@@ -1,0 +1,7 @@
+30.12.2026 | GT-MAT-VERBUND-3012 | ChatGPT | GroTeckMathe | Gegenprobe
+# Beide Formelteile und mathematischer Modulverbund
+Originale C=F(A,B), C*=argmin K(C|A,B) über C∈Z(A,B) unverändert. Gesucht → gegeben → Verbindung → fünf Bedingungen → Minimum → Rückweg. Quellen: GroRaetselAbnahme.lean, GroUniversalRingverbund.lean, GroSinn.lean, GroModulkette.lean, Forschungsverbund/Aufgaben.csv und Kettenprobe.py.
+Ringanschluss: Für Position x in [0,24·3^k) sind r=x mod 24 und q=floor(x/24) eindeutig, x=r+24q. Jeder Rest hat genau 3^k Urbilder, daher braucht eine Zusatzdarstellung bei vollständiger Rekonstruktion mindestens 3^k unterscheidbare Werte; q erreicht diese Grenze. Kein globales Kostenminimum ohne Kostenmodell.
+Ausgeführte unabhängige JavaScript-Nachbildung des Kettenmodells: 157464 Fälle, erhalten 57510, erster Verlust Stufe 1:65610, 2:23328, 3:11016. Ringrückweg k=0..7: 78720/78720. Original-Python-Modul gelesen, nicht ausgeführt. Erster JS-Versuch Syntaxfehler, korrigiert und erfolgreich wiederholt. Keine neue Lean-Kompilierung, keine vollständige Ausführung der 27 Fachkarten, kein Millennium-Beweis.
+Fachanschlüsse: M01 Aufwand/Rückweg; M02 Spiegelung/Fixpunkt; M03 Erhaltung/Regularität; M04 lineare Erzeugbarkeit; M05 zwei Darstellungen/Ranggleichheit; M06 Minimum/Grenzwert; M-K01 Struktur/Eindeutigkeit. Vorherige Rest-Gegenproben: 1600 Restpaare, 500 Schattenpositionen, 100 Collatz-Moduli bestätigt; getrennte frühere Ausführung.
+30.12.2026 | GT-MAT-VERBUND-3012 | ChatGPT | GroTeckMathe | Modellgegenprobe bestanden, Fachbeweise offen
