@@ -1,0 +1,439 @@
+{
+  "graph": [
+    {
+      "name": "Dreieck",
+      "count": 1,
+      "solution": [
+        2,
+        3,
+        5
+      ],
+      "ranges": [
+        {
+          "lo": 2,
+          "hi": 2,
+          "N": 1
+        }
+      ],
+      "checks": 9,
+      "brute": 1
+    },
+    {
+      "name": "Fünfeck",
+      "count": 1,
+      "solution": [
+        2,
+        3,
+        5,
+        8,
+        13
+      ],
+      "ranges": [
+        {
+          "lo": 2,
+          "hi": 2,
+          "N": 1
+        }
+      ],
+      "checks": 15,
+      "brute": 1
+    },
+    {
+      "name": "Viererring",
+      "count": 7,
+      "solution": [
+        0,
+        6,
+        0,
+        6
+      ],
+      "ranges": [
+        {
+          "lo": 0,
+          "hi": 6,
+          "N": 7
+        }
+      ],
+      "checks": 12,
+      "brute": 7
+    },
+    {
+      "name": "Viererring Widerspruch",
+      "count": 0,
+      "solution": null,
+      "ranges": [
+        {
+          "lo": 0,
+          "hi": 6,
+          "N": 0
+        }
+      ],
+      "checks": 12,
+      "brute": 0
+    },
+    {
+      "name": "zwei getrennte Kanten",
+      "count": 36,
+      "solution": [
+        0,
+        5,
+        0,
+        5
+      ],
+      "ranges": [
+        {
+          "lo": 0,
+          "hi": 5,
+          "N": 6
+        },
+        {
+          "lo": 0,
+          "hi": 5,
+          "N": 6
+        }
+      ],
+      "checks": 6,
+      "brute": 36
+    },
+    {
+      "name": "K4",
+      "count": 1,
+      "solution": [
+        2,
+        3,
+        5,
+        8
+      ],
+      "ranges": [
+        {
+          "lo": 2,
+          "hi": 2,
+          "N": 1
+        }
+      ],
+      "checks": 18,
+      "brute": 1
+    },
+    {
+      "name": "Dreieck Halbzahl",
+      "count": 0,
+      "solution": null,
+      "ranges": [
+        {
+          "lo": 0,
+          "hi": 5,
+          "N": 0
+        }
+      ],
+      "checks": 9,
+      "brute": 0
+    }
+  ],
+  "riemann": [
+    {
+      "s": [
+        0.25,
+        -1
+      ],
+      "value": [
+        0,
+        0
+      ]
+    },
+    {
+      "s": [
+        0.25,
+        1
+      ],
+      "value": [
+        0,
+        0
+      ]
+    },
+    {
+      "s": [
+        0.75,
+        -1
+      ],
+      "value": [
+        0,
+        0
+      ]
+    },
+    {
+      "s": [
+        0.75,
+        1
+      ],
+      "value": [
+        0,
+        0
+      ]
+    }
+  ],
+  "bsd": {
+    "traces": [
+      {
+        "p": 5,
+        "A": -1,
+        "B": 0,
+        "N": 8,
+        "a": -2,
+        "normalizedTraceSquared": "4/5",
+        "finitePhase": false,
+        "period": null
+      },
+      {
+        "p": 5,
+        "A": 0,
+        "B": 1,
+        "N": 6,
+        "a": 0,
+        "normalizedTraceSquared": "0/5",
+        "finitePhase": true,
+        "period": 4
+      },
+      {
+        "p": 7,
+        "A": -1,
+        "B": 0,
+        "N": 8,
+        "a": 0,
+        "normalizedTraceSquared": "0/7",
+        "finitePhase": true,
+        "period": 4
+      },
+      {
+        "p": 7,
+        "A": 0,
+        "B": 1,
+        "N": 12,
+        "a": -4,
+        "normalizedTraceSquared": "16/7",
+        "finitePhase": false,
+        "period": null
+      },
+      {
+        "p": 11,
+        "A": -1,
+        "B": 0,
+        "N": 12,
+        "a": 0,
+        "normalizedTraceSquared": "0/11",
+        "finitePhase": true,
+        "period": 4
+      },
+      {
+        "p": 11,
+        "A": 0,
+        "B": 1,
+        "N": 12,
+        "a": 0,
+        "normalizedTraceSquared": "0/11",
+        "finitePhase": true,
+        "period": 4
+      },
+      {
+        "p": 13,
+        "A": -1,
+        "B": 0,
+        "N": 8,
+        "a": 6,
+        "normalizedTraceSquared": "36/13",
+        "finitePhase": false,
+        "period": null
+      },
+      {
+        "p": 13,
+        "A": 0,
+        "B": 1,
+        "N": 12,
+        "a": 2,
+        "normalizedTraceSquared": "4/13",
+        "finitePhase": false,
+        "period": null
+      },
+      {
+        "p": 17,
+        "A": -1,
+        "B": 0,
+        "N": 16,
+        "a": 2,
+        "normalizedTraceSquared": "4/17",
+        "finitePhase": false,
+        "period": null
+      },
+      {
+        "p": 17,
+        "A": 0,
+        "B": 1,
+        "N": 18,
+        "a": 0,
+        "normalizedTraceSquared": "0/17",
+        "finitePhase": true,
+        "period": 4
+      },
+      {
+        "p": 19,
+        "A": -1,
+        "B": 0,
+        "N": 20,
+        "a": 0,
+        "normalizedTraceSquared": "0/19",
+        "finitePhase": true,
+        "period": 4
+      },
+      {
+        "p": 19,
+        "A": 0,
+        "B": 1,
+        "N": 12,
+        "a": 8,
+        "normalizedTraceSquared": "64/19",
+        "finitePhase": false,
+        "period": null
+      },
+      {
+        "p": 23,
+        "A": -1,
+        "B": 0,
+        "N": 24,
+        "a": 0,
+        "normalizedTraceSquared": "0/23",
+        "finitePhase": true,
+        "period": 4
+      },
+      {
+        "p": 23,
+        "A": 0,
+        "B": 1,
+        "N": 24,
+        "a": 0,
+        "normalizedTraceSquared": "0/23",
+        "finitePhase": true,
+        "period": 4
+      },
+      {
+        "p": 29,
+        "A": -1,
+        "B": 0,
+        "N": 40,
+        "a": -10,
+        "normalizedTraceSquared": "100/29",
+        "finitePhase": false,
+        "period": null
+      },
+      {
+        "p": 29,
+        "A": 0,
+        "B": 1,
+        "N": 30,
+        "a": 0,
+        "normalizedTraceSquared": "0/29",
+        "finitePhase": true,
+        "period": 4
+      },
+      {
+        "p": 31,
+        "A": -1,
+        "B": 0,
+        "N": 32,
+        "a": 0,
+        "normalizedTraceSquared": "0/31",
+        "finitePhase": true,
+        "period": 4
+      },
+      {
+        "p": 31,
+        "A": 0,
+        "B": 1,
+        "N": 36,
+        "a": -4,
+        "normalizedTraceSquared": "16/31",
+        "finitePhase": false,
+        "period": null
+      }
+    ],
+    "phaseZeroCount": 10
+  },
+  "navier": [
+    {
+      "k": 1,
+      "initialMeanSquare": 0.5,
+      "initialMeanGradientSquare": 0.5,
+      "meanSquareAtT1": 0.06766764161830635
+    },
+    {
+      "k": 2,
+      "initialMeanSquare": 0.5,
+      "initialMeanGradientSquare": 2,
+      "meanSquareAtT1": 0.00016773131395125593
+    },
+    {
+      "k": 5,
+      "initialMeanSquare": 0.5,
+      "initialMeanGradientSquare": 12.5,
+      "meanSquareAtT1": 9.643749239819589e-23
+    },
+    {
+      "k": 10,
+      "initialMeanSquare": 0.5,
+      "initialMeanGradientSquare": 50,
+      "meanSquareAtT1": 6.919482633683688e-88
+    }
+  ],
+  "yang": [
+    {
+      "N": 5,
+      "gap": 1.381966011250105,
+      "scaled": 34.54915028125263
+    },
+    {
+      "N": 10,
+      "gap": 0.3819660112501051,
+      "scaled": 38.19660112501051
+    },
+    {
+      "N": 24,
+      "gap": 0.0681483474218634,
+      "scaled": 39.25344811499332
+    },
+    {
+      "N": 48,
+      "gap": 0.017110277252379177,
+      "scaled": 39.422078789481624
+    },
+    {
+      "N": 72,
+      "gap": 0.007610603816508936,
+      "scaled": 39.45337018478232
+    },
+    {
+      "N": 144,
+      "gap": 0.0019035568362844749,
+      "scaled": 39.47215455719487
+    }
+  ],
+  "poincare": [
+    {
+      "space": "cycle C5",
+      "V": 5,
+      "E": 5,
+      "F": 0,
+      "H1Rank": 1,
+      "euler": 0
+    },
+    {
+      "space": "filled disk with C5 boundary",
+      "V": 5,
+      "E": 5,
+      "F": 1,
+      "H1Rank": 0,
+      "euler": 1
+    }
+  ],
+  "hodge": {
+    "projectiveSpace": "H*(CP^n,Q)=Q[h]/(h^{n+1}); powers h^k are represented by intersections of k hyperplanes",
+    "method": "known cohomology theorem, no numerical test claimed"
+  }
+}
