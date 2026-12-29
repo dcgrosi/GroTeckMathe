@@ -207,20 +207,20 @@ Das Wissenschaftskreuznetz dokumentiert 27 Fachknoten, 351 Fachpaare und 31 offe
 | 24.12.2026, dokumentierter Bestand | GroCode-Anschlussprobe | 196/196; laut bestehendem Prüfbericht, nicht in diesem Arbeitsgang neu ausgeführt |
 | 29.12.2026, Lauf 52423076953 | synthetische Modulwerkstatt | 23/23 in den sichtbaren Laufprotokollen; Gesamtstatus damals nicht separat abschließend geprüft |
 | 29.12.2026, Lauf 52424518247 | Konditionalsatz, Modulplaner, Suchkern und Chemie-Anschlussprobe | Werkstatt-Prüfschritt erfolgreich; Gesamtworkflow **failure**, weil der zusätzliche Checkout des separaten LunaApp-Repositories scheiterte; Luna-Probe wurde übersprungen |
-| 29.12.2026 | Korrektur Workflow-Grenze | LunaApp-Checkout aus dem GroTeckMathe-Workflow entfernt; Luna bleibt in seinem eigenen Repository und Workflow separat zu prüfen |
+| 29.12.2026, Lauf 52424813407 | korrigierter GroTeckMathe-Gesamtworkflow | **success**; Konditionalsatz, 15/15 Modulplaner, 8/8 Suchkern, 8/8 Chemie-Anschlussprobe und vollständiger synthetischer Werkstattlauf erfolgreich |
+| 29.12.2026, Lauf 52418068017 | separater LunaApp-Workflow | **success**; Formelbericht, Syntax, Launcher, Modulkern, Kugelweg, HTTP und Werkstatt erfolgreich |
+| 29.12.2026 | Korrektur Workflow-Grenze | LunaApp-Checkout aus dem GroTeckMathe-Workflow entfernt; beide Repositories prüfen nun in ihrem eigenen Workflow |
 
 **Wichtig:** Der Gesamtworkflow 52424518247 ist nicht als bestanden zu führen. Die drei Werkstattprüfungen liefen vor dem fehlgeschlagenen LunaApp-Checkout erfolgreich durch. Der Workflow wurde anschließend korrigiert, damit fremde Repository-Berechtigungen nicht den GroTeckMathe-Prüflauf blockieren.
 
 ## 9. Noch offene Prüfaufgaben
 
-1. Korrigierten GroTeckMathe-Workflow erneut ausführen und Gesamtstatus kontrollieren.
-2. LunaApp ausschließlich über den eigenen Workflow prüfen.
-3. Original-Paarregister der 351 Fachpaare aus dem Außenlager heranziehen; nur konkrete, quellenbelegte Beziehungen einzeln übernehmen.
-4. Für Mathematik ↔ Physik einen einzelnen, eng formulierten Bezug mit Quelle und Gegenprobe wählen.
-5. Biologie ↔ Elektrotechnik als offene Vergleichsfrage bearbeiten, nicht vorzeitig bestätigen.
-6. BeziehungsSuchkern um Richtung, Typ, Bedingung und Geltungsbereich erweitern – erst nach eigenem Schemaentwurf und Gegenproben; bestehende Daten bleiben lesbar.
-7. Bereichsfreigabe (privat/Arbeit/öffentlich) getrennt von fachlicher Gültigkeit prüfen.
-8. Jede neu bestätigte Beziehung bekommt eine positive und mindestens eine negative Gegenprobe.
+1. Original-Paarregister der 351 Fachpaare aus dem Außenlager heranziehen; nur konkrete, quellenbelegte Beziehungen einzeln übernehmen.
+2. Für Mathematik ↔ Physik einen einzelnen, eng formulierten Bezug mit Quelle und Gegenprobe wählen.
+3. Biologie ↔ Elektrotechnik als offene Vergleichsfrage bearbeiten, nicht vorzeitig bestätigen.
+4. BeziehungsSuchkern um Richtung, Typ, Bedingung und Geltungsbereich erweitern – erst nach eigenem Schemaentwurf und Gegenproben; bestehende Daten bleiben lesbar.
+5. Bereichsfreigabe (privat/Arbeit/öffentlich) getrennt von fachlicher Gültigkeit prüfen.
+6. Jede neu bestätigte Beziehung bekommt eine positive und mindestens eine negative Gegenprobe.
 
 ## 10. Erhaltungsregel
 
