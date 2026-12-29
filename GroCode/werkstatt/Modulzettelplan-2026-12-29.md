@@ -3,7 +3,7 @@
 **Stand:** 29.12.2026  
 **Ablage:** `GroCode/werkstatt/Modulzettelplan-2026-12-29.md`  
 **Projektwurzel und fachliche Verantwortung:** Dennis C. Großer  
-**Arbeitsstand:** Bestandsabgleich auf Grundlage bereits ausgeführter und dokumentierter Werkstattprüfungen vom 24.12.2026. Für diesen Modulzettelplan wurden keine Quellmodule verändert. Die neu angelegten Gegenproben `ModulModul-Pruefung.py` und `Suchkern-Pruefung.py` sind davon getrennte zusätzliche Prüfdateien; ihre Ausführung ist noch nicht belegt.
+**Arbeitsstand:** Bestandsabgleich auf Grundlage bereits ausgeführter und dokumentierter Werkstattprüfungen vom 24.12.2026. Für diesen Modulzettelplan wurden keine Quellmodule verändert. Die neu angelegten Gegenproben `ModulModul-Pruefung.py` und `Suchkern-Pruefung.py` wurden am 29.12.2026 separat ausgeführt; beide Ergebnisse sind unten protokolliert.
 
 ## Ergänzender Prüflauf – 29.12.2026
 
@@ -258,7 +258,7 @@ Das ist eine Rollen-Skizze aus den gelesenen Dateien. Es ist **kein neu ausgefü
 | Freigabe | **Dokumentation freigegeben:** Keine Module ausgeführt, keine Daten importiert, keine Lerngewichte verändert. |
 | Eindeutigkeit | **Teilweise:** Herkunft und Rollen sind benannt; Laufzeitumgebungen und Versionsstände müssen bei der nächsten Runde weiter getrennt werden. |
 
-**Nächster kleinster Schritt:** Die vier Modulzettel mit konkreten Testfällen ergänzen und anschließend nur den Planungsweg zwischen Suchwahl, Luna-Modulkern und Durchlass als synthetischen Test prüfen. Winzling bleibt dabei zunächst schlafend.
+**Nächster kleinster Schritt:** Den vollständigen synthetischen Werkstattlauf (`python3 werkstatt.py`) zusätzlich in CI ausführen. Luna v4 bleibt ein separater Prüflauf. Winzling wird im Werkstattlauf ausschließlich mit synthetischer, ausdrücklich simuliert freigegebener Testspur geweckt; keine echten Texte und keine Gewichte werden gespeichert.
 
 
 ## Gegenprüfung der vorhandenen Modul-Modul-Methode
