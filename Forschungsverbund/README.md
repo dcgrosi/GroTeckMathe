@@ -221,3 +221,7 @@ GT-MAT-M07 | GroTeck Hausmeisterservice · KiBi Spezial | Dennis C. Großer | Ge
 ## Herkunft und Stand
 
 Dennis Christian Großer · [ORCID 0009-0001-0727-9505](https://orcid.org/0009-0001-0727-9505) · [GroTeck Hausmeisterservice](https://groteck.de/) / KiBi Spezial. Die 398 Deklarationen sind ein fixierter öffentlicher Ausgangsbestand, die neun zusätzlichen Deklarationen sind gesondert. Bekannte mathematische Grundlagen, eigene Modellierung, geprüfte Formulierungen und offene Fragen bleiben unterschieden. Keine Behauptung neuer allgemeiner Sätze oder einer Lösung offener Millennium-Probleme; keine private Modulwerkstatt, Betriebsdaten oder produktive KI-/Netzimplementierung enthalten.
+
+
+## Ergänzung 30.12.2026 · GT-MILL-PRUEFSATZ-3012
+[Sieben Übersetzungen, fünf Bedingungen und Original-Prüfsätze](Millennium-Pruefsatzverbund.md): genaue lineare Darstellbarkeitsbrücke mit mathematischem Beweis und 20.195/20.195 endlichen Gegenproben; keine eigene allgemeine Millennium-Lösung. Freigegeben durch Dennis Christian Großer, ORCID 0009-0001-0727-9505.
