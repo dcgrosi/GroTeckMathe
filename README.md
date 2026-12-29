@@ -165,3 +165,16 @@ Dennis C. Großer – ORCID iD: [0009-0001-0727-9505](https://orcid.org/0009-000
 `main` enthält jetzt 23 nachverfolgte Lean-Dateien: 21 im Hauptordner und zwei in `GroTeckRaetsel/`. Der erfolgreiche [Lean-Lauf #74](https://github.com/dcgrosi/GroTeckMathe/actions/runs/52408045780) hat alle 23 Dateien mit Lean 4.37.1 geprüft. Die zentrale Axiomenkontrolle bleibt bei 172 Abfragen (66 ohne Axiome, 106 mit Lean-Standardaxiomen). Die Gesamtzahl der theorem-/lemma-Deklarationen wurde für diesen neueren Bestand noch nicht neu gezählt. Der Lauf meldete 26 veraltete `if_neg`-Verwendungen; deren rein namensbezogene Ersetzung durch `ite_eq_right` wird separat vorgeschlagen.
 
 29.12.2026	Aktueller Lean-Bestand und Lauf #74 nachgetragen; ältere Zählung als Stichtag markiert	ChatGPT	GroTeckMathe	README
+
+
+## GroUniversalformel – veröffentlichter Forschungsbericht
+
+29.12.2026	GroUniversalformel – veröffentlichter Forschungsbericht	Navi	GroTeckMathe	Publikationsverweis
+
+**Dennis Christian Großer** · [ORCID 0009-0001-0727-9505](https://orcid.org/0009-0001-0727-9505)
+
+[GroUniversalformel – Ein modularer Arbeitsrahmen für zulässige Berechnungen, Erhaltung und endliche Minimierung](https://doi.org/10.5281/zenodo.25754389) (Zenodo, 29.12.2026, Bericht, CC BY 4.0). DOI: `10.5281/zenodo.25754389`.
+
+Der Bericht dokumentiert C = F(A,B), endliche Minimalität, explizite Rückwege und Mengenerhaltung mit abgegrenzten Beweisen. Neuere Lean-Formulierungen sind noch nicht formal kompiliert. Keine universelle Formelauswahl, keine Lösung eines Millenniumsproblems und keine externe Begutachtung behauptet. Codebezug: [fixierter Stand 115b8dd](https://github.com/dcgrosi/GroTeckMathe/tree/115b8dd2f06828415e511590d5a5a03e6f67a71f). Betrieblicher Ursprung: [GroTeck Hausmeisterservice](https://groteck.de/) / KiBi Spezial.
+
+29.12.2026	GroUniversalformel – veröffentlichter Forschungsbericht	Navi	GroTeckMathe	Publikationsverweis
