@@ -13,6 +13,9 @@ Der am **01.09.2026** gegründete [GroTeck Hausmeisterservice](https://groteck.d
 Autor: Dennis C. Großer
 Persönliche Forscherkennung: [ORCID 0009-0001-0727-9505](https://orcid.org/0009-0001-0727-9505)
 
+![GroTeck – GroTeckMathe](GroTeck-Vorschau.png)
+
+
 Forschungsstand: 28. Dezember 2026
 
 **Lean-Bestand (Stichtag 28.12.2026):** 339 theorem/lemma-Deklarationen in 19 Lean-Dateien (rohe Zählung aller Deklarationen), davon 172 im zentralen Verbund GroRaetselVerbund geprüft (kein `sorry`). Siehe [Lean-Bestand-2026-12-28.md](Lean-Bestand-2026-12-28.md).
