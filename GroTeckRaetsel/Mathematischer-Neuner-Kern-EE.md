@@ -1,0 +1,5 @@
+# GroTeck | GT-2912-EE | Mathematischer Neuner-Kern | 29.12.2026
+
+Verbund AA–DD: Paar-Eindeutigkeit, Rückweg, Hinreichendheit, Paritätsprüfung im Ganzzahlmodell, rekursive Verschachtelung, Neuner-Korrektur Dennis. D(x)=1+((x-1) mod 9). T(a,b)=(D(a+b),D(b-a)); I(s,u)=(D(5(s-u)),D(5(s+u))). 2*5=1 mod9. Bijektion auf {1,...,9}² und durch Komposition auf 2^n Werte. DD Reihenfolge für vier Werte: (9,8,4,2). Neue rekursive Blockanordnung EE gruppiert alle Summen vor Differenzen, ergibt (9,4,8,2), nur Permutation, nicht Änderung des DD-Originals. Explizite Anordnung für Rückweg erforderlich. Tatsächlicher Test EE: je 100 deterministische Testvektoren für Ebenen 1 bis 10, 1000 Rundläufe, 0 Fehler; Vektoren nicht zwingend verschieden. DD vollständig 6561 Fälle. BB 160801, CC 390625, AA 8405 Vergleiche, unterschiedliche Prüfrahmen nicht addieren. Keine Kompression oder Lösung eines Millenniumproblems. Mathematisch verwandt mit Walsh-Hadamard-Transformation modulo 9. Poincaré Kontrollfall; Fachbrücken offen. Lean-Gesamtprüfung offen. Originale unverändert.
+
+29.12.2026 | GT-2912-EE | GroTeck
