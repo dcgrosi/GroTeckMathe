@@ -4,6 +4,10 @@ GroTeck Hausmeisterservice · GroWissen · 29.12.2026 · Register und Gegenprobe
 
 **GroTeck Hausmeisterservice ist das Oberunternehmen und der Ursprung aller GroTeck-Projekte.** Aus dem Bedarf im eigenen Betrieb entstand der interne Entwicklungsauftrag an GroTeck KiBi Spezial. GroWissen ist das daraus hervorgegangene Forschungsprojekt.
 
+[GroTeck Hausmeisterservice](https://groteck.de/) · [Festpreise](https://groteck.de/#preise) · [Leistungspakete](https://groteck.de/#objektbetreuung)
+
+[Prüfung 05 · Welche Leistungen sind von einem Fehler betroffen?](Fehlerumfang.md)
+
 [Prüfung 04 · Zwei Auswahlmodule im Hausmeisterservice](Modulprobe.md)
 
 [Prüfung 03 · Sieben Fehlerfälle und zwei zulässige Umordnungen](Selbstpruefung.md) · Für die vollständige Prüfung inklusive Zeilenzuordnung `python3 Selbstpruefung.py` ausführen.
