@@ -324,3 +324,42 @@ Die wiederholbare Prüfroutine liegt als `Suchkern-Pruefung.py` in der Werkstatt
 **M – Einordnung:** Als schneller, nachvollziehbarer Fundstellen-Sucher ist die Methode gut geeignet. Sie behauptet nicht, Bedeutung zu verstehen. Die Bezeichnung `Sinn (Texttreffer)` sollte genau so verstanden werden: ein Treffer in Beschreibung/Herkunft/Rückbezug, kein semantisches Verstehen.
 
 **O – Offen:** Synonyme, Umschreibungen, Schreibfehler, Gewichtung nach Relevanz und fachliche Beziehungen zwischen Treffern werden nicht erkannt. Das ist eine klare Funktionsgrenze, nicht automatisch ein Fehler. Für die erste Modulwerkstatt reicht die einfache Suche, sofern ihre Treffer als Texttreffer gekennzeichnet bleiben.
+
+
+## Anschlussprobe Beziehungsnetzwerk: Mathematik und Chemie – 29.12.2026
+
+**Zweck:** Einen fachlich belegten Querbezug zwischen zwei getrennten Wissensgebieten anlegen und mit dem vorhandenen BeziehungsSuchkern abfragen. Die Probe verwendet ausschließlich synthetische Knoten in einer temporären SQLite-Datei. Der DenKi-/Luna-Originalspeicher wird nicht geöffnet oder verändert.
+
+### Beziehung
+
+- **Knoten A:** `MATHEMATIK` – quantitative Methoden und Modelle.
+- **Knoten B:** `CHEMIE` – Stoffe, Reaktionen und ihre Eigenschaften.
+- **Beziehungsobjekt:** `REL-MAT-CHEM-STOICHIOMETRIE`.
+- **Fachliche Aussage:** Mathematik wird in der Chemie unter anderem für quantitative Modelle, Stoffmengenverhältnisse (Stöchiometrie), Datenauswertung und Vorhersagen eingesetzt.
+- **Status:** `bestätigt` für genau diese eng begrenzte Aussage, gestützt durch die unten genannten Fachquellen. Daraus folgt keine Gleichsetzung der Disziplinen und keine Bestätigung beliebiger weiterer Beziehungen.
+- **Rückbezug / Navigation:** Der Suchkern kann die Verbindung in beide Richtungen durchlaufen. Der Rückweg ist eine Navigationsmöglichkeit im Netzwerk; er kehrt die fachliche Aussage nicht um und behauptet nicht, Chemie sei eine Unterart der Mathematik.
+
+### Quellen
+
+1. Royal Society of Chemistry, *Answering the Big Questions: our chemistry curriculum in detail* (Mathematik, quantitative Beziehungen, Daten und Vorhersagen als Teil der Chemie):  
+   https://www.rsc.org/getContentAsset/0896fa7e-877d-46a4-98e5-4a97719a2c96/f4c91d86-ac3e-4675-bdf3-f8325ded9710/Answering-the-Big-Questions-our-chemistry-curriculum-in-detail.pdf
+2. OpenStax, *Chemistry 2e – 4.3 Reaction Stoichiometry* (ausgeglichene Reaktionsgleichungen und quantitative Beziehungen zwischen Edukten und Produkten):  
+   https://openstax.org/books/chemistry/pages/4-3-reaction-stoichiometry
+
+### Prüflauf
+
+Prüfdatei: [`Beziehungsnetzwerk-Chemie-Anschlussprobe.py`](Beziehungsnetzwerk-Chemie-Anschlussprobe.py)
+
+Die Gegenprobe prüft:
+- Gemeinsame Wurzel ist noch kein fachlicher Zusammenhang.
+- Ein neuer Querbezug kann als Kandidat vorgeschlagen werden.
+- Nach Eintrag ist ein fachlicher Weg über das Beziehungsobjekt vorhanden.
+- Die Navigation ist in Gegenrichtung möglich, ohne die fachliche Aussage umzukehren.
+- Quelle und Status bleiben am Beziehungsobjekt erhalten.
+- Der Zusammenhang ist über seinen Inhalt auffindbar.
+- Derselbe Querbezug wird nicht doppelt vorgeschlagen.
+- Alle synthetischen Objekte bleiben über die Wurzel erreichbar.
+
+**O – Grenze:** Der Test prüft die gespeicherte Verbindung und die Suchkern-Navigation, nicht den produktiven Import in DenKi. Die bestehende Datenstruktur modelliert die Kante für die Wegsuche ungerichtet; fachliche Richtung wird derzeit nur in Text und Rückbezug beschrieben. Für gerichtete Beziehungen braucht es später ein eigenes Richtungsfeld oder einen expliziten Beziehungstyp.
+
+**Erhaltungsregel:** Keine Originalmodule geändert, kein echter Speicher importiert, keine persönlichen Daten verwendet. Die Probe ist ein neuer, separater Werkstattzettel.
