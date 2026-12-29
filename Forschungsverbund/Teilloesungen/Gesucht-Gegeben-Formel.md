@@ -1,0 +1,63 @@
+29.12.2026	GT-RAETSEL-GGF-2912	Navi	GroTeck Hausmeisterservice / KiBi Spezial	Öffentliche mathematische Teiluntersuchung
+# Gesucht – Gegeben – Formel: erst die Aufgabe verstehen
+
+Dennis Christian Großer  
+ORCID [0009-0001-0727-9505](https://orcid.org/0009-0001-0727-9505)
+
+Dennis' Korrekturen 23:27–23:32 MEZ: Nicht alle Ringpositionen ausrechnen, wenn nur die Neun gesucht wird. Vorher klären, nach welchen Zahlen überhaupt gesucht wird. „Fünfte Klasse“: Gegebenes und Gesuchtes vor der Formel. Die [bereits dokumentierte Universalformel](https://github.com/dcgrosi/GroTeckMathe/blob/main/Millennium/Universalformel.md) enthält dieses Prinzip. Kein neuer Grundsatz beansprucht; konkrete Korrektur seines Einsatzes. Erst Ziel und Quantor, Definitionsbereich, gegebene Werte und zulässige Bedingungen. Dann die kleinste ausreichende mathematische Funktion. Kein Durchrechnen eines größeren Modells, wenn direkte Herleitung ausreicht. Eindeutigkeit und Unendlichkeit sind getrennte Fragen; ein Beispiel ist kein allgemeiner Beweis.
+
+## Alle 27 Originalkarten nachgelesen
+Die folgende Redaktion trennt die Originalanforderung von konkreten Teilfragen. Die sechs offenen Millennium-Probleme und die allgemeine ABC-, Collatz-, Goldbach- und Zwillingsfrage werden nicht als eigene Lösungen ausgegeben.
+
+| Karte | Gegeben (Schranken/Zahlenbereich) | Gesucht | Formel bzw. Bedingung | Ergebnis / Grenze |
+|---|---|---|---|---|
+| [M01](https://github.com/dcgrosi/GroTeckMathe/blob/main/GroTeckRaetsel/M01/README.md) | Entscheidungsprobleme über endlichen Zeichenketten, polynomielle Zeit; P⊆NP | Gilt P=NP für alle Eingabelängen? | Algorithmus und Laufzeitbeweis bzw. Trennung | Offen; Sudoku-Einzelbeispiel nicht ausreichend |
+| [M02](https://github.com/dcgrosi/GroTeckMathe/blob/main/GroTeckRaetsel/M02/README.md) | s∈ℂ, nichttriviale Nullstellen ζ(s)=0 | Für alle diese s: Re(s)=1/2? | ζ(s) und analytische Abschätzungen; nicht endliche Stichprobe | Offen |
+| [M03](https://github.com/dcgrosi/GroTeckMathe/blob/main/GroTeckRaetsel/M03/README.md) | 3D inkompressible Navier–Stokes, zulässige glatte Anfangsdaten; reelle Felder | Globale glatte Lösung oder zulässiger Gegenfall | ∂ₜu+(u·∇)u=−∇p+νΔu+f; div u=0 (genaue Originalbedingungen nötig) | Offen |
+| [M04](https://github.com/dcgrosi/GroTeckMathe/blob/main/GroTeckRaetsel/M04/README.md) | glatte projektive komplexe Varietät; rationale Hodge-Klassen | Darstellung jeder solchen Klasse durch rationale Linearkombination algebraischer Zyklen | Kohomologie und Zyklenabbildung | Offen |
+| [M05](https://github.com/dcgrosi/GroTeckMathe/blob/main/GroTeckRaetsel/M05/README.md) | elliptische Kurve E/ℚ und L(E,s) | Gleichheit von rationalem Rang und Nullstellenordnung bei s=1 | rank E(ℚ)=ordₛ₌₁ L(E,s), beide Ungleichungen | Keine eigene allgemeine Lösung |
+| [M06](https://github.com/dcgrosi/GroTeckMathe/blob/main/GroTeckRaetsel/M06/README.md) | vierdimensionale quantisierte Yang–Mills-Theorie, kompakte einfache Eichgruppe | Existenz und positive Massenlücke | Originalaxiome, Spektrum und Δ>0; keine bloße diskrete Rechnung | Offen |
+| [M-K01](https://github.com/dcgrosi/GroTeckMathe/blob/main/GroTeckRaetsel/M-K01/README.md) | geschlossene einfach zusammenhängende 3-Mannigfaltigkeit | Homöomorphie zur 3-Sphäre | Perelmans externer Beweis, nicht selbst neu herleiten | Extern gelöst |
+| [R-01](https://github.com/dcgrosi/GroTeckMathe/blob/main/GroTeckRaetsel/R-01/README.md) | endliche, disjunkte einzeln gezählte Mengen A,B | Zählwert von A∪B und allgemeine Additivität | \|A∪B\|=\|A\|+\|B\| bei Disjunktheit; mit Überschneidung −\|A∩B\| | Teilantwort; ohne Zählannahme f(A)=\|A\|² Gegenmodell |
+| [R-02](https://github.com/dcgrosi/GroTeckMathe/blob/main/GroTeckRaetsel/R-02/README.md) | n∈ℕ, n≥3; für Teilfrage zusätzlich 2cos(π/n)=φ | Welches n erfüllt Zusatzgleichung? Folgt geometrische Form ohne Vorgabe? | φ=(1+√5)/2; 2cos(π/5)=φ | n=5 bedingt eindeutig; Geometrie ohne Vorgabe offen |
+| [R-03](https://github.com/dcgrosi/GroTeckMathe/blob/main/GroTeckRaetsel/R-03/README.md) | a,b∈ℤ, a<b; Zwischenstellen | Mitte, Spiegelung, Beispiel 3/5 | x=(a+b)/2, Spiegel a+b−x; ganzzahlige Mitte nur bei geradem a+b und innen | Beispiel 4; allgemeine Lernregel offen |
+| [R-04](https://github.com/dcgrosi/GroTeckMathe/blob/main/GroTeckRaetsel/R-04/README.md) | Abbildung H:X→Y, Ziel Q; Definitionsbereich explizit | Wann ist Urbild oder Zielfrage eindeutig? | H(x)=H(y)⇒Q(x)=Q(y); für vollständiges x Injektivität | Kriterium bewiesen; Anwendung je Eingabe |
+| [R-05](https://github.com/dcgrosi/GroTeckMathe/blob/main/GroTeckRaetsel/R-05/README.md) | acht Positionen, gegebene T,S Permutationen; Kosten t,s≥0 | Rückweg mit geringsten Kosten | min(5t,t+2s), TTTTT oder STS, bei Gleichstand beide; Modellbedingungen | Teilfrage bereits formal bewiesen |
+| [R-06](https://github.com/dcgrosi/GroTeckMathe/blob/main/GroTeckRaetsel/R-06/README.md) | Ringfolgen/Kopplungsregeln, diskrete Positionen | Räumliche Form und Lernwirkung | Geometrie erfordert Einbettung/Koordinaten; gleiche diskrete Folge erlaubt mehrere Einbettungen | Ohne zusätzliche Daten keine eindeutige Form; Wirkung offen |
+| [R-07](https://github.com/dcgrosi/GroTeckMathe/blob/main/GroTeckRaetsel/R-07/README.md) | positive ganze Kettenwerte a,b; Primzahl-/ABC-Bezug | Welche Zahlbeziehung gilt allgemein? | ggT(b,a+b)=ggT(a,b) | ggT-Invarianz; keine ABC-Lösung |
+| [R-08](https://github.com/dcgrosi/GroTeckMathe/blob/main/GroTeckRaetsel/R-08/README.md) | Definitionen 2 Unterschied,3 Bezug,4 Änderung,5 Ordnung | Bedeutung weiterer Zahlenpositionen | Keine Rechnung, Originaldefinition nötig | 2–5 dokumentiert; übrige nicht erfunden |
+| [U01](https://github.com/dcgrosi/GroTeckMathe/blob/main/GroTeckRaetsel/U01/README.md) | H:X→Y und Q:X→Z | Reicht H zur Beantwortung von Q? | Q=g∘H auf H(X) ↔ Q konstant auf jeder Faser | Kriterium bewiesen; Minimalwahl je Aufgabe |
+| [U02](https://github.com/dcgrosi/GroTeckMathe/blob/main/GroTeckRaetsel/U02/README.md) | wie R-01; normierte additive Zählung | Welche Voraussetzung liefert Addition? | v(∅)=0, v(neues Element)=v(alt)+1 | R-01 Zusammenhang; keine doppelte Entdeckung |
+| [U03](https://github.com/dcgrosi/GroTeckMathe/blob/main/GroTeckRaetsel/U03/README.md) | z.B. S,D∈ℤ und A,B∈ℤ/ℕ₀/ℚ; Zielraum angegeben | Wie viele Urbilder? | A=(S+D)/2, B=(S−D)/2; Integrität/Positivität je Raum | S=10,D=3 keine ganzzahlige, aber rationale Lösung |
+| [U04](https://github.com/dcgrosi/GroTeckMathe/blob/main/GroTeckRaetsel/U04/README.md) | endliche Graphen G,H; Relationstyp fest | Isomorphie bzw. Struktur- und Bedeutungsidentität | Bijektion f mit R(x,y)⇔S(f(x),f(y)); Komponenten als Gegenkriterium | C6 vs zwei C3 nicht isomorph, Fachsemantik offen |
+| [ABC-Vermutung](https://github.com/dcgrosi/GroTeckMathe/blob/main/Millennium/ABC-Vermutung.md) | a,b,c∈ℕ₊, a+b=c, ggT(a,b)=1, ε>0 | Nur endlich viele Ausnahme-Tripel c>rad(abc)^(1+ε)? | rad=Produkt verschiedener Primfaktoren | Offen, Beispiele und ggT-Satz nicht ausreichend |
+| [Collatz-Vermutung](https://github.com/dcgrosi/GroTeckMathe/blob/main/Millennium/Collatz-Vermutung.md) | n∈ℕ₊ | Erreicht jedes n irgendwann 1? | T(n)=n/2 gerade, sonst 3n+1; direkte Urbilder 2n und (n−1)/3 falls n≡4 (mod6) | Direkter Rückschritt berechnet; allgemeine Erreichbarkeit offen |
+| [Goldbach-Vermutung](https://github.com/dcgrosi/GroTeckMathe/blob/main/Millennium/Goldbach-Vermutung.md) | N∈ℕ gerade ≥4; p,q prim | Für jedes N mindestens ein Paar? Teilfrage: Paar mit kleinster Lücke | m=N/2, p=m−d,q=m+d; Parität und mod3 filtern d modulo6, 2/3 separat | Beispielfälle exakt gelöst; allgemeine Existenz offen |
+| [GroNeunRaetsel](https://github.com/dcgrosi/GroTeckMathe/blob/main/Millennium/GroNeunRaetsel.md) | Anzeige n mod26; Zielfrage n mod9 auf unbeschränkten ganzen Zahlen | Bestimmt mod26 den mod9-Rest? | 26≡8 mod9; n und n+26 haben gleichen mod26-Rest, verschiedene mod9-Reste | Nein, direktes Gegenbeispiel; keine Sicherheitsgarantie |
+| [GroNeunerachse](https://github.com/dcgrosi/GroTeckMathe/blob/main/Millennium/GroNeunerachse.md) | 24 gegebene Ringwerte; gleichmäßiger Kreis nur für geometrischen Teil | Gegenüberpositionen der beiden Neunen | 22−10=12=24/2; Winkel nur bei Kreisannahme | Gegenüberlage im Index, räumliche Schließung offen |
+| [Primzahlzwillinge](https://github.com/dcgrosi/GroTeckMathe/blob/main/Millennium/Primzahlzwillinge.md) | p,p+2 prim; p>3 (3,5 gesondert) | Unendlich viele Paare? Teilfrage: Mitte | p≡5 mod6 ⇒ p+1≡0 mod6 | Mitte bewiesen; unendliche Anzahl offen |
+| [Schattenketten-Positionsformel](https://github.com/dcgrosi/GroTeckMathe/blob/main/Millennium/Schattenketten-Positionsformel.md) | a₁=2,a₂=3, aₙ₊₂=aₙ₊₁+aₙ; exakte kanonische Schattenzerlegung, k und b | absolute Position n | n=2k−1 bei b=1, n=2k bei b=2; Endquersumme allein reicht nicht | Im vorhandenen Modell bewiesener Rückweg |
+| [GroSudoku](https://github.com/dcgrosi/GroTeckMathe/blob/main/Millennium/GroSudoku.md) | festes 9×9-Gitter, 26 Vorgaben; Ziffern1..9, 27 Gruppen | zulässige vollständige Lösung und ggf. Eindeutigkeit | Reihe ∩ Spalte ∩ Block; getrennte Vollständigkeits-/Eindeutigkeitsprüfung | Original bereits eindeutig gelöst; P vs NP bleibt offen |
+
+## Rechenproben – erst Ziel, dann minimaler Rechenweg
+
+### Ringgröße und Endquersumme
+Gegeben L_j=24·3^j, j∈ℕ₀. Gesucht D(L_j), nicht Position oder exakte Ringgröße. Formel: 24≡6 mod9, 24·3=72≡0 mod9; Multiplikation mit weiteren Dreien erhält Teilbarkeit durch 9. Also D=6 bei j=0, D=9 für alle j≥1. Kein einziger Umlauf muss enumeriert werden. Vier kleine Kontrollwerte stimmen. Gilt unter der gegebenen Ringgrößenformel; beweist diese nicht neu.
+
+### Zahlenbereich entscheidet die Antwort (U03)
+Gegeben Summe 10 und gerichtete Differenz 3. Gesucht A,B. A=(10+3)/2=13/2, B=(10−3)/2=7/2. Über ℚ eindeutig, über ℤ keine Lösung. Bei Summe 3/Differenz 5 über ℤ (4,−1), über ℕ₀ keine Lösung. Fünf direkte Fälle geprüft. Keine Suche.
+
+### R-02 – Fünfeck: bedingte Winkelgleichung
+Gegeben n∈ℕ, n≥3, Zusatzgleichung 2cos(π/n)=φ. Gesucht n. Setze θ=π/5 und x=2cosθ. Wegen 3θ=π−2θ gilt cos3θ=−cos2θ. Mit den Doppel- und Dreifachwinkelformeln folgt x³+x²−3x−2=(x+2)(x²−x−1)=0. Da x>0, x=φ. Die Funktion n↦2cos(π/n) ist für n≥3 streng wachsend; deshalb n=5 eindeutig. **Diese bedingte Teilfrage ist gelöst; die erforderliche geometrische Gleichung bzw. regelmäßige Anordnung folgt dadurch nicht aus U-B-U oder der Fibonacci-Rekursion.** Rechenpunkt als Kontrolle, keine numerische Winkelsuche oder neue Lean-Prüfung.
+
+### Goldbach: symmetrischer Rückweg mit Restfilter
+Gegeben gerade Zahl N≥4, Primzahlen p,q. Gesucht im Teilproblem ein gültiges Paar mit kleinstem Abstand. Setze m=N/2, p=m−d, q=m+d, d≥0 ganz. Für p,q>3 müssen beide ungerade und nicht durch 3 teilbar sein. Daher d,m entgegengesetzte Parität; falls m≡0 mod3, d≠0 mod3; sonst d≡0 mod3. Daraus eine oder zwei Restklassen von d modulo6. Nur diese Kandidaten direkt in Sechserschritten durchlaufen, Primzahltest bleibt erforderlich; p=2,3 separat. Bei N=100: m=50, d≡3 mod6. Erster zulässiger Kandidat d=3 liefert 47+53, minimaler Abstand 6. Bei 44: erster Kandidat 19+25 scheitert, zweiter 13+31 gelingt. Sieben Eingaben gegengeprüft, vollständige Existenz für alle geraden Zahlen weiterhin offen. Bekannte modulare Siebtechnik im Rahmen des Nutzerprinzips; keine Neuheit behauptet.
+
+### Collatz: unmittelbarer Rückweg statt Wegsuche
+Gegeben Zielwert n≥1, gesuchte unmittelbare Urbilder. Gerader Vorgänger 2n immer; ungerader Vorgänger (n−1)/3 genau wenn n≡4 mod6. Bei n=10: 20 und 3. Bei n=20: nur 40. Exakte Gleichung und Parität, fünf Fälle zur Kontrolle. Keine Aussage, dass alle positiven Startwerte die 1 erreichen.
+
+[Rechenprogramm](gesucht-gegeben-formel.mjs) · [tatsächliche Ausgabe](Gesucht-Gegeben-Formel-Ergebnisse.json). JS-Ausführung erfolgreich (vier Ringwerte, fünf Zahlenraumfälle, sieben Goldbach-Einzellösungen, fünf Collatz-Rückschritte, eine bedingte Kosinus-Kontrolle). Keine großflächige Suche, keine erneute formale Lean-Ausführung. Zusätzliche Gegenprobe in Goldbach getrennt und nur für die gewählten kleinen Eingaben; sie gehört nicht zum Lösungsweg. Bestehende [Treffpunktprobe](Blitz-Treffpunkt.md) bleibt für *exakte Position* sachlich richtig; für Endquersumme bedarf es ihrer nicht.
+
+29.12.2026	GT-RAETSEL-GGF-2912	Navi	GroTeck Hausmeisterservice / KiBi Spezial	27 Karten gelesen; fünf kleine bedingte Rechenanschlüsse; öffentlich freigegebene Teillösung
+
+30.12.2026 · Freigegeben durch Dennis Christian Großer · ORCID 0009-0001-0727-9505 · [Öffentliches Teillösungsregister](README.md). Bekannte Mathematik, Modellbeweis und unabhängige Anerkennung bleiben getrennt.
