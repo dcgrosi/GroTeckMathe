@@ -6,6 +6,7 @@ on:
       - "GroCode/**/*.gro"
       - "GroCode/grocode-interpreter-2026-12-09.py"
       - "GroCode/werkstatt/ModulModul-Pruefung.py"
+      - "GroCode/werkstatt/Gleichwertige-Modulwege-Pruefung.py"
       - "GroCode/werkstatt/Suchkern-Pruefung.py"
       - "GroCode/werkstatt/werkstatt.py"
       - "GroCode/werkstatt/winzling.py"
@@ -53,6 +54,7 @@ jobs:
           set -euo pipefail
           cd GroCode/werkstatt
           python3 ModulModul-Pruefung.py
+          python3 Gleichwertige-Modulwege-Pruefung.py
           python3 Suchkern-Pruefung.py
           python3 Beziehungsnetzwerk-Chemie-Anschlussprobe.py
       - name: Vollständige synthetische Modulwerkstatt ausführen
