@@ -39,3 +39,8 @@ Register und Gegenprobe · 29.12.2026 · GroWissen · GroTeck Hausmeisterservice
 ## Fachbezogener Einstieg
 
 [Alle 27 historischen Wissenschaften mit ihren 351 Paarbezügen](Fachregister.md) · [34 mathematische Teilgebiete](../Millennium/Fachgebiete-34.md). 31 ausdrücklich offene Querfragen; keine fachliche Gesamtbestätigung.
+
+
+## Rätsel in einer gemeinsamen Grundsprache
+
+[Grundsprache und Lösungswege](https://github.com/dcgrosi/GroTeckMathe/blob/main/GroTeckRaetsel/Grundsprache-und-Loesungswege.md) · [351 Fachpaarfragen](https://github.com/dcgrosi/GroTeckMathe/blob/main/GroWissen/Raetsel-Grundsprache.csv). Gesucht, gegeben, Bezug, Prüfung, Ergebnis und Rückweg. 19 vorhandene Arbeitskennungen und acht weitere Prüfdokumente übersetzt. Begrenzte Antworten und geprüfte Sätze sind mit ihren Originalen verknüpft; offene Fragen bleiben offen. Keine vollständige Einzelinventur der historischen Kataloge und kein neuer Millennium-Beweis.
