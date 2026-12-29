@@ -1,0 +1,594 @@
+{
+  "method": "forward candidate functions / backward collisions for target Q; match iff H+F separates every required pair; minimize defined fixed bit cost; all ties preserved",
+  "HH": {
+    "baseline": {
+      "domain": 72,
+      "groups": 63,
+      "requiredPairs": 9,
+      "maxTargets": 2,
+      "lowerBits": 1,
+      "candidates": [
+        {
+          "name": "positions parity",
+          "alphabet": 2,
+          "cost": 1,
+          "separates": 0,
+          "meets": false
+        },
+        {
+          "name": "previous shadow parity",
+          "alphabet": 2,
+          "cost": 1,
+          "separates": 3,
+          "meets": false
+        },
+        {
+          "name": "next shadow parity",
+          "alphabet": 2,
+          "cost": 1,
+          "separates": 3,
+          "meets": false
+        },
+        {
+          "name": "previous shadow mod 3",
+          "alphabet": 3,
+          "cost": 2,
+          "separates": 9,
+          "meets": true
+        },
+        {
+          "name": "next shadow mod 3",
+          "alphabet": 3,
+          "cost": 2,
+          "separates": 9,
+          "meets": true
+        },
+        {
+          "name": "previous shadow",
+          "alphabet": 9,
+          "cost": 4,
+          "separates": 9,
+          "meets": true
+        },
+        {
+          "name": "next shadow",
+          "alphabet": 9,
+          "cost": 4,
+          "separates": 9,
+          "meets": true
+        },
+        {
+          "name": "right shadow",
+          "alphabet": 9,
+          "cost": 4,
+          "separates": 0,
+          "meets": false
+        }
+      ],
+      "checked": 256,
+      "minCost": 2,
+      "minFeatures": [
+        [
+          "previous shadow mod 3"
+        ],
+        [
+          "next shadow mod 3"
+        ]
+      ]
+    },
+    "digitMasks": {
+      "prev": {
+        "tested": 512,
+        "valid": 64,
+        "minSupport": 2,
+        "smallest": [
+          [
+            5,
+            7
+          ],
+          [
+            2,
+            9
+          ]
+        ]
+      },
+      "next": {
+        "tested": 512,
+        "valid": 64,
+        "minSupport": 2,
+        "smallest": [
+          [
+            5,
+            7
+          ],
+          [
+            2,
+            9
+          ]
+        ]
+      }
+    },
+    "oneBit": {
+      "domain": 72,
+      "groups": 63,
+      "requiredPairs": 9,
+      "maxTargets": 2,
+      "lowerBits": 1,
+      "candidates": [
+        {
+          "name": "previous shadow∈{5,7}",
+          "alphabet": 2,
+          "cost": 1,
+          "separates": 9,
+          "meets": true
+        },
+        {
+          "name": "next shadow∈{5,7}",
+          "alphabet": 2,
+          "cost": 1,
+          "separates": 9,
+          "meets": true
+        },
+        {
+          "name": "next shadow",
+          "alphabet": 9,
+          "cost": 4,
+          "separates": 9,
+          "meets": true
+        }
+      ],
+      "checked": 8,
+      "minCost": 1,
+      "minFeatures": [
+        [
+          "previous shadow∈{5,7}"
+        ],
+        [
+          "next shadow∈{5,7}"
+        ]
+      ]
+    },
+    "pairs": [
+      {
+        "positions": [
+          1,
+          19
+        ],
+        "anzeige": [
+          2,
+          9,
+          1
+        ],
+        "prev": [
+          9,
+          5
+        ],
+        "next": [
+          2,
+          7
+        ],
+        "bits": [
+          0,
+          1
+        ]
+      },
+      {
+        "positions": [
+          7,
+          61
+        ],
+        "anzeige": [
+          5,
+          6,
+          6
+        ],
+        "prev": [
+          2,
+          7
+        ],
+        "next": [
+          9,
+          5
+        ],
+        "bits": [
+          0,
+          1
+        ]
+      },
+      {
+        "positions": [
+          10,
+          46
+        ],
+        "anzeige": [
+          7,
+          6,
+          8
+        ],
+        "prev": [
+          7,
+          9
+        ],
+        "next": [
+          7,
+          9
+        ],
+        "bits": [
+          1,
+          0
+        ]
+      },
+      {
+        "positions": [
+          13,
+          31
+        ],
+        "anzeige": [
+          8,
+          3,
+          6
+        ],
+        "prev": [
+          7,
+          2
+        ],
+        "next": [
+          5,
+          9
+        ],
+        "bits": [
+          1,
+          0
+        ]
+      },
+      {
+        "positions": [
+          22,
+          58
+        ],
+        "anzeige": [
+          4,
+          9,
+          8
+        ],
+        "prev": [
+          9,
+          7
+        ],
+        "next": [
+          9,
+          7
+        ],
+        "bits": [
+          0,
+          1
+        ]
+      },
+      {
+        "positions": [
+          25,
+          43
+        ],
+        "anzeige": [
+          5,
+          6,
+          1
+        ],
+        "prev": [
+          9,
+          5
+        ],
+        "next": [
+          2,
+          7
+        ],
+        "bits": [
+          0,
+          1
+        ]
+      },
+      {
+        "positions": [
+          34,
+          70
+        ],
+        "anzeige": [
+          1,
+          3,
+          8
+        ],
+        "prev": [
+          7,
+          9
+        ],
+        "next": [
+          7,
+          9
+        ],
+        "bits": [
+          1,
+          0
+        ]
+      },
+      {
+        "positions": [
+          37,
+          55
+        ],
+        "anzeige": [
+          2,
+          9,
+          6
+        ],
+        "prev": [
+          7,
+          2
+        ],
+        "next": [
+          5,
+          9
+        ],
+        "bits": [
+          1,
+          0
+        ]
+      },
+      {
+        "positions": [
+          49,
+          67
+        ],
+        "anzeige": [
+          8,
+          3,
+          1
+        ],
+        "prev": [
+          9,
+          5
+        ],
+        "next": [
+          2,
+          7
+        ],
+        "bits": [
+          0,
+          1
+        ]
+      }
+    ],
+    "lift": [
+      {
+        "N": 72,
+        "maxFiber": 2,
+        "minBits": 1,
+        "candidateAlphabet": 2,
+        "recovered": 72,
+        "interpretation": "periodic repetition of fixed 72-display; layer supplied separately"
+      },
+      {
+        "N": 216,
+        "maxFiber": 6,
+        "minBits": 3,
+        "candidateAlphabet": 6,
+        "recovered": 216,
+        "interpretation": "periodic repetition of fixed 72-display; layer supplied separately"
+      },
+      {
+        "N": 648,
+        "maxFiber": 18,
+        "minBits": 5,
+        "candidateAlphabet": 18,
+        "recovered": 648,
+        "interpretation": "periodic repetition of fixed 72-display; layer supplied separately"
+      }
+    ]
+  },
+  "adjacentSums": [
+    {
+      "lo": 2,
+      "exact": {
+        "domain": 4096,
+        "groups": 1695,
+        "requiredPairs": 4676,
+        "maxTargets": 8,
+        "lowerBits": 3,
+        "candidates": [
+          {
+            "name": "first digit",
+            "alphabet": 8,
+            "cost": 3,
+            "separates": 4676,
+            "meets": true
+          },
+          {
+            "name": "last digit",
+            "alphabet": 8,
+            "cost": 3,
+            "separates": 4676,
+            "meets": true
+          },
+          {
+            "name": "parity first",
+            "alphabet": 2,
+            "cost": 1,
+            "separates": 3108,
+            "meets": false
+          }
+        ],
+        "checked": 8,
+        "minCost": 3,
+        "minFeatures": [
+          [
+            "first digit"
+          ],
+          [
+            "last digit"
+          ]
+        ]
+      },
+      "sum": {
+        "domain": 4096,
+        "groups": 1695,
+        "requiredPairs": 0,
+        "maxTargets": 1,
+        "lowerBits": 0,
+        "candidates": [],
+        "checked": 1,
+        "minCost": 0,
+        "minFeatures": [
+          []
+        ]
+      },
+      "outer": {
+        "domain": 4096,
+        "groups": 1695,
+        "requiredPairs": 0,
+        "maxTargets": 1,
+        "lowerBits": 0,
+        "candidates": [],
+        "checked": 1,
+        "minCost": 0,
+        "minFeatures": [
+          []
+        ]
+      }
+    },
+    {
+      "lo": 1,
+      "exact": {
+        "domain": 6561,
+        "groups": 2465,
+        "requiredPairs": 8772,
+        "maxTargets": 9,
+        "lowerBits": 4,
+        "candidates": [
+          {
+            "name": "first digit",
+            "alphabet": 9,
+            "cost": 4,
+            "separates": 8772,
+            "meets": true
+          },
+          {
+            "name": "last digit",
+            "alphabet": 9,
+            "cost": 4,
+            "separates": 8772,
+            "meets": true
+          },
+          {
+            "name": "parity first",
+            "alphabet": 2,
+            "cost": 1,
+            "separates": 5664,
+            "meets": false
+          }
+        ],
+        "checked": 8,
+        "minCost": 4,
+        "minFeatures": [
+          [
+            "first digit"
+          ],
+          [
+            "last digit"
+          ]
+        ]
+      },
+      "sum": {
+        "domain": 6561,
+        "groups": 2465,
+        "requiredPairs": 0,
+        "maxTargets": 1,
+        "lowerBits": 0,
+        "candidates": [],
+        "checked": 1,
+        "minCost": 0,
+        "minFeatures": [
+          []
+        ]
+      },
+      "outer": {
+        "domain": 6561,
+        "groups": 2465,
+        "requiredPairs": 0,
+        "maxTargets": 1,
+        "lowerBits": 0,
+        "candidates": [],
+        "checked": 1,
+        "minCost": 0,
+        "minFeatures": [
+          []
+        ]
+      }
+    }
+  ],
+  "sumProduct": {
+    "domain": 441,
+    "groups": 231,
+    "requiredPairs": 210,
+    "maxTargets": 2,
+    "lowerBits": 1,
+    "candidates": [
+      {
+        "name": "orientation a≥b",
+        "alphabet": 2,
+        "cost": 1,
+        "separates": 210,
+        "meets": true
+      },
+      {
+        "name": "parity sum",
+        "alphabet": 2,
+        "cost": 1,
+        "separates": 0,
+        "meets": false
+      },
+      {
+        "name": "difference",
+        "alphabet": 41,
+        "cost": 6,
+        "separates": 210,
+        "meets": true
+      }
+    ],
+    "checked": 8,
+    "minCost": 1,
+    "minFeatures": [
+      [
+        "orientation a≥b"
+      ]
+    ]
+  },
+  "mandelbrotOneStep": {
+    "domain": 201,
+    "groups": 101,
+    "requiredPairs": 100,
+    "maxTargets": 2,
+    "lowerBits": 1,
+    "candidates": [
+      {
+        "name": "sign",
+        "alphabet": 2,
+        "cost": 1,
+        "separates": 100,
+        "meets": true
+      },
+      {
+        "name": "parity",
+        "alphabet": 2,
+        "cost": 1,
+        "separates": 0,
+        "meets": false
+      }
+    ],
+    "checked": 4,
+    "minCost": 1,
+    "minFeatures": [
+      [
+        "sign"
+      ]
+    ]
+  }
+}
