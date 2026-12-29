@@ -5,6 +5,11 @@ on:
     paths:
       - "GroCode/**/*.gro"
       - "GroCode/grocode-interpreter-2026-12-09.py"
+      - "GroCode/werkstatt/ModulModul-Pruefung.py"
+      - "GroCode/werkstatt/Suchkern-Pruefung.py"
+      - "GroCode/werkstatt/werkstatt.py"
+      - "GroCode/werkstatt/winzling.py"
+      - "GroCode/werkstatt/GroDenKiBeziehungsSuchkern.py"
       - ".github/workflows/grocode-konditionalsatz-pruefung.yml"
   workflow_dispatch:
 
@@ -40,3 +45,11 @@ jobs:
           fi
 
           echo "Prüfung bestanden: WAHR und FALSCH verhalten sich wie erwartet."
+
+      - name: Neue Werkstatt-Gegenproben ausführen
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd GroCode/werkstatt
+          python3 ModulModul-Pruefung.py
+          python3 Suchkern-Pruefung.py
