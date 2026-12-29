@@ -178,3 +178,16 @@ Dennis C. Großer – ORCID iD: [0009-0001-0727-9505](https://orcid.org/0009-000
 Der Bericht dokumentiert C = F(A,B), endliche Minimalität, explizite Rückwege und Mengenerhaltung mit abgegrenzten Beweisen. Neuere Lean-Formulierungen sind noch nicht formal kompiliert. Keine universelle Formelauswahl, keine Lösung eines Millenniumsproblems und keine externe Begutachtung behauptet. Codebezug: [fixierter Stand 115b8dd](https://github.com/dcgrosi/GroTeckMathe/tree/115b8dd2f06828415e511590d5a5a03e6f67a71f). Betrieblicher Ursprung: [GroTeck Hausmeisterservice](https://groteck.de/) / KiBi Spezial.
 
 29.12.2026	GroUniversalformel – veröffentlichter Forschungsbericht	Navi	GroTeckMathe	Publikationsverweis
+
+
+## Nachtrag 29.12.2026: Bestand nach PR #76
+
+29.12.2026	Lean-Bestand nach PR #76	Navi	GroTeckMathe	Bestandsprüfung
+
+**Dennis Christian Großer** · [ORCID 0009-0001-0727-9505](https://orcid.org/0009-0001-0727-9505)
+
+[PR #76](https://github.com/dcgrosi/GroTeckMathe/pull/76) wurde nach Freigabe übernommen. Auf dem fixierten [Commit 8ace8dc](https://github.com/dcgrosi/GroTeckMathe/tree/8ace8dc38590da103a0973468cfddd616618e02e) wurden 25 Lean-Dateien, 398 `theorem`-Deklarationen und 5 `example`-Deklarationen gezählt. 146 der Sätze stehen in der Sammeldatei `GroAllesPro.lean`; 252 außerhalb davon. Das ist eine Bestandszählung, keine Zahl unabhängiger Entdeckungen.
+
+Die 15 neuen benannten Sätze des Ringverbunds und der Selbstprüfung sind vor Übernahme im [Lean-Prüflauf](https://github.com/dcgrosi/GroTeckMathe/actions/runs/52529964064) mit 25/25 Dateien ohne `sorryAx` geprüft worden. [Hauptzweig-Gegenprüfung](https://github.com/dcgrosi/GroTeckMathe/actions/runs/52530423954). Keine allgemeine Universalitäts- oder Millennium-Lösung und keine externe Fachabnahme beansprucht.
+
+29.12.2026	Lean-Bestand nach PR #76	Navi	GroTeckMathe	Bestandsprüfung
