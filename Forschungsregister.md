@@ -133,3 +133,12 @@ Der Bericht dokumentiert C = F(A,B), endliche Minimalität, explizite Rückwege 
 Die 15 neuen benannten Sätze des Ringverbunds und der Selbstprüfung sind vor Übernahme im [Lean-Prüflauf](https://github.com/dcgrosi/GroTeckMathe/actions/runs/52529964064) mit 25/25 Dateien ohne `sorryAx` geprüft worden. [Hauptzweig-Gegenprüfung](https://github.com/dcgrosi/GroTeckMathe/actions/runs/52530423954). Keine allgemeine Universalitäts- oder Millennium-Lösung und keine externe Fachabnahme beansprucht.
 
 29.12.2026	Lean-Bestand nach PR #76	Navi	GroTeckMathe	Bestandsprüfung
+
+
+## GroUniversalformel – veröffentlichter Forschungsverbund
+
+29.12.2026	GroUniversalformel – Forschungsverbund	Navi	GroTeckMathe	Informationserhaltung
+
+[Modularer Forschungsrahmen für Informationserhaltung, Beziehungen und dezentrale Systeme](Forschungsverbund/README.md). 398 bereits öffentlich gezählte Deklarationen im fixierten Ausgangsstand sowie neun zusätzliche lokal bestätigte Lean-Deklarationen; sieben Millennium-Arbeitsmodule, 34 Fachmodule, Satzmatrix, Ketten- und Zweiknotenmodell, reproduzierbare Python-Proben und Übersetzungstabelle aus Box 1. Keine eigene allgemeine Lösung eines offenen Millennium-Problems; Neuheit und produktive Netzimplementierung nicht nachgewiesen. Interne Werkstatt und Betriebsabläufe bleiben privat. Dennis Christian Großer · [ORCID 0009-0001-0727-9505](https://orcid.org/0009-0001-0727-9505) · [Zenodo-Basisbericht](https://doi.org/10.5281/zenodo.25754389) (fixierte frühere Fassung).
+
+29.12.2026	Öffentliche Forschungsfassung nach Freigabe	Navi	GroTeckMathe	Informationserhaltung
