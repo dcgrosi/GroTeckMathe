@@ -75,7 +75,7 @@ def main():
         pruefe("Alle Objekte bleiben ueber die Wurzel erreichbar", netz.pruefe())
 
         netz.schliessen()
-        print("ERGEBNIS | 9/9 Gegenproben bestanden")
+        print("ERGEBNIS | 8/8 Gegenproben bestanden")
         print("GRENZE | Nur dieser eng gefasste Fachbezug ist belegt; keine allgemeine Gleichsetzung von Mathematik und Chemie.")
         print("SCHUTZ | Ausschliesslich temporaere Testdaten; kein DenKi- oder Luna-Originalspeicher veraendert.")
 
