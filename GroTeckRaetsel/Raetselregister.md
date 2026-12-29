@@ -42,3 +42,8 @@ Für diese Dokumente werden keine neuen Rätsel-IDs erfunden.
 ## Kanonischer Eingang
 
 [GroTeckMathe, Rätselregister bei Commit 497fc9b](https://github.com/dcgrosi/GroTeckMathe/blob/497fc9b0a5382824ae50cd23377c6db5ee162e46/Millennium/GroRaetselregister.md)
+
+
+## Rätsel in einer gemeinsamen Grundsprache
+
+[Grundsprache und Lösungswege](https://github.com/dcgrosi/GroTeckMathe/blob/main/GroTeckRaetsel/Grundsprache-und-Loesungswege.md) · [351 Fachpaarfragen](https://github.com/dcgrosi/GroTeckMathe/blob/main/GroWissen/Raetsel-Grundsprache.csv). Gesucht, gegeben, Bezug, Prüfung, Ergebnis und Rückweg. 19 vorhandene Arbeitskennungen und acht weitere Prüfdokumente übersetzt. Begrenzte Antworten und geprüfte Sätze sind mit ihren Originalen verknüpft; offene Fragen bleiben offen. Keine vollständige Einzelinventur der historischen Kataloge und kein neuer Millennium-Beweis.
