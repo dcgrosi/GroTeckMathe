@@ -108,3 +108,8 @@ Der direkte Eingang zur vorbereiteten Einzelablage ist [GroTeckRaetsel/Raetselre
 [PR #64](https://github.com/dcgrosi/GroTeckMathe/pull/64) ist gemergt. PR #58 wurde ohne Merge geschlossen. [PR #63](https://github.com/dcgrosi/GroTeckMathe/pull/63) bleibt offen; der neue Gesamt-PR übernimmt seine Dokumentänderungen, ohne ihn selbst zu mergen oder zu schließen.
 
 28.12.2026	Gesamtstand nachgetragen; allgemeine Kernfragen bleiben offen	Vibe	GroTeckMathe	GroRaetselregister
+
+
+## Rätsel in einer gemeinsamen Grundsprache
+
+[Grundsprache und Lösungswege](https://github.com/dcgrosi/GroTeckMathe/blob/main/GroTeckRaetsel/Grundsprache-und-Loesungswege.md) · [351 Fachpaarfragen](https://github.com/dcgrosi/GroTeckMathe/blob/main/GroWissen/Raetsel-Grundsprache.csv). Gesucht, gegeben, Bezug, Prüfung, Ergebnis und Rückweg. 19 vorhandene Arbeitskennungen und acht weitere Prüfdokumente übersetzt. Begrenzte Antworten und geprüfte Sätze sind mit ihren Originalen verknüpft; offene Fragen bleiben offen. Keine vollständige Einzelinventur der historischen Kataloge und kein neuer Millennium-Beweis.
