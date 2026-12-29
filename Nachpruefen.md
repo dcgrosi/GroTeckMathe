@@ -19,23 +19,65 @@ git clone https://github.com/dcgrosi/GroTeckMathe.git
 cd GroTeckMathe
 ```
 
-## 3. Die Lean-Dateien und Proben laufen lassen (je ein Befehl, je Sekunden)
+## 3. Alle nachverfolgten Lean-Dateien prüfen
+
+Der Hauptordner enthält 21 Lean-Dateien; zwei weitere liegen unter `GroTeckRaetsel/`. Der folgende Lauf prüft rekursiv **alle von Git nachverfolgten `.lean`-Dateien** – wie der GitHub-Workflow. Die fünf Basisdateien werden zuerst als Module gebaut, damit abhängige Dateien sie importieren können.
+
+Im Repository-Hauptordner mit Bash ausführen:
 
 ```bash
-lean GroWegsaetze.lean
-lean GroKugel.lean
-lean GroRingpruefung.lean
-lean GroSchattenkugel.lean
-lean GroGoldenerBlitz.lean
-lean GroLuopan.lean
-lean GroPositionen.lean
-lean GroPaarmodell.lean
-lean GroModulbauplan.lean
-lean GroCollatz.lean
-lean GroZwillinge.lean
+set -e
+modulpfad=$(mktemp -d)
+trap 'rm -rf "$modulpfad"' EXIT
+export LEAN_PATH="$modulpfad${LEAN_PATH:+:$LEAN_PATH}"
+
+basis_module=(
+  GroUniversalformel.lean
+  GroAllesPro.lean
+  GroModulbauplan.lean
+  GroRaetselAbnahme.lean
+  GroRaetselVerbund.lean
+)
+
+for m in "${basis_module[@]}"; do
+  [ -f "$m" ] || continue
+  echo "Prüfe Basis: $m"
+  ausgabe=$(lean -o "$modulpfad/${m%.lean}.olean" "$m" 2>&1) || {
+    printf '%s\n' "$ausgabe"
+    exit 1
+  }
+  printf '%s\n' "$ausgabe"
+  if grep -Fq "declaration uses 'sorry'" <<< "$ausgabe" ||
+     grep -Fq 'declaration uses `sorry`' <<< "$ausgabe" ||
+     grep -Fq 'sorryAx' <<< "$ausgabe"; then
+    echo "FEHLER: Unbewiesener Beweis in $m"
+    exit 1
+  fi
+done
+
+while IFS= read -r -d '' datei; do
+  case "$datei" in
+    GroUniversalformel.lean|GroAllesPro.lean|GroModulbauplan.lean|GroRaetselAbnahme.lean|GroRaetselVerbund.lean)
+      continue ;;
+  esac
+  echo "Prüfe: $datei"
+  ausgabe=$(lean "$datei" 2>&1) || {
+    printf '%s\n' "$ausgabe"
+    exit 1
+  }
+  printf '%s\n' "$ausgabe"
+  if grep -Fq "declaration uses 'sorry'" <<< "$ausgabe" ||
+     grep -Fq 'declaration uses `sorry`' <<< "$ausgabe" ||
+     grep -Fq 'sorryAx' <<< "$ausgabe"; then
+    echo "FEHLER: Unbewiesener Beweis in $datei"
+    exit 1
+  fi
+done < <(git ls-files -z '*.lean')
+
+echo "Alle nachverfolgten Lean-Dateien geprüft."
 ```
 
-**Bestanden = stille Ausgabe.** Kein Text, kein Fehler: Lean hat jeden Satz geprüft und nichts zu beanstanden. Ein einziger `sorry` oder ein Fehler würde ausgegeben. (In `GroCollatz.lean` steht bewusst keine Vermutung als bewiesener Satz — nur die Probe: die ersten acht Startwerte. Die Vermutung selbst bleibt offen, wie es die Datei selbst sagt.)
+Der Lauf kann Hinweise ausgeben, obwohl alle Dateien erfolgreich kompilieren. Ein erfolgreicher Exit-Code und kein `sorryAx` sind die technischen Prüfkriterien; Hinweise müssen getrennt bewertet werden.
 
 ## 3a. Gemeinsamer GroRaetselVerbund (27.12.2026)
 
@@ -43,10 +85,10 @@ Die 172 Sätze aus vier Modulen zusammen prüfen: genaue Befehle und Axiomabfrag
 
 ## 4. Die Axiome ansehen
 
-Am Ende jeder Datei steht `#print axioms <Satz>`. Das zeigt ehrlich, was jeder Beweis benutzt:
+Die zentrale Datei `GroAxiomenKontrolle.lean` enthält 172 gezielte `#print axioms <Satz>`-Abfragen. Sie zeigen, welche Axiome die dort aufgeführten Sätze tatsächlich verwenden:
 
 - `does not depend on any axioms` — ganz ohne Axiome (so stehen z. B. die 6 Ringprüfungs-Sätze da, und `GroProbeRundreise`).
-- `[propext]`, `[propext, Classical.choice, Quot.sound]` — nur die drei Grundaxiome von Lean, dieselben, die jeder übliche Beweis benutzt. propext: gleiche Wahrheitswerte = gleiche Menge. Classical.choice: das Auswahlaxiom. Quot.sound: Gleichheit bleibt über Quotienten.
+- `[propext]`, `[propext, Classical.choice, Quot.sound]` — die von Lean gemeldeten Standardaxiome. `propext`: propositionale Extensionalität (äquivalente Aussagen sind gleich). `Classical.choice`: klassisches Auswahlaxiom. `Quot.sound`: Gleichheit im Quotientenkonstrukt.
 
 Erwartet wird genau das. Taucht `sorryAx` auf, ist etwas unbewiesen — das darf nicht passieren, und es passiert in diesen Dateien nicht.
 
@@ -62,7 +104,7 @@ Erwartet: bei `Kette.gro` kehrt das Paar (2, 3) genau bei Schritt 24 und 48 zur�
 
 ## 6. Das Schloss (der Zweig-Schutz für main)
 
-Der wichtigste Schalter des Hauses. Stand: **offen** (main ist am 26. Dezember 2026 weiterhin nicht geschützt; aktueller Branch-Check über die GitHub-API).
+Der wichtigste Schalter des Hauses. Historischer Stand: **am 26.12.2026 als offen dokumentiert**. Am 29.12.2026 ließ sich der aktuelle Schutzstatus über die verwendete GitHub-Schnittstelle nicht auslesen; der heutige Zustand ist daher **nicht verifiziert**.
 
 **Warum:** Wenn das Schloss gesetzt ist, kommt nichts direkt auf `main` — jede Änderung muss über einen Vorschlag und die Freigabe. Versehen, kaputte Skripte und fremde Hände können den Hauptbestand nicht mehr überschreiben. Es ist kein Misstrauen — es ist die Regel des Hauses: nichts glauben, alles prüfen können.
 
@@ -82,7 +124,7 @@ Der wichtigste Schalter des Hauses. Stand: **offen** (main ist am 26. Dezember 2
 
 ## 7. Was das bedeutet
 
-Diese Befehle sind die unabhängige Instanz: Sie brauchen kein Vertrauen in einen Text — der Beweis trägt sich selbst vor. Genau das ist der Unterschied zwischen „ich habe es nachgerechnet" und „jeder kann es nachrechnen".
+Lean prüft die formalisierten Beweise im festgelegten Modell. Es prüft nicht automatisch, ob die Modellannahmen die Wirklichkeit vollständig beschreiben oder ob eine offene Forschungsfrage damit gelöst ist. Genau deshalb bleiben Modellgrenzen und offene Fragen ausdrücklich dokumentiert.
 
 ## 8. Dokumentstandard
 
@@ -112,3 +154,16 @@ Das Ergebnis des Lean-Laufs für diesen PR wird nach der Ausführung datiert in 
 [O] Dieser Nachtrag ändert nur Markdown. Das erneute Auslösen des pfadgefilterten Workflows wird nach dem Push gesondert geprüft.
 
 28.12.2026	PR-Lauf erfolgreich; Markdown-Folgelauf und Detailprotokolle offen	Vibe	GroTeckMathe	Nachpruefen
+
+
+## Nachtrag 29.12.2026: aktueller Hauptstand und Gegenprüfung #74
+
+[P] PR #65 wurde inzwischen gemergt. Der aktuelle Hauptstand enthält 23 nachverfolgte Lean-Dateien: 21 im Hauptordner und zwei unter `GroTeckRaetsel/`.
+
+[P] Der [Lean-Lauf #74](https://github.com/dcgrosi/GroTeckMathe/actions/runs/52408045780) war erfolgreich. Alle 23 Dateien wurden mit Lean 4.37.1 kompiliert; kein Fehler und kein `sorryAx`. Die zentrale Axiomenkontrolle meldete weiterhin 172 Ergebnisse: 66 ohne Axiome und 106 mit `propext`, `Classical.choice` und/oder `Quot.sound`.
+
+[P] Im Lauf erschienen 33 Warnmeldungen. Davon stammen 26 aus veralteten `if_neg`-Namen in drei Quelldateien; sieben weitere Ausgaben entstehen dadurch, dass `GroUniversalformel.lean` im bisherigen Workflow nach dem Basisbau ein zweites Mal kompiliert wird. Die Workflow-Korrektur nimmt diese Basisdatei aus dem zweiten Durchlauf heraus.
+
+[O] Die 339 theorem-/lemma-Deklarationen beziehen sich auf den dokumentierten Stichtag 28.12.2026. Für den erweiterten Bestand vom 29.12.2026 ist die Gesamtzahl noch nicht neu gezählt.
+
+29.12.2026	Prüfanleitung auf 23 Dateien und Lauf #74 aktualisiert; historische Stichtage erhalten	ChatGPT	GroTeckMathe	Nachpruefen
