@@ -59,3 +59,14 @@ jobs:
           set -euo pipefail
           cd GroCode/werkstatt
           python3 werkstatt.py
+
+      - name: LunaApp für getrennte Modulprüfung auschecken
+        uses: actions/checkout@v4
+        with:
+          repository: dcgrosi/LunaApp
+          ref: main
+          path: LunaApp
+
+      - name: Luna-v4-Modulkern-Proben ausführen
+        working-directory: LunaApp/app/v4
+        run: python3 modulkern_probe.py
