@@ -1,9 +1,6 @@
-import GroUniversalformel
+-- Nur der tatsächlich verwendete Minimierungssatz wird importiert.
+-- Die übrigen Ringmodule werden im Gesamtprüflauf separat geprüft.
 import GroModulbauplan
-import GroPaarmodell
-import GroRingentfaltung
-import GroRaetselVerbund
-import GroMengenerhaltung
 
 /- 29.12.2026 | GroUniversalRingverbund | Dennis C. Großer | GroTeckMathe | Prüfentwurf -/
 namespace GroUniversalRingverbund
