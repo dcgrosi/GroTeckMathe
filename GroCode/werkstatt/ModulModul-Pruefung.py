@@ -116,7 +116,7 @@ def main():
         grenze_ok = False
     check("Mehr als 20 Module werden begrenzt", grenze_ok)
 
-    print("14/14 ModulModul-Gegenproben bestanden.")
+    print("15/15 ModulModul-Gegenproben bestanden.")
 
 
 if __name__ == "__main__":
