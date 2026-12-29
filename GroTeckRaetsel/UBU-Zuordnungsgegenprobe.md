@@ -1,0 +1,3 @@
+29.12.2026 | UBU-Zuordnungsgegenprobe
+Isolierter JavaScript-Test mit zwei Modulen A/B, einem unveränderlichen Bezug R, Eigentümer A, Ziel B, Gegenverweisen und getrennt gespeicherter Wirkungsrichtung A→B. 5/5 Kontrollen bestanden: Perspektivwechsel, Verschachtelung, Modulwechsel, Rückweg, unveränderte Wirkungsrichtung. Nur RAM-Modell; keine Originalmodule ausgeführt, keine Live-Synchronisierung. Quelle: UBU-Dreifachverbindung.md. Rückweg: https://github.com/dcgrosi/GroTeckMathe/blob/pruefwerkstatt-72-fehlerkorrektur/GroTeckRaetsel/UBU-Dreifachverbindung.md
+29.12.2026 | UBU-Zuordnungsgegenprobe
