@@ -1,0 +1,310 @@
+{
+  "eight": {
+    "points": [
+      {
+        "k": 0,
+        "pair": [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "picture": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "k": 1,
+        "pair": [
+          [
+            0,
+            0
+          ],
+          [
+            -1,
+            0
+          ]
+        ],
+        "picture": [
+          [
+            -1,
+            0
+          ],
+          [
+            0,
+            -1
+          ]
+        ]
+      },
+      {
+        "k": 2,
+        "pair": [
+          [
+            -1,
+            0
+          ],
+          [
+            0,
+            -1
+          ]
+        ],
+        "picture": [
+          [
+            0,
+            -1
+          ],
+          [
+            -1,
+            0
+          ]
+        ]
+      },
+      {
+        "k": 3,
+        "pair": [
+          [
+            0,
+            -1
+          ],
+          [
+            0,
+            -1
+          ]
+        ],
+        "picture": [
+          [
+            0,
+            -1
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      {
+        "k": 4,
+        "pair": [
+          [
+            0,
+            -1
+          ],
+          [
+            -1,
+            0
+          ]
+        ],
+        "picture": [
+          [
+            -1,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "k": 5,
+        "pair": [
+          [
+            -1,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "picture": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "k": 6,
+        "pair": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "picture": [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            -1
+          ]
+        ]
+      },
+      {
+        "k": 7,
+        "pair": [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "picture": [
+          [
+            0,
+            1
+          ],
+          [
+            -1,
+            0
+          ]
+        ]
+      },
+      {
+        "k": 8,
+        "pair": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "picture": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      {
+        "k": 9,
+        "pair": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "picture": [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      }
+    ],
+    "distinctStates": 10,
+    "distinctProjected": 9,
+    "crossings": [
+      {
+        "picture": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "visits": [
+          0,
+          5
+        ]
+      }
+    ]
+  },
+  "phase": {
+    "rings": [
+      {
+        "j": 0,
+        "L": "24",
+        "gcd": "2",
+        "joint": "120",
+        "digit": 3,
+        "bothHalfTurnPossible": false
+      },
+      {
+        "j": 1,
+        "L": "72",
+        "gcd": "2",
+        "joint": "360",
+        "digit": 9,
+        "bothHalfTurnPossible": false
+      },
+      {
+        "j": 2,
+        "L": "216",
+        "gcd": "2",
+        "joint": "1080",
+        "digit": 9,
+        "bothHalfTurnPossible": false
+      },
+      {
+        "j": 3,
+        "L": "648",
+        "gcd": "2",
+        "joint": "3240",
+        "digit": 9,
+        "bothHalfTurnPossible": false
+      },
+      {
+        "j": 4,
+        "L": "1944",
+        "gcd": "2",
+        "joint": "9720",
+        "digit": 9,
+        "bothHalfTurnPossible": false
+      }
+    ],
+    "original48AndNew10": "240",
+    "proof": "gcd(24*3^j,10)=2; simultaneous half-turn impossible by parity"
+  },
+  "helix": {
+    "givenRadius": 68,
+    "sameStepDistance": 136,
+    "sameStepMeet": false,
+    "nonzeroAxialPitchDisjoint": true,
+    "zeroPitchCoincidesAsCircle": true,
+    "scope": "straight-axis constructed geometry only"
+  }
+}
