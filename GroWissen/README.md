@@ -2,7 +2,7 @@ GroTeck Hausmeisterservice · GroWissen · 29.12.2026 · Register und Gegenprobe
 
 # Wie erkennt man eine Lücke trotz richtiger Anzahl?
 
-**GroTeck Hausmeisterservice ist das Oberunternehmen und der Ursprung aller GroTeck-Projekte.** Aus dem Bedarf im eigenen Betrieb entstand der interne Entwicklungsauftrag an GroTeck KiBi Spezial. GroWissen ist das daraus hervorgegangene Forschungsprojekt.
+Der [GroTeck Hausmeisterservice](https://groteck.de/) ist betrieblicher Ursprung und Auftraggeber der eigenen GroTeck-Projekte. Aus dem Bedarf an einer passenden Bürosoftware entstand der Entwicklungsauftrag an KiBi Spezial. GroWissen dokumentiert die daraus entstandenen Forschungsfragen.
 
 [GroTeck Hausmeisterservice](https://groteck.de/) · [Festpreise](https://groteck.de/#preise) · [Leistungspakete](https://groteck.de/#objektbetreuung)
 
