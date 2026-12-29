@@ -47,3 +47,5 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+# CI-Trigger: Luna-v4-Modulkern wird im selben Lauf separat gegengeprüft.
