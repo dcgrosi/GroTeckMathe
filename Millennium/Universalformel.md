@@ -68,3 +68,18 @@ Nicht formalisiert oder bewiesen sind eine automatische Formelauswahl, universel
 Der Bericht dokumentiert C = F(A,B), endliche Minimalität, explizite Rückwege und Mengenerhaltung mit abgegrenzten Beweisen. Neuere Lean-Formulierungen sind noch nicht formal kompiliert. Keine universelle Formelauswahl, keine Lösung eines Millenniumsproblems und keine externe Begutachtung behauptet. Codebezug: [fixierter Stand 115b8dd](https://github.com/dcgrosi/GroTeckMathe/tree/115b8dd2f06828415e511590d5a5a03e6f67a71f). Betrieblicher Ursprung: [GroTeck Hausmeisterservice](https://groteck.de/) / KiBi Spezial.
 
 29.12.2026	GroUniversalformel – veröffentlichter Forschungsbericht	Navi	GroTeckMathe	Publikationsverweis
+
+
+## Nachtrag 29.12.2026 – 72er-Ring und Superverbindungspunkt
+
+29.12.2026 | GroUniversalformel | Dennis C. Großer | GroTeckMathe | GT-MAT-72-UNIVERSAL
+
+Für T(a,b)=(b,a+b) mit Start (2,3) hat die untersuchte Bahn modulo 27 die Länge 72 und modulo 9 die Länge 24. Die Reduktion liefert 24 Schattenzustände mit je drei Urbildern auf dieser Bahn. Mit nullbasierter Position i=r+24q, 0≤r<24, 0≤q<3, ist der Rückweg eindeutig. Ein Zusatzmerkmal mit mindestens drei unterscheidbaren Werten ist notwendig und ausreichend. Dies gilt für die feste Bahn und Indexausrichtung, nicht für den gesamten Paarraum. 72=3·24=6·12=12·6; Teilbarkeit allein beweist keine geometrische Verschachtelung. Die Erweiterung auf 216 folgt im untersuchten Modell modulo 81.
+
+Universalformel C=F(A,B), endliche zulässige Kandidaten und aufgabenbezogene Kosten: am Superverbindungspunkt v sind Ziel t und vorhandenes Wissen W_v zu berücksichtigen. Alle Minimierer bleiben erhalten; bei leerer zulässiger Menge LUECKE. Lokale Kantenminima sind nicht automatisch global optimal. Box-in-Box ist ein rekursiver Architekturansatz, kein bereits formal bewiesener Gesamtsatz.
+
+Bei bekannter Summe 9 und positiven geordneten Paaren genügt A, B oder der gerichtete Unterschied D=A−B als einzelner variabler Parameter; A=(9+D)/2, B=(9−D)/2, P=(81−D²)/4. Ohne bekannte Summe gilt diese Reduktion nicht allgemein.
+
+Anschluss: [GroUniversalformel](../GroUniversalformel.lean), [GroModulbauplan](../GroModulbauplan.lean), [GroPaarmodell](../GroPaarmodell.lean), [GroRaetselVerbund](../GroRaetselVerbund.lean). Prüfstatus: frühere endliche Modelltests; keine neue Lean-Kompilierung, keine Behauptung eines Millennium-Beweises.
+
+29.12.2026 | GroUniversalformel | Dennis C. Großer | GroTeckMathe | GT-MAT-72-UNIVERSAL – dokumentarischer Nachtrag, formale Gesamtprüfung offen.
