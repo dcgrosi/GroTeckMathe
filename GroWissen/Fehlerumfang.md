@@ -2,7 +2,9 @@ GroTeck Hausmeisterservice · GroWissen · 29.12.2026 · Prüfung 05
 
 # Betrifft der Fehler nur einen Arbeitsweg?
 
-GroTeck Hausmeisterservice ist das Oberunternehmen und der Ursprung der Projekte. Für den Hausflur sind zwei Arbeitswege vorgesehen. A ist bestätigt, B hat einen offenen Fehler. Die bisherige Erfahrungswahl schlägt A vor, die Laufzeitwahl legt den Fall zur Prüfung vor.
+Der [GroTeck Hausmeisterservice](https://groteck.de/) ist betrieblicher Ursprung und Auftraggeber der eigenen GroTeck-Projekte.
+
+Für den Hausflur sind zwei Arbeitswege vorgesehen. A ist bestätigt, B hat einen offenen Fehler. Die bisherige Erfahrungswahl schlägt A vor, die Laufzeitwahl legt den Fall zur Prüfung vor.
 
 ## Das Modulprinzip im Hausmeisterservice
 
