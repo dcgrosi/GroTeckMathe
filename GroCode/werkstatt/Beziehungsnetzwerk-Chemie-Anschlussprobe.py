@@ -63,7 +63,7 @@ def main():
         rueckwaerts = netz.weg(CHEMIE, MATHEMATIK, fachlich=True, nur_bestaetigt=True)
         pruefe("Fachlicher Weg Mathematik -> Beziehung -> Chemie",
                vorwaerts == [MATHEMATIK, BEZIEHUNG, CHEMIE])
-        pruefe("Fachlicher Rueckweg ist auffindbar",
+        pruefe("Netz-Navigation in Gegenrichtung ist moeglich (keine Umkehrung der Sachbehauptung)",
                rueckwaerts == [CHEMIE, BEZIEHUNG, MATHEMATIK])
         pruefe("Beziehung besitzt Quelle und bestaetigten Status",
                netz.objekt(BEZIEHUNG)["quelle"] == QUELLEN
