@@ -14,3 +14,6 @@ Starting at (2,3) and iterating (a,b) ↦ (b,a+b), reduce each coordinate mod 3^
 - D. D. Wall, *Fibonacci Series Modulo m*, 1960, [DOI](https://doi.org/10.1080/00029890.1960.11989541).
 - Challenge explicitly states six results and the matching definitions. Solution reproduces all 28 proofs from the public source, with the module visibility adapted. The old CI is not evidence that the new snapshot passed. Mathematical contribution and formalisation with AI assistance transparently described in formalization.yaml.
 - [Public riddle register](https://github.com/dcgrosi/GroR-tzel/blob/main/Raetselecke.md) · [Research archive](https://doi.org/10.5281/zenodo.25793452).
+
+## Vorprüfung / preflight (30.12.2026)
+Lean 4.37.1: Challenge (six deliberate statement placeholders) and Solution (28 proved declarations, only the three permitted axioms or none) built successfully in a fresh local project. The local sandboxed Comparator could not start because bubblewrap reported a read-only filesystem at /root; no proof-comparison verdict is claimed. The separate pinned Palomar full workflow must supply the mechanical report. This dedicated branch contains only the submission package and must not be merged into main.
