@@ -156,3 +156,5 @@ K=Kette/Fünfeck; L=Lernregel; G=Geometrie/Achten; R=Ringverteilung; P=Primzahle
 
 ## Lean-Abnahme · 30.12.2026
 [PR #87](https://github.com/dcgrosi/GroTeckMathe/pull/87), [Prüflauf 52655909640](https://github.com/dcgrosi/GroTeckMathe/actions/runs/52655909640) erfolgreich: 44/44 Lean-Dateien, fünf neue Sätze in [GroKettenRueckweg.lean](../../GroKettenRueckweg.lean), kein sorryAx in den fünf Axiomabfragen. Cassini-Schritt, Quotientenkreuzprodukt, Differenzfaktor, singuläre Fin3-Hebung, explizite Fin9-Dreifachfaser; allgemeine arithmetische Hebung und der vollständige Rückwegsatz bleiben schriftlich bewiesen. In main übernommen. Hauptzweig-Prüfung gesondert.
+
+[Hauptzweig-Lauf 52656068678](https://github.com/dcgrosi/GroTeckMathe/actions/runs/52656068678) ebenfalls erfolgreich.
