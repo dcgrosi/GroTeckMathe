@@ -21,3 +21,7 @@
 `AntwortKriterium` gilt für beliebige Eingabe- und Antworttypen X,A: eine Darstellung reicht exakt dann, wenn gleiche Darstellungen immer dieselbe Antwort Q haben. `Kettensatz` beweist dies für jede endliche Anzahl deterministischer Schritte auch auf unendlichen Eingangsmengen. **Allgemeines Hinreichendkeitskriterium im definierten Modulmodell formal bewiesen.** Offen: effiziente Berechnung/automatische Auswahl geeigneter Module sowie UP-O-05 ohne präzise zusätzliche Voraussetzungen.
 
 [GroModulkette.lean](../../GroModulkette.lean) · [Kettenbeweis](../../Forschungsverbund/Modulketten.md) · [aktueller Lean-Stand 43/43](https://github.com/dcgrosi/GroTeckMathe/actions/runs/52650691211). Der historische Stand oben bleibt erhalten; die allgemeine Aussage bezieht sich auf die angegebene Modellklasse, nicht jede denkbare Fragestellung. Dennis Christian Großer · ORCID 0009-0001-0727-9505.
+
+
+## GT-MAT-SPIEGEL-3012 · 30.12.2026
+Dasselbe Injektivitätskriterium für die konkrete Zielfrage Ringposition; keine automatische Auswahl aller Module. [Öffentlicher Teilbeweis und Gegenprobe](https://github.com/dcgrosi/GroTeckMathe/blob/main/Forschungsverbund/Teilloesungen/Spiegelungs-Teilbeweise.md). Schriftlich und rechnerisch geprüft; neue Lean-Abnahme offen. Dennis Christian Großer · ORCID 0009-0001-0727-9505 · ursprüngliche Frage unverändert.
