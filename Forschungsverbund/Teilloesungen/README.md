@@ -59,3 +59,6 @@ Weiterer angeschlossener Prüfbezug: [Mandelbrot-Einzelschritt – Vorzeicheninf
 
 ## Vier Lean-Module · 30.12.2026
 [Collatz-Kleinprobe, Schattensumme, Zwei-Drei-Kette und R-01-Gegenmodell](../Sunny-Vier-Lean-Module.md). [PR #85](https://github.com/dcgrosi/GroTeckMathe/pull/85) erfolgreich geprüft und übernommen. 41 Lean-Dateien im PR grün; 43 neue theorem-Deklarationen inklusive Hilfssätze, nicht 43 unabhängige Rätsellösungen. R-01: Addition eindeutig mit ausdrücklich zusätzlicher Einerschritt-Kopplung. Dennis Christian Großer · ORCID 0009-0001-0727-9505.
+
+## Zwei Teilantworten · 30.12.2026
+[Minimale Additionsregeln und Kindringindex](../Addition-Kindring-Teilantworten.md): R-01/U02, Einerschritt plus lokale Gruppierung äquivalent zur Addition auf Nat; R-06/U01/U03/R-04, eine ternäre Ziffer identifiziert den Kindring bei fester Nichtnull-Elternbahn und gewähltem Elternzustand. Allgemeine schriftliche Beweise und 1.611 endliche Hebungen gegengeprüft, keine neue Lean-Abnahme. Freigabe Dennis Christian Großer · ORCID 0009-0001-0727-9505.
