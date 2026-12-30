@@ -150,3 +150,15 @@ Die 15 neuen benannten Sätze des Ringverbunds und der Selbstprüfung sind vor �
 ## Nachtrag 29.12.2026 – GroEigeneRaetsel: neue formale Teilantworten
 
 Dennis Christian Großer · [ORCID 0009-0001-0727-9505](https://orcid.org/0009-0001-0727-9505). [Vier freigegebene Lean-Dateien und Fachbegriffe](Millennium/GroEigeneRaetsel-Lean.md) (34 Theorem-Deklarationen inklusive Hilfssätze, lokal Lean 4.37.1 erfolgreich, kein sorryAx). Gewichtsminimum für inverse Permutation, Zusatzalphabet bei endlicher Enumeration, Inklusions-Exklusions-Prinzip und weitere abgegrenzte Aussagen. Historische Zählungen bleiben erhalten; keine 34 unabhängigen neuen Entdeckungen oder allgemeinen Millennium-Lösungen. [Prüfprotokoll](Millennium/GroEigeneRaetsel-Lean-Protokoll.log).
+
+## Nachtrag 30.12.2026 – Drei neue öffentliche Modellprüfberichte
+
+Dennis Christian Großer · [ORCID 0009-0001-0727-9505](https://orcid.org/0009-0001-0727-9505) · GroTeck Hausmeisterservice / KiBi Spezial · Oberforschung „Wie weit komme ich mit Reden?“
+
+- [GroUniversalformel – M02: Auswahl und Mengenerhaltung (Modellprüfung zur Riemannschen Vermutung)](https://doi.org/10.5281/zenodo.25808890) · [GitHub-Original GT-M02-LEAN-3012](https://github.com/dcgrosi/GroTeckMathe/blob/76f7461b9d89579ec9e30f24fce774f7e2bd6362/Forschungsverbund/Teilloesungen/GT-M02-LEAN-3012.md) · Zenodo, 30.12.2026, CC BY 4.0.
+- [GroUniversalformel – Modellprüfungen zu P versus NP, Hodge und Yang–Mills](https://doi.org/10.5281/zenodo.25808968) · [GitHub-Original GT-MILL-DREI-3012](https://github.com/dcgrosi/GroTeckMathe/blob/bfeefba438d445a4a30cd1b6d4c248f57560fb0c/Forschungsverbund/Teilloesungen/GT-MILL-DREI-3012.md) · Zenodo, 30.12.2026, CC BY 4.0.
+- [GroUniversalformel – Sieben Millennium-Fragen: Ergänzende Modellprüfungen und Beweisgrenzen](https://doi.org/10.5281/zenodo.25810526) · [GitHub-Original GT-MILL-VIER-3012](https://github.com/dcgrosi/GroTeckMathe/blob/26386541632e7693c8f90162dc6e4c3bdc30af1e/Forschungsverbund/Teilloesungen/GT-MILL-VIER-3012.md) · Zenodo, 30.12.2026, CC BY 4.0.
+
+Die drei Originaldateien wurden unverändert auf Zenodo veröffentlicht und mit ihren GitHub-Quellen per Prüfsumme abgeglichen. Die Berichte dokumentieren abgegrenzte Modellbeweise und Gegenproben; keine allgemeine Lösung eines Millennium-Problems und keine unabhängige Begutachtung. [Öffentliches Autorenprofil mit Publikationsübersicht](https://github.com/dcgrosi/dcgrosi/blob/main/README.md).
+
+30.12.2026 · Publikationsrückweg · Navi, im Auftrag Dennis Christian Großer · GroTeckMathe · Originalberichte unverändert.
