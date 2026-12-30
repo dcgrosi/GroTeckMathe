@@ -1,5 +1,5 @@
 /- 30.12.2026 | GT-MAT-FIB-3012 | Dennis C. Großer / ChatGPT
-Die Fibonacci-Kette 2, 3, 5, 8, 13, ... als gegenseitige Abhängigkeit:
+Die Fibonacci-Kette 2, 3, 5, 8, ... als gegenseitige Abhängigkeit:
 Jedes aufeinanderfolgende Paar bestimmt den Nachfolger (Summe) und den
 Vorgänger (Differenz). Ohne 2 keine 3, ohne 3 keine 2, ohne 3 keine 5,
 ohne 5 keine 3, ohne 5 keine 8, ohne 8 keine 5, und so weiter.
@@ -16,9 +16,9 @@ def fib : Nat → Nat
 -- 1. Vorwärts: der Nachfolger ist die Summe der beiden Vorgänger
 theorem GroVorwaerts (n : Nat) : fib (n + 2) = fib (n + 1) + fib n := rfl
 
--- 2. Rückwärts: der Vorgänger ist die Differenz von Nachfolger und aktuellem
+-- 2. Rückwärts: die Summe ist kommutativ, also auch umgekehrt
 theorem GroRueckwaerts (n : Nat) : fib n + fib (n + 1) = fib (n + 2) := by
-  rw [add_comm, GroVorwaerts]
+  rw [Nat.add_comm, GroVorwaerts]
 
 -- 3. Gegenseitige Bestimmung: aus zwei aufeinanderfolgenden Gliedern
 --    folgt das nächste durch Addition, das vorherige durch Subtraktion.
@@ -26,7 +26,7 @@ theorem GroPaarBestimmtNaechstes (a b : Nat) (h : ∃ n, fib n = a ∧ fib (n + 
     ∃ n, fib n = a ∧ fib (n + 1) = b ∧ fib (n + 2) = a + b := by
   rcases h with ⟨n, hn, hn1⟩
   refine ⟨n, hn, hn1, ?_⟩
-  rw [GroVorwaerts n, hn, hn1]
+  rw [GroVorwaerts n, hn, hn1, Nat.add_comm]
 
 theorem GroPaarBestimmtVorheriges (a b : Nat) (h : ∃ n, fib (n + 1) = a ∧ fib (n + 2) = b) :
     ∃ n, fib n = b - a ∧ fib (n + 1) = a ∧ fib (n + 2) = b := by
@@ -66,13 +66,18 @@ theorem GroStrengWachsend (n : Nat) : fib n < fib (n + 1) := by
   induction n with
   | zero => decide
   | succ n ih =>
-    rw [GroVorwaerts (n + 1)]
     have hpos : 0 < fib n := by
       induction n with
       | zero => decide
-      | succ n ih' =>
-        rw [GroVorwaerts (n + 1)]
+      | succ k ih' =>
+        rw [GroVorwaerts (k + 1)]
+        have h1 : 0 < fib k := ih'
+        have h2 : 0 < fib (k + 1) := by
+          rw [GroVorwaerts k]
+          omega
         omega
+    have hnext : fib (n + 1 + 1) = fib (n + 1) + fib n := GroVorwaerts n
+    rw [hnext]
     omega
 
 -- 7. Gegenseitige Abhängigkeit als Äquivalenz:
