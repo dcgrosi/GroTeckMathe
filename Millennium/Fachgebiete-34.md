@@ -26,9 +26,9 @@ Status: T = konkrete Instanz dokumentiert (keine allgemeine Herleitung), M = Ans
 | 18 | Topologie | Zusammenhang und Poincaré-Kontrollfall | M | Q13–14,Q17 |
 | 19 | Differentialgeometrie | gekrümmte Räume, lokale Richtungen | M | Q04,Q17 |
 | 20 | Algebraische Geometrie | Hodge, Gleichungen/Formen | M | Q14,Q17 |
-| 21 | Funktionalanalysis | Funktionen als Objekte, Räume | S | Q17 |
+| 21 | Funktionalanalysis | Funktionen als Objekte, Räume | M | Q17 |
 | 22 | Wahrscheinlichkeitstheorie | Anteile, Verteilung; eigene Schatten-Lieferregel offen | M | Q16,Q17,R29 |
-| 23 | Statistik und Datenanalyse | Messwerte und Gegenprobe | S | Q17 |
+| 23 | Statistik und Datenanalyse | Messwerte und Gegenprobe | M | Q17 |
 | 24 | Maßtheorie | Maß, Erhaltung, Aufwand | M | Q17 |
 | 25 | Numerische Mathematik | exakt gegen Näherung, Fehlergrenzen | M | Q03,Q17,R05–06 |
 | 26 | Optimierung | zulässige Kandidaten und argmin; Zaunbeispiel | T | Q10,Q16,Q17,R22 |
@@ -64,3 +64,12 @@ Die historische Fassung mit sechs S-Einträgen bleibt [im ursprünglichen Commit
 | F21 Funktionalanalysis | Antwortfunktion und Darstellung | [AntwortKriterium](../GroModulkette.lean); kein normierter Funktionenraum oder Operatorbeweis, S bleibt |
 
 Aktueller [maschinenlesbarer Fachmodul-Stand](../Forschungsverbund/Fachmodule.csv). Dennis Christian Großer · ORCID [0009-0001-0727-9505](https://orcid.org/0009-0001-0727-9505). Keine neue Lean-Ausführung oder Fachlösung behauptet.
+
+
+## Ergänzung 30.12.2026 · Zwei zurückgefundene Fachübersetzungen
+Die zwei zuvor noch mit S geführten Felder werden nach einem weiteren Abgleich der vorhandenen Beispiele als M (belegter Modellanschluss) eingestuft. Die ursprüngliche Landkarte und der vorangehende Prüfvermerk bleiben historisch erhalten.
+
+- **F21 Funktionalanalysis:** Ausgangsfunktion → Operator → Anwendung → Ergebnisfunktion. Beispiel Ableitung von x³ zu 3x² und dann 6x; wiederholte Anwendung. [GroModulkette](../GroModulkette.lean) gilt für beliebige Zustandstypen, also auch Funktionstypen. Normen, Vollständigkeit, Konvergenz und Operatorstetigkeit sind dadurch nicht bewiesen.
+- **F23 Statistik:** Daten → Auswertungsregel → Berechnung/Vergleich → Ergebnis. Mittelwert und Median der Werte 10,12,14,16,18 sind 14; bei 10,11,12,13,100 Mittelwert 29,2 und Median 12. Bezug zur [Kettenzählprobe](../Forschungsverbund/Modulketten.md). Kein Nachweis von Kausalität oder allgemeiner statistischer Inferenz; kein neuer Lean-Lauf.
+
+Damit besitzen alle 34 aufgeführten Fachmodule mindestens einen dokumentierten Anschluss (T/M), nicht 34 vollständig geprüfte oder gelöste Fachgebiete. [Aktuelle CSV](../Forschungsverbund/Fachmodule.csv). Dennis Christian Großer · ORCID 0009-0001-0727-9505.
