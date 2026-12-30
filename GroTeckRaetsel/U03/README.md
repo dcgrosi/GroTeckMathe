@@ -16,3 +16,8 @@
 - [GroRaetselVerbund.md](https://github.com/dcgrosi/GroTeckMathe/blob/497fc9b0a5382824ae50cd23377c6db5ee162e46/GroRaetselVerbund.md)
 - [GroTeckRaetsel-Gesamtregister](../Raetselregister.md)
 - [Kanonisches GroTeckMathe-Register](https://github.com/dcgrosi/GroTeckMathe/blob/497fc9b0a5382824ae50cd23377c6db5ee162e46/Millennium/GroRaetselregister.md)
+
+## Aktueller Registernachtrag 30.12.2026
+`AlleFragen` und `AntwortKriterium` liefern für beliebige Eingabetypen das eindeutige Rückwegkriterium auf erreichbaren Zuständen. Für beliebige deterministische Modulketten endlicher Länge kann ein verlorener Unterschied ohne zusätzliche Daten nicht wiedergewonnen werden (`VerlustBleibt`). **Allgemeine Eindeutigkeits-/Verlustcharakterisierung im definierten Modell formal bewiesen.** Die Zahl der Urbilder einer konkreten Zielausgabe (null, eins, mehrere) erfordert weiterhin die konkrete Abbildung und den Zielwert; kein allgemeiner Algorithmus für alle Zerlegungen oder Grenzübergänge.
+
+[GroModulkette.lean](../../GroModulkette.lean) · [Kettenbeweis](../../Forschungsverbund/Modulketten.md) · [aktueller Lean-Stand 43/43](https://github.com/dcgrosi/GroTeckMathe/actions/runs/52650691211). Der historische Stand oben bleibt erhalten; die allgemeine Aussage bezieht sich auf die angegebene Modellklasse, nicht jede denkbare Fragestellung. Dennis Christian Großer · ORCID 0009-0001-0727-9505.
