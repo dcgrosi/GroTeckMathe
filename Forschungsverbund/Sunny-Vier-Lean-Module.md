@@ -15,3 +15,6 @@
 
 [Universalformel](README.md) · [Teillösungsregister](Teilloesungen/README.md) · [Allgemeine Ringverteilung](Sunny-Allgemeine-Ringverteilung.md) · [Eigene Rätselecke](https://github.com/dcgrosi/GroR-tzel/blob/main/Raetselecke.md). Offene allgemeine Originalfragen bleiben offen. Keine externe Begutachtung oder eigene Millennium-Lösung behauptet.
 30.12.2026	GT-SUNNY-LEAN-NACHTRAG-3012	Navi	GroTeck Hausmeisterservice / KiBi Spezial	PR und Hauptzweig-Prüfung erfolgreich, vier Originale exakt übernommen
+
+## Zwei Teilantworten · 30.12.2026
+[Minimale Additionsregeln und Kindringindex](Addition-Kindring-Teilantworten.md): R-01/U02, Einerschritt plus lokale Gruppierung äquivalent zur Addition auf Nat; R-06/U01/U03/R-04, eine ternäre Ziffer identifiziert den Kindring bei fester Nichtnull-Elternbahn und gewähltem Elternzustand. Allgemeine schriftliche Beweise und 1.611 endliche Hebungen gegengeprüft, keine neue Lean-Abnahme. Freigabe Dennis Christian Großer · ORCID 0009-0001-0727-9505.
