@@ -25,3 +25,5 @@
 
 ## GT-MAT-SPIEGEL-3012 · 30.12.2026
 Dasselbe Injektivitätskriterium für die konkrete Zielfrage Ringposition; keine automatische Auswahl aller Module. [Öffentlicher Teilbeweis und Gegenprobe](https://github.com/dcgrosi/GroTeckMathe/blob/main/Forschungsverbund/Teilloesungen/Spiegelungs-Teilbeweise.md). Schriftlich und rechnerisch geprüft; neue Lean-Abnahme offen. Dennis Christian Großer · ORCID 0009-0001-0727-9505 · ursprüngliche Frage unverändert.
+
+30.12.2026 · GT-MAT-SPIEGEL-3012 · Formale Abnahme der Spiegelungsteilbeweise durch [PR #89](https://github.com/dcgrosi/GroTeckMathe/pull/89), [Lean-Datei](../../GroSpiegelungsTeilbeweise.lean), [Hauptzweig-CI 46/46](https://github.com/dcgrosi/GroTeckMathe/actions/runs/52740309159). 24 Theoreme insgesamt, keine sorryAx. Dennis Christian Großer · ORCID 0009-0001-0727-9505. Geltungsgrenzen der Originalfrage bleiben erhalten.
