@@ -233,3 +233,7 @@ Dennis Christian Großer · [ORCID 0009-0001-0727-9505](https://orcid.org/0009-0
 
 ## Dauerhafte Archivierung · 30.12.2026
 Die zwei öffentlichen Millennium-Prüfrunden mit Beweisen und Gegenproben sowie Prüfsummen sind auf Zenodo archiviert: [DOI 10.5281/zenodo.25772695](https://doi.org/10.5281/zenodo.25772695), Forschungsbericht (CC BY 4.0), Dennis Christian Großer · [ORCID 0009-0001-0727-9505](https://orcid.org/0009-0001-0727-9505). Der Datensatz ist als Ergänzung zum [Basisbericht](https://doi.org/10.5281/zenodo.25754389) verknüpft. Keine eigene allgemeine Millennium-Lösung oder externe Begutachtung.
+
+
+## Öffentliche mathematische Teillösungen – 30.12.2026
+[Teillösungsregister: Beweise, Prüfcode und Originalfragen](https://github.com/dcgrosi/GroTeckMathe/blob/main/Forschungsverbund/Teilloesungen/README.md). Dennis Christian Großer · ORCID 0009-0001-0727-9505. Alle 27 erfassten mathematischen Karten mit bisher belegten Teilantworten/Fachanschlüssen und offenen Restfragen verknüpft; 24 neue öffentliche Dateien, keine 27 vollständig gelösten Rätsel behauptet. Öffentlich freigegeben, private Betriebs- und Produktdaten unverändert.
