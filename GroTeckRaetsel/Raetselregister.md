@@ -69,3 +69,6 @@ Rückweg: [GroRätsel](https://github.com/dcgrosi/GroR-tzel/blob/main/Raetseleck
 
 ## Öffentliche mathematische Teillösungen – 30.12.2026
 [Teillösungsregister: Beweise, Prüfcode und Originalfragen](https://github.com/dcgrosi/GroTeckMathe/blob/main/Forschungsverbund/Teilloesungen/README.md). Dennis Christian Großer · ORCID 0009-0001-0727-9505. Alle 27 erfassten mathematischen Karten mit bisher belegten Teilantworten/Fachanschlüssen und offenen Restfragen verknüpft; 24 neue öffentliche Dateien, keine 27 vollständig gelösten Rätsel behauptet. Öffentlich freigegeben, private Betriebs- und Produktdaten unverändert.
+
+## Vier Lean-Module · 30.12.2026
+[Collatz-Kleinprobe, Schattensumme, Zwei-Drei-Kette und R-01-Gegenmodell](../Forschungsverbund/Sunny-Vier-Lean-Module.md). [PR #85](https://github.com/dcgrosi/GroTeckMathe/pull/85) erfolgreich geprüft und übernommen. 41 Lean-Dateien im PR grün; 43 neue theorem-Deklarationen inklusive Hilfssätze, nicht 43 unabhängige Rätsellösungen. R-01: Addition eindeutig mit ausdrücklich zusätzlicher Einerschritt-Kopplung. Dennis Christian Großer · ORCID 0009-0001-0727-9505.
