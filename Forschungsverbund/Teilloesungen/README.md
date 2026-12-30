@@ -49,3 +49,7 @@ Weiterer angeschlossener Prüfbezug: [Mandelbrot-Einzelschritt – Vorzeicheninf
 [Zenodo-Basisbericht](https://doi.org/10.5281/zenodo.25754389) · [Zenodo-Archiv der beiden öffentlich freigegebenen Millennium-Prüfrunden](https://doi.org/10.5281/zenodo.25772695) (fixierte Fassungen, nicht der gesamte spätere Registerstand). [Originalkarten](../Aufgaben.csv) · [öffentliche Rätselecke](https://github.com/dcgrosi/GroR-tzel/blob/main/Raetselecke.md) · [Original-Rätselregister](../../Millennium/GroRaetselregister.md) · [Unternehmen](https://groteck.de/).
 
 30.12.2026	GT-MAT-TEILLOESUNGEN-3012	Navi	GroTeck Hausmeisterservice / KiBi Spezial	27 Karten zu Nachweisen/Grenzen verlinkt; kein allgemeiner Millennium-Beweis
+
+
+## Sunny-Lean-Nachtrag 30.12.2026
+[Stiller Fixpunkt und Kette kennt sich selbst](https://github.com/dcgrosi/GroTeckMathe/blob/main/Forschungsverbund/Sunny-Fixpunkt-Kette.md): PR #84 übernommen; Lean-Prüflauf 52646163673 grün. Endlicher Schatten auf Fin 9; Originalkette unendlich. Dennis Christian Großer · ORCID 0009-0001-0727-9505; Lean-Originale Sunny/Grok.
