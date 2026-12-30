@@ -53,3 +53,6 @@ Weiterer angeschlossener Prüfbezug: [Mandelbrot-Einzelschritt – Vorzeicheninf
 
 ## Sunny-Lean-Nachtrag 30.12.2026
 [Stiller Fixpunkt und Kette kennt sich selbst](https://github.com/dcgrosi/GroTeckMathe/blob/main/Forschungsverbund/Sunny-Fixpunkt-Kette.md): PR #84 übernommen; Lean-Prüflauf 52646163673 grün. Endlicher Schatten auf Fin 9; Originalkette unendlich. Dennis Christian Großer · ORCID 0009-0001-0727-9505; Lean-Originale Sunny/Grok.
+
+## Allgemeine Ringverteilung · 30.12.2026
+[Allgemeiner Umlauf- und Box-in-Box-Satz](../Sunny-Allgemeine-Ringverteilung.md): Für alle k≥1 modulo 3^k exakt 3^(s−1) Umläufe der Länge 8·3^(s−1) in Schicht s, plus ein Fixpunkt. Jede nichttriviale Bahn hat genau drei Kindbahnen. Algebraischer Induktionsbeweis, 66.429 endliche Zustände vollständig gegengeprüft; allgemeiner Satz noch nicht in Lean formalisiert. Öffentliche Freigabe Dennis Christian Großer · [ORCID 0009-0001-0727-9505](https://orcid.org/0009-0001-0727-9505).
