@@ -16,3 +16,6 @@ Freigabe Dennis 30.12.2026. Neue Lean-Aussagen werden erst nach erfolgreichem Gi
 [PR #84](https://github.com/dcgrosi/GroTeckMathe/pull/84) · [Lean-Gegenprüfung 52646163673](https://github.com/dcgrosi/GroTeckMathe/actions/runs/52646163673) erfolgreich. Beide Originaldateien bytegleich auf main. Die neuen Aussagen sind im PR kompiliert; spaetestens24 ohne Axiome, genauEinFixpunkt und drehungHatKeinenFixpunkt mit propext, kein sorryAx im Prüflauf. Hauptzweig-Merge 4f7dd96cab961ec2c708ea472f2ac3218718eab2. Die minimale Periodenverteilung 1/8/24 ist die getrennte Rechenkontrolle, keine zusätzliche Lean-Deklaration.
 
 Hauptzweig-Prüflauf nach Merge: [52646350143](https://github.com/dcgrosi/GroTeckMathe/actions/runs/52646350143) ebenfalls erfolgreich.
+
+## Allgemeine Ringverteilung · 30.12.2026
+[Allgemeiner Umlauf- und Box-in-Box-Satz](Sunny-Allgemeine-Ringverteilung.md): Für alle k≥1 modulo 3^k exakt 3^(s−1) Umläufe der Länge 8·3^(s−1) in Schicht s, plus ein Fixpunkt. Jede nichttriviale Bahn hat genau drei Kindbahnen. Algebraischer Induktionsbeweis, 66.429 endliche Zustände vollständig gegengeprüft; allgemeiner Satz noch nicht in Lean formalisiert. Öffentliche Freigabe Dennis Christian Großer · [ORCID 0009-0001-0727-9505](https://orcid.org/0009-0001-0727-9505).
