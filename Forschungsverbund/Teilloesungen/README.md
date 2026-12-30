@@ -1,0 +1,51 @@
+30.12.2026	GT-MAT-TEILLOESUNGEN-3012	Navi	GroTeck Hausmeisterservice / KiBi Spezial	Öffentliches Lösungsregister
+# GroMathe – Öffentliche mathematische Teillösungen
+
+**Dennis Christian Großer** · [ORCID 0009-0001-0727-9505](https://orcid.org/0009-0001-0727-9505) · [GroTeck Hausmeisterservice](https://groteck.de/) / KiBi Spezial.
+Forschungsimpulse und Grundsprache: Dennis; mathematische Ausarbeitungen, Beweisentwürfe und Gegenproben mit KI-Unterstützung. Am 30.12.2026 ausdrücklich zur öffentlichen Zugänglichkeit freigegeben. Originalformel C=F(A,B), Auswahlformel C*=argmin K(C|A,B) über C∈Z(A,B) unverändert. [Gesamtformel mit fünf Bedingungen](../README.md). Gesucht → gegeben → Formel; so wenig wie nötig, so viel wie benötigt. Jeder Satz ist ein eigener Baustein.
+
+Dies ist **kein Register angeblich gelöster Weltprobleme**. Wir unterscheiden algebraisch begründete Teilaussagen, schon früher in Lean geprüfte Sätze, endliche Gegenproben, dokumentierte Definitionen, bekannte Fachmathematik und offene Originalfragen. Die 27 Karten des vorhandenen Fachregisters sind der geprüfte Umfang; mehrere Karten teilen dieselbe Teilantwort. Die historischen Kataloge und 351 interdisziplinären Querfragen sind keine zusätzliche Zahl mathematischer Lösungen.
+
+## 1. Mathematische Teilstücke und Originalfragen
+| Karte / Fachname | Konkreter Nachweis oder Teilantwort | Restfrage / Grenze |
+|---|---|---|
+| R-01 / Kardinalität, additive Mengenfunktion | [Disjunkte Addition und Gegenmodell Anzahl²](Weitere-Raetselanschluesse.md), [Lean](../../GroMengenerhaltung.lean) | UP-O-09 und Zusatzannahmen |
+| R-02 / reguläres Fünfeck | [Goldener Schnitt und reversible Drehkonstruktion](ZweiDrei-Drehung.md), [Winkelbedingung](Gesucht-Gegeben-Formel.md) | zusätzliche Darstellung gewählt; keine zwangsläufige Geometrie aus der Kette allein |
+| R-03 / Spiegelung | [Fixpunkt, Involution, allgemeine Spiegelperiode](Fuenfer-Doppelspiegel-Raetselabgleich.md), [Lean](../../GroRaetselAbnahme.lean) | keine allgemeine Lernregel |
+| R-04 / Injektivität | [Goldener Blitz, HH-Einbit, Summe/Produkt](Blitz-Treffpunkt.md), [Ketten-Rückweg](Weitere-Raetselanschluesse.md), [Lean](../../GroEigeneRaetsel.lean) | für jede neue Abbildung separat |
+| R-05 / minimaler zulässiger Rückweg | [Lean STS und Eindeutigkeit im Acht-Positionen-Modell](../../GroRaetselAbnahme.lean), [formale Erweiterungen](../../Millennium/GroEigeneRaetsel-Lean.md) | Kostenmodell vorab festlegen |
+| R-06 / Acht, Helix, dynamisches System | [Acht-Kreuzung, Perioden und Helix-Trennung](Acht-Ring-Drehung.md) | Modellwahl, reale räumliche Schließung und Lernwirkung offen |
+| R-07 / Primzahlstruktur | [notwendiger Fibonacci-Primindexfilter](Weitere-Raetselanschluesse.md) | keine Hinrichtung oder ABC-Lösung |
+| R-08 / Grundsprache | 2 Unterschied, 3 Bezug, 4 Änderung, 5 Ordnung ([Original](../../GroTeckRaetsel/R-08/README.md)) | Definition, kein Satz; weitere Zuordnung offen |
+| U01 / Hinreichendkeitskriterium | [Fasertrennung und minimale Zusatzinformation](Blitz-Treffpunkt.md), [linearer Anschlusssatz](../Millennium-Pruefsatzverbund.md), [Lean](../../GroModulkette.lean) | keine automatische Formelauswahl |
+| U02 / additives Zählmaß | [R-01 Gegenmodell und Zusatzannahme](Weitere-Raetselanschluesse.md) | nicht doppelt als Entdeckung zählen |
+| U03 / Urbilder | [offene Kette](Weitere-Raetselanschluesse.md), [geschlossene Kette](Ring-Zwischenpaare.md), [lineare Graphen](Millennium-Sieben-Abgleich.md) | Allgemeinheit auf die definierte Modellklasse beschränkt |
+| U04 / Isomorphie | [konkrete Strukturprüfung](../../GroTeckRaetsel/U04/README.md), [Spiegel-Transformation und affine Korrektur](Fuenfer-Doppelspiegel-Raetselabgleich.md) | Fachbedeutung unabhängig prüfen |
+| ABC-Vermutung | [Primzahlbezug als klassischer Teilbarkeitsanschluss](Weitere-Raetselanschluesse.md) | allgemeine ABC-Frage nicht bewiesen |
+| Collatz-Vermutung | [exakte unmittelbare Vorgängerbedingung](Gesucht-Gegeben-Formel.md), [Originalprüfung](../../Millennium/Collatz-Vermutung.md) | Konvergenz offen |
+| Goldbach-Vermutung | [symmetrische Suche und Restfilter](Gesucht-Gegeben-Formel.md), [Originalprüfung](../../Millennium/Goldbach-Vermutung.md) | universelle Existenz offen |
+| GroNeunRaetsel / chinesischer Restsatz | [mod26 und mod9 gemeinsam mod234](Weitere-Raetselanschluesse.md) | keine Sicherheitsgarantie |
+| GroNeunerachse / Ring- und Spiegelperioden | [Fünfer-Doppelspiegel](Fuenfer-Doppelspiegel-Raetselabgleich.md), [Ringgrößen und Quersumme](Gesucht-Gegeben-Formel.md), [Original](../../Millennium/GroNeunerachse.md) | abstrakter Restkreis ≠ physische Achse |
+| Primzahlzwillinge | [Mittenteilbarkeit](../../Millennium/Primzahlzwillinge.md) und [Lean](../../GroZwillinge.lean) | kein Unendlichkeitsbeweis; Ausnahme 3/5 |
+| Schattenketten-Positionsformel | [HH innerhalb des 72er-Umlaufs: ein Bit](Blitz-Treffpunkt.md), [formale Positionen](../../GroPositionen.lean), [PR 81](https://github.com/dcgrosi/GroTeckMathe/pull/81) | Anzeige, Bahnperiode und absolute Position trennen |
+| GroSudoku | [81/81 eines 9×9-Gitters](../../Millennium/GroSudoku.md), [weiterer historischer Prüfstand](Sudoku-Nachtrag.md) | kein universeller Sudoku- oder P=NP-Beweis |
+| M01 / P vs NP | [Nachbarsummen-Graphen](Millennium-Sieben-Abgleich.md), [Graphenrang](../Millennium-Zweite-Pruefsatzrunde.md) | keine allgemeine Komplexitätsklassenlösung |
+| M02 / Riemann | [exaktes Gegenmodell zur Symmetrie-Schlussregel](Millennium-Sieben-Abgleich.md) | kein Gegenbeispiel zur Zetafunktion |
+| M03 / Navier–Stokes | [Scherströmung](Millennium-Sieben-Abgleich.md), [Fourier-Teilklasse](../Millennium-Zweite-Pruefsatzrunde.md) | keine allgemeine Regularitätsaussage |
+| M04 / Hodge | [CP^n](Millennium-Sieben-Abgleich.md), [CP^m×CP^n](../Millennium-Zweite-Pruefsatzrunde.md), [lineare Darstellbarkeit](../Millennium-Pruefsatzverbund.md) | keine allgemeine Hodge-Lösung |
+| M05 / BSD | [Primzahl-Frobeniusphase](Millennium-Sieben-Abgleich.md), [normierte Begleitmatrix über Primzahlpotenzen](../Millennium-Zweite-Pruefsatzrunde.md) | lokale Phase ≠ globale Ranggleichheit |
+| M06 / Yang–Mills | [skalierte und unskalierte Kreislücke](../Millennium-Zweite-Pruefsatzrunde.md) | kein Quanten-Yang–Mills-Modell |
+| M-K01 / Poincaré | [Zellkomplex-Gegenmodell](Millennium-Sieben-Abgleich.md), [3D-Topologie und Eulerzahl](../Millennium-Zweite-Pruefsatzrunde.md) | externer Kontrollfall Perelman; kein eigener Beweis |
+
+Weiterer angeschlossener Prüfbezug: [Mandelbrot-Einzelschritt – Vorzeicheninformation](Blitz-Treffpunkt.md), keine allgemeine Mandelbrot-Mengenentscheidung.
+
+## 2. Formale Beweise, bestehende öffentliche Originale
+- [GroRaetselVerbund.lean](../../GroRaetselVerbund.lean) und [GroRaetselAbnahme.lean](../../GroRaetselAbnahme.lean).
+- [GroEigeneRaetsel – vier formal geprüfte Dateien](../../Millennium/GroEigeneRaetsel-Lean.md), [PR #80](https://github.com/dcgrosi/GroTeckMathe/pull/80) und [historischer Prüflauf](https://github.com/dcgrosi/GroTeckMathe/actions/runs/52588153752).
+- [Ketten-Schatten-PR #81](https://github.com/dcgrosi/GroTeckMathe/pull/81), 34/34 Lean-Dateien [am fixierten Stand](https://github.com/dcgrosi/GroTeckMathe/actions/runs/52606723650).
+- Der neue [GroDoppelspiegel.lean](../../GroDoppelspiegel.lean) hatte beim zuletzt belegten [Prüflauf 52638739707](https://github.com/dcgrosi/GroTeckMathe/actions/runs/52638739707) einen fehlenden Mathlib-Import; die algebraischen Aussagen sind separat begründet, aber dieser Lauf ist kein erfolgreicher Lean-Nachweis. Der Importfehler wurde inzwischen durch [PR #82](https://github.com/dcgrosi/GroTeckMathe/pull/82) behoben. [CI 52641119381](https://github.com/dcgrosi/GroTeckMathe/actions/runs/52641119381) ist auf Commit 43a66bb erfolgreich; sieben Doppelspiegel-Sätze mit propext, ohne sorryAx. Die allgemeine Restkreisformel bleibt schriftlich bewiesen.
+
+## 3. Archiv und Rückweg
+[Zenodo-Basisbericht](https://doi.org/10.5281/zenodo.25754389) · [Zenodo-Archiv der beiden öffentlich freigegebenen Millennium-Prüfrunden](https://doi.org/10.5281/zenodo.25772695) (fixierte Fassungen, nicht der gesamte spätere Registerstand). [Originalkarten](../Aufgaben.csv) · [öffentliche Rätselecke](https://github.com/dcgrosi/GroR-tzel/blob/main/Raetselecke.md) · [Original-Rätselregister](../../Millennium/GroRaetselregister.md) · [Unternehmen](https://groteck.de/).
+
+30.12.2026	GT-MAT-TEILLOESUNGEN-3012	Navi	GroTeck Hausmeisterservice / KiBi Spezial	27 Karten zu Nachweisen/Grenzen verlinkt; kein allgemeiner Millennium-Beweis
