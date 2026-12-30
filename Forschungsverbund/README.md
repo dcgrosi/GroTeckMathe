@@ -244,3 +244,6 @@ Die zwei öffentlichen Millennium-Prüfrunden mit Beweisen und Gegenproben sowie
 
 ## Allgemeine Ringverteilung · 30.12.2026
 [Allgemeiner Umlauf- und Box-in-Box-Satz](Sunny-Allgemeine-Ringverteilung.md): Für alle k≥1 modulo 3^k exakt 3^(s−1) Umläufe der Länge 8·3^(s−1) in Schicht s, plus ein Fixpunkt. Jede nichttriviale Bahn hat genau drei Kindbahnen. Algebraischer Induktionsbeweis, 66.429 endliche Zustände vollständig gegengeprüft; allgemeiner Satz noch nicht in Lean formalisiert. Öffentliche Freigabe Dennis Christian Großer · [ORCID 0009-0001-0727-9505](https://orcid.org/0009-0001-0727-9505).
+
+## Vier Lean-Module · 30.12.2026
+[Collatz-Kleinprobe, Schattensumme, Zwei-Drei-Kette und R-01-Gegenmodell](Sunny-Vier-Lean-Module.md). [PR #85](https://github.com/dcgrosi/GroTeckMathe/pull/85) erfolgreich geprüft und übernommen. 41 Lean-Dateien im PR grün; 43 neue theorem-Deklarationen inklusive Hilfssätze, nicht 43 unabhängige Rätsellösungen. R-01: Addition eindeutig mit ausdrücklich zusätzlicher Einerschritt-Kopplung. Dennis Christian Großer · ORCID 0009-0001-0727-9505.
