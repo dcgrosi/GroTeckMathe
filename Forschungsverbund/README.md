@@ -237,3 +237,7 @@ Die zwei öffentlichen Millennium-Prüfrunden mit Beweisen und Gegenproben sowie
 
 ## Öffentliche mathematische Teillösungen – 30.12.2026
 [Teillösungsregister: Beweise, Prüfcode und Originalfragen](https://github.com/dcgrosi/GroTeckMathe/blob/main/Forschungsverbund/Teilloesungen/README.md). Dennis Christian Großer · ORCID 0009-0001-0727-9505. Alle 27 erfassten mathematischen Karten mit bisher belegten Teilantworten/Fachanschlüssen und offenen Restfragen verknüpft; 24 neue öffentliche Dateien, keine 27 vollständig gelösten Rätsel behauptet. Öffentlich freigegeben, private Betriebs- und Produktdaten unverändert.
+
+
+## Sunny-Lean-Nachtrag 30.12.2026
+[Stiller Fixpunkt und Kette kennt sich selbst](https://github.com/dcgrosi/GroTeckMathe/blob/main/Forschungsverbund/Sunny-Fixpunkt-Kette.md): PR #84 übernommen; Lean-Prüflauf 52646163673 grün. Endlicher Schatten auf Fin 9; Originalkette unendlich. Dennis Christian Großer · ORCID 0009-0001-0727-9505; Lean-Originale Sunny/Grok.
