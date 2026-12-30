@@ -21,3 +21,7 @@
 Antwort für jede beliebige Eingangstype X, auch unendliche Mengen: `AlleFragen` zeigt, dass jede Bool-Frage aus einer Stufendarstellung genau dann bestimmbar ist, wenn diese injektiv ist. `AntwortKriterium` mit Q(x)=x liefert die Existenz eines Rückwegs auf dem erreichbaren Bild. Bei einer deterministischen Folge festgelegter Module zeigt `VerlustBleibt`, wann ein relevanter Unterschied unwiederbringlich verloren ist. **Allgemeines Kriterium für dieses Abbildungsmodell formal bewiesen.** Offen: effektiver/effizienter Rückweg, weitere Datenquellen und konkrete reale Systeme.
 
 [GroModulkette.lean](../../GroModulkette.lean) · [Kettenbeweis](../../Forschungsverbund/Modulketten.md) · [aktueller Lean-Stand 43/43](https://github.com/dcgrosi/GroTeckMathe/actions/runs/52650691211). Der historische Stand oben bleibt erhalten; die allgemeine Aussage bezieht sich auf die angegebene Modellklasse, nicht jede denkbare Fragestellung. Dennis Christian Großer · ORCID 0009-0001-0727-9505.
+
+
+## GT-MAT-SPIEGEL-3012 · 30.12.2026
+Zwei Beobachtungen eines Spiegelpaars und eines bekannten Schritts h bestimmen die Ringposition modulo n≥3 genau dann eindeutig, wenn n nicht 2h teilt. Keine absolute Umlaufposition. [Öffentlicher Teilbeweis und Gegenprobe](https://github.com/dcgrosi/GroTeckMathe/blob/main/Forschungsverbund/Teilloesungen/Spiegelungs-Teilbeweise.md). Schriftlich und rechnerisch geprüft; neue Lean-Abnahme offen. Dennis Christian Großer · ORCID 0009-0001-0727-9505 · ursprüngliche Frage unverändert.
