@@ -6,7 +6,7 @@ Status: T = konkrete Instanz dokumentiert (keine allgemeine Herleitung), M = Ans
 
 | F | Historisches Fachgebiet | Anschluss/Suchrichtung | Stand | Quelle |
 |---|---|---|---|---|
-| 01 | Logik | Bedingungen, Zulässigkeit, Widerspruch | S | Q17 |
+| 01 | Logik | Bedingungen, Zulässigkeit, Widerspruch | M | Q17 |
 | 02 | Mengenlehre | Erhaltung, Schnitt, Vereinigung | T | Q02,Q10,R21 |
 | 03 | Relationen und Funktionen | Unterschied–Bezug, C=F(A,B) | T | Q02,Q10,R07 |
 | 04 | Zahlensysteme | Punktgruppen, Vorzeichen, Brüche; komplexe Zahlen gesondert | M | Q01,Q17,R05–06 |
@@ -29,17 +29,17 @@ Status: T = konkrete Instanz dokumentiert (keine allgemeine Herleitung), M = Ans
 | 21 | Funktionalanalysis | Funktionen als Objekte, Räume | S | Q17 |
 | 22 | Wahrscheinlichkeitstheorie | Anteile, Verteilung; eigene Schatten-Lieferregel offen | M | Q16,Q17,R29 |
 | 23 | Statistik und Datenanalyse | Messwerte und Gegenprobe | S | Q17 |
-| 24 | Maßtheorie | Maß, Erhaltung, Aufwand | S | Q17 |
+| 24 | Maßtheorie | Maß, Erhaltung, Aufwand | M | Q17 |
 | 25 | Numerische Mathematik | exakt gegen Näherung, Fehlergrenzen | M | Q03,Q17,R05–06 |
 | 26 | Optimierung | zulässige Kandidaten und argmin; Zaunbeispiel | T | Q10,Q16,Q17,R22 |
 | 27 | Algorithmen und Berechenbarkeit | Daten/Regel/Ergebnis, Halteproblem als Grenze | M | Q17 Gast-Runde 46 |
 | 28 | Komplexe Analysis | komplexe Funktionen; Riemann als Spur | M | Q14,Q17 |
 | 29 | Zahlentheoretische Analysis | Primzahlen und Riemann | M | Q14,Q17 |
 | 30 | Mathematische Physik | Navier-Stokes, Yang-Mills, Wirkungen | M | Q14,Q17 |
-| 31 | Spieltheorie und Entscheidungstheorie | Auswahl unter Bedingungen, Kosten | S | Q17 |
+| 31 | Spieltheorie und Entscheidungstheorie | Auswahl unter Bedingungen, Kosten | M | Q17 |
 | 32 | Graphen- und Netzwerktheorie | Beziehungen, Rückwege, Netzwerk | M | Q18,Q21 |
 | 33 | Informationstheorie | Informationsverlust und Erhaltung | M | Q03,Q14,Q17 |
-| 34 | Kategorientheorie und weitere Strukturtheorien | Abbildungen und Strukturbezüge | S | Q17 |
+| 34 | Kategorientheorie und weitere Strukturtheorien | Abbildungen und Strukturbezüge | M | Q17 |
 
 ## Nächster Abgleich
 
@@ -49,3 +49,18 @@ Je Gebiet konkrete Originalstelle, Herkunft [B/P/M/O], Formel, Bedingungen, Beis
 ## Fachübergreifender Rückweg
 
 [Wissenschaften: 27 historische Fachkennungen und 351 Paarbezüge](../GroWissen/Fachregister.md) · [Universalformel](Universalformel.md). Die 34 mathematischen Teilgebiete sind eine andere Betrachtungsebene als die 27 Wissenschaftsknoten.
+
+
+## Namens- und Belegabgleich 30.12.2026
+Die historische Fassung mit sechs S-Einträgen bleibt [im ursprünglichen Commit](https://github.com/dcgrosi/GroTeckMathe/blob/30b9971eef2d4ff8727dc4229a00294b5119c954/Millennium/Fachgebiete-34.md) erhalten. Der heutige Vergleich prüft vorhandene Funktionen statt nur Begriffe. M bedeutet begrenzter fachlicher Modellanschluss, keine vollständige Abdeckung:
+
+| Fach | GroTeck-Anschluss | Beleg / Grenze |
+|---|---|---|
+| F01 Logik | Zulässigkeit, Bedingungen, Widerspruch | [Vier Bedingungen](../GroModulbauplan.lean), [Fünferfassung](../GroSinn.lean); boolesche Konjunktion und Kriterium, keine allgemeine Logiktheorie |
+| F24 Maßtheorie | Mengenerhaltung, nicht doppelt zählen | [Endliche disjunkte Listen](../GroMengenerhaltung.lean); Zählmaß-Anschluss, kein Lebesgue-Maß oder Sigma-Additivitätsbeweis |
+| F31 Spiel-/Entscheidungstheorie | Minimum unter vorgegebenen Kosten | [GroMinimum](../GroModulbauplan.lean); Einzelentscheidung, keine Mehrspieler-Gleichgewichte |
+| F34 Kategorientheorie | Modul-Kette, Komposition, Erhaltung | [Kettensatz](../GroModulkette.lean); Funktionskomposition, keine vollständige Kategorientheorie oder Funktorenbeweise |
+| F23 Statistik | Fallzählung der Modulketten | [Kettenprobe](../Forschungsverbund/Modulketten.md); beschreibende Zählung, keine statistische Inferenz, S bleibt |
+| F21 Funktionalanalysis | Antwortfunktion und Darstellung | [AntwortKriterium](../GroModulkette.lean); kein normierter Funktionenraum oder Operatorbeweis, S bleibt |
+
+Aktueller [maschinenlesbarer Fachmodul-Stand](../Forschungsverbund/Fachmodule.csv). Dennis Christian Großer · ORCID [0009-0001-0727-9505](https://orcid.org/0009-0001-0727-9505). Keine neue Lean-Ausführung oder Fachlösung behauptet.
