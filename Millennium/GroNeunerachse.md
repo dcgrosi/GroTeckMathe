@@ -24,3 +24,7 @@ Eine Drehung um jeweils 90 Grad ergibt nach vier gleichgerichteten Drehungen um 
 ## Rückweg
 
 GroTeck-Ringentfaltung-Lernschleifen-2026-12-11.md; GroTeck_Zahlenbeziehungsnetz_2026-12-14.html; aktuelles Gespräch.
+
+
+## Öffentlicher Forschungsrückweg · 30.12.2026
+Dennis Christian Großer · [ORCID 0009-0001-0727-9505](https://orcid.org/0009-0001-0727-9505) · [GroTeck Hausmeisterservice](https://groteck.de/) / KiBi Spezial. [Bereits freigegebene mathematische Teillösungen](../Forschungsverbund/Teilloesungen/README.md), insbesondere [Fünfer-Doppelspiegel](../Forschungsverbund/Teilloesungen/Fuenfer-Doppelspiegel-Raetselabgleich.md), [Acht/Ring](../Forschungsverbund/Teilloesungen/Acht-Ring-Drehung.md) und [Schattenketten](../GroKettenSchatten.lean). [Öffentlicher Basisbericht und zwei Prüfrunden](https://doi.org/10.5281/zenodo.25772695). Die konkrete mathematische Modellprüfung ist von geometrischer Achsenschließung und unendlicher Originalkette zu unterscheiden; kein neuer Achsenbeweis behauptet.
