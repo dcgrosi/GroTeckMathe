@@ -118,3 +118,7 @@ Der direkte Eingang zur vorbereiteten Einzelablage ist [GroTeckRaetsel/Raetselre
 ## Aktueller Prüfanschluss 29.12.2026 (PR #81)
 
 [Freigegebener Ketten-Schatten-Nachtrag mit Fachbegriffen, Prüfgrenzen und Rückwegen](https://github.com/dcgrosi/GroR-tzel/blob/main/Raetselecke.md#nachtrag-29122026--ketten-und-schatten-pr-81). 34/34 Lean-Dateien im Hauptzweig geprüft; keine allgemeine Rätsellösung und kein geänderter Offenstatus. Dennis Christian Großer · ORCID 0009-0001-0727-9505 · GroTeck Hausmeisterservice / KiBi Spezial.
+
+
+## Öffentliche mathematische Teillösungen – 30.12.2026
+[Teillösungsregister: Beweise, Prüfcode und Originalfragen](https://github.com/dcgrosi/GroTeckMathe/blob/main/Forschungsverbund/Teilloesungen/README.md). Dennis Christian Großer · ORCID 0009-0001-0727-9505. Alle 27 erfassten mathematischen Karten mit bisher belegten Teilantworten/Fachanschlüssen und offenen Restfragen verknüpft; 24 neue öffentliche Dateien, keine 27 vollständig gelösten Rätsel behauptet. Öffentlich freigegeben, private Betriebs- und Produktdaten unverändert.
