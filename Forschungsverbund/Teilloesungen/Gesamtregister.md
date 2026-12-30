@@ -1,0 +1,188 @@
+30.12.2026	GT-MAT-RAETSEL-GESAMTMODUL-3012	Navi	GroTeck Hausmeisterservice / KiBi Spezial	Öffentliches Gesamtregister
+
+# GroMathe – Alle mathematischen Rätsel als Modulverbund
+
+**Dennis Christian Großer**  
+[ORCID 0009-0001-0727-9505](https://orcid.org/0009-0001-0727-9505)  
+[GroTeck Hausmeisterservice](https://groteck.de/) / KiBi Spezial · Forschungsprojekt „Wie weit komme ich mit Reden?“
+
+Öffentlich freigegebene Zusammenführung vom 30.12.2026. Forschungsideen und Grundsprache: Dennis; Zusammenführung und mathematische Ausarbeitungen mit KI-Unterstützung. Originale, einzelne Aussagen und bisherige Prüfstände bleiben an ihren Orten. Dieses Register führt **27 mathematische Karten**, **48 mathematische und mathematisch angrenzende historische Katalogpositionen** (23 Hilbert, 18 Smale, 4 Landau, 3 SJTU/Science) sowie **26 mathematische Fachpaarfragen** zusammen. Das sind 101 Registerpositionen in drei unterschiedlichen Gruppen, keine 101 unabhängigen oder gelösten Rätsel. Zusätzlich sechs Quellthemen als Verbindungsmodule, nicht als weitere Rätsel gezählt. [Maschinenlesbarer Index](Gesamtregister.csv).
+
+## Gemeinsamer Arbeitsbauplan
+
+Gesucht → gegeben → Zahlbereich und Voraussetzungen → Formel → Gegenprobe → Rückweg. Mit der [Universalformel](../README.md) C=F(A,B), Auswahl der kleinsten sinnvollen zulässigen Verbindung C*=argmin K(C|A,B), zugelassen über Erhaltung, Vollständigkeit, Zulässigkeit, Eindeutigkeit und Sinnhaftigkeit. Unendliche Originalketten werden nicht mit endlichen Restbildern gleichgesetzt. Jeder Satz und jedes der [34 Fachmodule](../Fachmodule.csv) bleibt separat zuschaltbar. Ein formaler Satz gilt nur unter seinen tatsächlichen Voraussetzungen. 
+
+## Sechs zusammengehörige Quellthemen
+
+| Modul | Gemeinsamer mathematischer Anschluss | Rätselkarten / öffentliches Belegstück |
+|---|---|---|
+| Fünfeck | Zwei-Drei-Kette, Quotienten → φ; bei zusätzlicher regelmäßiger Geometrie 2cos(π/5)=φ | R-02, R-03; [Drehung](ZweiDrei-Drehung.md). Keine erzwungene Form ohne Zusatzannahme. |
+| Lernregel | Unterschied, Bezug, Änderung, Ordnung; Zwischenergebnis als neuer Bezug | R-03, R-08, U01; [Hinreichendheit](../../GroModulkette.lean). Allgemeiner Lernnachweis bleibt offen. |
+| Achten und Doppelhelix | Zwei Stränge, Kopplung, Spiegelung, Umkehrung | R-06, R-04; [Acht/Ring](Acht-Ring-Drehung.md). Geometrische und physische Schließung offen. |
+| Ringverteilung | Unendliche Rekursion, endliche Restbahnen, Kindringindex und Phase | R-06, GroNeunerachse, U03, Schattenketten; [Ringverteilung](../Sunny-Allgemeine-Ringverteilung.md), [Kindringindex](../../GroKindringIndex.lean). |
+| Primzahlen | Teilbarkeit, Zerlegung, Restfilter und Primzahlabstände | R-07, Goldbach, Primzahlzwillinge, LAN-01–04; [weitere Anschlüsse](Weitere-Raetselanschluesse.md). Keine Unendlichkeitsaussage aus endlichen Tests. |
+| ABC-Vermutung | Summe a+b=c, Teilerfremdheit, unterschiedliche Primfaktoren und rad(abc) | R-07, ABC, U02; [ABC-Originalkarte](../../Millennium/ABC-Vermutung.md). Allgemeine Schranke nicht abgeleitet. |
+
+Der gemeinsame Rechenweg ist eine bedingte Vernetzung, kein pauschaler Lösungsbeweis: Addition/Rekursion → Verhältnis und Restbild → geometrische Darstellung unter Zusatzannahmen → Faser- und Rückwegprüfung → arithmetische Teilbarkeit → spezifische Zielfrage. Für jeden Übergang müssen Voraussetzungen und die gesuchte Information übereinstimmen.
+
+## 27 eigene Arbeits- und Prüfkarten, einschließlich externer Millennium-Originale
+
+### 1 Grundlagen und Addition
+
+| Karte und Originalfrage | Fachmodule | Teilantwort / öffentlicher Nachweis | Grenze |
+|---|---|---|---|
+| [R-01 / Kardinalität, additive Mengenfunktion](https://github.com/dcgrosi/GroTeckMathe/blob/30b9971eef2d4ff8727dc4229a00294b5119c954/GroTeckRaetsel/R-01/README.md): Wann ist die Menge nach dem Zusammenfügen gleich der Summe? | F02 F05 F24 | [Disjunkte Addition und Gegenmodell Anzahl²](Weitere-Raetselanschluesse.md), [Lean](../../GroMengenerhaltung.lean); [Zwei Regeln für Addition (Lean)](../../GroAdditionsMinimum.lean) | UP-O-09 und Zusatzannahmen |
+| [R-08 / Grundsprache](https://github.com/dcgrosi/GroTeckMathe/blob/30b9971eef2d4ff8727dc4229a00294b5119c954/GroTeckRaetsel/R-08/README.md): Welche Bedeutung ist jeder benannten Position zugeordnet? | F01 F03 | 2 Unterschied, 3 Bezug, 4 Änderung, 5 Ordnung ([Original](../../GroTeckRaetsel/R-08/README.md)) | Definition, kein Satz; weitere Zuordnung offen |
+| [U02 / additives Zählmaß](https://github.com/dcgrosi/GroTeckMathe/blob/30b9971eef2d4ff8727dc4229a00294b5119c954/GroTeckRaetsel/U02/README.md): Welche zusätzliche Voraussetzung macht die Erhaltung zur Addition? | F02 F05 F24 | [R-01 Gegenmodell und Zusatzannahme](Weitere-Raetselanschluesse.md); [Zwei-Regel-Charakterisierung (Lean)](../../GroAdditionsMinimum.lean) | nicht doppelt als Entdeckung zählen |
+
+### 2 Kette, Fünfeck und Lernregel
+
+| Karte und Originalfrage | Fachmodule | Teilantwort / öffentlicher Nachweis | Grenze |
+|---|---|---|---|
+| [R-02 / reguläres Fünfeck](https://github.com/dcgrosi/GroTeckMathe/blob/30b9971eef2d4ff8727dc4229a00294b5119c954/GroTeckRaetsel/R-02/README.md): Folgt die Fünfeckform ohne geometrische Zusatzvorgabe? | F07 F08 F09 F14 | [Goldener Schnitt und reversible Drehkonstruktion](ZweiDrei-Drehung.md), [Winkelbedingung](Gesucht-Gegeben-Formel.md); [Unendliche Zwei-Drei-Kette (Lean)](../../GroFibonacciZweiDrei.lean) | zusätzliche Darstellung gewählt; keine zwangsläufige Geometrie aus der Kette allein |
+| [R-03 / Spiegelung](https://github.com/dcgrosi/GroTeckMathe/blob/30b9971eef2d4ff8727dc4229a00294b5119c954/GroTeckRaetsel/R-03/README.md): Welche Zwischenbezüge bleiben zwischen zwei festgelegten Grenzzahlen? | F04 F05 F07 | [Fixpunkt, Involution, allgemeine Spiegelperiode](Fuenfer-Doppelspiegel-Raetselabgleich.md), [Lean](../../GroRaetselAbnahme.lean); [Stiller Fixpunkt (Lean)](../../GroStillerFixpunkt.lean) | keine allgemeine Lernregel |
+| [Collatz-Vermutung](https://github.com/dcgrosi/GroTeckMathe/blob/30b9971eef2d4ff8727dc4229a00294b5119c954/Millennium/Collatz-Vermutung.md): Führt der wiederholte Unterschied gerade/ungerade für jeden Start zum Anfang? | F05 F10 F17 | [exakte unmittelbare Vorgängerbedingung](Gesucht-Gegeben-Formel.md), [Originalprüfung](../../Millennium/Collatz-Vermutung.md); [Startwerte 1–10 (Lean)](../../GroCollatzKlein.lean) | Konvergenz offen |
+
+### 3 Achten, Doppelhelix und Ringe
+
+| Karte und Originalfrage | Fachmodule | Teilantwort / öffentlicher Nachweis | Grenze |
+|---|---|---|---|
+| [R-06 / Acht, Helix, dynamisches System](https://github.com/dcgrosi/GroTeckMathe/blob/30b9971eef2d4ff8727dc4229a00294b5119c954/GroTeckRaetsel/R-06/README.md): Unter welchen Kopplungsbedingungen entsteht eine bestimmte Form? | F08 F09 F17 F19 | [Acht-Kreuzung, Perioden und Helix-Trennung](Acht-Ring-Drehung.md); [Allgemeine Ringverteilung](../Sunny-Allgemeine-Ringverteilung.md), [Kindringindex (Lean)](../../GroKindringIndex.lean) | Modellwahl, reale räumliche Schließung und Lernwirkung offen |
+| [GroNeunerachse / Ring- und Spiegelperioden](https://github.com/dcgrosi/GroTeckMathe/blob/30b9971eef2d4ff8727dc4229a00294b5119c954/Millennium/GroNeunerachse.md): Welche Neunen liegen gegenüber und welche neue Verbindung folgt daraus? | F08 F17 F32 | [Fünfer-Doppelspiegel](Fuenfer-Doppelspiegel-Raetselabgleich.md), [Ringgrößen und Quersumme](Gesucht-Gegeben-Formel.md), [Original](../../Millennium/GroNeunerachse.md); [Allgemeine Ringverteilung](../Sunny-Allgemeine-Ringverteilung.md), [Kindringindex (Lean)](../../GroKindringIndex.lean) | abstrakter Restkreis ≠ physische Achse |
+| [Schattenketten-Positionsformel](https://github.com/dcgrosi/GroTeckMathe/blob/30b9971eef2d4ff8727dc4229a00294b5119c954/Millennium/Schattenketten-Positionsformel.md): Welche Angaben erhalten die Position der festen Kette? | F06 F10 F14 F25 | [HH innerhalb des 72er-Umlaufs: ein Bit](Blitz-Treffpunkt.md), [formale Positionen](../../GroPositionen.lean), [PR 81](https://github.com/dcgrosi/GroTeckMathe/pull/81); [Positionsdefinition (Lean)](../../GroSchattenSumme.lean) | Anzeige, Bahnperiode und absolute Position trennen |
+
+### 4 Information, Rückweg und Struktur
+
+| Karte und Originalfrage | Fachmodule | Teilantwort / öffentlicher Nachweis | Grenze |
+|---|---|---|---|
+| [R-04 / Injektivität](https://github.com/dcgrosi/GroTeckMathe/blob/30b9971eef2d4ff8727dc4229a00294b5119c954/GroTeckRaetsel/R-04/README.md): Kann aus einem Ergebnis das ursprüngliche Gegebene eindeutig bestimmt werden? | F03 F33 | [Goldener Blitz, HH-Einbit, Summe/Produkt](Blitz-Treffpunkt.md), [Ketten-Rückweg](Weitere-Raetselanschluesse.md), [Lean](../../GroEigeneRaetsel.lean); [Kindring-/Phasenrückweg (Lean)](../../GroKindringIndex.lean) | allgemeines Kriterium für beliebige Typen; effektiver neuer Rückweg separat |
+| [R-05 / minimaler zulässiger Rückweg](https://github.com/dcgrosi/GroTeckMathe/blob/30b9971eef2d4ff8727dc4229a00294b5119c954/GroTeckRaetsel/R-05/README.md): Welche zulässige Folge führt im festen Modell mit minimalen Einheitskosten zurück? | F11 F26 F27 F31 | [Lean STS und Eindeutigkeit im Acht-Positionen-Modell](../../GroRaetselAbnahme.lean), [formale Erweiterungen](../../Millennium/GroEigeneRaetsel-Lean.md) | Kostenmodell vorab festlegen |
+| [U01 / Hinreichendkeitskriterium](https://github.com/dcgrosi/GroTeckMathe/blob/30b9971eef2d4ff8727dc4229a00294b5119c954/GroTeckRaetsel/U01/README.md): Reicht die vorhandene Darstellung aus, um genau die gesuchte Information zu bestimmen? | F01 F03 F22 F23 F33 | [Fasertrennung und minimale Zusatzinformation](Blitz-Treffpunkt.md), [linearer Anschlusssatz](../Millennium-Pruefsatzverbund.md), [Lean](../../GroModulkette.lean); [Kindringindex minimal (Lean)](../../GroKindringIndex.lean) | allgemeines Kriterium für festgelegte Modulketten; keine automatische Formelauswahl |
+| [U03 / Urbilder](https://github.com/dcgrosi/GroTeckMathe/blob/30b9971eef2d4ff8727dc4229a00294b5119c954/GroTeckRaetsel/U03/README.md): Wann führt eine Zerlegung zu genau einem Urbild, mehreren oder keinem? | F03 F04 F07 F10 | [offene Kette](Weitere-Raetselanschluesse.md), [geschlossene Kette](Ring-Zwischenpaare.md), [lineare Graphen](Millennium-Sieben-Abgleich.md); [Zwei ternäre Ziffern als Rückweg (Lean)](../../GroKindringIndex.lean), [unendliche Paarfolge (Lean)](../../GroFibonacciZweiDrei.lean) | allgemeiner Rückweg-/Verlustsatz im deterministischen Modell; Zielfaser und konkrete Urbildzählung separat |
+| [U04 / Isomorphie](https://github.com/dcgrosi/GroTeckMathe/blob/30b9971eef2d4ff8727dc4229a00294b5119c954/GroTeckRaetsel/U04/README.md): Wann bleibt eine Struktur bei Wechsel der Fachsicht wirklich gleich? | F03 F32 F34 | [konkrete Strukturprüfung](../../GroTeckRaetsel/U04/README.md), [Spiegel-Transformation und affine Korrektur](Fuenfer-Doppelspiegel-Raetselabgleich.md); [Fin3-Verschiebungsklassen (Lean)](../../GroKindringIndex.lean) | Fachbedeutung unabhängig prüfen |
+| [GroNeunRaetsel / chinesischer Restsatz](https://github.com/dcgrosi/GroTeckMathe/blob/30b9971eef2d4ff8727dc4229a00294b5119c954/Millennium/GroNeunRaetsel.md): Erhält eine mod-26-Darstellung die Quersumme mod 9? | F03 F04 F33 | [mod26 und mod9 gemeinsam mod234](Weitere-Raetselanschluesse.md) | keine Sicherheitsgarantie |
+
+### 5 Primzahlen und ABC
+
+| Karte und Originalfrage | Fachmodule | Teilantwort / öffentlicher Nachweis | Grenze |
+|---|---|---|---|
+| [R-07 / Primzahlstruktur](https://github.com/dcgrosi/GroTeckMathe/blob/30b9971eef2d4ff8727dc4229a00294b5119c954/GroTeckRaetsel/R-07/README.md): Welche Zahlbeziehung gilt über die Beispiele hinaus? | F05 F10 | [notwendiger Fibonacci-Primindexfilter](Weitere-Raetselanschluesse.md); [Fibonacci-Rekursion und Wachstum (Lean)](../../GroFibonacciZweiDrei.lean) | keine Hinrichtung oder ABC-Lösung |
+| [ABC-Vermutung](https://github.com/dcgrosi/GroTeckMathe/blob/30b9971eef2d4ff8727dc4229a00294b5119c954/Millennium/ABC-Vermutung.md): Wie hängen Summe und unterschiedliche Primfaktoren zusammen? | F05 F10 | [Primzahlbezug als klassischer Teilbarkeitsanschluss](Weitere-Raetselanschluesse.md) | allgemeine ABC-Frage nicht bewiesen |
+| [Goldbach-Vermutung](https://github.com/dcgrosi/GroTeckMathe/blob/30b9971eef2d4ff8727dc4229a00294b5119c954/Millennium/Goldbach-Vermutung.md): Lässt sich jede gerade Zahl ab 4 in zwei zulässige Primbausteine zerlegen? | F05 F10 F11 | [symmetrische Suche und Restfilter](Gesucht-Gegeben-Formel.md), [Originalprüfung](../../Millennium/Goldbach-Vermutung.md) | universelle Existenz offen |
+| [Primzahlzwillinge](https://github.com/dcgrosi/GroTeckMathe/blob/30b9971eef2d4ff8727dc4229a00294b5119c954/Millennium/Primzahlzwillinge.md): Welche Eigenschaft hat die Mitte eines Primzahlpaars mit Abstand zwei? | F05 F10 | [Mittenteilbarkeit](../../Millennium/Primzahlzwillinge.md) und [Lean](../../GroZwillinge.lean) | kein Unendlichkeitsbeweis; Ausnahme 3/5 |
+
+### 6 Sudoku und Komplexität
+
+| Karte und Originalfrage | Fachmodule | Teilantwort / öffentlicher Nachweis | Grenze |
+|---|---|---|---|
+| [GroSudoku](https://github.com/dcgrosi/GroTeckMathe/blob/30b9971eef2d4ff8727dc4229a00294b5119c954/Millennium/GroSudoku.md): Welche vollständige zulässige Belegung erfüllt Reihe, Spalte und Block? | F11 F26 F27 F32 | [81/81 eines 9×9-Gitters](../../Millennium/GroSudoku.md), [weiterer historischer Prüfstand](Sudoku-Nachtrag.md) | kein universeller Sudoku- oder P=NP-Beweis |
+
+### 7 Millennium-Arbeitsmodule
+
+| Karte und Originalfrage | Fachmodule | Teilantwort / öffentlicher Nachweis | Grenze |
+|---|---|---|---|
+| [M01 / P vs NP](https://github.com/dcgrosi/GroTeckMathe/blob/30b9971eef2d4ff8727dc4229a00294b5119c954/GroTeckRaetsel/M01/README.md): Ist Finden unter denselben Bedingungen so effizient wie Prüfen? | F01 F11 F26 F27 | [Nachbarsummen-Graphen](Millennium-Sieben-Abgleich.md), [Graphenrang](../Millennium-Zweite-Pruefsatzrunde.md) | keine allgemeine Komplexitätsklassenlösung |
+| [M02 / Riemann](https://github.com/dcgrosi/GroTeckMathe/blob/30b9971eef2d4ff8727dc4229a00294b5119c954/GroTeckRaetsel/M02/README.md): Liegt jede nichttriviale Nullstelle auf derselben Bezugslinie? | F01 F10 F28 F29 | [exaktes Gegenmodell zur Symmetrie-Schlussregel](Millennium-Sieben-Abgleich.md) | kein Gegenbeispiel zur Zetafunktion |
+| [M03 / Navier–Stokes](https://github.com/dcgrosi/GroTeckMathe/blob/30b9971eef2d4ff8727dc4229a00294b5119c954/GroTeckRaetsel/M03/README.md): Erhält der Entwicklungsweg überall die geforderte Glattheit? | F15 F16 F19 F21 F24 F30 | [Scherströmung](Millennium-Sieben-Abgleich.md), [Fourier-Teilklasse](../Millennium-Zweite-Pruefsatzrunde.md) | keine allgemeine Regularitätsaussage |
+| [M04 / Hodge](https://github.com/dcgrosi/GroTeckMathe/blob/30b9971eef2d4ff8727dc4229a00294b5119c954/GroTeckRaetsel/M04/README.md): Ist eine gegebene Klasse aus den verlangten Bausteinen darstellbar? | F12 F13 F18 F20 | [CP^n](Millennium-Sieben-Abgleich.md), [CP^m×CP^n](../Millennium-Zweite-Pruefsatzrunde.md), [lineare Darstellbarkeit](../Millennium-Pruefsatzverbund.md) | keine allgemeine Hodge-Lösung |
+| [M05 / BSD](https://github.com/dcgrosi/GroTeckMathe/blob/30b9971eef2d4ff8727dc4229a00294b5119c954/GroTeckRaetsel/M05/README.md): Geben zwei Betrachtungsrichtungen denselben Rang wieder? | F01 F07 F10 F28 F29 | [Primzahl-Frobeniusphase](Millennium-Sieben-Abgleich.md), [normierte Begleitmatrix über Primzahlpotenzen](../Millennium-Zweite-Pruefsatzrunde.md) | lokale Phase ≠ globale Ranggleichheit |
+| [M06 / Yang–Mills](https://github.com/dcgrosi/GroTeckMathe/blob/30b9971eef2d4ff8727dc4229a00294b5119c954/GroTeckRaetsel/M06/README.md): Gibt es das verlangte Quantensystem mit einem strikt positiven Abstand? | F14 F21 F30 | [skalierte und unskalierte Kreislücke](../Millennium-Zweite-Pruefsatzrunde.md) | kein Quanten-Yang–Mills-Modell |
+| [M-K01 / Poincaré](https://github.com/dcgrosi/GroTeckMathe/blob/30b9971eef2d4ff8727dc4229a00294b5119c954/GroTeckRaetsel/M-K01/README.md): Welche Gesamtstruktur ist durch die vorgegebenen Eigenschaften bestimmt? | F18 F19 F32 | [Zellkomplex-Gegenmodell](Millennium-Sieben-Abgleich.md), [3D-Topologie und Eulerzahl](../Millennium-Zweite-Pruefsatzrunde.md) | externer Kontrollfall Perelman; kein eigener Beweis |
+
+Weiterer Modelltest: [Mandelbrot-Einzelschritt](Blitz-Treffpunkt.md), Vorzeicheninformation als Rückwegproblem; keine allgemeine Entscheidung der Mandelbrotmenge. [Aktueller Lean-Prüfstand PR #86](https://github.com/dcgrosi/GroTeckMathe/pull/86), 43/43 Dateien beim damaligen Prüflauf, 14 neue Deklarationen; kein neuer Prüflauf durch diese Registerarbeit.
+
+## 48 historische externe Katalogpositionen
+
+Die Originalautoren bleiben Urheber ihrer Fragen. Die Einstiegsstufe beschreibt die nächste begrenzte Prüfung, nicht die Schwierigkeit einer Gesamtlösung oder einen aktuellen Offenstatus. Die Katalogpositionen sind mit den eigenen Karten thematisch verbunden; Überschneidungen werden ausdrücklich nicht als neue Rätsel gezählt. Die Originalquellen sind maßgeblich; kein neuer Fachstatus für alle historischen Fragen behauptet.
+
+| ID | Fachlicher Suchbegriff | Fach / Einstieg | Anschluss |
+|---|---|---|---|
+| [HIL-10](https://www.gutenberg.org/files/71655/71655-h/71655-h.htm) | Diophantische Entscheidbarkeit | Informatik / Entscheidbarkeit / Leicht | U03 / Entscheidbarkeit |
+| [SMA-04](https://www.fim.uni-passau.de/fileadmin/dokumente/fakultaeten/fim/lehrstuhl/muller/SmaleProblems1998.pdf) | τ-Vermutung für ganzzahlige Polynomnullstellen | Informatik / Komplexität / Leicht | R-05 / Aufwand |
+| [SMA-17](https://www.fim.uni-passau.de/fileadmin/dokumente/fakultaeten/fim/lehrstuhl/muller/SmaleProblems1998.pdf) | Polynomialgleichungen und mittlere Komplexität | Informatik / Komplexität / Leicht | Fachmodul auswählen, Originalbedingungen einzeln prüfen |
+| [SCI-MAT-01](https://news.sjtu.edu.cn/mtjj/20210412/145693.html) | Besondere Struktur der Primzahlen | Mathematik / Leicht | R-07, Primzahlen |
+| [HIL-17](https://www.gutenberg.org/files/71655/71655-h/71655-h.htm) | Summen von Quadraten | Mathematik / Algebra / Leicht | U04 / Darstellung |
+| [SMA-16](https://www.fim.uni-passau.de/fileadmin/dokumente/fakultaeten/fim/lehrstuhl/muller/SmaleProblems1998.pdf) | Jacobi-Vermutung | Mathematik / Algebra / Leicht | R-04 / Umkehrung |
+| [HIL-03](https://www.gutenberg.org/files/71655/71655-h/71655-h.htm) | Zerlegungsgleichheit von Tetraedern | Mathematik / Geometrie / Leicht | Fachmodul auswählen, Originalbedingungen einzeln prüfen |
+| [HIL-18](https://www.gutenberg.org/files/71655/71655-h/71655-h.htm) | Raumfüllung mit Polyedern | Mathematik / Geometrie / Leicht | Fachmodul auswählen, Originalbedingungen einzeln prüfen |
+| [SMA-07](https://www.fim.uni-passau.de/fileadmin/dokumente/fakultaeten/fim/lehrstuhl/muller/SmaleProblems1998.pdf) | Punkte auf der Sphäre / logarithmische Energie | Mathematik / Geometrie / Leicht | R-02/R-06 / Kugelmodell |
+| [SMA-09](https://www.fim.uni-passau.de/fileadmin/dokumente/fakultaeten/fim/lehrstuhl/muller/SmaleProblems1998.pdf) | Lineare Programmierung im reellen Rechenmodell | Mathematik / Optimierung / Leicht | R-05 / Kostenmodell |
+| [SMA-02](https://www.fim.uni-passau.de/fileadmin/dokumente/fakultaeten/fim/lehrstuhl/muller/SmaleProblems1998.pdf) | Poincaré-Vermutung | Mathematik / Topologie / Leicht | M-K01 (extern gelöster Kontrollfall) |
+| [HIL-08](https://www.gutenberg.org/files/71655/71655-h/71655-h.htm) | Primzahlprobleme | Mathematik / Zahlentheorie / Leicht | M02, Goldbach, Primzahlzwillinge (Teilfragen) |
+| [LAN-01](https://www.mathunion.org/fileadmin/ICM/Proceedings/ICM1912.1/ICM1912.1.ocr.pdf) | Primzahlen n²+1 | Mathematik / Zahlentheorie / Leicht | R-07: Primwerte n²+1 |
+| [LAN-02](https://www.mathunion.org/fileadmin/ICM/Proceedings/ICM1912.1/ICM1912.1.ocr.pdf) | Starke Goldbach-Vermutung | Mathematik / Zahlentheorie / Leicht | Goldbach-Vermutung |
+| [LAN-03](https://www.mathunion.org/fileadmin/ICM/Proceedings/ICM1912.1/ICM1912.1.ocr.pdf) | Primzahlzwillings-Vermutung | Mathematik / Zahlentheorie / Leicht | Primzahlzwillinge |
+| [LAN-04](https://www.mathunion.org/fileadmin/ICM/Proceedings/ICM1912.1/ICM1912.1.ocr.pdf) | Legendre-Vermutung | Mathematik / Zahlentheorie / Leicht | R-07: Primzahlen zwischen Quadraten |
+| [SMA-08](https://www.fim.uni-passau.de/fileadmin/dokumente/fakultaeten/fim/lehrstuhl/muller/SmaleProblems1998.pdf) | Preisanpassungsdynamik | Wirtschaft / Modellierung / Leicht | Fachmodul auswählen, Originalbedingungen einzeln prüfen |
+| [SMA-18](https://www.fim.uni-passau.de/fileadmin/dokumente/fakultaeten/fim/lehrstuhl/muller/SmaleProblems1998.pdf) | Grenzen von Intelligenz | Informatik / KI / Mittel | Fachmodul auswählen, Originalbedingungen einzeln prüfen |
+| [HIL-11](https://www.gutenberg.org/files/71655/71655-h/71655-h.htm) | Quadratische Formen über Zahlkörpern | Mathematik / Algebra / Mittel | Fachmodul auswählen, Originalbedingungen einzeln prüfen |
+| [HIL-19](https://www.gutenberg.org/files/71655/71655-h/71655-h.htm) | Analytische Regularität | Mathematik / Analysis / Mittel | Fachmodul auswählen, Originalbedingungen einzeln prüfen |
+| [HIL-20](https://www.gutenberg.org/files/71655/71655-h/71655-h.htm) | Randwertprobleme | Mathematik / Analysis / Mittel | Fachmodul auswählen, Originalbedingungen einzeln prüfen |
+| [HIL-16](https://www.gutenberg.org/files/71655/71655-h/71655-h.htm) | Algebraische Kurventopologie und Grenzzyklen | Mathematik / Dynamik / Mittel | Fachmodul auswählen, Originalbedingungen einzeln prüfen |
+| [SMA-10](https://www.fim.uni-passau.de/fileadmin/dokumente/fakultaeten/fim/lehrstuhl/muller/SmaleProblems1998.pdf) | Schließungslemma | Mathematik / Dynamik / Mittel | Fachmodul auswählen, Originalbedingungen einzeln prüfen |
+| [SMA-11](https://www.fim.uni-passau.de/fileadmin/dokumente/fakultaeten/fim/lehrstuhl/muller/SmaleProblems1998.pdf) | Hyperbolizität polynomialer Dynamik | Mathematik / Dynamik / Mittel | Fachmodul auswählen, Originalbedingungen einzeln prüfen |
+| [SMA-14](https://www.fim.uni-passau.de/fileadmin/dokumente/fakultaeten/fim/lehrstuhl/muller/SmaleProblems1998.pdf) | Lorenz-Attraktor | Mathematik / Dynamik / Mittel | Fachmodul auswählen, Originalbedingungen einzeln prüfen |
+| [HIL-04](https://www.gutenberg.org/files/71655/71655-h/71655-h.htm) | Geometrien mit geradlinigen Geodäten | Mathematik / Geometrie / Mittel | Fachmodul auswählen, Originalbedingungen einzeln prüfen |
+| [HIL-15](https://www.gutenberg.org/files/71655/71655-h/71655-h.htm) | Schubert-Kalkül | Mathematik / Geometrie / Mittel | Fachmodul auswählen, Originalbedingungen einzeln prüfen |
+| [HIL-07](https://www.gutenberg.org/files/71655/71655-h/71655-h.htm) | Transzendenz algebraischer Potenzen | Mathematik / Zahlentheorie / Mittel | Fachmodul auswählen, Originalbedingungen einzeln prüfen |
+| [HIL-09](https://www.gutenberg.org/files/71655/71655-h/71655-h.htm) | Reziprozitätsgesetze | Mathematik / Zahlentheorie / Mittel | Fachmodul auswählen, Originalbedingungen einzeln prüfen |
+| [SMA-05](https://www.fim.uni-passau.de/fileadmin/dokumente/fakultaeten/fim/lehrstuhl/muller/SmaleProblems1998.pdf) | Höhenschranken diophantischer Kurven | Mathematik / Zahlentheorie / Mittel | Fachmodul auswählen, Originalbedingungen einzeln prüfen |
+| [SMA-06](https://www.fim.uni-passau.de/fileadmin/dokumente/fakultaeten/fim/lehrstuhl/muller/SmaleProblems1998.pdf) | Relative Gleichgewichte im Mehrkörperproblem | Physik / Dynamik / Mittel | Fachmodul auswählen, Originalbedingungen einzeln prüfen |
+| [SMA-03](https://www.fim.uni-passau.de/fileadmin/dokumente/fakultaeten/fim/lehrstuhl/muller/SmaleProblems1998.pdf) | P versus NP / BSS-Nullstellensatz | Informatik / Komplexität / Schwer | M01 (Rechenmodell unterscheiden) |
+| [SCI-MAT-02](https://news.sjtu.edu.cn/mtjj/20210412/145693.html) | Navier–Stokes-Problem | Mathematik / Schwer | M03 |
+| [SCI-MAT-03](https://news.sjtu.edu.cn/mtjj/20210412/145693.html) | Riemannsche Vermutung | Mathematik / Schwer | M02 |
+| [HIL-05](https://www.gutenberg.org/files/71655/71655-h/71655-h.htm) | Hilberts fünftes Problem | Mathematik / Algebra / Schwer | Fachmodul auswählen, Originalbedingungen einzeln prüfen |
+| [HIL-14](https://www.gutenberg.org/files/71655/71655-h/71655-h.htm) | Endliche Erzeugbarkeit | Mathematik / Algebra / Schwer | Fachmodul auswählen, Originalbedingungen einzeln prüfen |
+| [HIL-13](https://www.gutenberg.org/files/71655/71655-h/71655-h.htm) | Hilberts 13. Problem | Mathematik / Analysis / Schwer | Fachmodul auswählen, Originalbedingungen einzeln prüfen |
+| [HIL-21](https://www.gutenberg.org/files/71655/71655-h/71655-h.htm) | Vorgeschriebene Monodromie | Mathematik / Analysis / Schwer | Fachmodul auswählen, Originalbedingungen einzeln prüfen |
+| [HIL-22](https://www.gutenberg.org/files/71655/71655-h/71655-h.htm) | Uniformisierung | Mathematik / Analysis / Schwer | Fachmodul auswählen, Originalbedingungen einzeln prüfen |
+| [SMA-12](https://www.fim.uni-passau.de/fileadmin/dokumente/fakultaeten/fim/lehrstuhl/muller/SmaleProblems1998.pdf) | Zentralisatoren von Diffeomorphismen | Mathematik / Dynamik / Schwer | Fachmodul auswählen, Originalbedingungen einzeln prüfen |
+| [SMA-13](https://www.fim.uni-passau.de/fileadmin/dokumente/fakultaeten/fim/lehrstuhl/muller/SmaleProblems1998.pdf) | Polynomial beschränkte Zahl von Grenzzyklen | Mathematik / Dynamik / Schwer | HIL-16 (Teilfrage) |
+| [HIL-01](https://www.gutenberg.org/files/71655/71655-h/71655-h.htm) | Kontinuumshypothese | Mathematik / Logik / Schwer | Fachmodul auswählen, Originalbedingungen einzeln prüfen |
+| [HIL-02](https://www.gutenberg.org/files/71655/71655-h/71655-h.htm) | Arithmetische Widerspruchsfreiheit | Mathematik / Logik / Schwer | Fachmodul auswählen, Originalbedingungen einzeln prüfen |
+| [HIL-23](https://www.gutenberg.org/files/71655/71655-h/71655-h.htm) | Methoden der Variationsrechnung | Mathematik / Optimierung / Schwer | Fachmodul auswählen, Originalbedingungen einzeln prüfen |
+| [HIL-12](https://www.gutenberg.org/files/71655/71655-h/71655-h.htm) | Explizite Klassenkörpertheorie | Mathematik / Zahlentheorie / Schwer | Fachmodul auswählen, Originalbedingungen einzeln prüfen |
+| [SMA-01](https://www.fim.uni-passau.de/fileadmin/dokumente/fakultaeten/fim/lehrstuhl/muller/SmaleProblems1998.pdf) | Riemann-Vermutung | Mathematik / Zahlentheorie / Schwer | M02 |
+| [HIL-06](https://www.gutenberg.org/files/71655/71655-h/71655-h.htm) | Axiomatisierung der Physik | Physik / Grundlagen / Schwer | Fachmodul auswählen, Originalbedingungen einzeln prüfen |
+| [SMA-15](https://www.fim.uni-passau.de/fileadmin/dokumente/fakultaeten/fim/lehrstuhl/muller/SmaleProblems1998.pdf) | Navier–Stokes | Physik / Strömung / Schwer | M03 |
+
+Vorhandene Landau-Endlichkeitsproben (historischer Arbeitsstand): n²+1 für n=1…1000; Goldbach bis 100.000; Primzahlzwillinge unter 1.000.000; Legendre-Intervalle n=1…1000. Diese Grenzen sind keine unendlichen Beweise. Die 39 rein mathematisch einsortierten und neun angrenzenden Katalogpositionen sind hier gemeinsam nutzbar. Andere Wissenschaftskataloge bleiben im allgemeinen Rätselbestand.
+
+## 26 mathematische Querfragen
+
+Aus den [351 Fachpaaren](../Fachpaare.csv) alle Zeilen mit MAT in genau einer Spalte extrahiert. Eine Suchfrage ist noch keine nachgewiesene Wechselwirkung. Keine neue Fachpaar-ID erfunden.
+
+| Originalzeile | Paar | Gesucht |
+|---|---|---|
+| [2](../Fachpaare.csv#L2) | Informatik / Mathematik | Annahmen, Größen und Geltungsgrenzen vergleichen |
+| [28](../Fachpaare.csv#L28) | Mathematik / Physik | Annahmen, Größen und Geltungsgrenzen vergleichen |
+| [29](../Fachpaare.csv#L29) | Mathematik / Chemie | Messgrößen, Einheiten, Unsicherheit und Vergleichbarkeit klären |
+| [30](../Fachpaare.csv#L30) | Mathematik / Biologie | Messgrößen, Einheiten, Unsicherheit und Vergleichbarkeit klären |
+| [31](../Fachpaare.csv#L31) | Mathematik / Astronomie | Annahmen, Größen und Geltungsgrenzen vergleichen |
+| [32](../Fachpaare.csv#L32) | Mathematik / Geowissenschaften | Messgrößen, Einheiten, Unsicherheit und Vergleichbarkeit klären |
+| [33](../Fachpaare.csv#L33) | Mathematik / Informationstheorie | Annahmen, Größen und Geltungsgrenzen vergleichen |
+| [34](../Fachpaare.csv#L34) | Mathematik / Ingenieurwissenschaften / Systemtechnik | Annahmen, Größen und Geltungsgrenzen vergleichen |
+| [35](../Fachpaare.csv#L35) | Mathematik / Lernpsychologie | Messgrößen, Einheiten, Unsicherheit und Vergleichbarkeit klären |
+| [36](../Fachpaare.csv#L36) | Mathematik / Pädagogik | Offene Querfrage: möglicher gemeinsamer Bezug |
+| [37](../Fachpaare.csv#L37) | Mathematik / Sprach- und Kommunikationswissenschaft | Elemente, Beziehungen und Ebenen vergleichen |
+| [38](../Fachpaare.csv#L38) | Mathematik / Soziologie / Gemeinschaftsforschung | Elemente, Beziehungen und Ebenen vergleichen |
+| [39](../Fachpaare.csv#L39) | Mathematik / Wirtschaftswissenschaften | Annahmen, Größen und Geltungsgrenzen vergleichen |
+| [40](../Fachpaare.csv#L40) | Mathematik / Geschichtswissenschaft / Quellenkunde | Offene Querfrage: möglicher gemeinsamer Bezug |
+| [41](../Fachpaare.csv#L41) | Mathematik / Philosophie / Wissenschaftstheorie | Annahmen, Größen und Geltungsgrenzen vergleichen |
+| [42](../Fachpaare.csv#L42) | Mathematik / Informationssicherheit | Offene Querfrage: möglicher gemeinsamer Bezug |
+| [43](../Fachpaare.csv#L43) | Mathematik / Religionswissenschaft | Offene Querfrage: möglicher gemeinsamer Bezug |
+| [44](../Fachpaare.csv#L44) | Mathematik / Wissenschaftstheorie | Annahmen, Größen und Geltungsgrenzen vergleichen |
+| [45](../Fachpaare.csv#L45) | Mathematik / Medizin | Messgrößen, Einheiten, Unsicherheit und Vergleichbarkeit klären |
+| [46](../Fachpaare.csv#L46) | Mathematik / Rechtswissenschaft | Offene Querfrage: möglicher gemeinsamer Bezug |
+| [47](../Fachpaare.csv#L47) | Mathematik / Kognitionswissenschaft | Annahmen, Größen und Geltungsgrenzen vergleichen |
+| [48](../Fachpaare.csv#L48) | Mathematik / Elektrotechnik | Messgrößen, Einheiten, Unsicherheit und Vergleichbarkeit klären |
+| [49](../Fachpaare.csv#L49) | Mathematik / Musikwissenschaft | Intervallverhältnisse und Stimmung |
+| [50](../Fachpaare.csv#L50) | Mathematik / Geophysik | Annahmen, Größen und Geltungsgrenzen vergleichen |
+| [51](../Fachpaare.csv#L51) | Mathematik / Politikwissenschaft | Zustandsänderung, Zeit und Rückkopplung unterscheiden |
+| [52](../Fachpaare.csv#L52) | Mathematik / Statistik | Annahmen, Größen und Geltungsgrenzen vergleichen |
+
+## Rückwege
+
+[Öffentliche Teilantworten mit Beweisen](README.md) · [Kanonisches Register](../../Millennium/GroRaetselregister.md) · [Einzelregister](../../GroTeckRaetsel/Raetselregister.md) · [GroRätsel](https://github.com/dcgrosi/GroR-tzel/blob/main/Raetselecke.md) · [Offene Forschungsfragen](https://github.com/dcgrosi/GroR-tzel/blob/main/Offene-Forschungsfragen.md) · [34 mathematische Fachmodule](../Fachmodule.csv) · [DOI der Universalformel](https://doi.org/10.5281/zenodo.25754389) · [Hausmeisterservice](https://groteck.de/). Private Originaltexte und betriebliche Daten bleiben geschützt. Keine neue allgemeine Millennium-Lösung, keine neue formale Abnahme.
+
+30.12.2026	GT-MAT-RAETSEL-GESAMTMODUL-3012	Navi	GroTeck Hausmeisterservice / KiBi Spezial	27 Karten + 48 Katalogpositionen + 26 Querfragen verbunden; überlappende Register, keine neue Lösungsbehauptung
