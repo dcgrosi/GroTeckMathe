@@ -65,3 +65,7 @@ Für diese Dokumente werden keine neuen Rätsel-IDs erfunden.
 Rückweg: [GroRätsel](https://github.com/dcgrosi/GroR-tzel/blob/main/Raetselecke.md) · [Mathe-Rätselregister](https://github.com/dcgrosi/GroTeckMathe/blob/main/GroTeckRaetsel/Raetselregister.md) · [Hausmeisterservice](https://groteck.de/).
 
 29.12.2026	GT-KETTEN-SCHATTEN-LEAN-2912-PR81	Navi	GroTeck Hausmeisterservice / KiBi Spezial	Hauptzweig-Prüfung bestätigt; offene Fragen unverändert
+
+
+## Öffentliche mathematische Teillösungen – 30.12.2026
+[Teillösungsregister: Beweise, Prüfcode und Originalfragen](https://github.com/dcgrosi/GroTeckMathe/blob/main/Forschungsverbund/Teilloesungen/README.md). Dennis Christian Großer · ORCID 0009-0001-0727-9505. Alle 27 erfassten mathematischen Karten mit bisher belegten Teilantworten/Fachanschlüssen und offenen Restfragen verknüpft; 24 neue öffentliche Dateien, keine 27 vollständig gelösten Rätsel behauptet. Öffentlich freigegeben, private Betriebs- und Produktdaten unverändert.
