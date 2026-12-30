@@ -1,0 +1,18 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "GroDreierPhasenrueckweg.GroAllgemeineMatrixhebung",
+    "GroDreierPhasenrueckweg.GroPhasenHebungGanzzahlig",
+    "GroDreierPhasenrueckweg.GroRingPositionEindeutig",
+    "GroDreierPhasenrueckweg.GroRingPeriodisch",
+    "GroDreierPhasenrueckweg.GroRingMinimalperiode",
+    "GroDreierPhasenrueckweg.GroDirekterGanzzahlRueckweg"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

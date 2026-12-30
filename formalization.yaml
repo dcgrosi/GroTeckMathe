@@ -1,0 +1,105 @@
+version: "v0.4"
+project:
+  name: "GroTeck – Fibonacci residue phases and a ternary return digit"
+  description: >-
+    A Lean formalisation of integer matrix lifting for the Fibonacci pair
+    beginning at (2,3). At each modulus 3^(j+1) the residue orbit has minimal
+    period 8*3^j. The formalisation also gives an explicit ternary decoder for
+    the lifted phase of any pair nonzero modulo 3, with precise hypotheses.
+    This is a self-contained reconstruction of the earlier public GroTeck
+    Lean development; the classical period is not claimed as new.
+  authors:
+    - name: "Dennis Christian Großer"
+      github: "dcgrosi"
+      orcid: "0009-0001-0727-9505"
+  license: "MIT"
+  responsible_maintainers:
+    - name: "Dennis Christian Großer"
+      github: "dcgrosi"
+      orcid: "0009-0001-0727-9505"
+repository:
+  role: "substantive-development"
+classification:
+  arxiv: ["math.NT", "math.LO"]
+  msc2020: ["11B39", "11A07", "03B35"]
+sources:
+  - title: "Dreier-Phasenrückweg: allgemeine Lean-Formalisierung"
+    authors:
+      - name: "Dennis Christian Großer"
+        orcid: "0009-0001-0727-9505"
+    type: "formalization"
+    id: "https://github.com/dcgrosi/GroTeckMathe/blob/449b26fa39f93280b5eafe935bc86e03be03f57f/GroDreierPhasenrueckweg.lean"
+    relationship: "adapts"
+    note: "The complete substantive proof is reproduced as Solution.lean, with module visibility changes; no new mathematical conclusion is asserted."
+    license: "MIT"
+  - title: "Fibonacci Series Modulo m"
+    authors:
+      - "D. D. Wall"
+    type: "article"
+    id: "https://doi.org/10.1080/00029890.1960.11989541"
+    location: "American Mathematical Monthly 67 (1960), 525–532"
+    relationship: "background"
+    note: "Classical modular Fibonacci periodicity. The precise ternary decoder is not attributed to Wall without a source comparison."
+status:
+  scope: >-
+    Six advertised results with explicit definitions and twenty-two additional
+    proof declarations; integer matrix lifting, phase lifting, injectivity
+    within the fixed period, periodicity, minimality, and the explicit ternary digit
+    for a pair nonzero modulo 3. No absolute index of the infinite original
+    sequence, no general Fibonacci period for arbitrary moduli, no Millennium solution.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: []
+automation:
+  methods:
+    - method: "agent"
+      models: ["ChatGPT (model version not recorded)"]
+      framework: "ChatGPT"
+      tool_setup: "AI-assisted Lean proof drafting and verification with Lean 4.37.1; human supplied the research questions, directions, feedback and publication decisions."
+      cost:
+        wall_time: "not tracked"
+        spend_usd: "subscription-based; not tracked"
+        hardware: "cloud and GitHub Actions"
+      prompting_notes: "Given, sought, formula; original pair sequence, bounded ring views, explicit return digit, general induction and counterchecks."
+  spend_usd: "not tracked"
+  notes: "Dennis supplied mathematical motivation, examples and review/approval of the work; ChatGPT produced the Lean source and the current submission-specific separated statement/proof package. No independent human mathematical review is asserted."
+fidelity:
+  divergences: "The selected proof is the same scoped result as the pinned original. The module header and public visibility are adapted; Challenge has deliberate sorry placeholders."
+review:
+  status: "self-assessed"
+  reviewers: []
+  notes: "Prior original GitHub Actions run 52725738191 passed, including 45 Lean files. External mechanical preflight and editorial review of this new snapshot remain separate and must not be inferred from that earlier run."
+alignment:
+  namespace: "GroDreierPhasenrueckweg"
+  statements:
+    - source: "GroAllgemeineMatrixhebung in the pinned public Lean source"
+      lean: "GroDreierPhasenrueckweg.GroAllgemeineMatrixhebung"
+      module: "Solution"
+      status: "proved"
+      note: "Same statement; original proof retained, subject to new snapshot verification."
+    - source: "GroPhasenHebungGanzzahlig in the pinned public Lean source"
+      lean: "GroDreierPhasenrueckweg.GroPhasenHebungGanzzahlig"
+      module: "Solution"
+      status: "proved"
+      note: "Same statement; original proof retained, subject to new snapshot verification."
+    - source: "GroRingPositionEindeutig in the pinned public Lean source"
+      lean: "GroDreierPhasenrueckweg.GroRingPositionEindeutig"
+      module: "Solution"
+      status: "proved"
+      note: "Same statement; original proof retained, subject to new snapshot verification."
+    - source: "GroRingPeriodisch in the pinned public Lean source"
+      lean: "GroDreierPhasenrueckweg.GroRingPeriodisch"
+      module: "Solution"
+      status: "proved"
+      note: "Same statement; original proof retained, subject to new snapshot verification."
+    - source: "GroRingMinimalperiode in the pinned public Lean source"
+      lean: "GroDreierPhasenrueckweg.GroRingMinimalperiode"
+      module: "Solution"
+      status: "proved"
+      note: "Same statement; original proof retained, subject to new snapshot verification."
+    - source: "GroDirekterGanzzahlRueckweg in the pinned public Lean source"
+      lean: "GroDreierPhasenrueckweg.GroDirekterGanzzahlRueckweg"
+      module: "Solution"
+      status: "proved"
+      note: "Same statement; original proof retained, subject to new snapshot verification."
+acknowledgements: "Lean 4 and its maintainers; AI-assisted mathematical formalisation by ChatGPT; Palomar Comparator for prospective independent verification."
