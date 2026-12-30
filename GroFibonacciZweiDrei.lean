@@ -61,26 +61,29 @@ theorem GroJedesGliedIstDifferenz (n : Nat) : fib n = fib (n + 2) - fib (n + 1) 
   rw [GroVorwaerts n]
   omega
 
--- 6. Allgemeiner Satz: die Kette ist streng monoton wachsend (ab Index 0)
+-- 6. Hilfslemma: alle Glieder sind positiv
+theorem GroPositiv (n : Nat) : 0 < fib n := by
+  induction n with
+  | zero => decide
+  | succ n ih =>
+    cases n with
+    | zero => decide
+    | succ k =>
+      rw [GroVorwaerts (k + 1)]
+      have h1 : 0 < fib k := GroPositiv k
+      have h2 : 0 < fib (k + 1) := ih
+      omega
+
+-- 7. Allgemeiner Satz: die Kette ist streng monoton wachsend
 theorem GroStrengWachsend (n : Nat) : fib n < fib (n + 1) := by
   induction n with
   | zero => decide
   | succ n ih =>
-    have hpos : 0 < fib n := by
-      induction n with
-      | zero => decide
-      | succ k ih' =>
-        rw [GroVorwaerts (k + 1)]
-        have h1 : 0 < fib k := ih'
-        have h2 : 0 < fib (k + 1) := by
-          rw [GroVorwaerts k]
-          omega
-        omega
-    have hnext : fib (n + 1 + 1) = fib (n + 1) + fib n := GroVorwaerts n
-    rw [hnext]
+    rw [show fib (n + 1 + 1) = fib (n + 1) + fib n from GroVorwaerts n]
+    have hpos : 0 < fib n := GroPositiv n
     omega
 
--- 7. Gegenseitige Abhängigkeit als Äquivalenz:
+-- 8. Gegenseitige Abhängigkeit als Äquivalenz:
 --    Zwei aufeinanderfolgende Glieder sind genau dann gegeben,
 --    wenn Nachfolger und Vorgänger bestimmbar sind.
 theorem GroGegenseitig (n : Nat) :
@@ -104,6 +107,7 @@ theorem GroGegenseitig (n : Nat) :
 #print axioms GroOhneAchtKeineFuenf
 #print axioms GroAchtDreizehn
 #print axioms GroJedesGliedIstDifferenz
+#print axioms GroPositiv
 #print axioms GroStrengWachsend
 #print axioms GroGegenseitig
 end GroFibonacciZweiDrei
