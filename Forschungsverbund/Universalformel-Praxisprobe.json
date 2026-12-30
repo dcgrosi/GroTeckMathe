@@ -1,0 +1,20 @@
+{
+  "kennung": "GT-UF-SELBSTPRAXIS-3012",
+  "ergebnisse": {
+    "Umkehrung_HJ": 1089,
+    "Umkehrung_JH": 1089,
+    "Perioden": 1,
+    "Ring_Schatten": 72,
+    "Ring_Rueckweg": 72,
+    "Ring_Mehrdeutigkeit": 1,
+    "Endliche_Minimalitaet": 7381,
+    "Gleichstand": 1,
+    "Unbekannt_sperrt": 1,
+    "Dreieck_Weg": 384,
+    "Dreieck_Rechte": 384,
+    "Dreieck_Rueckweg": 384,
+    "Hausservice_Abhaengigkeit": 24,
+    "Gegenbeispiel_Informationsverlust": 1
+  },
+  "gesamt": 10884
+}
