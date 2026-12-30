@@ -10,3 +10,7 @@ Dennis Christian Großer · [ORCID 0009-0001-0727-9505](https://orcid.org/0009-0
 
 Freigabe Dennis 30.12.2026. Neue Lean-Aussagen werden erst nach erfolgreichem GitHub-Prüflauf als kompiliert ausgewiesen.
 30.12.2026	GT-SUNNY-LEAN-UEBERGABE-3012	Navi	GroTeck Hausmeisterservice / KiBi Spezial	Öffentlicher Prüfzweig, Lean-Prüfung ausstehend
+
+
+## Abnahme 30.12.2026
+[PR #84](https://github.com/dcgrosi/GroTeckMathe/pull/84) · [Lean-Gegenprüfung 52646163673](https://github.com/dcgrosi/GroTeckMathe/actions/runs/52646163673) erfolgreich. Beide Originaldateien bytegleich auf main. Die neuen Aussagen sind im PR kompiliert; spaetestens24 ohne Axiome, genauEinFixpunkt und drehungHatKeinenFixpunkt mit propext, kein sorryAx im Prüflauf. Hauptzweig-Merge 4f7dd96cab961ec2c708ea472f2ac3218718eab2. Die minimale Periodenverteilung 1/8/24 ist die getrennte Rechenkontrolle, keine zusätzliche Lean-Deklaration.
