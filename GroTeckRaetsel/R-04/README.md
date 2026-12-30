@@ -25,3 +25,5 @@ Antwort für jede beliebige Eingangstype X, auch unendliche Mengen: `AlleFragen`
 
 ## GT-MAT-SPIEGEL-3012 · 30.12.2026
 Zwei Beobachtungen eines Spiegelpaars und eines bekannten Schritts h bestimmen die Ringposition modulo n≥3 genau dann eindeutig, wenn n nicht 2h teilt. Keine absolute Umlaufposition. [Öffentlicher Teilbeweis und Gegenprobe](https://github.com/dcgrosi/GroTeckMathe/blob/main/Forschungsverbund/Teilloesungen/Spiegelungs-Teilbeweise.md). Schriftlich und rechnerisch geprüft; neue Lean-Abnahme offen. Dennis Christian Großer · ORCID 0009-0001-0727-9505 · ursprüngliche Frage unverändert.
+
+30.12.2026 · GT-MAT-SPIEGEL-3012 · Formale Abnahme der Spiegelungsteilbeweise durch [PR #89](https://github.com/dcgrosi/GroTeckMathe/pull/89), [Lean-Datei](../../GroSpiegelungsTeilbeweise.lean), [Hauptzweig-CI 46/46](https://github.com/dcgrosi/GroTeckMathe/actions/runs/52740309159). 24 Theoreme insgesamt, keine sorryAx. Dennis Christian Großer · ORCID 0009-0001-0727-9505. Geltungsgrenzen der Originalfrage bleiben erhalten.
