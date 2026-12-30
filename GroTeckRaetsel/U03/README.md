@@ -21,3 +21,7 @@
 `AlleFragen` und `AntwortKriterium` liefern für beliebige Eingabetypen das eindeutige Rückwegkriterium auf erreichbaren Zuständen. Für beliebige deterministische Modulketten endlicher Länge kann ein verlorener Unterschied ohne zusätzliche Daten nicht wiedergewonnen werden (`VerlustBleibt`). **Allgemeine Eindeutigkeits-/Verlustcharakterisierung im definierten Modell formal bewiesen.** Die Zahl der Urbilder einer konkreten Zielausgabe (null, eins, mehrere) erfordert weiterhin die konkrete Abbildung und den Zielwert; kein allgemeiner Algorithmus für alle Zerlegungen oder Grenzübergänge.
 
 [GroModulkette.lean](../../GroModulkette.lean) · [Kettenbeweis](../../Forschungsverbund/Modulketten.md) · [aktueller Lean-Stand 43/43](https://github.com/dcgrosi/GroTeckMathe/actions/runs/52650691211). Der historische Stand oben bleibt erhalten; die allgemeine Aussage bezieht sich auf die angegebene Modellklasse, nicht jede denkbare Fragestellung. Dennis Christian Großer · ORCID 0009-0001-0727-9505.
+
+
+## GT-MAT-SPIEGEL-3012 · 30.12.2026
+Dasselbe Injektivitätskriterium für das definierte Spiegelpaar-Modell; weitere unabhängige Zustandsinformationen bleiben offen. [Öffentlicher Teilbeweis und Gegenprobe](https://github.com/dcgrosi/GroTeckMathe/blob/main/Forschungsverbund/Teilloesungen/Spiegelungs-Teilbeweise.md). Schriftlich und rechnerisch geprüft; neue Lean-Abnahme offen. Dennis Christian Großer · ORCID 0009-0001-0727-9505 · ursprüngliche Frage unverändert.
