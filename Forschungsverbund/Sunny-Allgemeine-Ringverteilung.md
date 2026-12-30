@@ -129,3 +129,6 @@ console.log(JSON.stringify(pruefe(),null,2))
 
 ```
 30.12.2026	GT-SUNNY-RINGVERTEILUNG-3012	Navi	GroTeck Hausmeisterservice / KiBi Spezial	Allgemeiner mathematischer Schatten-Ringbeweis und Gegenprobe; öffentlich freigegeben
+
+## Zwei Teilantworten · 30.12.2026
+[Minimale Additionsregeln und Kindringindex](Addition-Kindring-Teilantworten.md): R-01/U02, Einerschritt plus lokale Gruppierung äquivalent zur Addition auf Nat; R-06/U01/U03/R-04, eine ternäre Ziffer identifiziert den Kindring bei fester Nichtnull-Elternbahn und gewähltem Elternzustand. Allgemeine schriftliche Beweise und 1.611 endliche Hebungen gegengeprüft, keine neue Lean-Abnahme. Freigabe Dennis Christian Großer · ORCID 0009-0001-0727-9505.
