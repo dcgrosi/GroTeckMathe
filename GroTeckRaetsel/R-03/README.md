@@ -17,3 +17,7 @@
 - [Zwischenpaare](https://github.com/dcgrosi/GroTeckMathe/blob/497fc9b0a5382824ae50cd23377c6db5ee162e46/Millennium/GroZwischenpaare-Millennium.md)
 - [GroTeckRaetsel-Gesamtregister](../Raetselregister.md)
 - [Kanonisches GroTeckMathe-Register](https://github.com/dcgrosi/GroTeckMathe/blob/497fc9b0a5382824ae50cd23377c6db5ee162e46/Millennium/GroRaetselregister.md)
+
+
+## GT-MAT-SPIEGEL-3012 · 30.12.2026
+Ungeschnittene Mittenfolge 4,17,72,305,… mit mⱼ₊₂=4mⱼ₊₁+mⱼ. [Öffentlicher Teilbeweis und Gegenprobe](https://github.com/dcgrosi/GroTeckMathe/blob/main/Forschungsverbund/Teilloesungen/Spiegelungs-Teilbeweise.md). Schriftlich und rechnerisch geprüft; neue Lean-Abnahme offen. Dennis Christian Großer · ORCID 0009-0001-0727-9505 · ursprüngliche Frage unverändert.
