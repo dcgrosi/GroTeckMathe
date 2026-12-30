@@ -16,3 +16,8 @@
 - [GroRaetselVerbund.md](https://github.com/dcgrosi/GroTeckMathe/blob/497fc9b0a5382824ae50cd23377c6db5ee162e46/GroRaetselVerbund.md)
 - [GroTeckRaetsel-Gesamtregister](../Raetselregister.md)
 - [Kanonisches GroTeckMathe-Register](https://github.com/dcgrosi/GroTeckMathe/blob/497fc9b0a5382824ae50cd23377c6db5ee162e46/Millennium/GroRaetselregister.md)
+
+## Aktueller Registernachtrag 30.12.2026
+Antwort für jede beliebige Eingangstype X, auch unendliche Mengen: `AlleFragen` zeigt, dass jede Bool-Frage aus einer Stufendarstellung genau dann bestimmbar ist, wenn diese injektiv ist. `AntwortKriterium` mit Q(x)=x liefert die Existenz eines Rückwegs auf dem erreichbaren Bild. Bei einer deterministischen Folge festgelegter Module zeigt `VerlustBleibt`, wann ein relevanter Unterschied unwiederbringlich verloren ist. **Allgemeines Kriterium für dieses Abbildungsmodell formal bewiesen.** Offen: effektiver/effizienter Rückweg, weitere Datenquellen und konkrete reale Systeme.
+
+[GroModulkette.lean](../../GroModulkette.lean) · [Kettenbeweis](../../Forschungsverbund/Modulketten.md) · [aktueller Lean-Stand 43/43](https://github.com/dcgrosi/GroTeckMathe/actions/runs/52650691211). Der historische Stand oben bleibt erhalten; die allgemeine Aussage bezieht sich auf die angegebene Modellklasse, nicht jede denkbare Fragestellung. Dennis Christian Großer · ORCID 0009-0001-0727-9505.
