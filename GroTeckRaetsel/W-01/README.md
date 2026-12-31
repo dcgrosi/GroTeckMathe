@@ -1,0 +1,101 @@
+# W-01 · Schatten und Wahrscheinlichkeit
+
+**Arbeitskarte – Entwurf, 01.01.2027**  
+**Status:** Kandidat zur fachlichen Prüfung. Noch keine der 27 bestehenden Mathekarten; nicht in deren Anzahl eingerechnet.  
+**Wurzel:** Dennis' offene Übersetzung „Wahrscheinlichkeit · Schatten-Lieferregel“ in `Millennium/Fachgebiete-Nachtrag.md`.  
+**Arbeitsweise:** Zettelkasten-Prinzip (Kennung und Datum, Originale erhalten/R5, eine Originalablage, Verweise statt Kopien, Lücken sichtbar lassen).
+
+## 1. Die ursprüngliche Frage bleibt erhalten
+
+Wie können Schatten einer Menge zulässiger Ketten eine Aussage über Anteile und Verteilungen liefern?
+
+Die bisherige Übersetzung „Ein Anteil ist der Anteil einer Menge zulässiger Ketten an allen Ketten“ ist nur dann bereits eine Wahrscheinlichkeit, wenn auch feststeht, wie die Ketten ausgewählt oder gewichtet werden. Diese Voraussetzung war bisher offen.
+
+## 2. Gesucht
+
+Für eine ausdrücklich festgelegte Menge zulässiger Ketten soll die Verteilung ihrer Schatten bestimmt werden.
+
+Dabei sind zwei verschiedene Fragen zu trennen:
+
+1. **Vorwärtsfrage:** Wenn die Auswahlregel für die Ketten bekannt ist, welche Verteilung entsteht auf den Schatten?
+2. **Rückwärtsfrage:** Kann aus einer beobachteten Schattenverteilung die ursprüngliche Verteilung der Ketten zurückgewonnen werden?
+
+Die zweite Frage ist im Allgemeinen schwieriger und kann wegen zusammenfallender Schatten unmöglich sein.
+
+## 3. Gegeben – das kleinste prüfbare Modell
+
+- Eine endliche, nichtleere Menge zulässiger Ketten \(\Omega\).
+- Eine Schattenabbildung \(S: \Omega \to Y\).
+- Eine Auswahlregel bzw. Gewichtung \(p(\omega)\geq 0\) mit \(\sum_{\omega\in\Omega}p(\omega)=1\).
+
+Für einen Schattenwert \(y\) gilt:
+
+\[
+P_S(y)=\sum_{\omega\in\Omega:\ S(\omega)=y}p(\omega).
+\]
+
+Der Schatten sammelt also die Gewichte aller Ketten ein, die denselben Schatten erzeugen.
+
+**Sonderfall – alle Ketten gleich wahrscheinlich:**
+
+\[
+P_S(y)=\frac{|\{\omega\in\Omega:S(\omega)=y\}|}{|\Omega|}.
+\]
+
+Nur in diesem Sonderfall darf die Wahrscheinlichkeit unmittelbar als Anzahl der passenden Ketten geteilt durch die Gesamtzahl aller Ketten berechnet werden.
+
+## 4. Gegenprobe: gleiche Schatten, andere Auswahlregel
+
+Sei \(\Omega=\{a,b,c,d\}\), mit \(S(a)=S(b)=x\) und \(S(c)=S(d)=y\).
+
+- Bei gleicher Gewichtung \((1/4,1/4,1/4,1/4)\) gilt: \(P_S(x)=1/2\), \(P_S(y)=1/2\).
+- Bei Gewichtung \((0.7,0.1,0.1,0.1)\) gilt: \(P_S(x)=0.8\), \(P_S(y)=0.2\).
+
+Die Schattenabbildung und die Anzahl der Urbilder sind gleich geblieben. Die Verteilung ändert sich trotzdem, weil die Auswahlregel eine andere ist.
+
+**Ergebnis der Gegenprobe:** Die Anzahl der Ketten allein bestimmt keine Wahrscheinlichkeit. Die Gewichtung oder ein begründetes Gleichwahrscheinlichkeitsmodell muss mitgeliefert werden.
+
+## 5. Modulverbindungen
+
+| Vorhandener Baustein | Beitrag zu W-01 |
+|---|---|
+| F22 Wahrscheinlichkeit | Auswahlregel und Verteilung |
+| F23 Statistik | Beobachtete Schatten mit einem Modell vergleichen |
+| F24 Maßtheorie | Gewichte erhalten und über disjunkte Urbilder addieren |
+| R-04 Injektivität | Prüfen, ob verschiedene Ketten unterscheidbar bleiben |
+| U01 Hinreichendkeitskriterium | Prüfen, ob der Schatten für die konkrete Frage genügt |
+| U03 Urbilder | Gleichheit, Anzahl und Struktur der Urbilder untersuchen |
+| R-05 Rückweg | Kosten und Voraussetzungen einer Rekonstruktion prüfen |
+
+Die Module werden nur zusammengesetzt, wenn ihre Voraussetzungen zueinander passen. Die Karte behauptet nicht, dass eine Schattenabbildung injektiv ist oder dass eine Rückrechnung immer gelingt.
+
+## 6. Prüfplan
+
+1. **Endliche Gleichverteilung:** Schattenhäufigkeiten zählen und durch \(|\Omega|\) teilen.
+2. **Gewichtete Verteilung:** Die Gewichte aller Ketten je Schattenwert addieren.
+3. **Kollision:** Mindestens zwei verschiedene Ketten mit demselben Schatten verwenden.
+4. **Rückweg:** Zwei unterschiedliche Gewichtungen mit derselben Schattenabbildung vergleichen.
+5. **Verfeinerung:** Prüfen, welche zusätzliche Information die Kollision auflöst und ob sie für die Zielfrage nötig ist.
+
+Jede Probe erhält Eingabe, Voraussetzungen, erwartetes Ergebnis, tatsächliches Ergebnis und Rückweg. Ein endlicher Test ist eine Gegenprobe, kein Beweis für unendliche Ketten oder beliebige Verteilungen.
+
+## 7. Vorläufiger Stand
+
+- **[B]** Dennis' Fachgebiete-Nachtrag führt die Schatten-Lieferregel als offene Frage.
+- **[P]** Im endlichen Modell folgt die Schattenwahrscheinlichkeit durch Addition der Gewichte aller Urbilder. Bei Gleichverteilung reduziert sich das auf ein Häufigkeitsverhältnis.
+- **[M]** Die Verbindung zu R-04, U01, U03 und R-05 ist ein sinnvoller Modulplan.
+- **[O]** Offen bleibt, welche konkrete Schattenabbildung und welche Auswahlregel Dennis für seine ursprünglichen Ketten meint. Ohne diese Angaben gibt es keine eindeutige eigene Verteilungsregel.
+
+**Grenze:** Dies ist die Anwendung bekannter endlicher Wahrscheinlichkeitsrechnung auf Dennis' Schatten-Frage, kein neuer Wahrscheinlichkeitssatz, kein Beweis für eine allgemeine Schatten-Lieferregel und keine Aussage über unendliche Ketten.
+
+## 8. Rückweg und Quellen
+
+- [Fachgebiete-Nachtrag – ursprüngliche offene Übersetzung](../../Millennium/Fachgebiete-Nachtrag.md)
+- [Fachgebiete 34 – Fachgebiet 22](../../Millennium/Fachgebiete-34.md)
+- [Zettelkasten-Prinzip](../../Zettelkasten.md)
+- [Modulprinzip und Informationserhaltung](../../Forschungsverbund/README.md)
+- [Rätselregister](../Raetselregister.md)
+- [Finite equally likely outcomes – University of Maryland](https://math.umd.edu/~jon712/STAT400/asset/Stat400_Concepts.pdf)
+- [Probability Theory 1 – Cornell University](https://pi.math.cornell.edu/~jerison/math6710/notes.pdf)
+
+**R5:** Diese Karte ergänzt die vorhandenen Originale. Sie ersetzt oder korrigiert sie nicht. Die Kennung W-01 ist zunächst eine Entwurfskennung und wird erst nach Abgleich mit Dennis' ursprünglichem Kartenbestand endgültig vergeben.
