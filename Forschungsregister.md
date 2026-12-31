@@ -162,3 +162,12 @@ Dennis Christian Großer · [ORCID 0009-0001-0727-9505](https://orcid.org/0009-0
 Die drei Originaldateien wurden unverändert auf Zenodo veröffentlicht und mit ihren GitHub-Quellen per Prüfsumme abgeglichen. Die Berichte dokumentieren abgegrenzte Modellbeweise und Gegenproben; keine allgemeine Lösung eines Millennium-Problems und keine unabhängige Begutachtung. [Öffentliches Autorenprofil mit Publikationsübersicht](https://github.com/dcgrosi/dcgrosi/blob/main/README.md).
 
 30.12.2026 · Publikationsrückweg · Navi, im Auftrag Dennis Christian Großer · GroTeckMathe · Originalberichte unverändert.
+
+## Nachtrag 31.12.2026 – Zwei ergänzende Zenodo-Verweise
+
+- [GroUniversalformel – Zwei Millennium-Prüfrunden und mathematische Modellbeweise](https://doi.org/10.5281/zenodo.25772695) dokumentiert die beiden Prüfrunden vor den drei Einzelberichten vom 30.12.
+- [Wie weit komme ich mit Reden?](https://doi.org/10.5281/zenodo.25793452) ordnet die mathematischen Arbeiten in die übergeordnete Forschung ein.
+
+Beide Berichte stehen auch in der [Publikationsübersicht von Dennis Christian Großer](https://github.com/dcgrosi/dcgrosi/blob/main/README.md). Der Nachtrag ergänzt die Quellen. Die bisherigen Beweis- und Prüfstände bleiben unverändert.
+
+31.12.2026 · GroTeckMathe · Registerpflege mit ChatGPT im Auftrag von Dennis Christian Großer
