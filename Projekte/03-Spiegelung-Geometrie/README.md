@@ -15,3 +15,8 @@ Spiegeloperationen, Übergänge, geometrische Modelle und getrennte Betrachtungs
 **Rückwege:** [Projektübersicht](../README.md) · [Forschungsregister](../../Forschungsregister.md) · [Nachprüfen](../../Nachpruefen.md) · [Mustervorlage](../README-Vorlage.md) · [Originalfassung vor Kürzung](https://github.com/dcgrosi/GroTeckMathe/blob/a278422a369abdbd71dd0a5598fa03cbe0d7c1e4/Projekte/03-Spiegelung-Geometrie/README.md).
 
 31.12.2026	Modulare Navigation; Original erhalten	Navi (KI-Unterstützung)	GroTeckMathe	Spiegelung, Kugel, Fünfeck und Geometrie
+
+
+## GT-MAT-NULLPUNKT-3112 · 31.12.2026
+
+[GroNullpunkt – die Fünf als Ursprung](../../Forschungsverbund/Teilloesungen/GT-MAT-NULLPUNKT-3112.md): affiner Koordinatenwechsel u=x−5 mit Rückweg x=u+5; Spiegelung um Fünf wird u↦−u. Die transformierte Zahlenkette und 24er-/72er-Ringbahnen erhalten ihre Struktur bei gemeinsam transformierten Operationen (Konjugation). Algebraische Herleitung; Gegenproben 81/81 Paarübergänge mod 9, 729/729 mod 27, 72/72 Schattenbeobachtungen, 198/198 ungekürzte Kettenschritte. Neue Lean-Abnahme offen; keine neue allgemeine Rätsellösung und kein physikalisches Kugelmodell. Originale unverändert. Dennis Christian Großer · ORCID 0009-0001-0727-9505.
