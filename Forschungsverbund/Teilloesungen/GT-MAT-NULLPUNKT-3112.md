@@ -72,3 +72,52 @@ Erhaltung: T⁻¹ ist der vollständige Rückweg. Vollständigkeit: keine alten 
 Originalanschlüsse: [GroSpiegelachsen](../../GroSpiegelachsen.lean), [GroDoppelspiegel](../../GroDoppelspiegel.lean), [GroZwischenketten](../../GroZwischenketten.lean), [GroRingentfaltung](../../GroRingentfaltung.lean), [GroUniversalRingverbund](../../GroUniversalRingverbund.lean), [GroUniversalSelbstpruefung](../../GroUniversalSelbstpruefung.lean). [Forschungsregister](../../Forschungsregister.md) · [Rätselecke](../../GroTeckRaetsel/Raetselregister.md) · [Mathematik-Einstieg](../../README.md). Originale bleiben unverändert; dies ist eine zusätzliche Betrachtungsebene. Die sieben Millennium-Probleme und übrigen offenen Teilfragen behalten ihre formalen Beweisgrenzen.
 
 31.12.2026	Algebraisch hergeleitet; endliche Gegenprobe bestanden, Lean für neuen Baustein offen	Navi (KI-Unterstützung)	GroTeckMathe	GT-MAT-NULLPUNKT-3112
+
+---
+
+31.12.2026	Rollende Nullpunkt-Kugel – zwölf Rätselanschlüsse	Dennis Christian Großer / Navi (KI-Unterstützung)	GroTeckMathe	GT-MAT-ROLL-RAETSEL-3112
+
+## Nachtrag: rollende Nullpunkt-Kugel und die zwölf eigenen Rätsel
+
+Dennis Christian Großer · ORCID [0009-0001-0727-9505](https://orcid.org/0009-0001-0727-9505) · GroTeck Hausmeisterservice / KiBi Spezial · Oberforschung „Wie weit komme ich mit Reden?“.
+
+**Gesucht:** Wo erweitert eine wechselnde Betrachtungsachse die eigenen Rätselantworten? **Gegeben:** obiger affine Nullpunkt, Fibonacci-Paarschritt F(a,b)=(b,a+b) und zentrierte Darstellung Cₘ für ungerades m. Geprüft werden diskrete Koordinatenrahmen, keine physikalische Kugel auf einer Unterlage.
+
+### Drei abgegrenzte Teilbausteine
+
+**A. Rollender Rahmen – exakter Rückweg.** Sei Tₛ(a,b)=(Cₘ(a−s),Cₘ(b−s)); s ist die vorherige, t die nächste Betrachtungsachse. Der Schrittkern in wechselnden Rahmen ist
+
+Hₛ,ₜ(u,v) = (Cₘ(v+s−t), Cₘ(u+v+2s−t)).
+
+Der Rückweg für Ergebnis (w,z) lautet Iₛ,ₜ(w,z)=(Cₘ(z−w−s), Cₘ(w+t−s)). Einsetzen der beiden Gleichungen ergibt die Eingangskoordinaten modulo m zurück; umgekehrt ergibt Einsetzen des Rückwegs genau (w,z). Somit Hₛ,ₜ=Tₜ∘F∘Tₛ⁻¹ und Hₛ,ₜ⁻¹=Iₛ,ₜ. Für eine Folge von Rahmen gilt durch Kürzen der aufeinanderfolgenden T und T⁻¹ auch Hₛₙ₋₁,ₛₙ∘…∘Hₛ₀,ₛ₁=Tₛₙ∘Fⁿ∘Tₛ₀⁻¹. Bei s=t=5 erhält man den bisherigen Nullpunkt-Schritt. Auf ganzen Zahlen gelten dieselben Gleichungen ohne Cₘ, auf Restklassen mit Cₘ. Kein physikalisches Rollgesetz behauptet.
+
+**B. Fehlende Rahmeninformation – exakte Mehrdeutigkeit.** Bei bekanntem Ergebnis (w,z), bekanntem t und unbekanntem s gibt es für die ursprünglichen *Eingangskoordinaten des jeweiligen Rahmens* genau m Kandidaten: Iₛ,ₜ unterscheidet sich bereits in der ersten Komponente −s. Sind s und t beide unbekannt, gibt es genau m² solche Koordinatenpaare, denn für ein vorgegebenes (u,v) erhält man eindeutig s=z−w−u und t=v−w+s (mod m). Das gilt ohne zusätzliche Einschränkung der möglichen Rahmen. Der alte unverschobene Zustand kann bei bekanntem t trotzdem bestimmt sein; diese Kandidatenzahl bezieht sich bewusst nicht auf ihn. Auf einer festgelegten 72er-Bahn hat der projizierte Neuner-Schatten genau drei Bahnphasen je Schattenpaar (72→24); ein zusätzlicher ternärer Index ist in diesem vorgeprüften Bahnmodell notwendig und hinreichend. Auf dem gesamten Restpaarraum mod 27 gibt es dagegen neun Hebungen pro Restpaar mod 9. Die schon dokumentierte Kindring-/Phasenunterscheidung wird dadurch nicht als neue unabhängige Entdeckung gezählt.
+
+**C. Kleinster Rückweg auf einer feststehenden Bahn.** Für eine gerichtete Zyklusbahn der Länge L mit beiden erlaubten Schritten +1 und −1, Einheitskosten und bekannter Phase, sei k der Vorwärtsabstand modulo L. Dann ist d=min(k,L−k) die kürzeste Schrittzahl. Obergrenze durch die beiden direkten Wege; Untergrenze, weil ein beliebiger Weg aus ±1-Schritten einen ganzzahligen Nettoweg k+jL hat, dessen Betrag mindestens min(k,L−k) ist. Maximum ist ⌊L/2⌋. Das überträgt das Rückwegprinzip auf dieses konkrete Ringmodell, nicht auf beliebige gewichtete Netzwerke oder das ursprüngliche Achtmodell ohne Voraussetzungen.
+
+### Gegenprüfung
+
+Exakte JavaScript-Berechnungen ohne zusätzliche CI: feste Nullpunktverschiebung s=t=5 auf allen 81 + 729 + 6.561 = 7.371 Paarzuständen mod 9, 27, 81 (jeweils Hin-/Rückweg und Konjugation bestanden); die Bahn des Startpaars (2,3) hat L=24,72,216. Wechselnder Rahmen: alle Eingabepaare und alle s,t mod 9 (6.561/6.561) und mod 27 (531.441/531.441) mit Vorwärtsgleichung und beiden inversen Kompositionen, insgesamt 538.002/538.002 Fallgruppen. Mehrdeutigkeitsprobe: alle 810 möglichen Ausgabepaare der beiden Restpaarmodelle; bei bekanntem t jeweils m, bei beiden unbekannt jeweils m² Eingangskoordinatenpaare (810/810 in beiden Kategorien). Unabhängige Breitensuche über alle Start-/Zielphasen der drei Zyklen: 576/576, 5.184/5.184 und 46.656/46.656 Abstandsfälle (52.416/52.416); Maxima 12,36,108. Keine neue Lean-Ausführung. Die algebraischen Herleitungen gelten mit genannten Voraussetzungen, nicht erst aufgrund der endlichen Tests.
+
+### Einzelnachprüfung der Rätselecke
+
+| Originalfrage | Befund dieser Runde | Grenze |
+|---|---|---|
+| [R-01](../../GroTeckRaetsel/R-01/README.md) Addition aus U-B-U | Tₛ(a+b)=u+v+s; die Rechenregel muss mit dem Rahmen wandern. | Keine Herleitung der Addition allein aus U-B-U. |
+| [R-02](../../GroTeckRaetsel/R-02/README.md) Fünfeck | Eine Nullpunktverschiebung erhält geometrische Beziehungen, erzeugt aber keine fünf Ecken. | Keine Ableitung der regelmäßigen Geometrie oder des Goldenen Schnitts. |
+| [R-03](../../GroTeckRaetsel/R-03/README.md) Übersprungene Zahlen | Mittelpunkt (a+b)/2 wird zu (u+v)/2; gleiche Abstände und Zwischenzahlen bleiben erhalten. | Übertragung der bestehenden Mittenregel, keine allgemeine Lernregel. |
+| [R-04](../../GroTeckRaetsel/R-04/README.md) Rückführbarkeit | A: explizite Inverse auch bei wechselnder Achse. | Rahmen und Modell müssen gegeben sein. |
+| [R-05](../../GroTeckRaetsel/R-05/README.md) Kürzester Rückweg | C: exaktes Zyklusminimum für 24/72/216 und allgemein L unter den Bedingungen. | Kein allgemeiner gewichteter Rückweg. |
+| [R-06](../../GroTeckRaetsel/R-06/README.md) Lernspiralen, Achten, Doppelhelix | A: diskrete Bahnen bleiben bei gemeinsam umgerechneten Rahmen erhalten. | Keine Aussage über räumliche Berührung, physische Rollen oder Lernwirkung. |
+| [R-07](../../GroTeckRaetsel/R-07/README.md) Primzahlen und ABC | Verschiebung erhält Differenzen, nicht Primzahligkeit: 11 wird bei s=5 zu 6; Zahl muss zurückübersetzt werden. | Kein ABC-Beweis. |
+| [R-08](../../GroTeckRaetsel/R-08/README.md) Positionen 2–5 | 5 wird als Koordinate 0 bezeichnet; die Bedeutung der ursprünglichen Position bleibt gesondert. | Keine neuen Bedeutungsdefinitionen. |
+| [U01](../../GroTeckRaetsel/U01/README.md) Hinreichende Beziehung | A/B: bekannte Rahmen genügen; fehlende Rahmeninformation führt zu genau bestimmter Mehrdeutigkeit. | Nur angegebener Zustandsraum; keine automatische Modulauswahl. |
+| [U02](../../GroTeckRaetsel/U02/README.md) Erhaltungsbedingungen | Addition in neuem Rahmen hat neutrale Koordinate −s, nicht automatisch 0; Erhaltung ist keine eindeutige Wahl einer Darstellung. | Keine allgemeine Ableitung aus Minimalität. |
+| [U03](../../GroTeckRaetsel/U03/README.md) Eindeutige Rekonstruktion | B: Kandidatenzahl bei fehlenden Rahmenparametern exakt bestimmt. | Keine Aussage über absolute Position in unendlicher Originalkette. |
+| [U04](../../GroTeckRaetsel/U04/README.md) Gleiche Strukturen | A: Konjugation belegt Isomorphie der Zustandsdarstellung bei mitgeführten Rahmen; Schattenprojektion nicht bijektiv. | Keine allgemeine fachübergreifende Gleichheit. |
+
+**Ergebnis:** Drei explizite Bausteine im definierten Modell, direkte Teilanschlüsse R-04, R-05, U01, U03 sowie U04; alle zwölf Originalfragen gelesen, keine allgemeine Rätsellösung neu als abgeschlossen markiert. Bestehende Originale und Beweisstatus bleiben erhalten. Rückführbarkeit ist keine Vertraulichkeit; ein deterministischer, öffentlich bekannter Rahmenwechsel oder kleiner Ring allein ist keine sichere Verschlüsselung. Für vertrauliche Daten unabhängig geprüfte etablierte Kryptographie verwenden. Keine Produktivfreigabe.
+
+[Rätselregister](../../GroTeckRaetsel/Raetselregister.md) · [Forschungsregister](../../Forschungsregister.md) · Dennis Christian Großer · ORCID [0009-0001-0727-9505](https://orcid.org/0009-0001-0727-9505).
+
+31.12.2026	Drei begrenzte Bausteine, schriftliche Herleitung und JavaScript-Gegenprobe; Lean offen	Navi (KI-Unterstützung)	GroTeckMathe	GT-MAT-ROLL-RAETSEL-3112
