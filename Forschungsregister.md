@@ -187,3 +187,6 @@ Vier zahlentheoretische Korrekturdeklarationen und acht Spiegelmitten-Deklaratio
 
 ### Zenodo-Teilbericht: vier formal geprüfte zahlentheoretische Aussagen (31.12.2026)
 [DOI 10.5281/zenodo.25823658](https://doi.org/10.5281/zenodo.25823658) · Report v1, Open, CC BY 4.0, Dennis Christian Großer, ORCID 0009-0001-0727-9505. Vier korrigierte Lean-Aussagen zu Collatz-Schritten, Primzahlzwillings-Mittelpunkten und Quadratdifferenz; kein allgemeiner Vermutungsbeweis. Veröffentlichung und beide Dateiprüfsummen verifiziert.
+
+### GitLab-Gegenprüfung der neuen öffentlichen Lean-Quellen – 31.12.2026
+[ATG-Teilmodell](https://gitlab.com/dcgrosi/groteck-pruefstand/-/pipelines/3268211624): zwei neue Lean-Dateien und zehn Deklarationen ohne `sorryAx`, 89.625 Seiten-Tripel und 1.296 Koeffizienten, fixierter öffentlicher Quellstand `39976480e710a573fb02a5928d62d85f0546e201` im ATG-Prüfzweig. [GroCode-Rechenkern](https://gitlab.com/dcgrosi/groteck-pruefstand/-/pipelines/3268221782): neun Deklarationen erfolgreich. Zusammen mit 53 Dateien aus dem vorherigen öffentlichen GitLab-Prüflauf sind 56 unterschiedliche öffentliche Datei-Inhalte geprüft (keine neue allgemeine Millennium- oder ATG-Lösung, keine Neuheitsbehauptung). Autor ORCID 0009-0001-0727-9505; KI-Mitwirkung dokumentiert.
