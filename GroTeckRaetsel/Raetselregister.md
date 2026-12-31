@@ -114,3 +114,8 @@ Register-Rückwege: [Forschungsregister](https://github.com/dcgrosi/GroTeckMathe
 
 ## GT-3112 – fachlich benannte Teilresultate, 31.12.2026
 Vier zahlentheoretische Korrekturdeklarationen und acht Spiegelmitten-Deklarationen wurden in zwei getrennten internen Lean-4.37.1-Läufen ohne `sorryAx` geprüft. Öffentlicher Registerverweis, kein privater Quellcode, keine allgemeine Rätsellösung und keine externe Fachabnahme. [Fachnamen und Prüfgrenzen](../Forschungsverbund/Teilloesungen/Zahlentheorie-Spiegelmitten-Fachnamen-3112.md) für Collatz, Primzahlzwillinge, Differenzquadrate/ABC-Suchanschluss sowie R-03/R-04/U03/R-06/R-07. Offene Kerne bleiben offen.
+
+
+## GT-MAT-NULLPUNKT-3112 · 31.12.2026
+
+[GroNullpunkt – die Fünf als Ursprung](../Forschungsverbund/Teilloesungen/GT-MAT-NULLPUNKT-3112.md): affiner Koordinatenwechsel u=x−5 mit Rückweg x=u+5; Spiegelung um Fünf wird u↦−u. Die transformierte Zahlenkette und 24er-/72er-Ringbahnen erhalten ihre Struktur bei gemeinsam transformierten Operationen (Konjugation). Algebraische Herleitung; Gegenproben 81/81 Paarübergänge mod 9, 729/729 mod 27, 72/72 Schattenbeobachtungen, 198/198 ungekürzte Kettenschritte. Neue Lean-Abnahme offen; keine neue allgemeine Rätsellösung und kein physikalisches Kugelmodell. Originale unverändert. Dennis Christian Großer · ORCID 0009-0001-0727-9505.
