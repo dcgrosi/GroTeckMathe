@@ -173,3 +173,14 @@ Neue direkte Teilanschlüsse: R-04 (Rückführbarkeit), U01 (genau benötigte Zu
 [Rätselregister](../../GroTeckRaetsel/Raetselregister.md) · [Forschungsregister](../../Forschungsregister.md) · Dennis Christian Großer · ORCID [0009-0001-0727-9505](https://orcid.org/0009-0001-0727-9505).
 
 31.12.2026	Algebraisch hergeleitet, 315/315 Faserzählungen und 22.113/22.113 Rahmenfolgen; Lean offen	Navi (KI-Unterstützung)	GroTeckMathe	GT-MAT-ROLL-MINIMUM-3112
+
+
+## GT-MAT-ROLL-LEAN-3112 – Formale GitLab-Gegenprüfung
+
+31.12.2026	Rollender Rahmen, Universalformel – Lean	Dennis Christian Großer / Navi (KI-Unterstützung)	GroTeckMathe	GT-MAT-ROLL-LEAN-3112
+
+Dennis Christian Großer · ORCID [0009-0001-0727-9505](https://orcid.org/0009-0001-0727-9505) · GroTeck Hausmeisterservice / KiBi Spezial. Öffentlicher eigenständiger [Lean-Quelltext](https://gitlab.com/dcgrosi/groteck-pruefstand/-/blob/6b57d6b109130362bf8261a6363ae3af3ef9e8f3/GroRollRahmen.lean), exakt zurückgelesen, Lean 4.37.1. [GitLab-Prüflauf](https://gitlab.com/dcgrosi/groteck-pruefstand/-/pipelines/3269237705) SUCCESS (48 s), Job [19446434971](https://gitlab.com/dcgrosi/groteck-pruefstand/-/jobs/19446434971), 15/15 Satz- und Axiomabfragen ohne sorryAx. Erster [Prüflauf](https://gitlab.com/dcgrosi/groteck-pruefstand/-/pipelines/3269232871) FAIL (61 s): Nat-zu-Int-Typinferenz in endlicher Beispielzählung, 14 andere Axiomabfragen ohne sorryAx; korrigiert durch ausdrücklich typisierten Nat-Parameter und Int.ofNat. Originalfehlversuch erhalten. Kein erneuter Gesamtlauf oder Zusatzkauf.
+
+Formal bestätigt: beide Inversen für ganzzahligen Paarschritt und Rahmen, Roll-Konjugation und beide Roll-Inversen, Kürzen beliebig vieler Zwischenrahmen per Induktion, Rekonstruktion des Anfangszustands aus dem Endrahmen (GroEndrahmenGenuegt), eindeutige Rückgewinnung der beiden Rahmenparameter im ganzzahligen Ein-Schritt-Modell, Differenzrekursion der rückwärts entfalteten Hilfsfolge, sechs konkrete modulare Differenzbild-Zählungen. Allgemeine endliche Faserzahl m²/gcd(m,fₙ) ist weiterhin schriftlich hergeleitet und separat rechnerisch geprüft, **noch nicht allgemein in Lean formalisiert**. Kein allgemeiner Rätselabschluss, keine kryptographische oder physikalische Freigabe. Quelltext auf GitLab öffentlicher Prüfzweig, kein Merge auf GitLab main oder neuer GitHub-CI-Lauf.
+
+31.12.2026	15/15 GitLab-Lean-Axiomabfragen ohne sorryAx; allgemeine Faserzahl formal offen	Navi (KI-Unterstützung)	GroTeckMathe	GT-MAT-ROLL-LEAN-3112
