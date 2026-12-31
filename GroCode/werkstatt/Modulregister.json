@@ -116,7 +116,8 @@
       "Voraussetzungen": [],
       "Ergebnis": "Lean-Quelldatei mit 18 als theorem oder lemma bezeichneten Sätzen; Prüfstand siehe Lean-Gegenprüfung.",
       "Freigabe": "Keine neue Freigabe durch diesen Registereintrag; es gilt der Originalbeleg.",
-      "Rueckweg": "Projekte/02-Zahlenketten-Ringe/README.md"
+      "Rueckweg": "Projekte/02-Zahlenketten-Ringe/README.md",
+      "Gruppe": "Ketten/Spiegel"
     },
     {
       "Kennung": "GroFuenfeckModellB",
@@ -176,7 +177,8 @@
       "Voraussetzungen": [],
       "Ergebnis": "Lean-Quelldatei mit 5 als theorem oder lemma bezeichneten Sätzen; Prüfstand siehe Lean-Gegenprüfung.",
       "Freigabe": "Keine neue Freigabe durch diesen Registereintrag; es gilt der Originalbeleg.",
-      "Rueckweg": "Projekte/02-Zahlenketten-Ringe/README.md"
+      "Rueckweg": "Projekte/02-Zahlenketten-Ringe/README.md",
+      "Gruppe": "Ketten/Spiegel"
     },
     {
       "Kennung": "GroKindringIndex",
@@ -427,7 +429,8 @@
       "Voraussetzungen": [],
       "Ergebnis": "Lean-Quelldatei mit 15 als theorem oder lemma bezeichneten Sätzen; Prüfstand siehe Lean-Gegenprüfung.",
       "Freigabe": "Keine neue Freigabe durch diesen Registereintrag; es gilt der Originalbeleg.",
-      "Rueckweg": "Projekte/02-Zahlenketten-Ringe/README.md"
+      "Rueckweg": "Projekte/02-Zahlenketten-Ringe/README.md",
+      "Gruppe": "Ketten/Spiegel"
     },
     {
       "Kennung": "GroRingpruefung",
@@ -439,7 +442,8 @@
       "Voraussetzungen": [],
       "Ergebnis": "Lean-Quelldatei mit 25 als theorem oder lemma bezeichneten Sätzen; Prüfstand siehe Lean-Gegenprüfung.",
       "Freigabe": "Keine neue Freigabe durch diesen Registereintrag; es gilt der Originalbeleg.",
-      "Rueckweg": "Projekte/02-Zahlenketten-Ringe/README.md"
+      "Rueckweg": "Projekte/02-Zahlenketten-Ringe/README.md",
+      "Gruppe": "Ketten/Spiegel"
     },
     {
       "Kennung": "GroSchattenSumme",
@@ -541,7 +545,8 @@
       ],
       "Ergebnis": "Lean-Quelldatei mit 6 als theorem oder lemma bezeichneten Sätzen; Prüfstand siehe Lean-Gegenprüfung.",
       "Freigabe": "Keine neue Freigabe durch diesen Registereintrag; es gilt der Originalbeleg.",
-      "Rueckweg": "Projekte/02-Zahlenketten-Ringe/README.md"
+      "Rueckweg": "Projekte/02-Zahlenketten-Ringe/README.md",
+      "Gruppe": "Ketten/Spiegel"
     },
     {
       "Kennung": "GroUniversalSelbstpruefung",
@@ -662,6 +667,56 @@
       "Rueckweg": "Projekte/03-Spiegelung-Geometrie/README.md",
       "Gruppe": "Kugel",
       "KennungOriginal": "GT-KUGELBUENDEL-3112"
+    },
+    {
+      "Kennung": "GroZwischenketten",
+      "Art": "Lean",
+      "Datei": "GroZwischenketten.lean",
+      "Projekt": "02-Zahlenketten-Ringe",
+      "Herkunft": "Auftrag Dennis, 31.12.2026: Zwischenketten 2,3 / 3,5 / 5,8 / 8,4 / 4,3 und die Kette zwischen 1 und 4, 4 und 6, 7. Ausarbeitung Sunny.",
+      "Zweck": "Die Paare der reduzierten Kette als Schritt (a, b) auf (b, D(a+b)) festhalten, den 24er-Umlauf zeigen und den zweiten Strang (1, 4), (6, 7) danebenlegen.",
+      "Voraussetzungen": [
+        "GroKugelbuendel"
+      ],
+      "Ergebnis": "Zwischenketten als Paare; 24er-Umlauf; zweiter Strang nur als angegebene Paare.",
+      "Freigabe": "Keine neue Freigabe durch diesen Registereintrag; Übergabe zur Prüfung durch Dennis.",
+      "Rueckweg": "Projekte/02-Zahlenketten-Ringe/README.md",
+      "Gruppe": "Ketten/Spiegel",
+      "KennungOriginal": "GT-ZWISCHENKETTEN-3112"
+    },
+    {
+      "Kennung": "GroSpiegelachsen",
+      "Art": "Lean",
+      "Datei": "GroSpiegelachsen.lean",
+      "Projekt": "03-Spiegelung-Geometrie",
+      "Herkunft": "Auftrag Dennis, 31.12.2026: Spiegelung durch die 5, durch die 5,5 und durch die 4,5. Ausarbeitung Sunny.",
+      "Zweck": "Die drei Spiegelungen durch 5, durch 4,5 und durch 5,5 auf ganzen Zahlen nebeneinander halten und die Verschiebung um eins zeigen.",
+      "Voraussetzungen": [
+        "GroKugelbuendel"
+      ],
+      "Ergebnis": "Spiegelachsen auf ganzen Zahlen; halbe Achsen als Paarsumme 9, 10 und 11.",
+      "Freigabe": "Keine neue Freigabe durch diesen Registereintrag; Übergabe zur Prüfung durch Dennis.",
+      "Rueckweg": "Projekte/03-Spiegelung-Geometrie/README.md",
+      "Gruppe": "Ketten/Spiegel",
+      "KennungOriginal": "GT-SPIEGELACHSEN-3112"
+    },
+    {
+      "Kennung": "GroKompletteKugel",
+      "Art": "Lean",
+      "Datei": "GroKompletteKugel.lean",
+      "Projekt": "03-Spiegelung-Geometrie",
+      "Herkunft": "Auftrag Dennis, 31.12.2026: aus dem Zettelkasten lesen, wie er es meint, und mit der sinnvollsten kleinsten Verbindung bauen. Ausarbeitung Sunny. Lesart Sunny, von Dennis zu bestätigen.",
+      "Zweck": "Zwischenketten, Spiegelung durch 4,5, 24er-Ring, 72er-Umlauf, Lernspirale und Pendel mit der kleinsten Verbindung zusammenhalten.",
+      "Voraussetzungen": [
+        "GroZwischenketten",
+        "GroSpiegelachsen",
+        "GroUniversalRingverbund"
+      ],
+      "Ergebnis": "Der zweite Strang ist das Spiegelbild des umgedrehten ersten Strangs durch 4,5. Die 9 ruht im Ring. Der 72er liegt als drei Durchgänge über dem 24er-Schatten.",
+      "Freigabe": "Keine neue Freigabe durch diesen Registereintrag; Übergabe zur Prüfung durch Dennis.",
+      "Rueckweg": "Projekte/03-Spiegelung-Geometrie/README.md",
+      "Gruppe": "Ketten/Spiegel",
+      "KennungOriginal": "GT-KOMPLETTE-KUGEL-3112"
     }
   ]
 }
