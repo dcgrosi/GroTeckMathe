@@ -184,3 +184,6 @@ Beide Berichte stehen auch in der [Publikationsübersicht von Dennis Christian G
 
 ## GT-3112 – fachlich benannte Teilresultate, 31.12.2026
 Vier zahlentheoretische Korrekturdeklarationen und acht Spiegelmitten-Deklarationen wurden in zwei getrennten internen Lean-4.37.1-Läufen ohne `sorryAx` geprüft. Öffentlicher Registerverweis, kein privater Quellcode, keine allgemeine Rätsellösung und keine externe Fachabnahme. [Zahlentheorie und Spiegelmitten – 12 formale Deklarationen](Forschungsverbund/Teilloesungen/Zahlentheorie-Spiegelmitten-Fachnamen-3112.md). Keine neue GitHub-CI; die öffentlich gezählten 53 Lean-Dateien sind weiterhin der separat geprüfte Stand.
+
+### Zenodo-Teilbericht: vier formal geprüfte zahlentheoretische Aussagen (31.12.2026)
+[DOI 10.5281/zenodo.25823658](https://doi.org/10.5281/zenodo.25823658) · Report v1, Open, CC BY 4.0, Dennis Christian Großer, ORCID 0009-0001-0727-9505. Vier korrigierte Lean-Aussagen zu Collatz-Schritten, Primzahlzwillings-Mittelpunkten und Quadratdifferenz; kein allgemeiner Vermutungsbeweis. Veröffentlichung und beide Dateiprüfsummen verifiziert.
