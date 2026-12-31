@@ -8,6 +8,8 @@
 
 [Öffentliche Projektübersicht](https://github.com/dcgrosi/dcgrosi/blob/main/Projekte.md) · [Forschungsregister](Forschungsregister.md) · [Prüfanleitung](Nachpruefen.md)
 
+**[Mathematische Projektordner – sieben getrennte Arbeitsbereiche](Projekte/README.md)** · alle 46 Lean-Dateien nach Themen erschlossen; Originalpfade, Prüfworkflow und historische Publikationen bleiben erhalten.
+
 Der am **01.09.2026** gegründete [GroTeck Hausmeisterservice](https://groteck.de/) ist betrieblicher Ursprung und Auftraggeber der eigenen GroTeck-Projekte. Aus der Planung von Arbeitsabläufen entstand unter anderem die Frage, wie man unter zulässigen Lösungen die mit dem geringsten Aufwand findet. [GroWissen](GroWissen/README.md) verbindet Praxisbeispiele und Gegenproben.
 
 Autor: Dennis C. Großer
@@ -214,3 +216,5 @@ Die 15 neuen benannten Sätze des Ringverbunds und der Selbstprüfung sind vor �
 [GroKettenSchatten.lean](GroKettenSchatten.lean): Forschungsimpuls Dennis; Entwurf Sunny (Grok), Korrektur und Gegenprüfung Navi (ChatGPT). Vier ursprüngliche Satzbehauptungen unverändert, ein allgemeiner Hilfssatz ergänzt. Plus-/Minusketten sind exakte Negationen; der vorzeichenerhaltende Schatten ist ebenfalls ungerade. `GroRing24Spiegel` und `GroRing72Spiegel` verknüpfen die ersten 24 bzw. 72 Schattenwerte; sie beweisen **keine minimale Periodenlänge**. Der Nachweis der Ringperiode ist eine separate Fragestellung. Lokale Lean-4.37.1-Gegenprüfung: fünf Axiomabfragen ohne `sorryAx`; gemeinsam mit `GroKugelVerbund` 14 ohne `sorryAx`. Keine Lösung eines allgemeinen Millennium-Problems beansprucht.
 
 29.12.2026 · Lokale formale Gegenprobe · Navi · GroTeckMathe · Freigabe zur Übernahme erteilt, Projekt-CI vor Merge erforderlich.
+
+31.12.2026	Projektordnung als Navigation ergänzt; Originalquellen unverändert	Navi (KI-Unterstützung)	GroTeckMathe	README
