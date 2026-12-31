@@ -195,3 +195,8 @@ Vier zahlentheoretische Korrekturdeklarationen und acht Spiegelmitten-Deklaratio
 ## GT-MAT-NULLPUNKT-3112 · 31.12.2026
 
 [GroNullpunkt – die Fünf als Ursprung](Forschungsverbund/Teilloesungen/GT-MAT-NULLPUNKT-3112.md): affiner Koordinatenwechsel u=x−5 mit Rückweg x=u+5; Spiegelung um Fünf wird u↦−u. Die transformierte Zahlenkette und 24er-/72er-Ringbahnen erhalten ihre Struktur bei gemeinsam transformierten Operationen (Konjugation). Algebraische Herleitung; Gegenproben 81/81 Paarübergänge mod 9, 729/729 mod 27, 72/72 Schattenbeobachtungen, 198/198 ungekürzte Kettenschritte. Neue Lean-Abnahme offen; keine neue allgemeine Rätsellösung und kein physikalisches Kugelmodell. Originale unverändert. Dennis Christian Großer · ORCID 0009-0001-0727-9505.
+
+
+## GT-MAT-ROLL-RAETSEL-3112 · 31.12.2026
+
+[Rollende Nullpunkt-Kugel – Einzelnachprüfung aller zwölf eigenen Rätsel](https://github.com/dcgrosi/GroTeckMathe/blob/3fbe1d50ec1f02fa9180a4ddee2e7e4560f60fa4/Forschungsverbund/Teilloesungen/GT-MAT-NULLPUNKT-3112.md#nachtrag-rollende-nullpunkt-kugel-und-die-zwölf-eigenen-rätsel): drei begrenzte Bausteine (wechselnder Rahmen mit exakter Inversen, exakte Kandidatenzahl bei fehlenden Rahmenparametern, kürzester bidirektionaler Einheitsweg im Zyklus). R-04/R-05/U01/U03/U04 direkte Teilanschlüsse, alle R-01…R-08 und U01…U04 einzeln bewertet. 538.002/538.002 Wechselrahmenfälle, 810/810 Mehrdeutigkeitsfälle in beiden Kategorien, 52.416/52.416 Zyklusabstände; 7.371/7.371 feste Rahmenzustände. Keine neue Lean-Abnahme, allgemeine Rätselabschlüsse oder sichere Verschlüsselung behauptet. Dennis Christian Großer · ORCID 0009-0001-0727-9505 · GroTeck Hausmeisterservice / KiBi Spezial.
