@@ -133,3 +133,7 @@ Die folgenden Zuordnungen sind Such- und Prüfanschlüsse, keine nachträgliche 
 - [ORCID](https://orcid.org/0009-0001-0727-9505)
 
 Die Originalfrage wird durch den Teilbeweis nicht ersetzt. Zukünftige Fachrückmeldungen separat datieren. Keine vertraulichen internen Fachentwürfe übernommen.
+
+
+## GT-3112 – fachlich benannte Teilresultate, 31.12.2026
+Vier zahlentheoretische Korrekturdeklarationen und acht Spiegelmitten-Deklarationen wurden in zwei getrennten internen Lean-4.37.1-Läufen ohne `sorryAx` geprüft. Öffentlicher Registerverweis, kein privater Quellcode, keine allgemeine Rätsellösung und keine externe Fachabnahme. [Zuordnung zu den Originalfragen und mathematischen Standard-Fachnamen](../Zahlentheorie-Spiegelmitten-Fachnamen-3112.md). Keine neue Registerposition; 101 überlappende Karten bleiben bestehen.

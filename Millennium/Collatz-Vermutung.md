@@ -52,3 +52,7 @@ Die Collatz-Vermutung ist offen. Keine Lösung wird beansprucht, keine Herleitun
 ## Herkunft
 
 Bekannte Mathematik: Lothar Collatz, 1937. Übersetzung in Dennis' Sprache: im Gespräch am 23.12.2026. Rechenprobe: eigene Ausführung, exakte ganze Zahlen. Siehe auch `Glossar.md` (Kette, Rückweg, Unterschied), `Millennium/Schattenketten-Positionsformel.md` (die 1 als Anfangsbezug) und `GroSchattenkugel.lean` (die Mehrdeutigkeit von Urbildern an f(x) = x²).
+
+
+## GT-3112 – fachlich benannte Teilresultate, 31.12.2026
+Für natürliche k>0 landet die Restklasse 4k+1 nach drei Collatz-Schritten bei 3k+1<4k+1. Für k≥0 steigt die Restklasse 4k+3 nach zwei Schritten auf 6k+5>4k+3. Beide korrigierten Aussagen wurden intern formal geprüft. Lokale Schritte, kein allgemeiner Konvergenzbeweis. [Fachnamen und Prüfgrenzen](../Forschungsverbund/Teilloesungen/Zahlentheorie-Spiegelmitten-Fachnamen-3112.md).

@@ -131,3 +131,7 @@ Die drei Arbeitskennungen [R-04](https://github.com/dcgrosi/GroTeckMathe/blob/ma
 
 ## GT-MAT-RAETSEL-GESAMTMODUL-3012 · 30.12.2026
 [Öffentliches Matherätsel-Gesamtregister](https://github.com/dcgrosi/GroTeckMathe/blob/main/Forschungsverbund/Teilloesungen/Gesamtregister.md) mit [maschinenlesbarem Index](https://github.com/dcgrosi/GroTeckMathe/blob/main/Forschungsverbund/Teilloesungen/Gesamtregister.csv): 27 bestehende Mathekarten, 48 historische mathematische und angrenzende Katalogpositionen (Hilbert, Smale, Landau, SJTU/Science) und 26 MAT-Fachpaarfragen, sechs Quellthemen als Verbindungsmodule. 101 Registerpositionen mit Überschneidungen, keine 101 unabhängigen Lösungen. Dennis Christian Großer · ORCID 0009-0001-0727-9505 · GroTeck Hausmeisterservice / KiBi Spezial. Öffentlich freigegeben; Originale und Prüfgrenzen erhalten.
+
+
+## GT-3112 – fachlich benannte Teilresultate, 31.12.2026
+Vier zahlentheoretische Korrekturdeklarationen und acht Spiegelmitten-Deklarationen wurden in zwei getrennten internen Lean-4.37.1-Läufen ohne `sorryAx` geprüft. Öffentlicher Registerverweis, kein privater Quellcode, keine allgemeine Rätsellösung und keine externe Fachabnahme. [Fachnamen und Prüfgrenzen](../Forschungsverbund/Teilloesungen/Zahlentheorie-Spiegelmitten-Fachnamen-3112.md). Bestehende Registerkennungen nicht geändert.

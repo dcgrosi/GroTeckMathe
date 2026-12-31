@@ -110,3 +110,7 @@ Alle Berichte sind öffentlich (CC BY 4.0), Originaldateien per Prüfsumme abgeg
 Register-Rückwege: [Forschungsregister](https://github.com/dcgrosi/GroTeckMathe/blob/main/Forschungsregister.md) · [Rätselecke](https://github.com/dcgrosi/GroR-tzel/blob/main/Offene-Forschungsfragen.md) · [Rätselregister](https://github.com/dcgrosi/GroTeckMathe/blob/main/GroTeckRaetsel/Raetselregister.md) · [Teilübersicht](https://github.com/dcgrosi/GroTeckMathe/blob/main/Forschungsverbund/Teilloesungen/README.md) · [öffentliches Autorenprofil](https://github.com/dcgrosi/dcgrosi/blob/main/README.md).
 
 30.12.2026 · GT-DOI-RUECKWEG-3012 · Dennis Christian Großer · ORCID 0009-0001-0727-9505 · GroTeck Hausmeisterservice / KiBi Spezial · öffentliche Modellprüfberichte; Originale und Beweisgrenzen erhalten.
+
+
+## GT-3112 – fachlich benannte Teilresultate, 31.12.2026
+Vier zahlentheoretische Korrekturdeklarationen und acht Spiegelmitten-Deklarationen wurden in zwei getrennten internen Lean-4.37.1-Läufen ohne `sorryAx` geprüft. Öffentlicher Registerverweis, kein privater Quellcode, keine allgemeine Rätsellösung und keine externe Fachabnahme. [Fachnamen und Prüfgrenzen](../Forschungsverbund/Teilloesungen/Zahlentheorie-Spiegelmitten-Fachnamen-3112.md) für Collatz, Primzahlzwillinge, Differenzquadrate/ABC-Suchanschluss sowie R-03/R-04/U03/R-06/R-07. Offene Kerne bleiben offen.

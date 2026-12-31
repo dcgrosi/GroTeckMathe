@@ -54,3 +54,7 @@ Referat vom 9.12.2026 im Drive-Bestand:
 - [Mathematik-Modul, Nachtrag vom 3. Dezember](https://drive.google.com/file/d/1jnfmwzm0a9nCf-BdECpBF3NsBe1KDmIA/view)
 
 Originalfassungen wurden nicht verändert (R5).
+
+
+## GT-3112 – fachlich benannte Teilresultate, 31.12.2026
+Die binomische Identität (a+b)²−(b−a)²=4ab für ganze a,b wurde intern in Lean formal geprüft; sie wird als algebraischer Suchanschluss dokumentiert, nicht als Abschätzung des Radikals rad(abc), nicht als ABC-Beweis. [Fachnamen und Prüfgrenzen](../Forschungsverbund/Teilloesungen/Zahlentheorie-Spiegelmitten-Fachnamen-3112.md).

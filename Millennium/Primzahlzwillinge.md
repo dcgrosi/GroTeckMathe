@@ -40,3 +40,7 @@ Die Zwillings-Vermutung ist offen. Keine Lösung wird beansprucht. Bewiesen ist 
 ## Herkunft
 
 Bekannte Mathematik: Alphonse de Polignac, 1849. Übersetzung in Dennis' Sprache: im Gespräch am 23.12.2026; die Lücken-Beobachtung verbindet an die Lücken-Forschung (die 4 zwischen 3 und 5, siehe `Doppelhelix.md`, Abschnitt 6). Rechenprobe: eigene Ausführung. Siehe auch `Glossar.md` (Lücke, Quersumme, Reste) und das Mathematik-Arbeitsregister (R09, R14).
+
+
+## GT-3112 – fachlich benannte Teilresultate, 31.12.2026
+Die Mittelpunktsbedingung m≡0 (mod 6) wurde intern als Restklassenlemma formal geprüft: m≥1, m−1 ungerade und m±1 nicht durch 3 teilbar. Für Primzahlzwillinge p,p+2 mit p>3 ist diese Bedingung notwendig, nicht hinreichend; die Existenz beliebig vieler Paare bleibt offen. [Fachnamen und Prüfgrenzen](../Forschungsverbund/Teilloesungen/Zahlentheorie-Spiegelmitten-Fachnamen-3112.md).
