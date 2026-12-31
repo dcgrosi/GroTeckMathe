@@ -171,3 +171,7 @@ Die drei Originaldateien wurden unverändert auf Zenodo veröffentlicht und mit 
 Beide Berichte stehen auch in der [Publikationsübersicht von Dennis Christian Großer](https://github.com/dcgrosi/dcgrosi/blob/main/README.md). Der Nachtrag ergänzt die Quellen. Die bisherigen Beweis- und Prüfstände bleiben unverändert.
 
 31.12.2026 · GroTeckMathe · Registerpflege mit ChatGPT im Auftrag von Dennis Christian Großer
+
+## Fachprüfmappe – 31.12.2026
+
+[Originalfragen, mathematische Fachnamen und nachgewiesene Teilergebnisse](Forschungsverbund/Teilloesungen/Fachnamen/README.md). Verweist auf 101 bestehende Registerkarten; keine Umbenennung oder Änderung der Originalbeweise.

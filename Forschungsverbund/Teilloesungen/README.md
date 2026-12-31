@@ -107,3 +107,7 @@ Alle Berichte sind öffentlich (CC BY 4.0), Originaldateien per Prüfsumme abgeg
 Register-Rückwege: [Forschungsregister](https://github.com/dcgrosi/GroTeckMathe/blob/main/Forschungsregister.md) · [Rätselecke](https://github.com/dcgrosi/GroR-tzel/blob/main/Offene-Forschungsfragen.md) · [Rätselregister](https://github.com/dcgrosi/GroTeckMathe/blob/main/GroTeckRaetsel/Raetselregister.md) · [Teilübersicht](https://github.com/dcgrosi/GroTeckMathe/blob/main/Forschungsverbund/Teilloesungen/README.md) · [öffentliches Autorenprofil](https://github.com/dcgrosi/dcgrosi/blob/main/README.md).
 
 30.12.2026 · GT-DOI-RUECKWEG-3012 · Dennis Christian Großer · ORCID 0009-0001-0727-9505 · GroTeck Hausmeisterservice / KiBi Spezial · öffentliche Modellprüfberichte; Originale und Beweisgrenzen erhalten.
+
+## Fachnamen und Beweisstand
+
+[Originalfragen, Fachnamen und konkrete Teilbeweise (101 Registerkarten)](Fachnamen/README.md) – separates Verzeichnis mit Belegen, Voraussetzungen und offenen Grenzen.
