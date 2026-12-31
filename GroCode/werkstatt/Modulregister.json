@@ -1,0 +1,667 @@
+{
+  "Stand": "31.12.2026",
+  "Kennung": "GT-MODULREGISTER-3112",
+  "Hinweis": "Verzeichnis mit Verweisen; die Originaldateien bleiben an ihren Pfaden. Ein Registereintrag ist keine Freigabe. Der Altbestand verweist für Einzelheiten auf die Originaldateien.",
+  "Module": [
+    {
+      "Kennung": "GroAdditionsMinimum",
+      "Art": "Lean",
+      "Datei": "GroAdditionsMinimum.lean",
+      "Projekt": "01-Universalformel",
+      "Herkunft": "Altbestand GroTeckMathe; Herkunftsangaben in der Originaldatei GroAdditionsMinimum.lean.",
+      "Zweck": "Vorhandenes Lean-Modul; Inhalt und Grenzen siehe GroAdditionsMinimum.lean.",
+      "Voraussetzungen": [],
+      "Ergebnis": "Lean-Quelldatei mit 7 als theorem oder lemma bezeichneten Sätzen; Prüfstand siehe Lean-Gegenprüfung.",
+      "Freigabe": "Keine neue Freigabe durch diesen Registereintrag; es gilt der Originalbeleg.",
+      "Rueckweg": "Projekte/01-Universalformel/README.md"
+    },
+    {
+      "Kennung": "GroAllesPro",
+      "Art": "Lean",
+      "Datei": "GroAllesPro.lean",
+      "Projekt": "07-Pruefwerkstatt",
+      "Herkunft": "Altbestand GroTeckMathe; Herkunftsangaben in der Originaldatei GroAllesPro.lean.",
+      "Zweck": "Vorhandenes Lean-Modul; Inhalt und Grenzen siehe GroAllesPro.lean.",
+      "Voraussetzungen": [],
+      "Ergebnis": "Lean-Quelldatei mit 146 als theorem oder lemma bezeichneten Sätzen; Prüfstand siehe Lean-Gegenprüfung.",
+      "Freigabe": "Keine neue Freigabe durch diesen Registereintrag; es gilt der Originalbeleg.",
+      "Rueckweg": "Projekte/07-Pruefwerkstatt/README.md",
+      "Gruppe": "Kugel"
+    },
+    {
+      "Kennung": "GroAxiomenKontrolle",
+      "Art": "Lean",
+      "Datei": "GroAxiomenKontrolle.lean",
+      "Projekt": "07-Pruefwerkstatt",
+      "Herkunft": "Altbestand GroTeckMathe; Herkunftsangaben in der Originaldatei GroAxiomenKontrolle.lean.",
+      "Zweck": "Vorhandenes Lean-Modul; Inhalt und Grenzen siehe GroAxiomenKontrolle.lean.",
+      "Voraussetzungen": [
+        "GroAllesPro",
+        "GroModulbauplan",
+        "GroRaetselAbnahme",
+        "GroRaetselVerbund"
+      ],
+      "Ergebnis": "Lean-Quelldatei mit 0 als theorem oder lemma bezeichneten Sätzen; Prüfstand siehe Lean-Gegenprüfung.",
+      "Freigabe": "Keine neue Freigabe durch diesen Registereintrag; es gilt der Originalbeleg.",
+      "Rueckweg": "Projekte/07-Pruefwerkstatt/README.md"
+    },
+    {
+      "Kennung": "GroCollatz",
+      "Art": "Lean",
+      "Datei": "GroCollatz.lean",
+      "Projekt": "04-Zahlentheorie",
+      "Herkunft": "Altbestand GroTeckMathe; Herkunftsangaben in der Originaldatei GroCollatz.lean.",
+      "Zweck": "Vorhandenes Lean-Modul; Inhalt und Grenzen siehe GroCollatz.lean.",
+      "Voraussetzungen": [],
+      "Ergebnis": "Lean-Quelldatei mit 3 als theorem oder lemma bezeichneten Sätzen; Prüfstand siehe Lean-Gegenprüfung.",
+      "Freigabe": "Keine neue Freigabe durch diesen Registereintrag; es gilt der Originalbeleg.",
+      "Rueckweg": "Projekte/04-Zahlentheorie/README.md"
+    },
+    {
+      "Kennung": "GroCollatzKlein",
+      "Art": "Lean",
+      "Datei": "GroCollatzKlein.lean",
+      "Projekt": "04-Zahlentheorie",
+      "Herkunft": "Altbestand GroTeckMathe; Herkunftsangaben in der Originaldatei GroCollatzKlein.lean.",
+      "Zweck": "Vorhandenes Lean-Modul; Inhalt und Grenzen siehe GroCollatzKlein.lean.",
+      "Voraussetzungen": [],
+      "Ergebnis": "Lean-Quelldatei mit 9 als theorem oder lemma bezeichneten Sätzen; Prüfstand siehe Lean-Gegenprüfung.",
+      "Freigabe": "Keine neue Freigabe durch diesen Registereintrag; es gilt der Originalbeleg.",
+      "Rueckweg": "Projekte/04-Zahlentheorie/README.md"
+    },
+    {
+      "Kennung": "GroDoppelspiegel",
+      "Art": "Lean",
+      "Datei": "GroDoppelspiegel.lean",
+      "Projekt": "03-Spiegelung-Geometrie",
+      "Herkunft": "Altbestand GroTeckMathe; Herkunftsangaben in der Originaldatei GroDoppelspiegel.lean.",
+      "Zweck": "Vorhandenes Lean-Modul; Inhalt und Grenzen siehe GroDoppelspiegel.lean.",
+      "Voraussetzungen": [],
+      "Ergebnis": "Lean-Quelldatei mit 7 als theorem oder lemma bezeichneten Sätzen; Prüfstand siehe Lean-Gegenprüfung.",
+      "Freigabe": "Keine neue Freigabe durch diesen Registereintrag; es gilt der Originalbeleg.",
+      "Rueckweg": "Projekte/03-Spiegelung-Geometrie/README.md",
+      "Gruppe": "Kugel"
+    },
+    {
+      "Kennung": "GroDreierPhasenrueckweg",
+      "Art": "Lean",
+      "Datei": "GroDreierPhasenrueckweg.lean",
+      "Projekt": "02-Zahlenketten-Ringe",
+      "Herkunft": "Altbestand GroTeckMathe; Herkunftsangaben in der Originaldatei GroDreierPhasenrueckweg.lean.",
+      "Zweck": "Vorhandenes Lean-Modul; Inhalt und Grenzen siehe GroDreierPhasenrueckweg.lean.",
+      "Voraussetzungen": [],
+      "Ergebnis": "Lean-Quelldatei mit 28 als theorem oder lemma bezeichneten Sätzen; Prüfstand siehe Lean-Gegenprüfung.",
+      "Freigabe": "Keine neue Freigabe durch diesen Registereintrag; es gilt der Originalbeleg.",
+      "Rueckweg": "Projekte/02-Zahlenketten-Ringe/README.md"
+    },
+    {
+      "Kennung": "GroEigeneRaetsel",
+      "Art": "Lean",
+      "Datei": "GroEigeneRaetsel.lean",
+      "Projekt": "06-Eigene-Raetsel-Fachgebiete",
+      "Herkunft": "Altbestand GroTeckMathe; Herkunftsangaben in der Originaldatei GroEigeneRaetsel.lean.",
+      "Zweck": "Vorhandenes Lean-Modul; Inhalt und Grenzen siehe GroEigeneRaetsel.lean.",
+      "Voraussetzungen": [],
+      "Ergebnis": "Lean-Quelldatei mit 15 als theorem oder lemma bezeichneten Sätzen; Prüfstand siehe Lean-Gegenprüfung.",
+      "Freigabe": "Keine neue Freigabe durch diesen Registereintrag; es gilt der Originalbeleg.",
+      "Rueckweg": "Projekte/06-Eigene-Raetsel-Fachgebiete/README.md"
+    },
+    {
+      "Kennung": "GroFibonacciZweiDrei",
+      "Art": "Lean",
+      "Datei": "GroFibonacciZweiDrei.lean",
+      "Projekt": "02-Zahlenketten-Ringe",
+      "Herkunft": "Altbestand GroTeckMathe; Herkunftsangaben in der Originaldatei GroFibonacciZweiDrei.lean.",
+      "Zweck": "Vorhandenes Lean-Modul; Inhalt und Grenzen siehe GroFibonacciZweiDrei.lean.",
+      "Voraussetzungen": [],
+      "Ergebnis": "Lean-Quelldatei mit 18 als theorem oder lemma bezeichneten Sätzen; Prüfstand siehe Lean-Gegenprüfung.",
+      "Freigabe": "Keine neue Freigabe durch diesen Registereintrag; es gilt der Originalbeleg.",
+      "Rueckweg": "Projekte/02-Zahlenketten-Ringe/README.md"
+    },
+    {
+      "Kennung": "GroFuenfeckModellB",
+      "Art": "Lean",
+      "Datei": "GroTeckRaetsel/R-02/GroFuenfeckModellB.lean",
+      "Projekt": "03-Spiegelung-Geometrie",
+      "Herkunft": "Altbestand GroTeckMathe; Herkunftsangaben in der Originaldatei GroTeckRaetsel/R-02/GroFuenfeckModellB.lean.",
+      "Zweck": "Vorhandenes Lean-Modul; Inhalt und Grenzen siehe GroTeckRaetsel/R-02/GroFuenfeckModellB.lean.",
+      "Voraussetzungen": [],
+      "Ergebnis": "Lean-Quelldatei mit 7 als theorem oder lemma bezeichneten Sätzen; Prüfstand siehe Lean-Gegenprüfung.",
+      "Freigabe": "Keine neue Freigabe durch diesen Registereintrag; es gilt der Originalbeleg.",
+      "Rueckweg": "Projekte/03-Spiegelung-Geometrie/README.md"
+    },
+    {
+      "Kennung": "GroGoldenerBlitz",
+      "Art": "Lean",
+      "Datei": "GroGoldenerBlitz.lean",
+      "Projekt": "07-Pruefwerkstatt",
+      "Herkunft": "Altbestand GroTeckMathe; Herkunftsangaben in der Originaldatei GroGoldenerBlitz.lean.",
+      "Zweck": "Vorhandenes Lean-Modul; Inhalt und Grenzen siehe GroGoldenerBlitz.lean.",
+      "Voraussetzungen": [],
+      "Ergebnis": "Lean-Quelldatei mit 8 als theorem oder lemma bezeichneten Sätzen; Prüfstand siehe Lean-Gegenprüfung.",
+      "Freigabe": "Keine neue Freigabe durch diesen Registereintrag; es gilt der Originalbeleg.",
+      "Rueckweg": "Projekte/07-Pruefwerkstatt/README.md"
+    },
+    {
+      "Kennung": "GroKetteSelbstKennt",
+      "Art": "Lean",
+      "Datei": "GroKetteSelbstKennt.lean",
+      "Projekt": "02-Zahlenketten-Ringe",
+      "Herkunft": "Altbestand GroTeckMathe; Herkunftsangaben in der Originaldatei GroKetteSelbstKennt.lean.",
+      "Zweck": "Vorhandenes Lean-Modul; Inhalt und Grenzen siehe GroKetteSelbstKennt.lean.",
+      "Voraussetzungen": [],
+      "Ergebnis": "Lean-Quelldatei mit 3 als theorem oder lemma bezeichneten Sätzen; Prüfstand siehe Lean-Gegenprüfung.",
+      "Freigabe": "Keine neue Freigabe durch diesen Registereintrag; es gilt der Originalbeleg.",
+      "Rueckweg": "Projekte/02-Zahlenketten-Ringe/README.md"
+    },
+    {
+      "Kennung": "GroKettenRueckweg",
+      "Art": "Lean",
+      "Datei": "GroKettenRueckweg.lean",
+      "Projekt": "02-Zahlenketten-Ringe",
+      "Herkunft": "Altbestand GroTeckMathe; Herkunftsangaben in der Originaldatei GroKettenRueckweg.lean.",
+      "Zweck": "Vorhandenes Lean-Modul; Inhalt und Grenzen siehe GroKettenRueckweg.lean.",
+      "Voraussetzungen": [],
+      "Ergebnis": "Lean-Quelldatei mit 5 als theorem oder lemma bezeichneten Sätzen; Prüfstand siehe Lean-Gegenprüfung.",
+      "Freigabe": "Keine neue Freigabe durch diesen Registereintrag; es gilt der Originalbeleg.",
+      "Rueckweg": "Projekte/02-Zahlenketten-Ringe/README.md"
+    },
+    {
+      "Kennung": "GroKettenSchatten",
+      "Art": "Lean",
+      "Datei": "GroKettenSchatten.lean",
+      "Projekt": "02-Zahlenketten-Ringe",
+      "Herkunft": "Altbestand GroTeckMathe; Herkunftsangaben in der Originaldatei GroKettenSchatten.lean.",
+      "Zweck": "Vorhandenes Lean-Modul; Inhalt und Grenzen siehe GroKettenSchatten.lean.",
+      "Voraussetzungen": [],
+      "Ergebnis": "Lean-Quelldatei mit 5 als theorem oder lemma bezeichneten Sätzen; Prüfstand siehe Lean-Gegenprüfung.",
+      "Freigabe": "Keine neue Freigabe durch diesen Registereintrag; es gilt der Originalbeleg.",
+      "Rueckweg": "Projekte/02-Zahlenketten-Ringe/README.md"
+    },
+    {
+      "Kennung": "GroKindringIndex",
+      "Art": "Lean",
+      "Datei": "GroKindringIndex.lean",
+      "Projekt": "02-Zahlenketten-Ringe",
+      "Herkunft": "Altbestand GroTeckMathe; Herkunftsangaben in der Originaldatei GroKindringIndex.lean.",
+      "Zweck": "Vorhandenes Lean-Modul; Inhalt und Grenzen siehe GroKindringIndex.lean.",
+      "Voraussetzungen": [],
+      "Ergebnis": "Lean-Quelldatei mit 7 als theorem oder lemma bezeichneten Sätzen; Prüfstand siehe Lean-Gegenprüfung.",
+      "Freigabe": "Keine neue Freigabe durch diesen Registereintrag; es gilt der Originalbeleg.",
+      "Rueckweg": "Projekte/02-Zahlenketten-Ringe/README.md"
+    },
+    {
+      "Kennung": "GroKugel",
+      "Art": "Lean",
+      "Datei": "GroKugel.lean",
+      "Projekt": "03-Spiegelung-Geometrie",
+      "Herkunft": "Altbestand GroTeckMathe; Herkunftsangaben in der Originaldatei GroKugel.lean.",
+      "Zweck": "Vorhandenes Lean-Modul; Inhalt und Grenzen siehe GroKugel.lean.",
+      "Voraussetzungen": [],
+      "Ergebnis": "Lean-Quelldatei mit 8 als theorem oder lemma bezeichneten Sätzen; Prüfstand siehe Lean-Gegenprüfung.",
+      "Freigabe": "Keine neue Freigabe durch diesen Registereintrag; es gilt der Originalbeleg.",
+      "Rueckweg": "Projekte/03-Spiegelung-Geometrie/README.md",
+      "Gruppe": "Kugel"
+    },
+    {
+      "Kennung": "GroKugelVerbund",
+      "Art": "Lean",
+      "Datei": "GroKugelVerbund.lean",
+      "Projekt": "03-Spiegelung-Geometrie",
+      "Herkunft": "Altbestand GroTeckMathe; Herkunftsangaben in der Originaldatei GroKugelVerbund.lean.",
+      "Zweck": "Vorhandenes Lean-Modul; Inhalt und Grenzen siehe GroKugelVerbund.lean.",
+      "Voraussetzungen": [],
+      "Ergebnis": "Lean-Quelldatei mit 9 als theorem oder lemma bezeichneten Sätzen; Prüfstand siehe Lean-Gegenprüfung.",
+      "Freigabe": "Keine neue Freigabe durch diesen Registereintrag; es gilt der Originalbeleg.",
+      "Rueckweg": "Projekte/03-Spiegelung-Geometrie/README.md",
+      "Gruppe": "Kugel"
+    },
+    {
+      "Kennung": "GroLuopan",
+      "Art": "Lean",
+      "Datei": "GroLuopan.lean",
+      "Projekt": "07-Pruefwerkstatt",
+      "Herkunft": "Altbestand GroTeckMathe; Herkunftsangaben in der Originaldatei GroLuopan.lean.",
+      "Zweck": "Vorhandenes Lean-Modul; Inhalt und Grenzen siehe GroLuopan.lean.",
+      "Voraussetzungen": [],
+      "Ergebnis": "Lean-Quelldatei mit 7 als theorem oder lemma bezeichneten Sätzen; Prüfstand siehe Lean-Gegenprüfung.",
+      "Freigabe": "Keine neue Freigabe durch diesen Registereintrag; es gilt der Originalbeleg.",
+      "Rueckweg": "Projekte/07-Pruefwerkstatt/README.md"
+    },
+    {
+      "Kennung": "GroMengenerhaltung",
+      "Art": "Lean",
+      "Datei": "GroMengenerhaltung.lean",
+      "Projekt": "01-Universalformel",
+      "Herkunft": "Entwurf von Sunny, 28.12.2026; GroTeckMathe, GroMengenerhaltung.lean und GroMengenerhaltung.md.",
+      "Zweck": "Erhaltung von Anzahlen in endlichen Listen mit dem Lean-4-Kern zeigen.",
+      "Voraussetzungen": [],
+      "Ergebnis": "Lean-Quelldatei mit 5 als theorem oder lemma bezeichneten Sätzen; Prüfstand siehe Lean-Gegenprüfung.",
+      "Freigabe": "Keine neue Freigabe durch diesen Registereintrag; es gilt der Originalbeleg.",
+      "Rueckweg": "Projekte/01-Universalformel/README.md",
+      "Quellen": [
+        "GroMengenerhaltung.md"
+      ]
+    },
+    {
+      "Kennung": "GroMillDreiModelle",
+      "Art": "Lean",
+      "Datei": "GroMillDreiModelle.lean",
+      "Projekt": "05-Millennium",
+      "Herkunft": "Forschungsauftrag Dennis; Ausarbeitung ChatGPT; Herauslösung als eigene Datei Sunny, 31.12.2026; Forschungsverbund/Teilloesungen/GT-MILL-DREI-3012.md.",
+      "Zweck": "Auswahlregeln, Indexrechnung und ein rationales Modell zu P versus NP, Hodge und Yang–Mills prüfen.",
+      "Voraussetzungen": [
+        "GroUniversalSelbstpruefung",
+        "GroMengenerhaltung"
+      ],
+      "Ergebnis": "7 Lean-Sätze; Modellaussagen, keine Lösung eines Millennium-Problems.",
+      "Freigabe": "Dennis hat am 31.12.2026 das Herauslösen und Verbinden beauftragt. Keine weitergehende fachliche Freigabe dokumentiert.",
+      "Rueckweg": "Projekte/05-Millennium/README.md",
+      "KennungOriginal": "GT-MILL-DREI-3012",
+      "Quellen": [
+        "Forschungsverbund/Teilloesungen/GT-MILL-DREI-3012.md",
+        "https://doi.org/10.5281/zenodo.25808968"
+      ]
+    },
+    {
+      "Kennung": "GroMillM02Auswahl",
+      "Art": "Lean",
+      "Datei": "GroMillM02Auswahl.lean",
+      "Projekt": "05-Millennium",
+      "Herkunft": "Forschungsauftrag Dennis; Ausarbeitung ChatGPT; Herauslösung als eigene Datei Sunny, 31.12.2026; Forschungsverbund/Teilloesungen/GT-M02-LEAN-3012.md.",
+      "Zweck": "Auswahl und Mengenerhaltung in endlichen Modellen zur Riemannschen Frage prüfen.",
+      "Voraussetzungen": [
+        "GroMengenerhaltung",
+        "GroUniversalSelbstpruefung"
+      ],
+      "Ergebnis": "5 Lean-Sätze; Modellaussagen, keine Lösung eines Millennium-Problems.",
+      "Freigabe": "Dennis hat am 31.12.2026 das Herauslösen und Verbinden beauftragt. Keine weitergehende fachliche Freigabe dokumentiert.",
+      "Rueckweg": "Projekte/05-Millennium/README.md",
+      "KennungOriginal": "GT-M02-LEAN-3012",
+      "Quellen": [
+        "Forschungsverbund/Teilloesungen/GT-M02-LEAN-3012.md",
+        "https://doi.org/10.5281/zenodo.25808890"
+      ]
+    },
+    {
+      "Kennung": "GroMillVierGrenzen",
+      "Art": "Lean",
+      "Datei": "GroMillVierGrenzen.lean",
+      "Projekt": "05-Millennium",
+      "Herkunft": "Forschungsauftrag Dennis; Ausarbeitung ChatGPT; Herauslösung als eigene Datei Sunny, 31.12.2026; Forschungsverbund/Teilloesungen/GT-MILL-VIER-3012.md.",
+      "Zweck": "Ergänzende Modellprüfungen zu Riemann, Navier–Stokes, BSD und Poincaré und deren Grenzen zeigen.",
+      "Voraussetzungen": [
+        "GroMengenerhaltung"
+      ],
+      "Ergebnis": "7 Lean-Sätze; Modellaussagen, keine Lösung eines Millennium-Problems.",
+      "Freigabe": "Dennis hat am 31.12.2026 das Herauslösen und Verbinden beauftragt. Keine weitergehende fachliche Freigabe dokumentiert.",
+      "Rueckweg": "Projekte/05-Millennium/README.md",
+      "KennungOriginal": "GT-MILL-VIER-3012",
+      "Quellen": [
+        "Forschungsverbund/Teilloesungen/GT-MILL-VIER-3012.md",
+        "https://doi.org/10.5281/zenodo.25810526"
+      ]
+    },
+    {
+      "Kennung": "GroMilmeinsyippi",
+      "Art": "Lean",
+      "Datei": "GroMilmeinsyippi.lean",
+      "Projekt": "03-Spiegelung-Geometrie",
+      "Herkunft": "Altbestand GroTeckMathe; Herkunftsangaben in der Originaldatei GroMilmeinsyippi.lean.",
+      "Zweck": "Vorhandenes Lean-Modul; Inhalt und Grenzen siehe GroMilmeinsyippi.lean.",
+      "Voraussetzungen": [],
+      "Ergebnis": "Lean-Quelldatei mit 14 als theorem oder lemma bezeichneten Sätzen; Prüfstand siehe Lean-Gegenprüfung.",
+      "Freigabe": "Keine neue Freigabe durch diesen Registereintrag; es gilt der Originalbeleg.",
+      "Rueckweg": "Projekte/03-Spiegelung-Geometrie/README.md"
+    },
+    {
+      "Kennung": "GroModulbauplan",
+      "Art": "Lean",
+      "Datei": "GroModulbauplan.lean",
+      "Projekt": "01-Universalformel",
+      "Herkunft": "Dennis C. Großer; GroTeckMathe, GroModulbauplan.lean, Kopf vom 26.12.2026.",
+      "Zweck": "Prüfbausteine und kleinste sinnvollste Verbindung am Modulbauplan.",
+      "Voraussetzungen": [],
+      "Ergebnis": "Lean-Quelldatei mit 3 als theorem oder lemma bezeichneten Sätzen; Prüfstand siehe Lean-Gegenprüfung.",
+      "Freigabe": "Keine neue Freigabe durch diesen Registereintrag; es gilt der Originalbeleg.",
+      "Rueckweg": "Projekte/01-Universalformel/README.md"
+    },
+    {
+      "Kennung": "GroModulkette",
+      "Art": "Lean",
+      "Datei": "GroModulkette.lean",
+      "Projekt": "01-Universalformel",
+      "Herkunft": "Altbestand GroTeckMathe; Herkunftsangaben in der Originaldatei GroModulkette.lean.",
+      "Zweck": "Vorhandenes Lean-Modul; Inhalt und Grenzen siehe GroModulkette.lean.",
+      "Voraussetzungen": [],
+      "Ergebnis": "Lean-Quelldatei mit 7 als theorem oder lemma bezeichneten Sätzen; Prüfstand siehe Lean-Gegenprüfung.",
+      "Freigabe": "Keine neue Freigabe durch diesen Registereintrag; es gilt der Originalbeleg.",
+      "Rueckweg": "Projekte/01-Universalformel/README.md"
+    },
+    {
+      "Kennung": "GroOriginalAnschluss",
+      "Art": "Lean",
+      "Datei": "GroOriginalAnschluss.lean",
+      "Projekt": "06-Eigene-Raetsel-Fachgebiete",
+      "Herkunft": "Altbestand GroTeckMathe; Herkunftsangaben in der Originaldatei GroOriginalAnschluss.lean.",
+      "Zweck": "Vorhandenes Lean-Modul; Inhalt und Grenzen siehe GroOriginalAnschluss.lean.",
+      "Voraussetzungen": [
+        "GroRaetselAbnahme",
+        "GroEigeneRaetsel"
+      ],
+      "Ergebnis": "Lean-Quelldatei mit 9 als theorem oder lemma bezeichneten Sätzen; Prüfstand siehe Lean-Gegenprüfung.",
+      "Freigabe": "Keine neue Freigabe durch diesen Registereintrag; es gilt der Originalbeleg.",
+      "Rueckweg": "Projekte/06-Eigene-Raetsel-Fachgebiete/README.md"
+    },
+    {
+      "Kennung": "GroPaarmodell",
+      "Art": "Lean",
+      "Datei": "GroPaarmodell.lean",
+      "Projekt": "02-Zahlenketten-Ringe",
+      "Herkunft": "Altbestand GroTeckMathe; Herkunftsangaben in der Originaldatei GroPaarmodell.lean.",
+      "Zweck": "Vorhandenes Lean-Modul; Inhalt und Grenzen siehe GroPaarmodell.lean.",
+      "Voraussetzungen": [],
+      "Ergebnis": "Lean-Quelldatei mit 11 als theorem oder lemma bezeichneten Sätzen; Prüfstand siehe Lean-Gegenprüfung.",
+      "Freigabe": "Keine neue Freigabe durch diesen Registereintrag; es gilt der Originalbeleg.",
+      "Rueckweg": "Projekte/02-Zahlenketten-Ringe/README.md"
+    },
+    {
+      "Kennung": "GroPositionen",
+      "Art": "Lean",
+      "Datei": "GroPositionen.lean",
+      "Projekt": "02-Zahlenketten-Ringe",
+      "Herkunft": "Altbestand GroTeckMathe; Herkunftsangaben in der Originaldatei GroPositionen.lean.",
+      "Zweck": "Vorhandenes Lean-Modul; Inhalt und Grenzen siehe GroPositionen.lean.",
+      "Voraussetzungen": [],
+      "Ergebnis": "Lean-Quelldatei mit 23 als theorem oder lemma bezeichneten Sätzen; Prüfstand siehe Lean-Gegenprüfung.",
+      "Freigabe": "Keine neue Freigabe durch diesen Registereintrag; es gilt der Originalbeleg.",
+      "Rueckweg": "Projekte/02-Zahlenketten-Ringe/README.md"
+    },
+    {
+      "Kennung": "GroR01Gegenmodell",
+      "Art": "Lean",
+      "Datei": "GroR01Gegenmodell.lean",
+      "Projekt": "01-Universalformel",
+      "Herkunft": "Altbestand GroTeckMathe; Herkunftsangaben in der Originaldatei GroR01Gegenmodell.lean.",
+      "Zweck": "Vorhandenes Lean-Modul; Inhalt und Grenzen siehe GroR01Gegenmodell.lean.",
+      "Voraussetzungen": [],
+      "Ergebnis": "Lean-Quelldatei mit 10 als theorem oder lemma bezeichneten Sätzen; Prüfstand siehe Lean-Gegenprüfung.",
+      "Freigabe": "Keine neue Freigabe durch diesen Registereintrag; es gilt der Originalbeleg.",
+      "Rueckweg": "Projekte/01-Universalformel/README.md"
+    },
+    {
+      "Kennung": "GroRaetselAbnahme",
+      "Art": "Lean",
+      "Datei": "GroRaetselAbnahme.lean",
+      "Projekt": "06-Eigene-Raetsel-Fachgebiete",
+      "Herkunft": "Altbestand GroTeckMathe; Herkunftsangaben in der Originaldatei GroRaetselAbnahme.lean.",
+      "Zweck": "Vorhandenes Lean-Modul; Inhalt und Grenzen siehe GroRaetselAbnahme.lean.",
+      "Voraussetzungen": [],
+      "Ergebnis": "Lean-Quelldatei mit 12 als theorem oder lemma bezeichneten Sätzen; Prüfstand siehe Lean-Gegenprüfung.",
+      "Freigabe": "Keine neue Freigabe durch diesen Registereintrag; es gilt der Originalbeleg.",
+      "Rueckweg": "Projekte/06-Eigene-Raetsel-Fachgebiete/README.md"
+    },
+    {
+      "Kennung": "GroRaetselVerbund",
+      "Art": "Lean",
+      "Datei": "GroRaetselVerbund.lean",
+      "Projekt": "06-Eigene-Raetsel-Fachgebiete",
+      "Herkunft": "Altbestand GroTeckMathe; Herkunftsangaben in der Originaldatei GroRaetselVerbund.lean.",
+      "Zweck": "Vorhandenes Lean-Modul; Inhalt und Grenzen siehe GroRaetselVerbund.lean.",
+      "Voraussetzungen": [
+        "GroAllesPro",
+        "GroModulbauplan",
+        "GroRaetselAbnahme"
+      ],
+      "Ergebnis": "Lean-Quelldatei mit 11 als theorem oder lemma bezeichneten Sätzen; Prüfstand siehe Lean-Gegenprüfung.",
+      "Freigabe": "Keine neue Freigabe durch diesen Registereintrag; es gilt der Originalbeleg.",
+      "Rueckweg": "Projekte/06-Eigene-Raetsel-Fachgebiete/README.md"
+    },
+    {
+      "Kennung": "GroRingentfaltung",
+      "Art": "Lean",
+      "Datei": "GroRingentfaltung.lean",
+      "Projekt": "02-Zahlenketten-Ringe",
+      "Herkunft": "Altbestand GroTeckMathe; Herkunftsangaben in der Originaldatei GroRingentfaltung.lean.",
+      "Zweck": "Vorhandenes Lean-Modul; Inhalt und Grenzen siehe GroRingentfaltung.lean.",
+      "Voraussetzungen": [],
+      "Ergebnis": "Lean-Quelldatei mit 15 als theorem oder lemma bezeichneten Sätzen; Prüfstand siehe Lean-Gegenprüfung.",
+      "Freigabe": "Keine neue Freigabe durch diesen Registereintrag; es gilt der Originalbeleg.",
+      "Rueckweg": "Projekte/02-Zahlenketten-Ringe/README.md"
+    },
+    {
+      "Kennung": "GroRingpruefung",
+      "Art": "Lean",
+      "Datei": "GroRingpruefung.lean",
+      "Projekt": "02-Zahlenketten-Ringe",
+      "Herkunft": "Altbestand GroTeckMathe; Herkunftsangaben in der Originaldatei GroRingpruefung.lean.",
+      "Zweck": "Vorhandenes Lean-Modul; Inhalt und Grenzen siehe GroRingpruefung.lean.",
+      "Voraussetzungen": [],
+      "Ergebnis": "Lean-Quelldatei mit 25 als theorem oder lemma bezeichneten Sätzen; Prüfstand siehe Lean-Gegenprüfung.",
+      "Freigabe": "Keine neue Freigabe durch diesen Registereintrag; es gilt der Originalbeleg.",
+      "Rueckweg": "Projekte/02-Zahlenketten-Ringe/README.md"
+    },
+    {
+      "Kennung": "GroSchattenSumme",
+      "Art": "Lean",
+      "Datei": "GroSchattenSumme.lean",
+      "Projekt": "02-Zahlenketten-Ringe",
+      "Herkunft": "Altbestand GroTeckMathe; Herkunftsangaben in der Originaldatei GroSchattenSumme.lean.",
+      "Zweck": "Vorhandenes Lean-Modul; Inhalt und Grenzen siehe GroSchattenSumme.lean.",
+      "Voraussetzungen": [],
+      "Ergebnis": "Lean-Quelldatei mit 4 als theorem oder lemma bezeichneten Sätzen; Prüfstand siehe Lean-Gegenprüfung.",
+      "Freigabe": "Keine neue Freigabe durch diesen Registereintrag; es gilt der Originalbeleg.",
+      "Rueckweg": "Projekte/02-Zahlenketten-Ringe/README.md"
+    },
+    {
+      "Kennung": "GroSchattenkugel",
+      "Art": "Lean",
+      "Datei": "GroSchattenkugel.lean",
+      "Projekt": "03-Spiegelung-Geometrie",
+      "Herkunft": "Altbestand GroTeckMathe; Herkunftsangaben in der Originaldatei GroSchattenkugel.lean.",
+      "Zweck": "Vorhandenes Lean-Modul; Inhalt und Grenzen siehe GroSchattenkugel.lean.",
+      "Voraussetzungen": [],
+      "Ergebnis": "Lean-Quelldatei mit 14 als theorem oder lemma bezeichneten Sätzen; Prüfstand siehe Lean-Gegenprüfung.",
+      "Freigabe": "Keine neue Freigabe durch diesen Registereintrag; es gilt der Originalbeleg.",
+      "Rueckweg": "Projekte/03-Spiegelung-Geometrie/README.md",
+      "Gruppe": "Kugel"
+    },
+    {
+      "Kennung": "GroSinn",
+      "Art": "Lean",
+      "Datei": "GroSinn.lean",
+      "Projekt": "01-Universalformel",
+      "Herkunft": "Altbestand GroTeckMathe; Herkunftsangaben in der Originaldatei GroSinn.lean.",
+      "Zweck": "Vorhandenes Lean-Modul; Inhalt und Grenzen siehe GroSinn.lean.",
+      "Voraussetzungen": [
+        "GroModulbauplan"
+      ],
+      "Ergebnis": "Lean-Quelldatei mit 2 als theorem oder lemma bezeichneten Sätzen; Prüfstand siehe Lean-Gegenprüfung.",
+      "Freigabe": "Keine neue Freigabe durch diesen Registereintrag; es gilt der Originalbeleg.",
+      "Rueckweg": "Projekte/01-Universalformel/README.md"
+    },
+    {
+      "Kennung": "GroSpiegelungsTeilbeweise",
+      "Art": "Lean",
+      "Datei": "GroSpiegelungsTeilbeweise.lean",
+      "Projekt": "03-Spiegelung-Geometrie",
+      "Herkunft": "Altbestand GroTeckMathe; Herkunftsangaben in der Originaldatei GroSpiegelungsTeilbeweise.lean.",
+      "Zweck": "Vorhandenes Lean-Modul; Inhalt und Grenzen siehe GroSpiegelungsTeilbeweise.lean.",
+      "Voraussetzungen": [],
+      "Ergebnis": "Lean-Quelldatei mit 24 als theorem oder lemma bezeichneten Sätzen; Prüfstand siehe Lean-Gegenprüfung.",
+      "Freigabe": "Keine neue Freigabe durch diesen Registereintrag; es gilt der Originalbeleg.",
+      "Rueckweg": "Projekte/03-Spiegelung-Geometrie/README.md"
+    },
+    {
+      "Kennung": "GroStillerFixpunkt",
+      "Art": "Lean",
+      "Datei": "GroStillerFixpunkt.lean",
+      "Projekt": "02-Zahlenketten-Ringe",
+      "Herkunft": "Altbestand GroTeckMathe; Herkunftsangaben in der Originaldatei GroStillerFixpunkt.lean.",
+      "Zweck": "Vorhandenes Lean-Modul; Inhalt und Grenzen siehe GroStillerFixpunkt.lean.",
+      "Voraussetzungen": [],
+      "Ergebnis": "Lean-Quelldatei mit 3 als theorem oder lemma bezeichneten Sätzen; Prüfstand siehe Lean-Gegenprüfung.",
+      "Freigabe": "Keine neue Freigabe durch diesen Registereintrag; es gilt der Originalbeleg.",
+      "Rueckweg": "Projekte/02-Zahlenketten-Ringe/README.md"
+    },
+    {
+      "Kennung": "GroStrukturKriterium",
+      "Art": "Lean",
+      "Datei": "GroTeckRaetsel/U04/GroStrukturKriterium.lean",
+      "Projekt": "06-Eigene-Raetsel-Fachgebiete",
+      "Herkunft": "Altbestand GroTeckMathe; Herkunftsangaben in der Originaldatei GroTeckRaetsel/U04/GroStrukturKriterium.lean.",
+      "Zweck": "Vorhandenes Lean-Modul; Inhalt und Grenzen siehe GroTeckRaetsel/U04/GroStrukturKriterium.lean.",
+      "Voraussetzungen": [],
+      "Ergebnis": "Lean-Quelldatei mit 12 als theorem oder lemma bezeichneten Sätzen; Prüfstand siehe Lean-Gegenprüfung.",
+      "Freigabe": "Keine neue Freigabe durch diesen Registereintrag; es gilt der Originalbeleg.",
+      "Rueckweg": "Projekte/06-Eigene-Raetsel-Fachgebiete/README.md"
+    },
+    {
+      "Kennung": "GroUebergang",
+      "Art": "Lean",
+      "Datei": "GroUebergang.lean",
+      "Projekt": "03-Spiegelung-Geometrie",
+      "Herkunft": "Altbestand GroTeckMathe; Herkunftsangaben in der Originaldatei GroUebergang.lean.",
+      "Zweck": "Vorhandenes Lean-Modul; Inhalt und Grenzen siehe GroUebergang.lean.",
+      "Voraussetzungen": [],
+      "Ergebnis": "Lean-Quelldatei mit 8 als theorem oder lemma bezeichneten Sätzen; Prüfstand siehe Lean-Gegenprüfung.",
+      "Freigabe": "Keine neue Freigabe durch diesen Registereintrag; es gilt der Originalbeleg.",
+      "Rueckweg": "Projekte/03-Spiegelung-Geometrie/README.md",
+      "Gruppe": "Kugel"
+    },
+    {
+      "Kennung": "GroUniversalRingverbund",
+      "Art": "Lean",
+      "Datei": "GroUniversalRingverbund.lean",
+      "Projekt": "02-Zahlenketten-Ringe",
+      "Herkunft": "Altbestand GroTeckMathe; Herkunftsangaben in der Originaldatei GroUniversalRingverbund.lean.",
+      "Zweck": "Vorhandenes Lean-Modul; Inhalt und Grenzen siehe GroUniversalRingverbund.lean.",
+      "Voraussetzungen": [
+        "GroModulbauplan"
+      ],
+      "Ergebnis": "Lean-Quelldatei mit 6 als theorem oder lemma bezeichneten Sätzen; Prüfstand siehe Lean-Gegenprüfung.",
+      "Freigabe": "Keine neue Freigabe durch diesen Registereintrag; es gilt der Originalbeleg.",
+      "Rueckweg": "Projekte/02-Zahlenketten-Ringe/README.md"
+    },
+    {
+      "Kennung": "GroUniversalSelbstpruefung",
+      "Art": "Lean",
+      "Datei": "GroUniversalSelbstpruefung.lean",
+      "Projekt": "01-Universalformel",
+      "Herkunft": "Dennis C. Großer; GroTeckMathe, GT-UNIVERSAL-SELBST-01, 29.12.2026.",
+      "Zweck": "Minima und Auswahlbedingungen für endliche Listen prüfen.",
+      "Voraussetzungen": [
+        "GroModulbauplan"
+      ],
+      "Ergebnis": "Lean-Quelldatei mit 9 als theorem oder lemma bezeichneten Sätzen; Prüfstand siehe Lean-Gegenprüfung.",
+      "Freigabe": "Keine neue Freigabe durch diesen Registereintrag; es gilt der Originalbeleg.",
+      "Rueckweg": "Projekte/01-Universalformel/README.md"
+    },
+    {
+      "Kennung": "GroUniversalformel",
+      "Art": "Lean",
+      "Datei": "GroUniversalformel.lean",
+      "Projekt": "01-Universalformel",
+      "Herkunft": "Altbestand GroTeckMathe; Herkunftsangaben in der Originaldatei GroUniversalformel.lean.",
+      "Zweck": "Vorhandenes Lean-Modul; Inhalt und Grenzen siehe GroUniversalformel.lean.",
+      "Voraussetzungen": [],
+      "Ergebnis": "Lean-Quelldatei mit 17 als theorem oder lemma bezeichneten Sätzen; Prüfstand siehe Lean-Gegenprüfung.",
+      "Freigabe": "Keine neue Freigabe durch diesen Registereintrag; es gilt der Originalbeleg.",
+      "Rueckweg": "Projekte/01-Universalformel/README.md"
+    },
+    {
+      "Kennung": "GroWegsaetze",
+      "Art": "Lean",
+      "Datei": "GroWegsaetze.lean",
+      "Projekt": "03-Spiegelung-Geometrie",
+      "Herkunft": "Altbestand GroTeckMathe; Herkunftsangaben in der Originaldatei GroWegsaetze.lean.",
+      "Zweck": "Vorhandenes Lean-Modul; Inhalt und Grenzen siehe GroWegsaetze.lean.",
+      "Voraussetzungen": [],
+      "Ergebnis": "Lean-Quelldatei mit 15 als theorem oder lemma bezeichneten Sätzen; Prüfstand siehe Lean-Gegenprüfung.",
+      "Freigabe": "Keine neue Freigabe durch diesen Registereintrag; es gilt der Originalbeleg.",
+      "Rueckweg": "Projekte/03-Spiegelung-Geometrie/README.md",
+      "Gruppe": "Kugel"
+    },
+    {
+      "Kennung": "GroWeitereRaetsel",
+      "Art": "Lean",
+      "Datei": "GroWeitereRaetsel.lean",
+      "Projekt": "06-Eigene-Raetsel-Fachgebiete",
+      "Herkunft": "Altbestand GroTeckMathe; Herkunftsangaben in der Originaldatei GroWeitereRaetsel.lean.",
+      "Zweck": "Vorhandenes Lean-Modul; Inhalt und Grenzen siehe GroWeitereRaetsel.lean.",
+      "Voraussetzungen": [],
+      "Ergebnis": "Lean-Quelldatei mit 7 als theorem oder lemma bezeichneten Sätzen; Prüfstand siehe Lean-Gegenprüfung.",
+      "Freigabe": "Keine neue Freigabe durch diesen Registereintrag; es gilt der Originalbeleg.",
+      "Rueckweg": "Projekte/06-Eigene-Raetsel-Fachgebiete/README.md"
+    },
+    {
+      "Kennung": "GroZusatzalphabet",
+      "Art": "Lean",
+      "Datei": "GroZusatzalphabet.lean",
+      "Projekt": "01-Universalformel",
+      "Herkunft": "Altbestand GroTeckMathe; Herkunftsangaben in der Originaldatei GroZusatzalphabet.lean.",
+      "Zweck": "Vorhandenes Lean-Modul; Inhalt und Grenzen siehe GroZusatzalphabet.lean.",
+      "Voraussetzungen": [],
+      "Ergebnis": "Lean-Quelldatei mit 3 als theorem oder lemma bezeichneten Sätzen; Prüfstand siehe Lean-Gegenprüfung.",
+      "Freigabe": "Keine neue Freigabe durch diesen Registereintrag; es gilt der Originalbeleg.",
+      "Rueckweg": "Projekte/01-Universalformel/README.md"
+    },
+    {
+      "Kennung": "GroZwillinge",
+      "Art": "Lean",
+      "Datei": "GroZwillinge.lean",
+      "Projekt": "04-Zahlentheorie",
+      "Herkunft": "Altbestand GroTeckMathe; Herkunftsangaben in der Originaldatei GroZwillinge.lean.",
+      "Zweck": "Vorhandenes Lean-Modul; Inhalt und Grenzen siehe GroZwillinge.lean.",
+      "Voraussetzungen": [],
+      "Ergebnis": "Lean-Quelldatei mit 2 als theorem oder lemma bezeichneten Sätzen; Prüfstand siehe Lean-Gegenprüfung.",
+      "Freigabe": "Keine neue Freigabe durch diesen Registereintrag; es gilt der Originalbeleg.",
+      "Rueckweg": "Projekte/04-Zahlentheorie/README.md"
+    },
+    {
+      "Kennung": "UniversalformelExtern",
+      "Art": "Lean",
+      "Datei": "UniversalformelExtern.lean",
+      "Projekt": "01-Universalformel",
+      "Herkunft": "Altbestand GroTeckMathe; Herkunftsangaben in der Originaldatei UniversalformelExtern.lean.",
+      "Zweck": "Vorhandenes Lean-Modul; Inhalt und Grenzen siehe UniversalformelExtern.lean.",
+      "Voraussetzungen": [
+        "GroUniversalformel"
+      ],
+      "Ergebnis": "Lean-Quelldatei mit 3 als theorem oder lemma bezeichneten Sätzen; Prüfstand siehe Lean-Gegenprüfung.",
+      "Freigabe": "Keine neue Freigabe durch diesen Registereintrag; es gilt der Originalbeleg.",
+      "Rueckweg": "Projekte/01-Universalformel/README.md"
+    },
+    {
+      "Kennung": "UniversalformelVonUnten",
+      "Art": "Lean",
+      "Datei": "UniversalformelVonUnten.lean",
+      "Projekt": "01-Universalformel",
+      "Herkunft": "Altbestand GroTeckMathe; Herkunftsangaben in der Originaldatei UniversalformelVonUnten.lean.",
+      "Zweck": "Vorhandenes Lean-Modul; Inhalt und Grenzen siehe UniversalformelVonUnten.lean.",
+      "Voraussetzungen": [],
+      "Ergebnis": "Lean-Quelldatei mit 22 als theorem oder lemma bezeichneten Sätzen; Prüfstand siehe Lean-Gegenprüfung.",
+      "Freigabe": "Keine neue Freigabe durch diesen Registereintrag; es gilt der Originalbeleg.",
+      "Rueckweg": "Projekte/01-Universalformel/README.md"
+    },
+    {
+      "Kennung": "GroKugelbuendel",
+      "Art": "Lean",
+      "Datei": "GroKugelbuendel.lean",
+      "Projekt": "03-Spiegelung-Geometrie",
+      "Herkunft": "Auftrag Dennis, 31.12.2026: überall nachsehen, wo Kugel vorkommt, alles was rund ist. Ausarbeitung Sunny. Die eingebundenen Originale bleiben unverändert.",
+      "Zweck": "Kugel-Bündel: vorhandene Sätze aus Kugel, Schattenkugel, Kugelverbund und Übergang nebeneinander halten und zeigen, dass sie dieselbe ruhende Mitte 5 nennen. Keine neue Verbindung erfunden.",
+      "Voraussetzungen": [
+        "GroAllesPro",
+        "GroKugelVerbund",
+        "GroUebergang",
+        "GroDoppelspiegel"
+      ],
+      "Ergebnis": "11 Lean-Sätze; Zusammenstellung vorhandener Sätze, kein neuer Einzelsatz über die Originale hinaus.",
+      "Freigabe": "Keine neue Freigabe durch diesen Registereintrag; Übergabe zur Prüfung durch Dennis.",
+      "Rueckweg": "Projekte/03-Spiegelung-Geometrie/README.md",
+      "Gruppe": "Kugel",
+      "KennungOriginal": "GT-KUGELBUENDEL-3112"
+    }
+  ]
+}

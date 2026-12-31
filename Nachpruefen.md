@@ -21,7 +21,7 @@ cd GroTeckMathe
 
 ## 3. Alle nachverfolgten Lean-Dateien prüfen
 
-Der Hauptordner enthält 21 Lean-Dateien; zwei weitere liegen unter `GroTeckRaetsel/`. Der folgende Lauf prüft rekursiv **alle von Git nachverfolgten `.lean`-Dateien** – wie der GitHub-Workflow. Die neun Basisdateien werden zuerst als Module gebaut, damit abhängige Dateien sie importieren können.
+Stand 31.12.2026: Der Hauptordner enthält 48 Lean-Dateien; zwei weitere liegen unter `GroTeckRaetsel/`. Der folgende Lauf prüft rekursiv **alle von Git nachverfolgten `.lean`-Dateien** – wie der GitHub-Workflow. Die 13 Basisdateien werden zuerst als Module gebaut, damit abhängige Dateien sie importieren können.
 
 Im Repository-Hauptordner mit Bash ausführen:
 
@@ -32,6 +32,9 @@ trap 'rm -rf "$modulpfad"' EXIT
 export LEAN_PATH="$modulpfad${LEAN_PATH:+:$LEAN_PATH}"
 
 basis_module=(
+  GroKugelVerbund.lean
+  GroUebergang.lean
+  GroDoppelspiegel.lean
   GroUniversalformel.lean
   GroAllesPro.lean
   GroModulbauplan.lean
@@ -41,6 +44,7 @@ basis_module=(
   GroRingentfaltung.lean
   GroMengenerhaltung.lean
   GroEigeneRaetsel.lean
+  GroUniversalSelbstpruefung.lean
 )
 
 for m in "${basis_module[@]}"; do
@@ -61,7 +65,7 @@ done
 
 while IFS= read -r -d '' datei; do
   case "$datei" in
-    GroUniversalformel.lean|GroAllesPro.lean|GroModulbauplan.lean|GroRaetselAbnahme.lean|GroRaetselVerbund.lean|GroPaarmodell.lean|GroRingentfaltung.lean|GroMengenerhaltung.lean|GroEigeneRaetsel.lean)
+    GroKugelVerbund.lean|GroUebergang.lean|GroDoppelspiegel.lean|GroUniversalformel.lean|GroAllesPro.lean|GroModulbauplan.lean|GroRaetselAbnahme.lean|GroRaetselVerbund.lean|GroPaarmodell.lean|GroRingentfaltung.lean|GroMengenerhaltung.lean|GroEigeneRaetsel.lean|GroUniversalSelbstpruefung.lean)
       continue ;;
   esac
   echo "Prüfe: $datei"
@@ -105,6 +109,8 @@ python3 GroCode/probe.py                                                   # 250
 ```
 
 Erwartet: bei `Kette.gro` kehrt das Paar (2, 3) genau bei Schritt 24 und 48 zurück (Trefferzählung 2); bei `probe.py` „2500 Wegvergleiche identisch; 3 Sperr-/Lueckenproben bestanden".
+
+Die Modulwerkstatt mit dem gemeinsamen Register und ihrem Abgleich ist in [GroCode/werkstatt/README.md](GroCode/werkstatt/README.md) beschrieben.
 
 ## 6. Das Schloss (der Zweig-Schutz für main)
 
@@ -171,3 +177,9 @@ Das Ergebnis des Lean-Laufs für diesen PR wird nach der Ausführung datiert in 
 [O] Die 339 theorem-/lemma-Deklarationen beziehen sich auf den dokumentierten Stichtag 28.12.2026. Für den erweiterten Bestand vom 29.12.2026 ist die Gesamtzahl noch nicht neu gezählt.
 
 29.12.2026	Prüfanleitung auf 23 Dateien und Lauf #74 aktualisiert; historische Stichtage erhalten	ChatGPT	GroTeckMathe	Nachpruefen
+
+## Nachtrag 31.12.2026: Modulregister
+
+Die manuelle Prüfanleitung enthält jetzt 13 Basisdateien, einschließlich GroUniversalSelbstpruefung.lean und der drei zusätzlich benötigten Kugel-Module. Das neue [Modulregister](GroCode/werkstatt/README.md) gleicht diese Anleitung, den GitHub-Workflow und die Projektseiten miteinander ab.
+
+31.12.2026	Prüfanleitung ergänzt; Altstände erhalten	Sunny (KI-Unterstützung)	GroTeckMathe	Nachpruefen
