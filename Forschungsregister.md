@@ -190,3 +190,8 @@ Vier zahlentheoretische Korrekturdeklarationen und acht Spiegelmitten-Deklaratio
 
 ### GitLab-Gegenprüfung der neuen öffentlichen Lean-Quellen – 31.12.2026
 [ATG-Teilmodell](https://gitlab.com/dcgrosi/groteck-pruefstand/-/pipelines/3268211624): zwei neue Lean-Dateien und zehn Deklarationen ohne `sorryAx`, 89.625 Seiten-Tripel und 1.296 Koeffizienten, fixierter öffentlicher Quellstand `39976480e710a573fb02a5928d62d85f0546e201` im ATG-Prüfzweig. [GroCode-Rechenkern](https://gitlab.com/dcgrosi/groteck-pruefstand/-/pipelines/3268221782): neun Deklarationen erfolgreich. Zusammen mit 53 Dateien aus dem vorherigen öffentlichen GitLab-Prüflauf sind 56 unterschiedliche öffentliche Datei-Inhalte geprüft (keine neue allgemeine Millennium- oder ATG-Lösung, keine Neuheitsbehauptung). Autor ORCID 0009-0001-0727-9505; KI-Mitwirkung dokumentiert.
+
+
+## GT-MAT-NULLPUNKT-3112 · 31.12.2026
+
+[GroNullpunkt – die Fünf als Ursprung](Forschungsverbund/Teilloesungen/GT-MAT-NULLPUNKT-3112.md): affiner Koordinatenwechsel u=x−5 mit Rückweg x=u+5; Spiegelung um Fünf wird u↦−u. Die transformierte Zahlenkette und 24er-/72er-Ringbahnen erhalten ihre Struktur bei gemeinsam transformierten Operationen (Konjugation). Algebraische Herleitung; Gegenproben 81/81 Paarübergänge mod 9, 729/729 mod 27, 72/72 Schattenbeobachtungen, 198/198 ungekürzte Kettenschritte. Neue Lean-Abnahme offen; keine neue allgemeine Rätsellösung und kein physikalisches Kugelmodell. Originale unverändert. Dennis Christian Großer · ORCID 0009-0001-0727-9505.
