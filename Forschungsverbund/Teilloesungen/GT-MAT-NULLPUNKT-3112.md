@@ -121,3 +121,55 @@ Exakte JavaScript-Berechnungen ohne zusätzliche CI: feste Nullpunktverschiebung
 [Rätselregister](../../GroTeckRaetsel/Raetselregister.md) · [Forschungsregister](../../Forschungsregister.md) · Dennis Christian Großer · ORCID [0009-0001-0727-9505](https://orcid.org/0009-0001-0727-9505).
 
 31.12.2026	Drei begrenzte Bausteine, schriftliche Herleitung und JavaScript-Gegenprobe; Lean offen	Navi (KI-Unterstützung)	GroTeckMathe	GT-MAT-ROLL-RAETSEL-3112
+
+---
+
+31.12.2026	Universalformel – notwendige Rahmeninformation nach mehreren Schritten	Dennis Christian Großer / Navi (KI-Unterstützung)	GroTeckMathe	GT-MAT-ROLL-MINIMUM-3112
+
+## Nachtrag: Universalformel wählt den kleinsten ausreichenden Rückweg
+
+Dennis Christian Großer · ORCID [0009-0001-0727-9505](https://orcid.org/0009-0001-0727-9505) · GroTeck Hausmeisterservice / KiBi Spezial · Oberforschung „Wie weit komme ich mit Reden?“.
+
+Gesucht: Welche Rahmeninformationen braucht eine Folge von Übergängen tatsächlich? Gegeben: A/B/C des vorigen Nachtrags, die ungekürzte Fibonacci-Paarrekursion F(a,b)=(b,a+b), ihre Umkehr F⁻¹(a,b)=(b−a,a), Modulus m (ungerade) und n bekannte Schritte. Die Rahmen dürfen an jedem Schritt wechseln. Gezählt wird der endliche Restpaarraum, nicht die unendliche Originalzahlenkette.
+
+### 1. Kein unnötiger Zwischenweg
+
+Für jeden Rahmen Tₛ gilt der bereits hergeleitete Verbund Hₛ,ₜ=Tₜ∘F∘Tₛ⁻¹. Daher kürzen sich alle inneren Rahmenwechsel in einer Kette:
+
+Hₛₙ₋₁,ₛₙ∘…∘Hₛ₀,ₛ₁ = Tₛₙ∘Fⁿ∘Tₛ₀⁻¹.
+
+Wenn lediglich der mathematische Anfangszustand im ursprünglichen Achsenraum gesucht wird, genügen Ergebnis q im Endrahmen, Endachse t=sₙ, Modulus und Schrittzahl n: F⁻ⁿ(Tₜ⁻¹(q)). Die Zwischenrahmen helfen nicht bei genau dieser Frage. Für die damalige Darstellung im Anfangsrahmen ist zusätzlich s=s₀ erforderlich, sofern sie nicht bereits bekannt ist; für historische Nachvollziehbarkeit der Zwischenansichten können die Zwischenrahmen sehr wohl relevant bleiben. Erhaltung bezieht sich deshalb auf die ausdrücklich gesuchte Information, nicht auf das Löschen von Verlaufsbelegen.
+
+### 2. Die kleinste sinnvolle Verbindung hängt von der Schrittzahl ab
+
+Für unbekannte freie Anfangs- und Endachsen s,t mod m und gegebenes q lässt sich die Menge möglicher früherer Eingangskoordinaten exakt zählen. Sei f₀=0, f₁=1, fₙ₊₂=fₙ₊₁+fₙ die normale Fibonacci-Folge (als Hilfsfolge, nicht Ersetzung der Gro-Kette 2,3,…). Setze vₙ=F⁻ⁿ(1,1). Aus dem Rückschritt folgt vₙ,₁−vₙ,₂=(−1)ⁿ fₙ (Induktion: n=0 ergibt 0; für n≥1 erhält man abwechselnd die benachbarten Fibonacci-Werte mit entgegengesetztem Vorzeichen). Der unbekannte Teil der möglichen früheren Darstellung ist t·vₙ−s·(1,1) modulo m. Die Koordinatendifferenz nimmt genau m / gcd(m,fₙ) verschiedene Werte an: Multiplikation mit fₙ modulo m hat Kern der Größe gcd(m,fₙ), daher dieses Bild. Zu jeder solchen Differenz sind exakt m gleichzeitige Verschiebungen durch s möglich. Also exakt
+
+N(m,n) = m² / gcd(m,fₙ).
+
+Für den bekannten Endrahmen, aber unbekannten Anfangsrahmen bleiben dagegen immer m Darstellungen; für den unverschobenen Anfangszustand bei unbekanntem Endrahmen bleiben m Zustände, weil F⁻ⁿ bijektiv ist. Diese Unterscheidung ist wesentlich. Bei n=1 ist N=m², wie im früheren Baustein B. Bei n=0 ist N=m. Sobald fₙ mit m einen gemeinsamen Teiler hat, sind es weniger als m² Kandidaten; wenn fₙ≡0 mod m, sind es genau m. Das ist eine Zähl- und Informationsaussage über ein Modell, kein kryptographisches Verfahren oder Sicherheitsnachweis.
+
+| m | n=1 | n=4 | n=12 | n=24 | n=72 | n=216 |
+|---:|---:|---:|---:|---:|---:|---:|
+| 9 | 81 | 27 | 9 | 9 | – | – |
+| 27 | 729 | 243 | 81 | 81 | 27 | – |
+| 81 | 6.561 | 2.187 | 729 | 729 | 243 | 81 |
+
+### 3. Fünf Prüfkriterien und Auswahl
+
+- Erhaltung: Zielinfo vorher festlegen. Mathematischen Anfangszustand durch den Endrahmen exakt rekonstruieren; für andere Ziele die benötigten Zusatzinformationen erhalten.
+- Vollständigkeit: alle möglichen freien Rahmen s,t im definierten Modell berücksichtigt; unbekannte Schrittzahl oder Modulus bleiben eigene Lücken.
+- Zulässigkeit: ausschließlich gegebene/erlaubte Informationen und Rechenregeln. Freigabe und sichere Übertragung sind separate praktische Bedingungen.
+- Eindeutigkeit: unbekannte Rahmen führen zu N möglichen Darstellungen. Nur eine zulässige eindeutige Lösung vorlegen; Kandidaten nicht als Gewissheit darstellen. Historische Zwischenrahmen bei Bedarf gesondert erhalten.
+- Sinnhaftigkeit: wenn der unverschobene Anfangszustand gesucht ist, reicht der Endrahmen; der längere Weg über alle Zwischenrahmen ist für dieses konkrete Ziel unnötig. Für eine andere gesuchte Information kann er erforderlich sein.
+
+Die Kandidatenkosten hier sind ausdrücklich die Zahl der zu unterscheidenden Zustände, **nicht** Laufzeit oder kryptographische Schlüssellänge. Keine allgemeine globale Minimalitätsbehauptung. Bei mehreren gleichwertigen Möglichkeiten vorlegen, bei fehlenden Rahmenbedingungen LÜCKE statt Übernahme. Bezug auf die vorhandenen formalen Quellen [GroUniversalformel](../../GroUniversalformel.lean), [GroUniversalSelbstpruefung](../../GroUniversalSelbstpruefung.lean), [GroModulbauplan](../../GroModulbauplan.lean); keine neue Lean-Abnahme dieser Formel.
+
+### 4. Gegenprobe und Rätsel-Rückweg
+
+Unabhängige exakte JavaScript-Berechnung: 315/315 separate Faserzählungen über n=0…24,0…72,0…216 in den Moduli 9,27,81; pro n alle m² Rahmenkombinationen bei einem festen Ausgabepaar. Beliebige Ausgabepaare verschieben die Kandidatenmenge nur affin, die Zählung bleibt algebraisch gleich. Zusätzlich 22.113/22.113 vierstufige Rahmenfolgen (drei ausdrücklich gewählte Rahmenwechsel-Folgen, alle 81/729/6561 Originalpaare) stimmen an jedem Übergang mit dem Originalschritt überein. Das sind neue, getrennte Tests gegenüber GT-MAT-ROLL-RAETSEL-3112.
+
+Neue direkte Teilanschlüsse: R-04 (Rückführbarkeit), U01 (genau benötigte Zusatzinformation), U03 (exakte Mehrdeutigkeit), U04 (strukturerhaltende Konjugation); R-05 (unnötige Umwege bei konkret festgelegtem Ziel). R-03 (Hilfsfolge/Abhängigkeit) als Bezugsanschluss. Keine allgemeine Lösung der offenen R-/U-Fragen oder Millenniumprobleme, keine Aussage zum Lernerfolg eines Sprachmodells. Reversible Darstellung ist kein Geheimschutz für reale Daten.
+
+[Rätselregister](../../GroTeckRaetsel/Raetselregister.md) · [Forschungsregister](../../Forschungsregister.md) · Dennis Christian Großer · ORCID [0009-0001-0727-9505](https://orcid.org/0009-0001-0727-9505).
+
+31.12.2026	Algebraisch hergeleitet, 315/315 Faserzählungen und 22.113/22.113 Rahmenfolgen; Lean offen	Navi (KI-Unterstützung)	GroTeckMathe	GT-MAT-ROLL-MINIMUM-3112
