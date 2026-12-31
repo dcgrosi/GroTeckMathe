@@ -50,4 +50,4 @@ python3 probe.py                                                # Kugel-Wegprüf
 
 ## Querverweis: Winzling und Beziehungs-Suchkern
 
-Die Werkstattkopien von Winzling und Beziehungs-Suchkern sind repositoryübergreifend verglichen worden. Der zentrale GroTeck-GitHub-Referenzort und die Herkunftsgrenzen stehen im [Referenzregister der Modulwerkstatt](https://github.com/dcgrosi/Module/blob/dennis/referenznetz-2026-12-29/Modulwerkstatt/Originalablagen-und-Referenzorte-2026-12-29.md). GroCode-Sprache und Interpreter bleiben in diesem Repository dokumentiert; die Quellkopien in anderen Projekten sind keine automatisch synchronisierte Laufzeitbibliothek.
+Die Werkstattkopien von Winzling und Beziehungs-Suchkern sind repositoryübergreifend verglichen worden. Der zentrale GroTeck-GitHub-Referenzort und die Herkunftsgrenzen stehen im [öffentlichen Modulregister und Prüfweg](werkstatt/README.md) (interne Original-Referenz bleibt geschützt). GroCode-Sprache und Interpreter bleiben in diesem Repository dokumentiert; die Quellkopien in anderen Projekten sind keine automatisch synchronisierte Laufzeitbibliothek.
