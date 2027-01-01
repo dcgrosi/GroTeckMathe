@@ -67,7 +67,7 @@ Zusammengetragen aus dem Bestand: Zettelregister (12.12.2026, siehe Luna-Nachtra
 
 **Offen:** Dateifund und Registereintrag beweisen noch keine aktive Schnittstelle oder Produktivfreigabe. Die Verbindung zwischen privater Werkstatt und öffentlichen Lean-Modulen muss einzeln geprüft werden. Keine neuen Module angelegt; Originale bleiben erhalten.
 
-**Rückweg:** [Privater Modulwerkstatt-Bestandsabgleich](https://github.com/dcgrosi/Module/blob/main/Modulwerkstatt/Universalformel-Bestandsabgleich-2027-01-01.md) · [Universalformel-Projektseite](Projekte/01-Universalformel/README.md).
+**Rückweg:** Interner Rückweg – nicht öffentlich · [Universalformel-Projektseite](Projekte/01-Universalformel/README.md).
 
 ## Nachtrag 01.01.2027 · Fortsetzungszettel 01 – GitHub-/Notion-Bestandsabgleich
 
@@ -77,7 +77,7 @@ Zusammengetragen aus dem Bestand: Zettelregister (12.12.2026, siehe Luna-Nachtra
 
 **Offen:** Ein-/Ausgänge, Abhängigkeiten, Status und tatsächliche Laufzeitverbindungen müssen einzeln geprüft werden. Die Notion-Datenbank „Stephis Zettelkasten“ ist als Stephis eigener Speicher ausgewiesen und wird nicht als Dennis' Ablage behandelt.
 
-**Fortsetzung:** [Fortsetzungszettel 01 – GitHub-/Notion-Bestandsabgleich](https://github.com/dcgrosi/Module/blob/main/Modulwerkstatt/Fortsetzungszettel-01-GitHub-Notion-2027-01-01.md). Nächster Dreierdurchgang: U-B-U/BeziehungsSuchkern/Modulwahl; danach Prüfmodul/Goldener Blitz/Kugel-Modulverbund; anschließend die konkreten Schnittstellen zu den Lean-Modulen abgleichen.
+**Fortsetzung:** Interner Rückweg – nicht öffentlich. Nächster Dreierdurchgang: U-B-U/BeziehungsSuchkern/Modulwahl; danach Prüfmodul/Goldener Blitz/Kugel-Modulverbund; anschließend die konkreten Schnittstellen zu den Lean-Modulen abgleichen.
 
 
 ## Nachtrag 01.01.2027 · Fortsetzungszettel 02 – Schnittstellen und Lean-Abgleich
@@ -88,7 +88,7 @@ Zusammengetragen aus dem Bestand: Zettelregister (12.12.2026, siehe Luna-Nachtra
 
 **Offen:** Produktivbetrieb, gemeinsame Datenbank, automatische Synchronisierung und die fachliche Wahrheit aller Beziehungslabels sind nicht belegt. Der Prüfadapter bleibt optional; Lean wurde in dieser Runde nicht neu kompiliert. Keine neuen Module angelegt; Originale erhalten.
 
-**Rückweg:** [Fortsetzungszettel 02 – Schnittstellen und Lean-Abgleich](https://github.com/dcgrosi/Module/blob/main/Modulwerkstatt/Fortsetzungszettel-02-Schnittstellen-Lean-Abgleich-2027-01-01.md) · [Prüfadapter-Anschlussprobe](https://github.com/dcgrosi/Module/blob/main/Modulwerkstatt/Pruefadapter-Anschlussprobe-2026-12-29.md) · [Goldener-Blitz-Spurentrennung](https://github.com/dcgrosi/Module/blob/main/Modulwerkstatt/Goldener-Blitz-Spurentrennung-2026-12-29.md).
+**Rückweg:** Interne Rückwege – nicht öffentlich · [Öffentliche Modulwerkstatt und Prüfweg](GroCode/werkstatt/README.md) (allgemeiner Prüfweg, nicht der interne Einzelbeleg).
 
 
 ## Nachtrag 01.01.2027 · Fortsetzungszettel 03 – Fachmodule und Lean-Registerbrücke
@@ -99,7 +99,7 @@ Zusammengetragen aus dem Bestand: Zettelregister (12.12.2026, siehe Luna-Nachtra
 
 **Offen:** Die fünf Fachnotizen müssen einzeln auf Überschneidungen mit bestehenden Modulen geprüft werden. Kein neues Modul angelegt; Originale erhalten.
 
-**Rückweg:** [Fortsetzungszettel 03 – Fachmodule, Lean-Status und Registerbrücke](https://github.com/dcgrosi/Module/blob/main/Modulwerkstatt/Fortsetzungszettel-03-Fachmodule-Lean-Register-2027-01-01.md).
+**Rückweg:** Interner Rückweg – nicht öffentlich · [Öffentliches Fachregister](GroWissen/Fachregister.md) und [Fachmodule](Forschungsverbund/Fachmodule.csv) (öffentlicher Fachbestand).
 
 
 ## Nachtrag 01.01.2027 · Fortsetzungszettel 04 – Fachnotizen und private Lean-Entwürfe
@@ -112,7 +112,7 @@ Zusammengetragen aus dem Bestand: Zettelregister (12.12.2026, siehe Luna-Nachtra
 
 **Offen:** n=2 bei der zyklischen Rekonstruktion prüfen; danach mögliche Ergänzungen in bestehenden Modulen einzeln bewerten. Keine neuen Module angelegt; Originale erhalten.
 
-**Rückweg:** [Fortsetzungszettel 04 – Fachnotizen und private Lean-Entwürfe](https://github.com/dcgrosi/Module/blob/main/Modulwerkstatt/Fortsetzungszettel-04-Fachnotizen-Ueberschneidungen-2027-01-01.md).
+**Rückweg:** Interner Rückweg – nicht öffentlich.
 
 
 ## Nachtrag 01.01.2027 · Fortsetzungszettel 05 – Zielmodule und Ring-Grenzfall
@@ -123,7 +123,7 @@ Zusammengetragen aus dem Bestand: Zettelregister (12.12.2026, siehe Luna-Nachtra
 
 **Offen:** Keine Codeänderung vorgenommen. Erst Patch-Vorlage mit Zielmodul und Testplan vorbereiten; bestehende Module erweitern statt neue anlegen.
 
-**Rückweg:** [Fortsetzungszettel 05 – Zielmodule und Ring-Grenzfall](https://github.com/dcgrosi/Module/blob/main/Modulwerkstatt/Fortsetzungszettel-05-Zielmodule-Ring-Grenzfall-2027-01-01.md).
+**Rückweg:** Interner Rückweg – nicht öffentlich · [Öffentlicher Modulketten-Bericht](Forschungsverbund/Modulketten.md) (thematischer Anschluss).
 
 
 ## Nachtrag 01.01.2027 · Fortsetzungszettel 06 – PR-/Branch-Gegenprüfung
@@ -134,7 +134,7 @@ Zusammengetragen aus dem Bestand: Zettelregister (12.12.2026, siehe Luna-Nachtra
 
 **Offen:** Erst nach ausdrücklicher Freigabe eine additive Patch-Branch erstellen. Keine neuen Module angelegt; Originale erhalten.
 
-**Rückweg:** [Fortsetzungszettel 06](https://github.com/dcgrosi/Module/blob/main/Modulwerkstatt/Fortsetzungszettel-06-PR-Branch-Patchvorlage-2027-01-01.md) · [Patchvorlage](https://github.com/dcgrosi/Module/blob/main/Modulwerkstatt/Patchvorlagen/Universalformel-Additive-Lemmata-2027-01-01.md).
+**Rückweg:** Interne Rückwege – nicht öffentlich.
 
 
 ## Nachtrag 01.01.2027 · Fortsetzungszettel 07 – Quellprüfung und Patchskizzen
@@ -145,7 +145,7 @@ Zusammengetragen aus dem Bestand: Zettelregister (12.12.2026, siehe Luna-Nachtra
 
 **Offen:** Keine Skizze kompiliert oder in öffentlichen Code übernommen. GitLab-Pipeline nicht unabhängig über den Connector abgerufen. Keine neuen Module angelegt; Originale erhalten.
 
-**Rückweg:** [Fortsetzungszettel 07](https://github.com/dcgrosi/Module/blob/main/Modulwerkstatt/Fortsetzungszettel-07-Quellpruefung-Patchskizzen-2027-01-01.md) · [Patchvorlage](https://github.com/dcgrosi/Module/blob/main/Modulwerkstatt/Patchvorlagen/Universalformel-Additive-Lemmata-2027-01-01.md).
+**Rückweg:** Interne Rückwege – nicht öffentlich.
 
 
 ## Nachtrag 01.01.2027 · Fortsetzungszettel 08 – statische Patchprüfung
@@ -156,7 +156,7 @@ Zusammengetragen aus dem Bestand: Zettelregister (12.12.2026, siehe Luna-Nachtra
 
 **Offen:** Keine Skizze kompiliert oder übernommen. Vor einem Patch Toolchain, Namespace und Importkontext erneut prüfen. Keine öffentlichen Lean-Dateien geändert.
 
-**Rückweg:** [Fortsetzungszettel 08](https://github.com/dcgrosi/Module/blob/main/Modulwerkstatt/Fortsetzungszettel-08-Statische-Patchpruefung-2027-01-01.md) · [Patchvorlage](https://github.com/dcgrosi/Module/blob/main/Modulwerkstatt/Patchvorlagen/Universalformel-Additive-Lemmata-2027-01-01.md).
+**Rückweg:** Interne Rückwege – nicht öffentlich.
 
 
 ## Nachtrag 01.01.2027 · Fortsetzungszettel 09 – Toolchain und Freigabegrenze
@@ -167,7 +167,7 @@ Zusammengetragen aus dem Bestand: Zettelregister (12.12.2026, siehe Luna-Nachtra
 
 **Offen:** Keine öffentliche Codeänderung, keine Branch, keine PR. Eine tatsächliche Umsetzung benötigt ausdrückliche Freigabe und vollständigen CI-Lauf.
 
-**Rückweg:** [Fortsetzungszettel 09](https://github.com/dcgrosi/Module/blob/main/Modulwerkstatt/Fortsetzungszettel-09-Toolchain-Namespace-Freigabe-2027-01-01.md) · [Patchvorlage](https://github.com/dcgrosi/Module/blob/main/Modulwerkstatt/Patchvorlagen/Universalformel-Additive-Lemmata-2027-01-01.md).
+**Rückweg:** Interne Rückwege – nicht öffentlich.
 
 
 ## Nachtrag 01.01.2027 · Fortsetzungszettel 10 – neue Modulregel angewandt
@@ -178,7 +178,7 @@ Zusammengetragen aus dem Bestand: Zettelregister (12.12.2026, siehe Luna-Nachtra
 
 **Offen:** Aktuelle Live-Verbindung der vorhandenen Kette nicht Ende-zu-Ende geprüft; Collatz-Lemmata nicht öffentlich kompiliert. Originale erhalten.
 
-**Rückweg:** [Fortsetzungszettel 10](https://github.com/dcgrosi/Module/blob/main/Modulwerkstatt/Fortsetzungszettel-10-Neue-Modulregel-2027-01-01.md) · [Nachprüfung](https://github.com/dcgrosi/Module/blob/main/Modulwerkstatt/Universalformel-Nachpruefung-neue-Modulregel-2027-01-01.md).
+**Rückweg:** Interne Rückwege – nicht öffentlich.
 
 
 ## Nachtrag 01.01.2027 · Fortsetzungszettel 11 – Universalformel-Verbindungskarte
@@ -189,7 +189,7 @@ Zusammengetragen aus dem Bestand: Zettelregister (12.12.2026, siehe Luna-Nachtra
 
 **Offen (O):** Kein frischer 29/29-Testlauf in diesem Durchgang; nur statische Quell- und Schnittstellenprüfung. Dauerhafter Prüfbericht→Zettelkasten-Anschluss und mögliche Lean-Brücke müssen gesondert getestet werden. Keine neuen Module, keine Originale geändert.
 
-**Rückweg:** [Fortsetzungszettel 11 – Verbindungskarte](https://github.com/dcgrosi/Module/blob/main/Modulwerkstatt/Fortsetzungszettel-11-Universalformel-Verbindungskarte-2027-01-01.md) · [Kontakt- und Zuständigkeitsübersicht (intern)](https://github.com/dcgrosi/Module/blob/main/Modulwerkstatt/Kontakte-und-Zustaendigkeiten.md).
+**Rückweg:** Interne Rückwege – nicht öffentlich · [Öffentliche Universalformel-Projektseite](Projekte/01-Universalformel/README.md) (öffentlicher Einstieg).
 
 
 ## Nachtrag 01.01.2027 · Fortsetzungszettel 12 – frischer Testlauf
@@ -198,7 +198,7 @@ Zusammengetragen aus dem Bestand: Zettelregister (12.12.2026, siehe Luna-Nachtra
 
 **Prüfgrenze:** Der zweite umfassende Prüfadapter-Workflow läuft noch; Winzling-Eingang/Ausgang erfolgreich, Chromium-Vorbereitung bei letzter Abfrage in Arbeit. Der erfolgreiche Lauf lief auf einem älteren Branch-Commit, nicht auf aktuellem main. Keine neuen Module und keine Originaldateien geändert.
 
-**Rückweg:** [Fortsetzungszettel 12 – Testlauf und Befunde](https://github.com/dcgrosi/Module/blob/main/Modulwerkstatt/Fortsetzungszettel-12-Frischer-Testlauf-2027-01-01.md) · [Original-Anschlussprobe-Lauf](https://github.com/dcgrosi/Module/actions/runs/52971569802) · [Prüfadapter-Lauf](https://github.com/dcgrosi/Module/actions/runs/52971569786).
+**Rückweg:** Interne Rückwege – nicht öffentlich.
 
 ## Nachtrag 01.01.2027 · GT-MAT-INFO-0101 – bestätigte Lean-Gegenprüfung
 PR #95, Head 579eb451c43aaf1a201b29bf0637026b804b4d29: Lean Run 53064960095 und Modulwerkstatt Run 53064960105 erfolgreich. Log bestätigt old_count, q_count, p_count, q_rules, p_rules; native_decide-Axiome, teilweise propext, nicht axiomfrei. Unabhängige JS-Gegenprobe 5/5: 63,72,66,16,0; endliches Modell, keine allgemeine Millennium-Lösung. Historischer Mathlib-Fehler gehört älterem Commit an. Kein Merge behauptet. Rückwege: https://github.com/dcgrosi/GroTeckMathe/pull/95 und https://github.com/dcgrosi/GroTeckMathe/actions/runs/53064960095 .
