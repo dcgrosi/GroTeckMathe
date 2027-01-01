@@ -124,3 +124,14 @@ Zusammengetragen aus dem Bestand: Zettelregister (12.12.2026, siehe Luna-Nachtra
 **Offen:** Keine Codeänderung vorgenommen. Erst Patch-Vorlage mit Zielmodul und Testplan vorbereiten; bestehende Module erweitern statt neue anlegen.
 
 **Rückweg:** [Fortsetzungszettel 05 – Zielmodule und Ring-Grenzfall](https://github.com/dcgrosi/Module/blob/main/Modulwerkstatt/Fortsetzungszettel-05-Zielmodule-Ring-Grenzfall-2027-01-01.md).
+
+
+## Nachtrag 01.01.2027 · Fortsetzungszettel 06 – PR-/Branch-Gegenprüfung
+
+**Befund:** PR #85 ist bereits gemergt, enthält aber nicht die privaten NumberTheoryReflection-/IntegerReflectionCoordinates-/KorrekturVier-Dateien. Es wurde kein passender offener PR oder Branch für die verbleibenden Collatz-Restklassen- oder Differenz-von-Quadraten-Lemmata gefunden.
+
+**KI-Einordnung:** Mögliche Ergänzungen gehören in GroCollatz und GroRaetselAbnahme/GroPaarmodell; eine optionale Teilbarkeitsregel in GroWeitereRaetsel. Die Patchvorlage ist vorbereitet, aber kein Code wurde geändert.
+
+**Offen:** Erst nach ausdrücklicher Freigabe eine additive Patch-Branch erstellen. Keine neuen Module angelegt; Originale erhalten.
+
+**Rückweg:** [Fortsetzungszettel 06](https://github.com/dcgrosi/Module/blob/main/Modulwerkstatt/Fortsetzungszettel-06-PR-Branch-Patchvorlage-2027-01-01.md) · [Patchvorlage](https://github.com/dcgrosi/Module/blob/main/Modulwerkstatt/Patchvorlagen/Universalformel-Additive-Lemmata-2027-01-01.md).
