@@ -129,3 +129,7 @@ Grundmenge sind hier ausschließlich die 72 Phasen n=1…72; jede ist als Modell
 Für ein einziges zusätzliches Bit, das nur von der nächsten Schattenziffer abhängen darf, erneut alle 512 Masken pro P und Q unabhängig in JavaScript ausgewertet (1.024 Prüfungen): P maximal 69/72 (24 Masken, z. B. 88), Q maximal 72/72 (16 Masken, z. B. 208). Die Q-Maske 208 ergibt auf P nur 66/72. Die Werte sind optimale richtige Zuordnungsanteile in diesem ausdrücklich gleichverteilten Modell, nicht Wahrscheinlichkeiten aus der deterministischen Kette ohne Auswahlregel. Die P-Kollisionskanten enthalten ein Dreieck 7–8–9, jede Kante mit drei Paaren; mindestens eine Kante bleibt beim Zweifärben ungetrennt. Maske 88 trennt alle übrigen Paare. Q-Konfliktgraph ist zweifärbbar. Allgemeine Kettengewichtung, eigenständige Forschungsneuheit und endgültige Aufnahme als neue Rätselkarte bleiben offen.
 
 **Status:** begrenzter reproduzierter Anwendungsfall; Arbeitskarte bleibt als Kandidat markiert, nicht als 28. gelöstes Rätsel. Die ursprüngliche Arbeitsfassung und ihr Prüfplan bleiben erhalten.
+
+
+## GT-MAT-SUDOKU-TRANSFER-0101
+[Lean-Nachweis](../../GroSudokuTransfer.lean) für Paargewicht-Rekonstruktion, Zulässigkeit und Marginalkollision; reelle Dimensionsuntergrenze separat schriftlich: [Grenzen und Prüfung](../../Forschungsverbund/Veroeffentlichungen/Satzbestand-0101.md).

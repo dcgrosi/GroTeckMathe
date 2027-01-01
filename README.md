@@ -2,6 +2,8 @@
 
 # GroTeckMathe
 
+**Forschungsstand 01.01.2027:** [883 Satzdeklarationen vor dem Zusatzpaket, 15 neue Lean-Sätze und Prüfstatus](Forschungsverbund/Veroeffentlichungen/Satzbestand-0101.md). Dennis Christian Großer · [ORCID 0009-0001-0727-9505](https://orcid.org/0009-0001-0727-9505).
+
 ![GroTeck – GroTeckMathe](GroTeck-Vorschau.png)
 
 Dennis Christian Großer · [ORCID 0009-0001-0727-9505](https://orcid.org/0009-0001-0727-9505) · [GroTeck Hausmeisterservice](https://groteck.de/) / KiBi Spezial.

@@ -1,0 +1,15 @@
+'GroSudokuTransfer.inverse_concrete' depends on axioms: [propext]
+'GroSudokuTransfer.sts_concrete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GroSudokuTransfer.t5_concrete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GroSudokuTransfer.no_short_t' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GroSudokuTransfer.s2t1_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GroSudokuTransfer.weighted_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GroSudokuTransfer.weighted_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GroSudokuTransfer.commute_iter' depends on axioms: [propext]
+'GroSudokuTransfer.return_iff' depends on axioms: [propext]
+'GroSudokuTransfer.least_return_iff' depends on axioms: [propext]
+'GroSudokuTransfer.label_transport' does not depend on any axioms
+'GroSudokuTransfer.pair_recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GroSudokuTransfer.pair_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GroSudokuTransfer.two_pairs_marginal_collision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GroSudokuTransfer.concrete_marginal_collision' does not depend on any axioms

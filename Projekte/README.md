@@ -13,9 +13,9 @@ Dennis Christian Großer · [ORCID 0009-0001-0727-9505](https://orcid.org/0009-0
 | [Spiegelung, Kugel, Fünfeck und Geometrie](03-Spiegelung-Geometrie/README.md) | 13 |
 | [Zahlentheorie und klassische Vermutungen](04-Zahlentheorie/README.md) | 3 |
 | [Millennium-Fragen und veröffentlichte Modellprüfungen](05-Millennium/README.md) | 3 |
-| [Eigene Rätsel, Fachmodule und Querfragen](06-Eigene-Raetsel-Fachgebiete/README.md) | 6 |
+| [Eigene Rätsel, Fachmodule und Querfragen](06-Eigene-Raetsel-Fachgebiete/README.md) | 7 |
 | [Prüfwerkstatt, Wegmodule und GroCode](07-Pruefwerkstatt/README.md) | 4 |
-| **Gesamt** | **55** |
+| **Gesamt** | **56** |
 
 Die sieben Ordner sind Navigationsmodule. Die Originaldateien bleiben an ihren vorhandenen Pfaden; eine primäre Zuordnung pro Lean-Datei. Geprüfte Modellresultate und offene Fragen getrennt halten.
 

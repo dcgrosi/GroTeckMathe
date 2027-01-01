@@ -746,6 +746,24 @@
         "GroTeckRaetsel/R-02/R02-Wachstum.bib",
         "https://github.com/dcgrosi/GroTeckMathe/actions/runs/53146604797"
       ]
+    },
+    {
+      "Kennung": "GroSudokuTransfer",
+      "Art": "Lean",
+      "Datei": "GroSudokuTransfer.lean",
+      "Projekt": "06-Eigene-Raetsel-Fachgebiete",
+      "Herkunft": "GT-MAT-SUDOKU-TRANSFER-0101; Dennis Christian Großer, Formalisierung mit Navi (KI).",
+      "Zweck": "R-05 gewichtete Untergrenze unter Wortklassen-Bedingung; U04 Rückkehrinvarianz und Labeltransport; W-01 Gewichtsrekonstruktion und Gegenbeispiel.",
+      "Voraussetzungen": [],
+      "Ergebnis": "15 Deklarationen in Lean 4.37.1 lokal mit warningAsError=true, 15 Axiomabfragen ohne sorryAx; allgemeiner Dimensionsnachweis und vollständige Wortnormalform separat schriftlich.",
+      "Freigabe": "Öffentlicher transparent abgegrenzter technischer Nachweis auf Auftrag Dennis 01.01.2027.",
+      "Rueckweg": "Projekte/06-Eigene-Raetsel-Fachgebiete/README.md",
+      "Quellen": [
+        "GroTeckRaetsel/R-05/README.md",
+        "GroTeckRaetsel/U04/README.md",
+        "GroTeckRaetsel/W-01/README.md",
+        "Forschungsverbund/Teilloesungen/GT-SUDOKU-TRANSFER-LEAN-0101.log"
+      ]
     }
   ]
 }

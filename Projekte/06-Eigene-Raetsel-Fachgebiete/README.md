@@ -8,7 +8,7 @@ Aufgabenregister mit eigenen Arbeitskennungen, 34 mathematischen Fachmodulen und
 
 **Sichtbarkeit:** öffentlich · **Prüfstatus:** Dokumentationsentwurf; fachliche Freigaben nur laut Originalbeleg.
 
-**Quellmodule (6 Lean-Dateien):** [GroEigeneRaetsel.lean](../../GroEigeneRaetsel.lean) · [GroOriginalAnschluss.lean](../../GroOriginalAnschluss.lean) · [GroRaetselAbnahme.lean](../../GroRaetselAbnahme.lean) · [GroRaetselVerbund.lean](../../GroRaetselVerbund.lean) · [GroWeitereRaetsel.lean](../../GroWeitereRaetsel.lean) · [GroStrukturKriterium.lean](../../GroTeckRaetsel/U04/GroStrukturKriterium.lean)
+**Quellmodule (7 Lean-Dateien):** [GroEigeneRaetsel.lean](../../GroEigeneRaetsel.lean) · [GroOriginalAnschluss.lean](../../GroOriginalAnschluss.lean) · [GroRaetselAbnahme.lean](../../GroRaetselAbnahme.lean) · [GroRaetselVerbund.lean](../../GroRaetselVerbund.lean) · [GroWeitereRaetsel.lean](../../GroWeitereRaetsel.lean) · [GroStrukturKriterium.lean](../../GroTeckRaetsel/U04/GroStrukturKriterium.lean) · [GroSudokuTransfer.lean](../../GroSudokuTransfer.lean)
 
 **Dokumentation und Gegenproben:** [Raetselregister.md](../../GroTeckRaetsel/Raetselregister.md) · [README.md](../../Forschungsverbund/Teilloesungen/README.md) · [Fachmodule.csv](../../Forschungsverbund/Fachmodule.csv) · [Fachfragen.csv](../../Forschungsverbund/Fachfragen.csv) · [Fachpaare.csv](../../Forschungsverbund/Fachpaare.csv) · [Fachgebiete-34.md](../../Millennium/Fachgebiete-34.md) · [GroEigeneRaetsel-Lean.md](../../Millennium/GroEigeneRaetsel-Lean.md) · [GroSudoku.md](../../Millennium/GroSudoku.md) · [Wissenschaftsraetsel.md](../../Wissenschaftsraetsel.md).
 

@@ -28,3 +28,7 @@
 Gegeben natürliche Seitenlängen a≤b≤c≤a+b und drei Wege, die jeweils aus zwei Seiten bestehen. Das Minimum ist L=a+b. Mit H=(a+b+c)/2 gilt H≤L≤4H/3 und L=2H−c. Die untere Schranke ist bei c=a+b, die obere bei a=b=c scharf. Beweis: c≤a+b ergibt H≤L; a+b≤2c ergibt 3(a+b)≤2(a+b+c), also die obere Schranke. Gleiches H kann verschiedene L ergeben (3,4,5 gegenüber 4,4,4); c zusätzlich genügt. Die Diagonalauslese in der zweiten formalen Modellprüfung hat dagegen einen mehrdeutigen Rückweg, auch dann, wenn ihr Ausgang richtig ist.
 
 [Zehn geprüfte Lean-Aussagen und Herkunft](https://github.com/dcgrosi/GroTeckMathe/blob/d013fb841751adc899fd0a31eb7cc1d7fa2c43a1/Forschungsverbund/GT-ATG-Abschlussbericht.md) · [Lean-Lauf 157](https://github.com/dcgrosi/GroTeckMathe/actions/runs/52959975283) · [Lean-Lauf 158](https://github.com/dcgrosi/GroTeckMathe/actions/runs/52960647760). Der Prüfzweig ist öffentlich; hier wird das Ergebnis verlinkt, nicht sein Code in main übernommen. Keine Bestätigung eines allgemeinen ATG-Grenzwert- oder Millennium-Satzes. Dennis Christian Großer · [ORCID](https://orcid.org/0009-0001-0727-9505) · Formalisierung mit KI-Unterstützung; externe Quelle im Abschlussbericht genannt.
+
+
+## GT-MAT-SUDOKU-TRANSFER-0101
+[Lean-Nachweis](../../GroSudokuTransfer.lean) formalisiert die konkreten Inversen, Kostenuntergrenze bei angegebener Wortklassenbedingung und Gleichstand; [Grenzen und Prüfung](../../Forschungsverbund/Veroeffentlichungen/Satzbestand-0101.md).

@@ -1,0 +1,41 @@
+# GroTeckMathe – Satzbestand und Prüfstatus zum Jahresanfang 2027
+
+**Dennis Christian Großer · [ORCID 0009-0001-0727-9505](https://orcid.org/0009-0001-0727-9505)** · GroTeck Hausmeisterservice / KiBi Spezial · Forschungsimpulse Dennis, Beweisausarbeitung, Formalisierung und Dokumentation mit KI-Unterstützung von Navi und weiteren in den Originalen benannten Mitwirkenden.
+
+## 883 Satzdeklarationen vor dem neuen Prüfpaket
+
+Stand 01.01.2027, 23:26 MEZ: inventarisierte theorem-/lemma-Deklarationen nach Abzug bytegleicher Dateikopien, keine Anzahl eigenständiger mathematischer Entdeckungen oder allgemeiner gelöster Rätsel.
+
+| Bestand | Deklarationen |
+|---|---:|
+| [GroTeckMathe Hauptzweig zum Stichtag](https://github.com/dcgrosi/GroTeckMathe/tree/b41ca8ab37c803c65fb4c38736c3b98f5bf7c5b5) (55 Lean-Dateien) | 675 |
+| Weitere GitHub-Originaldateiinhalte einschließlich [ATG-Prüfstand](https://github.com/dcgrosi/GroTeckMathe/blob/d013fb841751adc899fd0a31eb7cc1d7fa2c43a1/Forschungsverbund/GT-ATG-Abschlussbericht.md), GroTest und private Entwicklungsfassungen | 109 |
+| Fünf weitere GitLab-Quelldateien: [GroAlleRinge, GroRing5832, GroRing648, GroRingwechsel](https://gitlab.com/dcgrosi/groteck-pruefstand/-/tree/ef27a179fe849bf7f6f47e7672d25956dbaf4eae) (72 + 4 + 4 + 4), [GroRollRahmen](https://gitlab.com/dcgrosi/groteck-pruefstand/-/blob/6b57d6b109130362bf8261a6363ae3af3ef9e8f3/GroRollRahmen.lean) (15) | 99 |
+| **Summe** | **883** |
+
+Umfang: vier eigene GitHub-Hauptzweige, zwei fixierte ATG-Dateien und die 27 damaligen Zweige der beiden eigenen GitLab-Prüfprojekte; insgesamt 74 unterschiedliche Quellblobs. Kein globaler Vollständigkeitsanspruch über jedes ältere Archiv, kein Zählen fremder Forks als eigene Arbeit. Private Dateien und ihre internen Links werden hier nicht veröffentlicht. Der geschichtliche 664er-Hauptstand und der 778er-Dateiinhaltsstand waren frühere Bestandszählungen, keine weiteren addierbaren Ergebnisse.
+
+## Gegenprüfung des 883er-Bestands
+
+Mit Lean 4.37.1 lokal am 01.01.2027 aus den festgehaltenen Originalblobs, Importabhängigkeiten in Bauordnung:
+- 69/74 Dateien erneut PASS (854 Deklarationen in diesen Dateien; vorhandene Axiomabfragen kontrolliert; einzelne ältere Deprecation-Hinweise zulässig).
+- Eine weitere, zwei Deklarationen enthaltende Mathlib-Datei: früherer exakter GitLab-Lauf PASS, nicht lokal wiederholt, weil Mathlib lokal fehlte.
+- Vier historische private Entwurfsfassungen (27 Deklarationen in diesen Dateien) erneut FAIL; das bedeutet nicht, alle 27 Aussagen seien falsch. Fehlende Beweisschritte/alte Syntax wurden in getrennten Fassungen korrigiert, drei komplette Korrekturdateien und die bereits vorhandene öffentliche Ketten-Schatten-Gegenfassung erfolgreich nachgeprüft. Historische Originale bleiben unverändert und werden nicht als PASS umetikettiert. Alle 55 Lean-Dateien des öffentlichen Hauptzweigs im Stichtagsbestand lokal PASS.
+- Neue Warnungsbereinigung für einen bereits geprüften Korrekturstand: getrennte Fassung, keine neue mathematische Entdeckung.
+
+## 15 weitere formal geprüfte Aussagen
+
+[GroSudokuTransfer.lean](../../GroSudokuTransfer.lean) · [Lean-Ausgabe](../Teilloesungen/GT-SUDOKU-TRANSFER-LEAN-0101.log) · [Sudoku-Experiment mit 100 Gittern](../Teilloesungen/Sudoku-Dreier-Gegenprobe-0101.md).
+
+Der neue Quellstand enthält 15 theorem-Deklarationen und 15 Axiomabfragen; Lean 4.37.1, warningAsError=true, Exit 0, kein sorryAx, kein native_decide-Zwang. Der erste Lauf scheiterte an der Decidable-Erkennung der Definition good; nach Umstellung auf abbrev erfolgreicher Lauf, keine rückwirkende Abnahme der alten Fassung. Der bestehende Modulregisterprüfer mit 56 Lean-Modulen meldet 0 Fehler/0 Hinweise, 21 Testfälle PASS.
+
+- R-05: konkrete Inversen, STS, TTTTT, kurze reine T-Wörter, Ein-T-zwei-S-Varianten und gewichtete Untergrenze unter der ausdrücklich angegebenen Wortklassenbedingung; Gleichstand bei s=2t. Vollständige Normalformbegründung schriftlich, nicht als zusätzlicher formaler Satz beansprucht.
+- U04: allgemeine Erhaltung von Rückkehr und kleinster Rückkehr durch injektive kommutierende Abbildung; konstruktiver Labeltransport bei gegebenen gegenseitigen Inversen. Der vollständige Zykeltyp-Satz liegt als schriftliche Herleitung und endliche Gegenprobe vor.
+- W-01 / U01 / U03 / R-04: exakte Wiederherstellung zweier ganzzahliger bzw. auf gemeinsamen Nenner skalierter Gewichte, Zulässigkeitsgrenze und allgemeine Marginalkollision. Die 21-Dimensionen-Minimalität für beliebige reelle Verteilungen ist schriftlich hergeleitet, nicht vollständig in dieser Lean-Datei formalisiert.
+
+**Fortschreibung:** 883 inventarisierte Deklarationen vor diesem Paket + 15 neue kompilierte Deklarationen = **898** in derselben Zählbasis (Hauptzweig nun 690 Deklarationen in 56 Dateien), ohne nochmals die Korrekturfassungen als zusätzliche Forschungsergebnisse zu addieren. Kein P=NP- oder anderer allgemeiner Millennium-Beweis; keine unabhängige fachliche Begutachtung behauptet.
+
+## Veröffentlichungs- und ORCID-Gegenabgleich
+
+Acht vorliegende Zenodo-DOIs waren am 01.01.2027 über die öffentliche DataCite-DOI-Registrierung auffindbar, jeweils mit derselben ORCID; sechs davon im öffentlichen ORCID-Werkeregister sichtbar. Die DOI-Einträge [25823658](https://doi.org/10.5281/zenodo.25823658) und [25823871](https://doi.org/10.5281/zenodo.25823871) fehlen dort weiterhin als Werke. Weitere Nachweise: [25808890](https://doi.org/10.5281/zenodo.25808890), [25808968](https://doi.org/10.5281/zenodo.25808968), [25810526](https://doi.org/10.5281/zenodo.25810526), [25772695](https://doi.org/10.5281/zenodo.25772695), [25793452](https://doi.org/10.5281/zenodo.25793452), [25754389](https://doi.org/10.5281/zenodo.25754389).
+Direkte Zenodo-Abfrage war HTTP 403 (Zugriff aus Prüfverbindung beschränkt), daher neue Zenodo-Sudoku-/Lean-Veröffentlichung nicht bestätigt. Kein neuer DOI oder ORCID-Eintrag ausgelöst. 
