@@ -354,4 +354,110 @@ theorem total (k : Nat) : L k * R k = 8 * 9^k := by
 #print axioms primitive
 #print axioms total
 
+-- Projection from modulus M h to M k. A missed switch is counted even
+-- for k=0, where multiplication by four is invisible modulo three.
+theorem dropG {h k : Nat} {p : P} (le : k ≤ h) (g : G h p) : G k p := by
+  induction le with
+  | refl => exact g
+  | step _ ih => exact ih ⟨g.1,lower g.2⟩
+def Miss (k h : Nat) (p : P) := G k (T p) ∧ ¬ G h (T p)
+theorem mismatch (k h : Nat) (le : k ≤ h) (p : P) :
+    ¬ E k (F k p) (F h p) ↔ k ≠ 0 ∧ Miss k h p := by
+  unfold Miss F
+  by_cases a : G h (T p)
+  · rw [ite_eq_left a,ite_eq_left (dropG le a)]
+    exact ⟨fun n => False.elim (n (reflE _ _)),fun q => False.elim (q.2.2 a)⟩
+  rw [ite_eq_right a]
+  by_cases b : G k (T p)
+  · rw [ite_eq_left b]
+    constructor
+    · intro ne
+      refine ⟨?_,b,a⟩
+      intro hk
+      subst k
+      apply ne
+      exact ⟨⟨(T p).1,by change 4*(T p).1 = (T p).1 + 3*(T p).1; omega⟩,
+             ⟨(T p).2,by change 4*(T p).2 = (T p).2 + 3*(T p).2; omega⟩⟩
+    · intro q e
+      have u := b.1
+      obtain ⟨z,hz⟩ := e.1
+      simp only [S] at hz
+      cases k with
+      | zero => exact q.1 rfl
+      | succ k =>
+        have hv : M (k+1)*z = 9*((3:Int)^k*z) := by
+          rw [ms,mt,show (9:Int)=3*3 by decide]
+          ac_rfl
+        rw [hv] at hz
+        omega
+  · rw [ite_eq_right b]
+    exact ⟨fun n => False.elim (n (reflE _ _)),fun q => False.elim (b q.2.1)⟩
+
+open Classical in
+noncomputable def count (k h : Nat) (p : P) : Nat → Nat
+  | 0 => 0
+  | n+1 => if Miss k h (it (F h) n p) then count k h p n + 1 else count k h p n
+
+theorem commuteScale (k j : Nat) (p : P) :
+    F k (S (4^j) p) = S (4^j) (F k p) := by
+  induction j with
+  | zero => simp [S]
+  | succ j ih =>
+    have e (q : P) : S ((4:Int)^(j+1)) q = S 4 (S (4^j) q) := by
+      rw [Int.pow_succ]
+      apply Prod.ext <;> simp only [S] <;> grind +ring
+    rw [e,fcomm,ih,e]
+
+theorem restore (k h : Nat) (le : k ≤ h) (p : P) (n : Nat) :
+    it (F k) n p = S (4^count k h p n) (it (F h) n p) := by
+  induction n with
+  | zero => simp [count,S]
+  | succ n ih =>
+    rw [iss,ih,commuteScale,iss,count]
+    generalize it (F h) n p = q
+    by_cases a : G h (T q)
+    · have b : ¬ Miss k h q := fun w => w.2 a
+      rw [ite_eq_right b]
+      unfold F
+      rw [ite_eq_left a,ite_eq_left (dropG le a)]
+    by_cases b : G k (T q)
+    · have m : Miss k h q := ⟨b,a⟩
+      rw [ite_eq_left m,Int.pow_succ]
+      unfold F
+      rw [ite_eq_left b,ite_eq_right a]
+      apply Prod.ext <;> simp only [S] <;> grind +ring
+    · have w : ¬ Miss k h q := fun m => b m.1
+      rw [ite_eq_right w]
+      unfold F
+      rw [ite_eq_right b,ite_eq_right a]
+#print axioms mismatch
+#print axioms restore
+
+def U (p : P) : P := (p.2-p.1,p.1)
+open Classical in
+noncomputable def back (k : Nat) (c : Int) (p : P) :=
+  U (if G k p then S c p else p)
+theorem undo (k : Nat) (c v : Int) (a : 4*c = 1+M k*v) (p : P) :
+    E k (S 4 (S c p)) p := by
+  exact ⟨⟨v*p.1,by simp only [S]; grind +ring⟩,⟨v*p.2,by simp only [S]; grind +ring⟩⟩
+theorem inverseBoth (k : Nat) (c v : Int) (a : 4*c = 1+M k*v) (p : P) :
+    E k (back k c (F k p)) p ∧ E k (F k (back k c p)) p := by
+  have u (q : P) : T (U q) = q := by apply Prod.ext <;> simp [T,U]
+  have w (q : P) : U (T q) = q := by apply Prod.ext <;> simp [T,U]
+  constructor
+  · unfold F back
+    by_cases b : G k (T p)
+    · rw [ite_eq_left b,ite_eq_left ((fourG _ _).mpr b)]
+      exact ⟨⟨v*p.1,by simp only [U,S,T]; grind +ring⟩,
+             ⟨v*p.2,by simp only [U,S,T]; grind +ring⟩⟩
+    · rw [ite_eq_right b,ite_eq_right b,w]; exact reflE _ _
+  · unfold F back
+    rw [u]
+    by_cases b : G k p
+    · have h := (fourG k (S c p)).mp (eqG (symE (undo k c v a p)) b)
+      rw [ite_eq_left b,ite_eq_left h]
+      exact undo k c v a p
+    · rw [ite_eq_right b,ite_eq_right b]; exact reflE _ _
+#print axioms inverseBoth
+
 end GroAll
