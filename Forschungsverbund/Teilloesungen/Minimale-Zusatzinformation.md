@@ -1,0 +1,4 @@
+# Minimale Zusatzinformation
+01.01.2027 · Dennis Christian Großer · ORCID https://orcid.org/0009-0001-0727-9505
+
+Für eine nichtleere endliche Menge X und Darstellung P sei m die größte Fasergröße. Eine frei wählbare Zusatzkodierung mit b Bits macht (P,Z) genau dann injektiv möglich, wenn 2^b >= m. Notwendigkeit: größte Faser muss verschiedene Codes erhalten (Schubfachprinzip). Hinreichend: jede Faser separat nummerieren und Nummer binär kodieren. Somit b_min=ceil(log2 m). Klassisches Schubfachprinzip, keine allgemeine Neuheit behauptet. Eingeschränkte Codes benötigen eigene Existenzprüfung. Anschluss R-04, U01, R-05; 72er-Modell: 30 Einzelfasern, 21 Zweierfasern, m=2, ein Bit genügt. Allgemeiner schriftlicher Beweis, Lean-Abnahme offen. PR 95: Modulregister fehlt und Mathlib-Import nicht verfügbar; Beweiskörper noch nicht abgenommen.
