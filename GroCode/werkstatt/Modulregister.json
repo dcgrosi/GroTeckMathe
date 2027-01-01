@@ -717,6 +717,18 @@
       "Rueckweg": "Projekte/03-Spiegelung-Geometrie/README.md",
       "Gruppe": "Ketten/Spiegel",
       "KennungOriginal": "GT-KOMPLETTE-KUGEL-3112"
+    },
+    {
+      "Kennung": "GroInformationserhaltung72",
+      "Art": "Lean",
+      "Datei": "GroInformationserhaltung72.lean",
+      "Projekt": "02-Zahlenketten-Ringe",
+      "Herkunft": "GT-MAT-INFO-0101",
+      "Zweck": "Endliche 72er Zusatzcode-Gegenprobe",
+      "Voraussetzungen": [],
+      "Ergebnis": "Fünf Prüfsätze; Compilerabnahme offen",
+      "Freigabe": "Prüfzweig",
+      "Rueckweg": "Projekte/02-Zahlenketten-Ringe/README.md"
     }
   ]
 }
