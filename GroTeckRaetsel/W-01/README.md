@@ -99,3 +99,23 @@ Jede Probe erhält Eingabe, Voraussetzungen, erwartetes Ergebnis, tatsächliches
 - [Probability Theory 1 – Cornell University](https://pi.math.cornell.edu/~jerison/math6710/notes.pdf)
 
 **R5:** Diese Karte ergänzt die vorhandenen Originale. Sie ersetzt oder korrigiert sie nicht. Die Kennung W-01 ist zunächst eine Entwurfskennung und wird erst nach Abgleich mit Dennis' ursprünglichem Kartenbestand endgültig vergeben.
+
+
+## 9. Abgrenzung zu vorhandenen Karten und Ergebnissen (Gegencheck 01.01.2027)
+
+Diese Karte darf nicht als Wiederentdeckung der vorhandenen allgemeinen Informationssätze geführt werden.
+
+- **U01** fragt, ob eine konkrete gesuchte Antwort aus einer Darstellung ablesbar bleibt. Für eine Ja-Nein-Frage über den Schatten ist das genau dann der Fall, wenn zwei Ketten mit gleichem Schatten stets dieselbe Antwort haben.
+- **U03** behandelt die Zahl der Urbilder einer Ausgabe (null, eins oder mehrere). Für eine gleichverteilte endliche Grundmenge liefern die Fasergrößen die Schattenhäufigkeiten.
+- **R-04** behandelt eindeutige Rückführbarkeit des Originals. Für eine Wahrscheinlichkeitsverteilung muss das Original nicht eindeutig rekonstruierbar sein; die Urbildgewichte können trotzdem addiert werden.
+- **R-05** ist kein notwendiger Baustein der Wahrscheinlichkeitsrechnung. Er wird nur relevant, wenn zusätzlich ein kostenminimaler Rückweg gesucht wird.
+- **F23 Statistik** betrifft die Auswertung beobachteter Daten. Eine empirische Häufigkeit ist nicht ohne Stichproben-/Auswahlmodell mit der theoretischen Wahrscheinlichkeit gleichzusetzen.
+- **F24 Maßtheorie** ist für endliche Summen nicht erforderlich; sie wird wichtig, wenn die Grundmenge unendlich ist oder allgemeine Maße betrachtet werden.
+
+**Abgrenzung zur Ringverteilung:** `Forschungsverbund/Sunny-Allgemeine-Ringverteilung.md` bestimmt die Anzahl und Länge deterministischer Umläufe modulo \(3^k\). Das ist eine Verteilung von Bahnstrukturen über Zustände, aber noch keine Wahrscheinlichkeit. Dafür müsste zusätzlich eine Auswahlregel bzw. ein Wahrscheinlichkeitsmaß auf den Startzuständen festgelegt werden.
+
+## 10. Was eine eigenständige Karte noch braucht
+
+Vor einer endgültigen Aufnahme müssen Dennis' konkrete Schattenabbildung \(S\), die Grundmenge \(\Omega\) und die Auswahlregel bzw. Gewichte benannt werden. Erst dann lässt sich entscheiden, ob W-01 eine eigenständige neue Aufgabenkarte ist oder als Fachnotiz zu F22/U01/U03 genügt.
+
+**Zwischenstand:** Die Formel für die endliche Bildverteilung ist bekannte Wahrscheinlichkeitsrechnung. Der eigenständige Forschungsanteil wäre eine konkrete, aus Dennis' Kettenmodell hergeleitete Auswahl-/Gewichtungsregel. Diese liegt noch nicht vor.
