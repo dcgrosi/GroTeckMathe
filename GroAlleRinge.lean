@@ -460,4 +460,142 @@ theorem inverseBoth (k : Nat) (c v : Int) (a : 4*c = 1+M k*v) (p : P) :
     · rw [ite_eq_right b,ite_eq_right b]; exact reflE _ _
 #print axioms inverseBoth
 
+-- Two routes: direct, or with the actual trajectory at the middle level.
+theorem routes (k j h : Nat) (kj : k ≤ j) (jh : j ≤ h) (p : P) (n : Nat) :
+    S (4^count k h p n) (it (F h) n p) =
+    S (4^count k j p n) (S (4^count j h p n) (it (F h) n p)) := by
+  rw [← restore j h jh, ← restore k j kj, ← restore k h (Nat.le_trans kj jh)]
+theorem addCount (k j h : Nat) (kj : k ≤ j) (jh : j ≤ h) (p : P) (n : Nat) :
+    count k h p n = count k j p n + count j h p n := by
+  have sm (r t : Nat) (q : P) : G r (T (S (4^t) q)) ↔ G r (T q) := by
+    induction t with
+    | zero => simp [S]
+    | succ t ih =>
+      have e : S ((4:Int)^(t+1)) q = S 4 (S (4^t) q) := by
+        rw [Int.pow_succ]
+        apply Prod.ext <;> simp only [S] <;> grind +ring
+      rw [e,comm,fourG,ih]
+  induction n with
+  | zero => rfl
+  | succ n ih =>
+    simp only [count]
+    have w : Miss k j (it (F j) n p) ↔ Miss k j (it (F h) n p) := by
+      unfold Miss
+      rw [restore j h jh p n,sm,sm]
+    have a := @dropG j k (T (it (F h) n p)) kj
+    have b := @dropG h j (T (it (F h) n p)) jh
+    unfold Miss at w ⊢
+    split <;> split <;> split <;> grind
+theorem trim (k c : Nat) (p : P) :
+    E k (S (4^(c%R k)) p) (S (4^c) p) := by
+  induction c using Nat.strongRecOn with
+  | ind c ih =>
+    by_cases h : c < R k
+    · rw [Nat.mod_eq_of_lt h]; exact reflE _ _
+    have pos : 0 < R k := by unfold R; exact Nat.pow_pos (by decide)
+    have l : R k ≤ c := by omega
+    rw [Nat.mod_eq_sub_mod l]
+    apply trE (ih (c-R k) (by omega))
+    obtain ⟨a,_,e⟩ := liftS k
+    have u : (4:Int)^c = 4^(c-R k)*(1+M k*a) := by
+      rw [← e,← Int.pow_add,Nat.sub_add_cancel l]
+    apply symE
+    rw [u]
+    exact ⟨⟨4^(c-R k)*a*p.1,by simp only [S]; grind +ring⟩,
+           ⟨4^(c-R k)*a*p.2,by simp only [S]; grind +ring⟩⟩
+#print axioms addCount
+#print axioms routes
+#print axioms trim
+
+abbrev Label := Nat × Nat × Nat
+def high (k : Nat) (x : Int) := ((x/3) % (R k:Int)).toNat
+def code (k : Nat) (p : P) : Label :=
+  ((3*(p.1%3)+p.2%3-1).toNat, high k p.1, high k p.2)
+def Good (p : P) := p.1%3 ≠ 0 ∨ p.2%3 ≠ 0
+theorem posR (k : Nat) : 0 < (R k:Int) := by
+  have h : 0 < R k := Nat.pow_pos (by decide : 0 < 3)
+  omega
+theorem highBound (k : Nat) (x : Int) : high k x < R k := by
+  unfold high
+  have := Int.emod_lt_of_pos (x/3) (posR k)
+  have := posR k
+  omega
+theorem recover (k : Nat) (x y : Int) (a : x%3 = y%3) (b : high k x = high k y) :
+    C k x y := by
+  have p := posR k
+  unfold high at b
+  have nx := Int.emod_nonneg (x/3) (Int.ne_of_gt p)
+  have ny := Int.emod_nonneg (y/3) (Int.ne_of_gt p)
+  have u : (x/3) % (R k:Int) = (y/3) % (R k:Int) := by omega
+  have hx := Int.emod_add_mul_ediv (x/3) (R k:Int)
+  have hy := Int.emod_add_mul_ediv (y/3) (R k:Int)
+  have ax := Int.emod_add_mul_ediv x 3
+  have ay := Int.emod_add_mul_ediv y 3
+  refine ⟨(x/3)/(R k:Int)-(y/3)/(R k:Int),?_⟩
+  have m : M k = 3*(R k:Int) := by rw [mt]; simp [R]
+  rw [m,Int.mul_assoc,Int.mul_sub]
+  omega
+theorem decode {k : Nat} {p q : P} (a : Good p) (b : Good q)
+    (e : code k p = code k q) : E k p q := by
+  simp only [code,Prod.mk.injEq] at e
+  unfold Good at a b
+  exact ⟨recover k _ _ (by omega) e.2.1, recover k _ _ (by omega) e.2.2⟩
+
+def labels (k : Nat) : List Label := (List.range 8).flatMap fun a =>
+  (List.range (R k)).flatMap fun b => (List.range (R k)).map fun c => (a,b,c)
+theorem flatLen {α β : Type} (l : List α) (f : α → List β) (n : Nat)
+    (e : ∀ a, (f a).length = n) : (l.flatMap f).length = l.length*n := by
+  induction l with
+  | nil => simp
+  | cons a l ih =>
+    rw [List.flatMap_cons,List.length_append,e,ih,List.length_cons,Nat.succ_mul,Nat.add_comm]
+theorem size (k : Nat) : (labels k).length = L k * R k := by
+  unfold labels
+  rw [flatLen _ _ (R k * R k) (by
+    intro a
+    rw [flatLen _ _ (R k) (by intro b; simp), List.length_range]),List.length_range]
+  unfold L R
+  rw [Nat.mul_assoc]
+theorem inside (k : Nat) (p : P) (_h : Good p) : code k p ∈ labels k := by
+  exact List.mem_flatMap.mpr ⟨(3*(p.1%3)+p.2%3-1).toNat,List.mem_range.mpr (by omega),
+    List.mem_flatMap.mpr ⟨high k p.1,List.mem_range.mpr (highBound k _),
+    List.mem_map.mpr ⟨high k p.2,List.mem_range.mpr (highBound k _),rfl⟩⟩⟩
+theorem coverage (k : Nat) (p : P) (g : Good p) :
+    ∃ i, i < L k * R k ∧ E k (it (F k) i V) p ∧
+      ∀ j, j < L k * R k → E k (it (F k) j V) p → j = i := by
+  let lab := fun i => code k (it (F k) i V)
+  let xs := (List.range (L k * R k)).map lab
+  have nd : xs.Nodup := by
+    apply List.pairwise_map.mpr
+    apply List.pairwise_lt_range.imp_of_mem
+    intro i j _ hj lt eq
+    exact distinct k i j lt (List.mem_range.mp hj) (decode (primitive k i) (primitive k j) eq)
+  have ex : code k p ∈ xs := by
+    apply Classical.byContradiction
+    intro no
+    have d := List.nodup_cons.mpr (And.intro no nd)
+    have sub : code k p :: xs ⊆ labels k := by
+      intro z hz
+      rcases List.mem_cons.mp hz with rfl|u
+      · exact inside k p g
+      · obtain ⟨i,_,rfl⟩ := List.mem_map.mp u
+        exact inside k _ (primitive k i)
+    have h := d.length_le_of_subset sub
+    simp only [xs,List.length_cons,List.length_map,List.length_range,size] at h
+    omega
+  obtain ⟨i,hi,e⟩ := List.mem_map.mp ex
+  have a := List.mem_range.mp hi
+  have b := decode (k:=k) (p:=it (F k) i V) (primitive k i) g e
+  refine ⟨i,a,b,?_⟩
+  intro j hj w
+  have u : ¬ i < j := fun t => distinct k i j t hj (trE b (symE w))
+  have v : ¬ j < i := fun t => distinct k j i t a (trE w (symE b))
+  omega
+#print axioms coverage
+theorem compact (k h : Nat) (le : k ≤ h) (p : P) (n : Nat) :
+    E k (S (4^(count k h p n % R k)) (it (F h) n p)) (it (F k) n p) := by
+  rw [restore k h le p n]
+  exact trim _ _ _
+#print axioms compact
+
 end GroAll
