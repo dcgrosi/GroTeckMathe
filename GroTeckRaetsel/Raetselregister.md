@@ -154,3 +154,7 @@ Formal bestätigt: beide Inversen für ganzzahligen Paarschritt und Rahmen, Roll
 | [R-04](R-04/README.md#gt-mat-info-0101--01012027--endlicher-72er-rückweg) | Ein Zusatzbit zur 72er-Positionsrekonstruktion | Fünf Lean-Aussagen kompiliert, PR #95 offen |
 
 Weitere direkte Bezüge: R-03 und Schattenketten-Positionsformel → Neunerachse; U01/U03 → R-04; R-05 → ATG-Abschlussbericht. Die [vollständige Einordnung der 27 Karten](../Forschungsverbund/Universalformel-Gesamtzusammenfuehrung-27-Mathekarten-2027-01-01.md) bleibt Grundlage; bestehende Status- und Quellenangaben werden dadurch nicht überschrieben. Keine Doppelzählung. Dennis Christian Großer · [ORCID](https://orcid.org/0009-0001-0727-9505) · GroTeck KiBi Spezial · KI-unterstützte Ausarbeitung.
+
+
+## Veröffentlichungsabteilung · 01.01.2027
+[Bewiesene mathematische Ergebnisse – nach Fachnamen](../Forschungsverbund/Veroeffentlichungen/README.md) (GT-MAT-VEROEFFENTLICHUNGEN-0101): Freigegebene formale und schriftliche Teilresultate sowie konkrete gelöste Rechenaufgaben; die ursprünglichen Rätselkarten und offenen Vermutungen werden nicht umbenannt oder als gelöst umgestellt.
