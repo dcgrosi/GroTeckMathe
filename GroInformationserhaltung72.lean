@@ -1,13 +1,13 @@
-import Mathlib
+import Lean
 namespace GroInformationserhaltung72
 def d (x : Int) : Nat := ((x - 1) % 9 + 1).toNat
-def k (n : Nat) : Int := (n+1)/2
+def k (n : Nat) : Int := Int.ofNat ((n+1)/2)
 def b (n : Nat) : Int := if n % 2 = 1 then 1 else 2
 def p (n : Nat) := d (k n + b n)
 def q (n : Nat) := d (b n - k n)
 def fibPair (n : Nat) : Nat × Nat :=
   (List.range n).foldl (fun (a,c) _ => (c, (a+c)%9)) (0,1)
-def s (n : Nat) := d ((fibPair (n+2)).1 - (1 : Int))
+def s (n : Nat) := d (Int.ofNat (fibPair (n+2)).1 - 1)
 def positions := (List.range 72).map (· + 1)
 def bit (m n : Nat) := m.testBit (s (n+1)-1)
 def count (v : Nat → Nat) (m : Nat) :=
