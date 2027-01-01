@@ -119,3 +119,13 @@ Diese Karte darf nicht als Wiederentdeckung der vorhandenen allgemeinen Informat
 Vor einer endgültigen Aufnahme müssen Dennis' konkrete Schattenabbildung \(S\), die Grundmenge \(\Omega\) und die Auswahlregel bzw. Gewichte benannt werden. Erst dann lässt sich entscheiden, ob W-01 eine eigenständige neue Aufgabenkarte ist oder als Fachnotiz zu F22/U01/U03 genügt.
 
 **Zwischenstand:** Die Formel für die endliche Bildverteilung ist bekannte Wahrscheinlichkeitsrechnung. Der eigenständige Forschungsanteil wäre eine konkrete, aus Dennis' Kettenmodell hergeleitete Auswahl-/Gewichtungsregel. Diese liegt noch nicht vor.
+
+
+## 11. Konkrete 72er-Gegenprobe unter ausdrücklich angenommener Gleichverteilung · 01.01.2027
+Dennis Christian Großer · ORCID https://orcid.org/0009-0001-0727-9505 · mathematische Gegenprobe durch Navi (KI). Originalmodell und fünf formal geprüfte endliche Sätze: [PR #95](https://github.com/dcgrosi/GroTeckMathe/pull/95), [HH-Modell](../72er-Umlauf-HH.md), [Lean](../../GroInformationserhaltung72.lean).
+
+Grundmenge sind hier ausschließlich die 72 Phasen n=1…72; jede ist als Modellannahme gleich wahrscheinlich. Beobachtung (P,S) bzw. (Q,S) hat je 51 verschiedene Werte, 30 Einzelfasern und 21 Zweierfasern. Bei optimaler deterministischer Zuordnung einer Phase je Beobachtung ergibt das ohne Zusatzbit 51/72. Wenn jede Phase Gewicht w(n) hat, ist die maximal richtige Zuordnungswahrscheinlichkeit die Summe der jeweils größten Phasengewichte pro Faser; die Gleichverteilung ist eine gesonderte Annahme.
+
+Für ein einziges zusätzliches Bit, das nur von der nächsten Schattenziffer abhängen darf, erneut alle 512 Masken pro P und Q unabhängig in JavaScript ausgewertet (1.024 Prüfungen): P maximal 69/72 (24 Masken, z. B. 88), Q maximal 72/72 (16 Masken, z. B. 208). Die Q-Maske 208 ergibt auf P nur 66/72. Die Werte sind optimale richtige Zuordnungsanteile in diesem ausdrücklich gleichverteilten Modell, nicht Wahrscheinlichkeiten aus der deterministischen Kette ohne Auswahlregel. Die P-Kollisionskanten enthalten ein Dreieck 7–8–9, jede Kante mit drei Paaren; mindestens eine Kante bleibt beim Zweifärben ungetrennt. Maske 88 trennt alle übrigen Paare. Q-Konfliktgraph ist zweifärbbar. Allgemeine Kettengewichtung, eigenständige Forschungsneuheit und endgültige Aufnahme als neue Rätselkarte bleiben offen.
+
+**Status:** begrenzter reproduzierter Anwendungsfall; Arbeitskarte bleibt als Kandidat markiert, nicht als 28. gelöstes Rätsel. Die ursprüngliche Arbeitsfassung und ihr Prüfplan bleiben erhalten.

@@ -28,3 +28,15 @@ GroTeck-Ringentfaltung-Lernschleifen-2026-12-11.md; GroTeck_Zahlenbeziehungsnetz
 
 ## Öffentlicher Forschungsrückweg · 30.12.2026
 Dennis Christian Großer · [ORCID 0009-0001-0727-9505](https://orcid.org/0009-0001-0727-9505) · [GroTeck Hausmeisterservice](https://groteck.de/) / KiBi Spezial. [Bereits freigegebene mathematische Teillösungen](../Forschungsverbund/Teilloesungen/README.md), insbesondere [Fünfer-Doppelspiegel](../Forschungsverbund/Teilloesungen/Fuenfer-Doppelspiegel-Raetselabgleich.md), [Acht/Ring](../Forschungsverbund/Teilloesungen/Acht-Ring-Drehung.md) und [Schattenketten](../GroKettenSchatten.lean). [Öffentlicher Basisbericht und zwei Prüfrunden](https://doi.org/10.5281/zenodo.25772695). Die konkrete mathematische Modellprüfung ist von geometrischer Achsenschließung und unendlicher Originalkette zu unterscheiden; kein neuer Achsenbeweis behauptet.
+
+
+## GT-NEUNERACHSE-HEBUNG-0101 · 01.01.2027 · schriftlicher Beweis
+**Gesucht:** Nullrestpositionen in den primitiven Fibonacci-Umläufen modulo 3^k. **Gegeben:** T(a,b)=(b,a+b), m=3^k, k≥1; primitiv heißt nicht beide Koordinaten durch 3 teilbar.
+
+Setze M=((0,1),(1,1)), L=8·3^(k−1), H=L/2. Aus M^4≡−I (mod 3) folgt durch Kubieren von −I+mC induktiv M^H≡−I (mod m). Die Grundperiode und Hebung M^L≡I+mB (mod 3m) mit B≡((1,1),(1,2)) (mod 3) sind in der [allgemeinen Ringverteilung](../Forschungsverbund/Sunny-Allgemeine-Ringverteilung.md) beschrieben. Modulo 3 hat der primitive Achterumlauf zwei Nullreste in der ersten Koordinate. Jeder Eltern-Nullrest a≡0 (mod m), b≠0 (mod 3) besitzt genau eine Nullstelle unter den drei Kindphasen a+d·m·(a+b) (mod 3m), d=0,1,2; denn a+b ist modulo 3 invertierbar. Nichtnullreste des Elternrings können keine Nullstelle ergeben. Somit hat jeder primitive Umlauf genau zwei Nullreste, im Abstand H.
+
+Für Start (2,3) und Position n ab 1 gilt a_n=F_(n+2), daher liegen die Nullreste bei n=H−2 und n=L−2 (klassische Fibonacci-Teilbarkeitsordnung; alternativ induktiv aus der eindeutigen Nullresthebung und M^H=−I modulo m). Beispiele: 24er 10/22; 72er 34/70; 216er 106/214; 648er 322/646. Vorgänger und Nachfolger sind m−1 und 1 in einer der beiden Reihenfolgen.
+
+**Gegenprobe:** 179/179 vollständige nichttriviale Zyklen modulo 3,9,27,81,243 geprüft (66.424 nichtnull Zustände, primitive und reduzierte); 10 feste Startumläufe zusätzlich. Schriftlicher mathematischer Nachweis, neue Lean-Abnahme dieses speziellen Satzes offen. Nullrest ist nur bei m=9 die dargestellte Neun; keine Behauptung über physische Kugeln, Lernwirkung oder die unendliche Originalfolge. Bekannte Fibonacci-/Restklassenarithmetik, keine Neuheitsbehauptung.
+
+Dennis Christian Großer · [ORCID 0009-0001-0727-9505](https://orcid.org/0009-0001-0727-9505) · mathematische Herleitung und Gegenprobe mit Navi (KI). Original oben erhalten. [Phasenrückweg in Lean](../GroDreierPhasenrueckweg.lean) · [Rätselregister](GroRaetselregister.md).

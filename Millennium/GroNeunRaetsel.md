@@ -87,3 +87,13 @@ Motto: So wenig wie nötig, so viel wie benötigt.
 
 - [Die-Bruecke.md](Die-Bruecke.md) · [GroRingentfaltung.md](GroRingentfaltung.md) (die Neun im 24er-Ring, die 0 gehört zur 9) · [GroRaetselregister.md](GroRaetselregister.md) (das Fragenregister)
 - Quellenzettel: Drive, Ordner 07_Raetsel_und_Forschungsfragen, „18 – Modulstecken und Neun-Rätsel" (09.12.2026, Kopie 16./17.12.)
+
+
+## GT-NEUN-CRT-0101 · 01.01.2027 · Beweis und Rechenkorrektur
+**Gesucht:** Erhält ein Rest modulo 26 auch seinen Rest modulo 9? **Gegeben:** r∈{0,…,25}, t∈{0,…,8}.
+
+Nein, denn beispielsweise 0 und 26 haben denselben Rest modulo 26, aber verschiedene Reste modulo 9. Der chinesische Restsatz liefert genau einen gemeinsamen Rest modulo 234: x=r+26·((r−t) mod 9). Beweis: 26≡−1 (mod 9), also x≡r−(r−t)=t (mod 9), und x≡r (mod 26). Zwei Lösungen unterscheiden sich durch ein Vielfaches von 26 und 9, daher von 234. Bei festem r bleiben neun mögliche t; mindestens vier binäre Zusatzbits sind für eine feste Codelänge nötig, denn 2³<9≤2⁴. Alle 234 Paare nachgerechnet. Das ist bekannte Restklassenarithmetik und keine Sicherheitsgarantie.
+
+**Korrektur der historischen A1Z26-Beispiele:** EINUNDZWANZIG = 173 ≡2 (mod 9), ZWANZIGUNDEINS = 192 ≡3 (mod 9), VERTEILUNG = 133 ≡7 (mod 9), VERITLUNG = 128 ≡2 (mod 9). Echte Buchstabenumstellungen erhalten die Summen, diese Beispiele haben nicht dieselben Buchstabenmultimengen. Die Aussage über die Gleichheit der angegebenen Beispielwerte ist damit widerlegt; die historischen Originaltexte bleiben als solche erhalten.
+
+Schriftlich bewiesener Restklassensatz; keine neue Lean-Abnahme dieses Nachtrags und kein kryptografischer Sicherheitsnachweis. Dennis Christian Großer · [ORCID 0009-0001-0727-9505](https://orcid.org/0009-0001-0727-9505) · Herleitung/Gegenprobe unterstützt durch Navi (KI). Rückweg: [Rätselregister](GroRaetselregister.md).

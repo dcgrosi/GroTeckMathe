@@ -140,3 +140,21 @@ Dennis Christian Großer · ORCID [0009-0001-0727-9505](https://orcid.org/0009-0
 Formal bestätigt: beide Inversen für ganzzahligen Paarschritt und Rahmen, Roll-Konjugation und beide Roll-Inversen, Kürzen beliebig vieler Zwischenrahmen per Induktion, Rekonstruktion des Anfangszustands aus dem Endrahmen (GroEndrahmenGenuegt), eindeutige Rückgewinnung der beiden Rahmenparameter im ganzzahligen Ein-Schritt-Modell, Differenzrekursion der rückwärts entfalteten Hilfsfolge, sechs konkrete modulare Differenzbild-Zählungen. Allgemeine endliche Faserzahl m²/gcd(m,fₙ) ist weiterhin schriftlich hergeleitet und separat rechnerisch geprüft, **noch nicht allgemein in Lean formalisiert**. Kein allgemeiner Rätselabschluss, keine kryptographische oder physikalische Freigabe. Quelltext auf GitLab öffentlicher Prüfzweig, kein Merge auf GitLab main oder neuer GitHub-CI-Lauf.
 
 31.12.2026	15/15 GitLab-Lean-Axiomabfragen ohne sorryAx; allgemeine Faserzahl formal offen	Navi (KI-Unterstützung)	GroTeckMathe	GT-MAT-ROLL-LEAN-3112
+
+
+## GT-RAETSEL-SCHLUSS-0101 · 01.01.2027 · Rückführung der bewiesenen Teilantworten
+27 vorhandene Mathekarten abgeglichen; keine neue Karte, keine neue allgemeine Millennium-Lösung. Folgende fünf Karten enthalten die ergänzten Belege direkt:
+
+| Karte | Nachweis | Status |
+|---|---|---|
+| [GroNeunerachse](../Millennium/GroNeunerachse.md#gt-neunerachse-hebung-0101--01012027--schriftlicher-beweis) | Zwei antipodale Nullrestpositionen je primitivem Umlauf modulo 3^k | Schriftlicher Beweis, Lean-Nachtrag offen |
+| [GroNeunRaetsel](../Millennium/GroNeunRaetsel.md#gt-neun-crt-0101--01012027--beweis-und-rechenkorrektur) | CRT mod 234, vier Zusatzbits, Korrektur historischer Beispielwerte | Schriftlicher Beweis, kein Sicherheitsbeweis |
+| [M05 BSD](M05/README.md#gt-bsd-minimum-0101-a--01012027--allgemeines-bilanzlemma) | Primitives ganzzahliges Rangbilanzminimum | Schriftlicher Beweis, BSD selbst offen |
+| [R-05](R-05/README.md#gt-atg-0102--01012027--formalisierte-teilantwort-zum-kostenminimum) | ATG-Kostenminimum, Diagonalauslese und Vergleich | Zehn Lean-Aussagen am öffentlichen Prüfcommit |
+| [R-04](R-04/README.md#gt-mat-info-0101--01012027--endlicher-72er-rückweg) | Ein Zusatzbit zur 72er-Positionsrekonstruktion | Fünf Lean-Aussagen kompiliert, PR #95 offen |
+
+Weitere direkte Bezüge: R-03 und Schattenketten-Positionsformel → Neunerachse; U01/U03 → R-04; R-05 → ATG-Abschlussbericht. Die [vollständige Einordnung der 27 Karten](../Forschungsverbund/Universalformel-Gesamtzusammenfuehrung-27-Mathekarten-2027-01-01.md) bleibt Grundlage; bestehende Status- und Quellenangaben werden dadurch nicht überschrieben. Keine Doppelzählung. Dennis Christian Großer · [ORCID](https://orcid.org/0009-0001-0727-9505) · GroTeck KiBi Spezial · KI-unterstützte Ausarbeitung.
+
+
+## Veröffentlichungsabteilung · 01.01.2027
+[Bewiesene mathematische Ergebnisse – nach Fachnamen](../Forschungsverbund/Veroeffentlichungen/README.md) (GT-MAT-VEROEFFENTLICHUNGEN-0101): Freigegebene formale und schriftliche Teilresultate sowie konkrete gelöste Rechenaufgaben; die ursprünglichen Rätselkarten und offenen Vermutungen werden nicht umbenannt oder als gelöst umgestellt.
