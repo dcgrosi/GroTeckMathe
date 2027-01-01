@@ -6,3 +6,9 @@ Vorhandene formale Sätze: [GroModulkette](../../GroModulkette.lean), [GroZusatz
 [Lean-Quelle, festgeschriebener Commit](https://github.com/dcgrosi/GroTeckMathe/blob/0b767059a85f7fefa5cdf743ebd79080b34d743a/GroInformationserhaltung72.lean). Fünf Sätze: alte Darstellung 63 Zustände; Q mit Maske 208 ergibt 72; P mit derselben Maske 66; genau 16 Q-Masken [113,117,121,125,208,212,216,220,291,295,299,303,386,390,394,398]; keine P-Maske aus 0..511 ergibt 72. [Lean-Lauf erfolgreich](https://github.com/dcgrosi/GroTeckMathe/actions/runs/53063636539), native_decide-Axiome, teilweise propext; kein rein kernelreduzierter Nachweis behauptet. GroAlphabetMinimum verwendet propext, Classical.choice, Quot.sound. [Werkstattlauf](https://github.com/dcgrosi/GroTeckMathe/actions/runs/53063636402) noch rot wegen Projektindex und Modulanzahlen, PR95 nicht als integriert ausgegeben.
 ## Einordnung
 [Gesamtregister](Gesamtregister.md), [zweite Millennium-Prüfrunde](../Millennium-Zweite-Pruefsatzrunde.md). Allgemeines Faserprinzip elementar, keine Neuheit behauptet; konkrete 72er-Neuheit offen. Keine vollständige eigene Millennium-Lösung. Veröffentlichung dieses Nachtrags auf GitHub, keine neue DOI- oder ORCID-Works-Registrierung behauptet.
+
+
+## Dreierprüfung 01.01.2027 · GT-MILL-BEZIEHUNG-0101
+1. GitHub Lean-Lauf 53063636539 erfolgreich, durch Dennis persönlich bestätigt.
+2. GitLab Lean 4.37.1, Pipeline 3269993060, Job 19451052089 erfolgreich: alle fünf Sätze; Axiomenprotokoll gelesen, old_count native_decide, übrige vier zusätzlich propext und Classical.choice; kein sorryAx im ausgegebenen Protokoll.
+3. Rückweg: https://gitlab.com/dcgrosi/groteck-pruefstand/-/jobs/19451052089 . Zwei Compilerläufe derselben Beweisdatei, kein unabhängiger mathematischer Zweitbeweis. Werkstattindex und DOI offen.
