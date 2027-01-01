@@ -199,3 +199,6 @@ Zusammengetragen aus dem Bestand: Zettelregister (12.12.2026, siehe Luna-Nachtra
 **Prüfgrenze:** Der zweite umfassende Prüfadapter-Workflow läuft noch; Winzling-Eingang/Ausgang erfolgreich, Chromium-Vorbereitung bei letzter Abfrage in Arbeit. Der erfolgreiche Lauf lief auf einem älteren Branch-Commit, nicht auf aktuellem main. Keine neuen Module und keine Originaldateien geändert.
 
 **Rückweg:** [Fortsetzungszettel 12 – Testlauf und Befunde](https://github.com/dcgrosi/Module/blob/main/Modulwerkstatt/Fortsetzungszettel-12-Frischer-Testlauf-2027-01-01.md) · [Original-Anschlussprobe-Lauf](https://github.com/dcgrosi/Module/actions/runs/52971569802) · [Prüfadapter-Lauf](https://github.com/dcgrosi/Module/actions/runs/52971569786).
+
+## Nachtrag 01.01.2027 · GT-MAT-INFO-0101 – bestätigte Lean-Gegenprüfung
+PR #95, Head 579eb451c43aaf1a201b29bf0637026b804b4d29: Lean Run 53064960095 und Modulwerkstatt Run 53064960105 erfolgreich. Log bestätigt old_count, q_count, p_count, q_rules, p_rules; native_decide-Axiome, teilweise propext, nicht axiomfrei. Unabhängige JS-Gegenprobe 5/5: 63,72,66,16,0; endliches Modell, keine allgemeine Millennium-Lösung. Historischer Mathlib-Fehler gehört älterem Commit an. Kein Merge behauptet. Rückwege: https://github.com/dcgrosi/GroTeckMathe/pull/95 und https://github.com/dcgrosi/GroTeckMathe/actions/runs/53064960095 .
