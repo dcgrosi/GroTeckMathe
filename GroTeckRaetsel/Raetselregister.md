@@ -158,3 +158,8 @@ Weitere direkte Bezüge: R-03 und Schattenketten-Positionsformel → Neunerachse
 
 ## Veröffentlichungsabteilung · 01.01.2027
 [Bewiesene mathematische Ergebnisse – nach Fachnamen](../Forschungsverbund/Veroeffentlichungen/README.md) (GT-MAT-VEROEFFENTLICHUNGEN-0101): Freigegebene formale und schriftliche Teilresultate sowie konkrete gelöste Rechenaufgaben; die ursprünglichen Rätselkarten und offenen Vermutungen werden nicht umbenannt oder als gelöst umgestellt.
+
+
+## R-02 · Nachtrag 01.01.2027
+
+[Begrenzte Wachstums-/Umlaufprobe und Quellen](R-02/README.md) · [Übernahme bei bestandener Gegenprüfung, PR #97](https://github.com/dcgrosi/GroTeckMathe/pull/97). Die ursprüngliche Fünfeck-Kernfrage bleibt offen; keine allgemeine Lösung oder unabhängige Begutachtung.
