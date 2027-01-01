@@ -163,3 +163,7 @@ Weitere direkte Bezüge: R-03 und Schattenketten-Positionsformel → Neunerachse
 ## R-02 · Nachtrag 01.01.2027
 
 [Begrenzte Wachstums-/Umlaufprobe und Quellen](R-02/README.md) · [Übernahme bei bestandener Gegenprüfung, PR #97](https://github.com/dcgrosi/GroTeckMathe/pull/97). Die ursprüngliche Fünfeck-Kernfrage bleibt offen; keine allgemeine Lösung oder unabhängige Begutachtung.
+
+
+## GT-SUDOKU-DREIER-0101 · 01.01.2027
+Dennis Christian Großer · [ORCID 0009-0001-0727-9505](https://orcid.org/0009-0001-0727-9505) · Forschungsimpuls Dennis, Prüfkomposition Navi (KI). 100 neue synthetische Testgitter: 60 eindeutig (Original 47/60, erweiterte Testfassung 60/60), 20 mehrdeutig offen, 20 unlösbar erkannt; 4.860/4.860 Lösungswerte unabhängig abgeglichen. Der historische 49/49-Nachtrag bleibt erhalten; Überschneidungsfreiheit nicht belegt. Kein neuer Lean-Beweis, keine allgemeine P=NP-Aussage. [Bericht, Rohdaten und Prüfcode](../Forschungsverbund/Teilloesungen/Sudoku-Dreier-Gegenprobe-0101.md).
