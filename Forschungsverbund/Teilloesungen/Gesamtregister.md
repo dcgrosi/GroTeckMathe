@@ -220,3 +220,9 @@ Vollständiger mechanischer Palomar-Preflight auf Commit c880e9b1c7a9c06b8e87dc8
 
 ## Nachtrag 01.01.2027 · GT-MILL-BEZIEHUNG-0101
 [Forschungsnachtrag mit ORCID und Lean-Nachweisen](Forschungsnachtrag-2027-01-01.md). Zielbezogene Alphabetgrenze im Vorbestand, Bitformel schriftlicher Anschluss; 72er-Prüfung fünf Sätze erfolgreich mit native_decide, Werkstattindex noch offen. Keine neue Mathekarte oder allgemeine Millennium-Lösung gezählt. DOI und ORCID-Werkeintrag offen.
+
+
+## Dreierprüfung 01.01.2027 · GT-MILL-BEZIEHUNG-0101
+1. GitHub Lean-Lauf 53063636539 erfolgreich, durch Dennis persönlich bestätigt.
+2. GitLab Lean 4.37.1, Pipeline 3269993060, Job 19451052089 erfolgreich: alle fünf Sätze; Axiomenprotokoll gelesen, old_count native_decide, übrige vier zusätzlich propext und Classical.choice; kein sorryAx im ausgegebenen Protokoll.
+3. Rückweg: https://gitlab.com/dcgrosi/groteck-pruefstand/-/jobs/19451052089 . Zwei Compilerläufe derselben Beweisdatei, kein unabhängiger mathematischer Zweitbeweis. Werkstattindex und DOI offen.
