@@ -726,8 +726,8 @@
       "Herkunft": "GT-MAT-INFO-0101",
       "Zweck": "Endliche 72er Zusatzcode-Gegenprobe",
       "Voraussetzungen": [],
-      "Ergebnis": "Fünf Prüfsätze; Compilerabnahme offen",
-      "Freigabe": "Prüfzweig",
+      "Ergebnis": "Fünf endliche Prüfsätze: Lean- und Modulwerkstatt-Prüfung am PR-Head 579eb451 bestanden; native_decide mit Vertrauensaxiomen",
+      "Freigabe": "01.01.2027 durch Dennis übernommen (PR #95, main)",
       "Rueckweg": "Projekte/02-Zahlenketten-Ringe/README.md"
     }
   ]
