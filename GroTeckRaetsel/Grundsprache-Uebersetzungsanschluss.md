@@ -8,8 +8,8 @@ P01 Wirkung/unbekannte Ursache; P02 Änderung/wirkende Beziehung; P03 Verbindung
 Prüfbegriffe: Erhaltung, Symmetrie, Rückweg, Änderung, Ordnung, Auswahl. C=F(A,B|R); zulässige Kandidaten nach definierten Kosten auswählen. Stationäre Wirkung ist nicht zwingend ein Minimum. Fachbedingungen und Rückübersetzung erforderlich.
 
 ## Vorhandene Module
-- [Übersetzerprobe](https://github.com/dcgrosi/Module/tree/main/Modulwerkstatt/Quellmodule/GroTeck-Uebersetzerprobe): pruefe.py prüft verlustfreien GroCode-Literaltransport; FORM erkennt die JSON-Ausgabe nicht als Satz. Keine semantische Übersetzung.
-- [Sprachmodul und Welle](https://github.com/dcgrosi/Module/tree/main/Modulwerkstatt/Quellmodule/Sprachmodul-und-Welle): GroCode-Regel zur Erkennung chinesischer Zeichen mit Anschluss-Leerhüllen; gibt Originaltext zurück. Kein vollständiger Übersetzer.
+- Übersetzerprobe (interner Originalbeleg; nicht öffentlich): pruefe.py prüft verlustfreien GroCode-Literaltransport; FORM erkennt die JSON-Ausgabe nicht als Satz. Keine semantische Übersetzung.
+- Sprachmodul und Welle (interner Originalbeleg; nicht öffentlich): GroCode-Regel zur Erkennung chinesischer Zeichen mit Anschluss-Leerhüllen; gibt Originaltext zurück. Kein vollständiger Übersetzer.
 - FORM, U-B-U, Prüfmodul und La-Ola als Anschlusskandidaten: Original → strukturierte Aussage → Arbeitsübersetzung → Rückübersetzung → fachliche Gegenprobe. Originale erhalten.
 
 Offen: semantischer Anschluss, fachliche Äquivalenz, erneute Modulausführung und Lean-Prüfung. Keine neue Lösung eines Großproblems.

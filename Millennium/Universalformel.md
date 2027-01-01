@@ -44,7 +44,7 @@ Die Fähigkeit, bekannte Berechnungen in einfache Schritte zu zerlegen, beweist 
 
 ## Herkunft
 
-Quelle im Drive-Bestand: [Universalformel, Ringketten und Formelzerlegung, 11.12.2026](https://drive.google.com/file/d/1Tgx_hDZZqUEcZQOCeUi2eM0lttsAOuyG/view) (dort Abschnitt 3 mit Verweis auf `universalprinzip-2026-10-28-original.md`, Band 2). Weiteres Material: Mathematik-Arbeitsregister vom 16.12.2026 (R06–R15, R19), Winzling-Bestandsabgleich 16.12. Die Originalfassungen wurden nicht verändert; dieser Nachtrag zur Ablage wurde 1:1 übernommen und hier lesbar geordnet.
+Quelle im Drive-Bestand: Universalformel, Ringketten und Formelzerlegung, 11.12.2026 (interner Originalbeleg; nicht öffentlich) (dort Abschnitt 3 mit Verweis auf `universalprinzip-2026-10-28-original.md`, Band 2). Weiteres Material: Mathematik-Arbeitsregister vom 16.12.2026 (R06–R15, R19), Winzling-Bestandsabgleich 16.12. Die Originalfassungen wurden nicht verändert; dieser Nachtrag zur Ablage wurde 1:1 übernommen und hier lesbar geordnet.
 
 ## Nachtrag 28.12.2026: abgegrenzte Lean-Formalisierung
 

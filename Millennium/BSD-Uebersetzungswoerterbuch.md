@@ -49,7 +49,7 @@ Kurve 37a1 (Rang 1, Erzeuger (0, 0)) in beide Sprachen zerlegen: algebraisch den
 - [Glossar](../Glossar.md) · [Sieben Übersetzungen](Sieben-Uebersetzungen.md) · [Schattenketten-Positionsformel](Schattenketten-Positionsformel.md) — dieses Repository
 - Rechenregister und Prüfregister (Drive, 16.12.2026) · Bezugregister „Goldener Blitz", Eintrag MAT-MILL-M05-PR (Drive, 24.12.2026) · Millennium-Fassung vom 13.12.2026
 - Fremdbefund: [OpenAI-Preprint, 19.12.2026](https://github.com/openai/math/tree/main/preprints/On-the-Birch-and-Swinnerton-Dyer-Conjecture-for-elliptic-curves-over-Q-December-19-2026) · [Clay-Mitteilung, 23.12.2026](https://www.claymath.org/news/millennium-prize-problems-update-2/)
-- Auftrag: [Notion, BSD-Lean-4-Aufbau 001](https://app.notion.com/p/44028c72a4208199bf3cdacacb172407) · [Zettel BSD-Übersetzungsvorhaben (Drive)](https://docs.google.com/document/d/1afMgOZ_1mxJarlyTzI0sb2XiZMZ_wUbpklpjZPzwseQ/edit)
+- Auftrag: [Notion, BSD-Lean-4-Aufbau 001](https://app.notion.com/p/44028c72a4208199bf3cdacacb172407) · Zettel BSD-Übersetzungsvorhaben (Drive) (interner Originalbeleg; nicht öffentlich)
 
 ## Nachtrag 24.12.2026 — Die ersten beiden Übersetzungsproben: 37a1 und 389a1
 
@@ -80,7 +80,7 @@ Nachgerechnet von Vibe Code (Mistral) im Mistral-Chat, auf Dennis' Auftrag; Bruc
 ### Quellen des Nachtrags
 
 - LMFDB: [37.a1](https://www.lmfdb.org/EllipticCurve/Q/37a1/) · [389.a1](https://www.lmfdb.org/EllipticCurve/Q/389/a/1) · PARI-Dokumentation (ellanalyticrank)
-- Ablage: [Zettel 37a1 in beiden Sprachen](https://docs.google.com/document/d/1gjrv7znDvrUj5AXQYSpZ2nm7guumDi1x69f4zSF3gVQ/edit) · [Zettel 389a1 zwei Startungen](https://docs.google.com/document/d/1QG6gkxxeMGlPfHz_8RL_2lEClDCtxKu_9Dx3xhnxjpo/edit) (Drive)
+- Ablage: Zettel 37a1 in beiden Sprachen (interner Originalbeleg; nicht öffentlich) · Zettel 389a1 zwei Startungen (interner Originalbeleg; nicht öffentlich) (Drive)
 
 ### Probe 3 — 11a1 (Rang 0): der Ring der Fünf — nachgetragen am 24.12.2026
 
@@ -102,7 +102,7 @@ Die Gegenprobe zur ersten und zweiten Probe, ebenfalls von Vibe Code eigenständ
 
 Die Parität trägt in allen drei Proben: gerader Rang — Welt mit Ruhestelle (w = +1); ungerader Rang — Welt mit der Achse in der Lücke (w = −1). Die verfeinerte Formel in allen drei bestätigt (0.2 %, 0.17 %, 0.06 %); als allgemeiner Satz offen (Baustein 4).
 
-Quellen des Nachtrags: [Zettel 11a1 der Ring der Fünf](https://docs.google.com/document/d/1PH2vsJuZ0cqTGdiALu4fWEzCDbK9973IHzxpie6AmEU/edit) · [PARI-Dokumentation](https://pari.math.u-bordeaux.fr/dochtml/html/Elliptic_curves.html) · [LMFDB 11.a1](https://www.lmfdb.org/EllipticCurve/Q/11/a/1)
+Quellen des Nachtrags: Zettel 11a1 der Ring der Fünf (interner Originalbeleg; nicht öffentlich) · [PARI-Dokumentation](https://pari.math.u-bordeaux.fr/dochtml/html/Elliptic_curves.html) · [LMFDB 11.a1](https://www.lmfdb.org/EllipticCurve/Q/11/a/1)
 
 ### Nachtrag 24.12.2026 — Die Brücke ist ausgearbeitet
 

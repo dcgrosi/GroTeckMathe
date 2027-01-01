@@ -45,6 +45,6 @@ Baustein 3 bleibt auf der Liste, jetzt als eine klare Aufgabe: **der Schritt ab 
 
 ## Quellen
 
-- Proben und Rechenwege: [Zettel 11a1](https://docs.google.com/document/d/1PH2vsJuZ0cqTGdiALu4fWEzCDbK9973IHzxpie6AmEU/edit) · [Zettel 37a1](https://docs.google.com/document/d/1gjrv7znDvrUj5AXQYSpZ2nm7guumDi1x69f4zSF3gVQ/edit) · [Zettel 389a1](https://docs.google.com/document/d/1QG6gkxxeMGlPfHz_8RL_2lEClDCtxKu_9Dx3xhnxjpo/edit) · [Zettel 571b1 die vier Geister](https://docs.google.com/document/d/1U5qUNvlSxnBGXWa04Vx9K0nph-CBL8omeii2XzBKP6E/edit)
+- Proben und Rechenwege: Zettel 11a1 (interner Originalbeleg; nicht öffentlich) · Zettel 37a1 (interner Originalbeleg; nicht öffentlich) · Zettel 389a1 (interner Originalbeleg; nicht öffentlich) · Zettel 571b1 die vier Geister (interner Originalbeleg; nicht öffentlich)
 - Fremdstand: [LMFDB 11.a1](https://www.lmfdb.org/EllipticCurve/Q/11/a/1) · [LMFDB 37.a1](https://www.lmfdb.org/EllipticCurve/Q/37a1/) · [LMFDB 389.a1](https://www.lmfdb.org/EllipticCurve/Q/389/a/1) · [LMFDB 571.b1](https://www.lmfdb.org/EllipticCurve/Q/571/b/1) · [PARI-Dokumentation](https://pari.math.u-bordeaux.fr/dochtml/html/Elliptic_curves.html)
 - Fachnamen als Erläuterung: Paritätssatz (Nekovář; Dokchitser–Dokchitser), Kolyvagins Euler-Systeme, Gross–Zagier (Heegner-Punkte).

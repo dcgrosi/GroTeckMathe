@@ -10,7 +10,7 @@ Dennis verweist im Zusammenhang mit neuronalen Netzen, Gehirnen, Sensoren und Tu
 
 ## Die Runde-5-Lesung [P]
 
-Wurzeleingang DENNIS → MAT-MILL → Z02-01 Runde 5, Vermerk 15 (28.11.2026), erneut gelesen: [Quelle](https://drive.google.com/file/d/1ZC3XaYICtecEZWVIcJnS1UPuuabuKAOp/view). Die sieben Schwerpunkte aus der historischen KI-Übersetzung:
+Wurzeleingang DENNIS → MAT-MILL → Z02-01 Runde 5, Vermerk 15 (28.11.2026), erneut gelesen: Quelle (Originalverweis derzeit nicht abrufbar; Zugriff oder Ort offen). Die sieben Schwerpunkte aus der historischen KI-Übersetzung:
 
 | Aufgabe | Übersetzung |
 |---|---|
@@ -28,7 +28,7 @@ Runde 5 Teil II: Originalsprache → Übersetzung → Bedeutungsvergleich → R�
 
 ## Box 1: FORM und INHALT [P]
 
-Box 1 vom 20.09. (B02-01, BG-P-028/029): **FORM = gemeinsame Grundsprache in jeder Box, INHALT = wechselnde Fachsprache; der Dolmetscher ist ein normales Modul an Fachsprachengrenzen.** Der Cortex-Säulen-Vergleich ist eine Analogie. Quellen: [Box 1](https://drive.google.com/file/d/1DVj4I7hRX5Tf1k3xtHu1MZbeJ5g1s5_E/view), [Fachsprachenverzeichnis mit bidirektionaler Suche und P/NP-Rückübersetzungsgrenze](https://drive.google.com/file/d/1QglAjmVdPEXXBCqFQrobcbOy0Ggx-94X/view), [Rätselregister](https://drive.google.com/file/d/1HDVzxMTu4LqHoVx9jOhjlhSx_ZS0sGxt/view).
+Box 1 vom 20.09. (B02-01, BG-P-028/029): **FORM = gemeinsame Grundsprache in jeder Box, INHALT = wechselnde Fachsprache; der Dolmetscher ist ein normales Modul an Fachsprachengrenzen.** Der Cortex-Säulen-Vergleich ist eine Analogie. Quellen: Box 1 (Originalverweis derzeit nicht abrufbar; Zugriff oder Ort offen), Fachsprachenverzeichnis mit bidirektionaler Suche und P/NP-Rückübersetzungsgrenze (Originalverweis derzeit nicht abrufbar; Zugriff oder Ort offen), Rätselregister (Originalverweis derzeit nicht abrufbar; Zugriff oder Ort offen).
 
 ## Anwendung auf Geräte und Gehirn-Netz [M]
 
@@ -43,3 +43,6 @@ Zwei synthetische Fachschichten mit verschiedenartigen Zustandsmeldungen, diesel
 ## Herkunft
 
 Quelle: `GroWissen-Grundsprache-Millennium-Modulverbindung-2026-12-09.txt` im Drive-Bestand (Ordner 15_Forschung/01_Mathematik/04_Millennium). Originalfassung unverändert (R5); diese Seite ist die lesbar geordnete Fassung. Siehe auch `Sieben-Uebersetzungen.md` (die Rückübersetzungs-Methode) und `Universalformel.md`.
+
+
+Öffentliche Anschlussdokumente (keine Ersatzoriginale): [Sieben Millenniums-Arbeitsübersetzungen](Sieben-Uebersetzungen.md) · [Rätselregister](GroRaetselregister.md).

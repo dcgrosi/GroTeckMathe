@@ -47,11 +47,11 @@ Kein Beweis der ABC-Vermutung wird beansprucht. Das Triplett (2, 3, 5) erklärt 
 
 Referat vom 9.12.2026 im Drive-Bestand:
 
-- [Band 4, Gebiet 1, „Beziehungsnetzwerk-Gesamtstand"](https://docs.google.com/document/d/14QbxPfZJDcGqf2DnEX-s3RT4nm7a53XC/edit)
-- [Band 2, Zuwachs, Verweis auf „Universalprinzip"](https://drive.google.com/file/d/1fR_v0VUCDdQakzyW4hiRfH1-S8QUKoMz/view)
-- [Universalprinzip, Arbeitsstand mit offenen Prüfungen](https://docs.google.com/document/d/18d4FQzp3Pxi5Zq8issL2zXGB6v19-ci5/edit)
-- [Aktuelle Beziehungsnetzwerk-Kugel vom 9. Dezember](https://drive.google.com/file/d/1WePX82d2bcSDBei5AXEgG1QKeGGW2Urf/view?usp=drivesdk)
-- [Mathematik-Modul, Nachtrag vom 3. Dezember](https://drive.google.com/file/d/1jnfmwzm0a9nCf-BdECpBF3NsBe1KDmIA/view)
+- Band 4, Gebiet 1, „Beziehungsnetzwerk-Gesamtstand" (Originalverweis derzeit nicht abrufbar; Zugriff oder Ort offen)
+- Band 2, Zuwachs, Verweis auf „Universalprinzip" (Originalverweis derzeit nicht abrufbar; Zugriff oder Ort offen)
+- Universalprinzip, Arbeitsstand mit offenen Prüfungen (Originalverweis derzeit nicht abrufbar; Zugriff oder Ort offen)
+- Aktuelle Beziehungsnetzwerk-Kugel vom 9. Dezember (Originalverweis derzeit nicht abrufbar; Zugriff oder Ort offen)
+- Mathematik-Modul, Nachtrag vom 3. Dezember (Originalverweis derzeit nicht abrufbar; Zugriff oder Ort offen)
 
 Originalfassungen wurden nicht verändert (R5).
 
