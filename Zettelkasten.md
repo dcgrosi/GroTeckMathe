@@ -146,3 +146,14 @@ Zusammengetragen aus dem Bestand: Zettelregister (12.12.2026, siehe Luna-Nachtra
 **Offen:** Keine Skizze kompiliert oder in öffentlichen Code übernommen. GitLab-Pipeline nicht unabhängig über den Connector abgerufen. Keine neuen Module angelegt; Originale erhalten.
 
 **Rückweg:** [Fortsetzungszettel 07](https://github.com/dcgrosi/Module/blob/main/Modulwerkstatt/Fortsetzungszettel-07-Quellpruefung-Patchskizzen-2027-01-01.md) · [Patchvorlage](https://github.com/dcgrosi/Module/blob/main/Modulwerkstatt/Patchvorlagen/Universalformel-Additive-Lemmata-2027-01-01.md).
+
+
+## Nachtrag 01.01.2027 · Fortsetzungszettel 08 – statische Patchprüfung
+
+**Befund:** Die zwei Collatz-Skizzen verwenden die vorhandene GroCollatz-Funktion schritt; der Differenz-von-Quadraten-Satz passt in GroRaetselAbnahme neben die Paar-Rückgewinnung. Die vorgeschlagenen Namen sind in der öffentlichen Code-Suche nicht vorhanden.
+
+**KI-Einordnung:** Die Skizzen sind statisch plausibel und vermeiden neue Moduldateien.
+
+**Offen:** Keine Skizze kompiliert oder übernommen. Vor einem Patch Toolchain, Namespace und Importkontext erneut prüfen. Keine öffentlichen Lean-Dateien geändert.
+
+**Rückweg:** [Fortsetzungszettel 08](https://github.com/dcgrosi/Module/blob/main/Modulwerkstatt/Fortsetzungszettel-08-Statische-Patchpruefung-2027-01-01.md) · [Patchvorlage](https://github.com/dcgrosi/Module/blob/main/Modulwerkstatt/Patchvorlagen/Universalformel-Additive-Lemmata-2027-01-01.md).
