@@ -168,3 +168,14 @@ Zusammengetragen aus dem Bestand: Zettelregister (12.12.2026, siehe Luna-Nachtra
 **Offen:** Keine öffentliche Codeänderung, keine Branch, keine PR. Eine tatsächliche Umsetzung benötigt ausdrückliche Freigabe und vollständigen CI-Lauf.
 
 **Rückweg:** [Fortsetzungszettel 09](https://github.com/dcgrosi/Module/blob/main/Modulwerkstatt/Fortsetzungszettel-09-Toolchain-Namespace-Freigabe-2027-01-01.md) · [Patchvorlage](https://github.com/dcgrosi/Module/blob/main/Modulwerkstatt/Patchvorlagen/Universalformel-Additive-Lemmata-2027-01-01.md).
+
+
+## Nachtrag 01.01.2027 · Fortsetzungszettel 10 – neue Modulregel angewandt
+
+**Befund:** Der bestehende Paar-Rückweg deckt Summe-/Differenz-Rückgewinnung und 4AB=S²−D² bereits ab. Der Rätselverbund und die Universalformel-/Spiegel-/Paritätsnotizen sind vorhandene Grundlagen. GroCollatzKlein ist nur eine endliche Probe 1–10.
+
+**KI-Einordnung:** Differenz-von-Quadraten nicht nochmals anlegen. Zwei allgemeine Collatz-Restklassenlemmata bleiben mögliche Ergänzungen an GroCollatz. Keine neuen Module erforderlich.
+
+**Offen:** Aktuelle Live-Verbindung der vorhandenen Kette nicht Ende-zu-Ende geprüft; Collatz-Lemmata nicht öffentlich kompiliert. Originale erhalten.
+
+**Rückweg:** [Fortsetzungszettel 10](https://github.com/dcgrosi/Module/blob/main/Modulwerkstatt/Fortsetzungszettel-10-Neue-Modulregel-2027-01-01.md) · [Nachprüfung](https://github.com/dcgrosi/Module/blob/main/Modulwerkstatt/Universalformel-Nachpruefung-neue-Modulregel-2027-01-01.md).
