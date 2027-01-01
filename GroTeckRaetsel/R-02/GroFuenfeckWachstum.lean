@@ -51,7 +51,8 @@ theorem closure (p : A) (hp : p*p = p+1) (v : A × A) :
   unfold D
   rw [half p hp, half p hp]
   cases v
-  simp
+  simp only [Prod.mk.injEq]
+  constructor <;> grind
 end
 #print axioms bounds
 #print axioms growth
