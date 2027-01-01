@@ -224,3 +224,12 @@ Formal bestätigt: beide Inversen für ganzzahligen Paarschritt und Rahmen, Roll
 
 ## GT-RINGWECHSEL-RUECKWEG-0101
 [Neue drei geprüfte Aussagen und Gegenproben](https://github.com/dcgrosi/GroTeckMathe/blob/b1993ae869897efd5e2c09c4fb969cb868ce6737/GroTeckRaetsel/Ringgegenprobe-GitLab.md#gt-ringwechsel-rueckweg-0101) – GitLab #3271472116 success, sieben Axiomabfragen ohne sorryAx (vier bereits zuvor, drei neu: mismatch, restore, inverseBoth). 28.602 Mismatch-, 915.264 Restore- und 1.195.740 Inversenproben bestanden nach Korrektur des eigenen JS-Testaufrufs; Fehlerspur erhalten. Geltung nur im definierten Umschaltmodell, keine unabhängige Begutachtung.
+
+
+## GT-RINGWECHSEL-0101 – reproduzierbare Nachrechnung
+
+01.01.2027 · Dennis Christian Großer / Navi (KI-Unterstützung) · [ORCID 0009-0001-0727-9505](https://orcid.org/0009-0001-0727-9505).
+
+[Präzisierter Ringbericht am fixierten Quellstand](https://github.com/dcgrosi/GroTeckMathe/blob/cec50b75b73f6a7163c7b73710802e4fc14d7bb6/GroTeckRaetsel/Ringgegenprobe-GitLab.md) · [Eigenständiges JavaScript-Prüfskript](https://github.com/dcgrosi/GroTeckMathe/blob/cec50b75b73f6a7163c7b73710802e4fc14d7bb6/GroTeckRaetsel/GT-RINGWECHSEL-0101-Nachrechnung.js). Lokal mit Node.js ohne Zusatzbibliotheken und Netz ausführbar. Erwartet: 531.440 Ringzustände, 28.602 Mismatch-, 915.264 Restore- und 1.195.740 Inversenprüfungen, jeweils ohne Abweichung im abgegrenzten Test. Der Bericht hält die Skalen-Negativkontrollen und den korrigierten Testaufruf fest; die erste Wiederholung eines bereits besuchten Zustands ist nicht mit der Rückkehr zum Start zu verwechseln.
+
+Die früheren fixierten Lean-Belege und Fehlversuche bleiben unverändert. Dieses Skript stellt die endliche numerische Nachrechnung bereit, keinen zusätzlichen allgemeinen formalen Satz, keine neue CI oder externe Begutachtung. [Öffentliche Projektübersicht und betrieblicher Rückweg](https://github.com/dcgrosi/dcgrosi/blob/main/Projekte.md).
