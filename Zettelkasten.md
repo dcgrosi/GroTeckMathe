@@ -58,3 +58,13 @@ Das Prinzip garantiert Ordnung, Herkunft und Prüfbarkeit — **keine fachliche 
 ## Herkunft
 
 Zusammengetragen aus dem Bestand: Zettelregister (12.12.2026, siehe Luna-Nachtrag „Warum die sieben Rätsel"), Werkausgabe-Zählung (14.12.2026, „Drei Bücher, ein Register"), Ablage- und Arbeitsregeln (Mathematik-Arbeitsregister 16.12.2026, Abschnitt 4), Nachtrag „Gegenseitige Registereingänge" (18.12.2026). Aufnahme und Ordnung dieser Seite: 23.12.2026. Originale blieben unverändert (R5).
+
+## Nachtrag 01.01.2027 · Universalformel und vorhandene Module
+
+**Befund:** Vor der Entwicklung neuer Universalformel-Module wurde die Modulwerkstatt und der bestehende Lean-Bestand gegengeprüft. Passende vorhandene Bausteine wurden gefunden: `GroModulkette`, `GroRaetselAbnahme`, `GroDreierPhasenrueckweg`, `GroSpiegelungsTeilbeweise`, `GroMengenerhaltung`, `GroAdditionsMinimum`, `GroModulbauplan`, `GroSinn`, `GroR01Gegenmodell` und `GroKettenSchatten`. Im privaten Werkstattregister stehen außerdem U-B-U, BeziehungsSuchkern, Modulwahl, Prüfmodul, Postmodul, Lernkreislauf und Kugel-Modulverbund.
+
+**KI-Einordnung:** Die Runden A–C haben bestehende Module geordnet und auf die Forschungsfragen bezogen; sie haben keinen Bedarf für drei neue Module gezeigt. Der nächste Schritt ist die konkrete Schnittstellenprüfung und Wiederverwendung.
+
+**Offen:** Dateifund und Registereintrag beweisen noch keine aktive Schnittstelle oder Produktivfreigabe. Die Verbindung zwischen privater Werkstatt und öffentlichen Lean-Modulen muss einzeln geprüft werden. Keine neuen Module angelegt; Originale bleiben erhalten.
+
+**Rückweg:** [Privater Modulwerkstatt-Bestandsabgleich](https://github.com/dcgrosi/Module/blob/main/Modulwerkstatt/Universalformel-Bestandsabgleich-2027-01-01.md) · [Universalformel-Projektseite](Projekte/01-Universalformel/README.md).
