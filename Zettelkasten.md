@@ -113,3 +113,14 @@ Zusammengetragen aus dem Bestand: Zettelregister (12.12.2026, siehe Luna-Nachtra
 **Offen:** n=2 bei der zyklischen Rekonstruktion prüfen; danach mögliche Ergänzungen in bestehenden Modulen einzeln bewerten. Keine neuen Module angelegt; Originale erhalten.
 
 **Rückweg:** [Fortsetzungszettel 04 – Fachnotizen und private Lean-Entwürfe](https://github.com/dcgrosi/Module/blob/main/Modulwerkstatt/Fortsetzungszettel-04-Fachnotizen-Ueberschneidungen-2027-01-01.md).
+
+
+## Nachtrag 01.01.2027 · Fortsetzungszettel 05 – Zielmodule und Ring-Grenzfall
+
+**Befund:** Verbleibende private Zusatzlemmata haben bestehende Zielorte: Collatz-Restklassen → GroCollatz; Differenz-von-Quadraten → GroRaetselAbnahme/GroPaarmodell; optionale Teilbarkeitsregel → GroWeitereRaetsel. Primzahlzwillings-Mitte, Summe/Differenz-Rückgewinnung und Spiegelung sind bereits öffentlich formalisiert. Die fünf Fachnotizen sind keine neuen Moduldateien.
+
+**Ring n=2:** Algebraisch gilt s₁=s₂; bei Gleichheit bleibt der Startwert frei. Der öffentliche JS-Test prüft n=3,4,5 und 24, nicht n=2. Die private n≥2- und öffentliche n≥3-Fassung bleiben bis zur expliziten Modellentscheidung getrennt.
+
+**Offen:** Keine Codeänderung vorgenommen. Erst Patch-Vorlage mit Zielmodul und Testplan vorbereiten; bestehende Module erweitern statt neue anlegen.
+
+**Rückweg:** [Fortsetzungszettel 05 – Zielmodule und Ring-Grenzfall](https://github.com/dcgrosi/Module/blob/main/Modulwerkstatt/Fortsetzungszettel-05-Zielmodule-Ring-Grenzfall-2027-01-01.md).
