@@ -226,3 +226,16 @@ Vollständiger mechanischer Palomar-Preflight auf Commit c880e9b1c7a9c06b8e87dc8
 1. GitHub Lean-Lauf 53063636539 erfolgreich, durch Dennis persönlich bestätigt.
 2. GitLab Lean 4.37.1, Pipeline 3269993060, Job 19451052089 erfolgreich: alle fünf Sätze; Axiomenprotokoll gelesen, old_count native_decide, übrige vier zusätzlich propext und Classical.choice; kein sorryAx im ausgegebenen Protokoll.
 3. Rückweg: https://gitlab.com/dcgrosi/groteck-pruefstand/-/jobs/19451052089 . Zwei Compilerläufe derselben Beweisdatei, kein unabhängiger mathematischer Zweitbeweis. Werkstattindex und DOI offen.
+
+## Offener Kartenkandidat – nicht in den 27 bestehenden Karten enthalten
+
+### W-01 · Schatten und Wahrscheinlichkeit (Entwurf, 01.01.2027)
+
+Die offene „Schatten-Lieferregel“ aus dem [Fachgebiete-Nachtrag](../../Millennium/Fachgebiete-Nachtrag.md) wird als eigener prüfbarer Kandidat ausgearbeitet: Eine Schattenabbildung sammelt die Gewichte aller zulässigen Ketten mit demselben Schatten. Nur bei ausdrücklich begründeter Gleichverteilung wird daraus das einfache Verhältnis „Anzahl passender Ketten / Anzahl aller Ketten“. Die Gegenprobe mit identischer Schattenabbildung, aber unterschiedlichen Gewichten zeigt, dass Häufigkeiten allein keine Wahrscheinlichkeit festlegen.
+
+[W-01 – vollständiger Entwurf, Prüfplan und Modulverbindungen](../../GroTeckRaetsel/W-01/README.md). Verbindungen: F22/F23/F24, R-04, U01, U03 und R-05. Status: Entwurf; Auswahlregel und konkrete Schattenabbildung der ursprünglichen Ketten sind offen. Keine neue mathematische Entdeckung oder allgemeine Schatten-Lieferregel behauptet. **W-01 zählt noch nicht zu den 27 bestehenden Karten.**
+
+
+**Gegencheck 01.01.2027:** W-01 ist ausdrücklich nur ein offener Kandidat. U01 (Hinreichendheit), U03 (Urbilder) und R-04 (Rückführbarkeit) decken bereits die allgemeinen Informations- und Faserfragen ab. Die deterministische Ringumlaufverteilung in `Sunny-Allgemeine-Ringverteilung.md` ist keine Wahrscheinlichkeitsverteilung, solange keine Auswahlregel auf den Startzuständen festgelegt ist. Eigenständige Aufnahme erst nach Benennung der konkreten Schattenabbildung und Gewichtung.
+
+**Begrenzte 72er-Gegenprobe:** Bei gleichverteilten Phasen 51/72 ohne Zusatzbit, P maximal 69/72, Q maximal 72/72; 1.024 Masken unabhängig geprüft. PR #95 ist übernommen, allgemeine W-01-Gewichtung bleibt offen. [Arbeitskarte](../../GroTeckRaetsel/W-01/README.md).
