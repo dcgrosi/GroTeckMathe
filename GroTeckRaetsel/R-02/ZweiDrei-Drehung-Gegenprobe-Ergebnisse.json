@@ -1,0 +1,187 @@
+{
+  "id": "GT-R02-PHASENBRUECKE-0101",
+  "model": "R und Q wie im Original; Zusatzbedingungen getrennt zuschaltbar",
+  "counts": {
+    "closure": 6240,
+    "noEarlyReturn": 33072,
+    "radius": 39312,
+    "inverse": 39312,
+    "chainSign": 16000,
+    "phase": 11232,
+    "ratio": 5616,
+    "traceIdentity": 5616,
+    "decision": 8,
+    "negativeControl": 7
+  },
+  "total": 156415,
+  "failed": 0,
+  "table": [
+    {
+      "k": 1,
+      "order": 10,
+      "samePhase": false,
+      "goldenRatio": false,
+      "ratioSquared": [
+        "2",
+        "1"
+      ]
+    },
+    {
+      "k": 2,
+      "order": 5,
+      "samePhase": true,
+      "goldenRatio": true,
+      "ratioSquared": [
+        "1",
+        "1"
+      ]
+    },
+    {
+      "k": 3,
+      "order": 10,
+      "samePhase": false,
+      "goldenRatio": false,
+      "ratioSquared": [
+        "3",
+        "-1"
+      ]
+    },
+    {
+      "k": 4,
+      "order": 5,
+      "samePhase": true,
+      "goldenRatio": false,
+      "ratioSquared": [
+        "2",
+        "-1"
+      ]
+    },
+    {
+      "k": 5,
+      "order": 2,
+      "samePhase": false,
+      "goldenRatio": false,
+      "ratioSquared": [
+        "0",
+        "0"
+      ]
+    },
+    {
+      "k": 6,
+      "order": 5,
+      "samePhase": true,
+      "goldenRatio": false,
+      "ratioSquared": [
+        "2",
+        "-1"
+      ]
+    },
+    {
+      "k": 7,
+      "order": 10,
+      "samePhase": false,
+      "goldenRatio": false,
+      "ratioSquared": [
+        "3",
+        "-1"
+      ]
+    },
+    {
+      "k": 8,
+      "order": 5,
+      "samePhase": true,
+      "goldenRatio": true,
+      "ratioSquared": [
+        "1",
+        "1"
+      ]
+    },
+    {
+      "k": 9,
+      "order": 10,
+      "samePhase": false,
+      "goldenRatio": false,
+      "ratioSquared": [
+        "2",
+        "1"
+      ]
+    },
+    {
+      "k": 10,
+      "order": 1,
+      "samePhase": true,
+      "goldenRatio": false,
+      "ratioSquared": null
+    }
+  ],
+  "decisions": {
+    "unrestricted": {
+      "status": "EINDEUTIG",
+      "choices": [
+        {
+          "k": 1,
+          "order": 10,
+          "cost": 1
+        }
+      ]
+    },
+    "phase": {
+      "status": "EINDEUTIG",
+      "choices": [
+        {
+          "k": 2,
+          "order": 5,
+          "cost": 2
+        }
+      ]
+    },
+    "gold": {
+      "status": "EINDEUTIG",
+      "choices": [
+        {
+          "k": 2,
+          "order": 5,
+          "cost": 2
+        }
+      ]
+    },
+    "both": {
+      "status": "EINDEUTIG",
+      "choices": [
+        {
+          "k": 2,
+          "order": 5,
+          "cost": 2
+        }
+      ]
+    },
+    "symmetric": {
+      "status": "GLEICHSTAND",
+      "choices": [
+        {
+          "k": 2,
+          "order": 5,
+          "cost": 2
+        },
+        {
+          "k": 8,
+          "order": 5,
+          "cost": 2
+        }
+      ]
+    },
+    "noCandidate": {
+      "status": "LUECKE",
+      "choices": []
+    },
+    "unknown": {
+      "status": "LUECKE",
+      "choices": []
+    },
+    "invalidCost": {
+      "status": "LUECKE",
+      "choices": []
+    }
+  },
+  "scope": "Gittergegenprobe plus algebraische Herleitung; kein neuer Lean-Lauf, kein modellfreier Beweis"
+}
