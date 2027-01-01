@@ -598,4 +598,166 @@ theorem compact (k h : Nat) (le : k ≤ h) (p : P) (n : Nat) :
   exact trim _ _ _
 #print axioms compact
 
+-- Adjacent moduli M(k+1) and M k. t = L*(3*j+q)+i.
+def time3 (k j q i : Nat) := L k*(3*j+q)+i
+noncomputable def atLevel (k n : Nat) := it (F k) n V
+theorem splitTime (k t : Nat) :
+    ∃ j q i, q < 3 ∧ i < L k ∧ time3 k j q i = t := by
+  let a := t / L k
+  refine ⟨a/3,a%3,t%L k,by omega,Nat.mod_lt _ (posL k),?_⟩
+  unfold time3
+  rw [Nat.div_add_mod]
+  exact Nat.div_add_mod _ _
+theorem project3 (k j q i : Nat) (hq : q < 3) (hi : i < L k) :
+    E k (atLevel (k+1) (time3 k j q i)) (atLevel k (L k*j+i)) := by
+  have b : L k*q+i < L (k+1) := by
+    rw [ls]
+    have := Nat.mul_le_mul_left (L k) (show q ≤ 2 by omega)
+    omega
+  have t : time3 k j q i = L (k+1)*j+(L k*q+i) := by
+    unfold time3
+    rw [ls]
+    grind +ring
+  have a : ∀ u, E k (it T (L k*u+i) V) (it T i V) := by
+    intro u
+    induction u with
+    | zero => simp only [Nat.mul_zero,Nat.zero_add]; exact reflE _ _
+    | succ u ih =>
+      rw [Nat.mul_succ, Nat.add_right_comm,plus]
+      exact trE (wrap _ _) ih
+  have h := coords (k+1) j (L k*q+i)
+  have l := coords k j i
+  rw [prefixT _ _ b] at h
+  rw [prefixT _ _ hi] at l
+  rw [t]
+  exact trE (trE ⟨lower h.1,lower h.2⟩ (sE (4^j) (a q))) (symE l)
+theorem boundIndex (k j i : Nat) (hj : j < R k) (hi : i < L k) :
+    L k*j+i < L k * R k := by
+  have := Nat.mul_le_mul_left (L k) (show j+1 ≤ R k from hj)
+  rw [Nat.mul_succ] at this
+  omega
+theorem reduceIndex (k j i : Nat) :
+    E k (atLevel k (L k*(j%R k)+i)) (atLevel k (L k*j+i)) :=
+  trE (trE (coords k _ i) (trim k j _)) (symE (coords k j i))
+theorem sameLabel (k j u i v : Nat) (hi : i < L k) (hv : v < L k)
+    (e : E k (atLevel k (L k*j+i)) (atLevel k (L k*u+v))) :
+    j%R k = u%R k ∧ i=v := by
+  have h := trE (trE (reduceIndex k j i) e) (symE (reduceIndex k u v))
+  have p : 0 < R k := by have := posR k; omega
+  have s := boundIndex k _ i (Nat.mod_lt j p) hi
+  have t := boundIndex k _ v (Nat.mod_lt u p) hv
+  have x : L k*(j%R k)+i = L k*(u%R k)+v := by
+    rcases Nat.lt_trichotomy (L k*(j%R k)+i) (L k*(u%R k)+v) with a|a|a
+    · exact False.elim (distinct k _ _ a t h)
+    · exact a
+    · exact False.elim (distinct k _ _ a s (symE h))
+  have y : j%R k = u%R k := by
+    rcases Nat.lt_trichotomy (j%R k) (u%R k) with a|a|a
+    · have z := Nat.mul_le_mul_left (L k) a
+      rw [Nat.mul_succ] at z
+      omega
+    · exact a
+    · have z := Nat.mul_le_mul_left (L k) a
+      rw [Nat.mul_succ] at z
+      omega
+  rw [y] at x
+  exact ⟨y,by omega⟩
+theorem threeEnough (k j u q i v : Nat) (hq : q < 3) (hi : i < L k) (hv : v < L k)
+    (e : E k (atLevel (k+1) (time3 k j q i)) (atLevel (k+1) (time3 k u q v))) :
+    E k (atLevel k (time3 k j q i)) (atLevel k (time3 k u q v)) := by
+  have l := trE (trE (symE (project3 k j q i hq hi)) e) (project3 k u q v hq hv)
+  obtain ⟨a,rfl⟩ := sameLabel k j u i v hi hv l
+  have h : (3*j+q)%R k = (3*u+q)%R k := by
+    rw [Nat.add_mod,Nat.mul_mod,a,← Nat.mul_mod,← Nat.add_mod]
+  have z := reduceIndex k (3*j+q) i
+  rw [h] at z
+  exact trE (symE z) (reduceIndex k (3*u+q) i)
+#print axioms threeEnough
+
+-- Every tag scheme valid for all times needs three distinct outputs.
+theorem threeNeeded (k : Nat) (hk : k ≠ 0) {α : Type} (tag : Nat → α)
+    (ok : ∀ s t, E k (atLevel (k+1) s) (atLevel (k+1) t) →
+      tag s = tag t → E k (atLevel k s) (atLevel k t)) :
+    tag 0 ≠ tag (L k) ∧ tag 0 ≠ tag (2*L k) ∧ tag (L k) ≠ tag (2*L k) := by
+  have r : 2 < R k := by
+    cases k with
+    | zero => contradiction
+    | succ k =>
+      have := posR k
+      rw [rs]
+      omega
+  have b := boundIndex k 2 0 r (posL k)
+  rw [Nat.mul_comm (L k) 2,Nat.add_zero] at b
+  have p := posL k
+  have h (q : Nat) (hq : q < 3) := project3 k 0 q 0 hq p
+  have a := h 0 (by decide)
+  have c := h 1 (by decide)
+  have d := h 2 (by decide)
+  simp only [time3,Nat.mul_zero,Nat.zero_add,Nat.add_zero,Nat.mul_one,
+    Nat.mul_comm (L k) 2] at a c d
+  exact ⟨fun e => distinct k 0 (L k) p (by omega) (ok _ _ (trE a (symE c)) e),
+    fun e => distinct k 0 (2*L k) (by omega) b (ok _ _ (trE a (symE d)) e),
+    fun e => distinct k (L k) (2*L k) (by omega) b (ok _ _ (trE c (symE d)) e)⟩
+#print axioms threeNeeded
+
+def normV (p : P) := p.1^2+p.1*p.2-p.2^2
+def normal (x : Int) := if x%3 = 1 then x else -x
+def direct (p : P) (q : Nat) := S (normal (normV p)*4^q) p
+theorem normT (i : Nat) : normV (it T i V) = 1 ∨ normV (it T i V) = -1 := by
+  induction i with
+  | zero => left; rfl
+  | succ i ih =>
+    have e (x : P) : normV (T x) = -normV x := by simp only [normV,T]; grind +ring
+    rw [iss,e]
+    omega
+theorem normE (k : Nat) (p z : P) (h : E k p z) : C k (normV p) (normV z) := by
+  obtain ⟨⟨a,u⟩,⟨b,v⟩⟩ := h
+  refine ⟨a*(p.1+z.1)+a*p.2+z.1*b-b*(p.2+z.2),?_⟩
+  unfold normV
+  rw [u,v]
+  grind +ring
+theorem normalE (k : Nat) (x y : Int) (h : C k x y) : C k (normal x) (normal y) := by
+  obtain ⟨a,u⟩ := h
+  have e : x%3 = y%3 := by rw [mt,Int.mul_assoc] at u; omega
+  unfold normal
+  rw [e]
+  split
+  · exact ⟨a,u⟩
+  · exact ⟨-a,by grind +ring⟩
+theorem formula (k j q i : Nat) (hq : q < 3) (hi : i < L k) (p : P)
+    (h : E k p (atLevel (k+1) (time3 k j q i))) :
+    E k (direct p q) (atLevel k (time3 k j q i)) := by
+  have u := coords k j i
+  have v := coords k (3*j+q) i
+  rw [prefixT _ _ hi] at u v
+  have g := trE (trE h (project3 k j q i hq hi)) u
+  have e := normalE _ _ _ (normE _ _ _ g)
+  have ff (j : Nat) : ((4:Int)^j)%3 = 1 := by
+    induction j with
+    | zero => rfl
+    | succ j ih =>
+      rw [Int.pow_succ,Int.mul_emod,ih]
+      rfl
+  have f := ff j
+  have a : normal (normV (S (4^j) (it T i V))) = ((4:Int)^j)^2 := by
+    have d (z : P) : normV (S (4^j) z) = ((4:Int)^j)^2*normV z := by
+      simp only [normV,S]; grind +ring
+    have m : (((4:Int)^j)^2)%3 = 1 := by rw [show ((4:Int)^j)^2 = ((4:Int)^j)*((4:Int)^j) by grind +ring,Int.mul_emod,f]; rfl
+    rw [d]
+    rcases normT i with b|b
+    · rw [b,Int.mul_one]; exact ite_eq_left m
+    · rw [b,Int.mul_neg,Int.mul_one]
+      unfold normal
+      rw [ite_eq_right (by omega : (-((4:Int)^j)^2)%3 ≠ 1),Int.neg_neg]
+  rw [a] at e
+  apply trE (sE (normal (normV p)*4^q) g)
+  apply trE _ (symE v)
+  obtain ⟨z,hz⟩ := e
+  have t : (4:Int)^(3*j+q) = ((4:Int)^j)^3 * 4^q := by
+    rw [Int.pow_add,Nat.mul_comm 3 j,Int.pow_mul]
+  rw [t]
+  refine ⟨⟨z*4^q*4^j*(it T i V).1,?_⟩,⟨z*4^q*4^j*(it T i V).2,?_⟩⟩ <;>
+    simp only [S] <;> rw [hz] <;> grind +ring
+#print axioms formula
+
 end GroAll
