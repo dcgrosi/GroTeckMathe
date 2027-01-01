@@ -163,3 +163,6 @@ Weitere direkte Bezüge: R-03 und Schattenketten-Positionsformel → Neunerachse
 ## R-02 · Nachtrag 01.01.2027
 
 [Begrenzte Wachstums-/Umlaufprobe und Quellen](R-02/README.md) · [Übernahme bei bestandener Gegenprüfung, PR #97](https://github.com/dcgrosi/GroTeckMathe/pull/97). Die ursprüngliche Fünfeck-Kernfrage bleibt offen; keine allgemeine Lösung oder unabhängige Begutachtung.
+
+## GT-R02-PHASENBRUECKE-0101 · öffentlicher Prüfzweig
+[R-02 – Zweischritt, Gegenbeispiel und Auswahlbedingungen](R-02/ZweiDrei-Drehung-Gegenprobe.md): dokumentierte starke Behauptung ohne Zusatzbedingung widerlegt, bedingte Auswahlbrücken und 156.415 reproduzierte Einzelprüfungen einschließlich sieben abgefangener falscher Sollwerte. Keine allgemeine Rätsellösung, kein neuer Lean-Lauf. Originale unverändert.
