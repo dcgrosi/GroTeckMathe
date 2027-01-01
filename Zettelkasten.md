@@ -42,14 +42,14 @@ Dazu Fundstellen-Kennungen wie `Z-ae6531517424` (Zettel-Kennung mit Band- und Se
 
 Vom 18.12.2026 (Nachtrag „Gegenseitige Registereingänge"): sechs fachliche Querwege verbinden die Mathematik mit den anderen Wissenschaften — als **dokumentarische Suchbeziehungen, keine technische Integration und keine neue Freigabe**; die Rückverweise aus diesen Dateien sind noch offen:
 
-- [Wissenschaft](https://drive.google.com/file/d/1XCkqzm7h2Lsjlrl2FYTf-6Oh_mf9mDEa/view)
-- [Mathematik](https://drive.google.com/file/d/1zcT_JHp6SBybzG0gWVQ3w45_eUa0bxvb/view)
-- [Quellen](https://drive.google.com/file/d/1k_s91aq8yQuvJUtwiQF-qLe5EjY0yXZP/view)
-- [Buchwege](https://drive.google.com/file/d/1Xm8d_umjR_bXgp6NjLomNS9JoWqoQ5wM/view)
-- [Parallelverarbeitung](https://drive.google.com/file/d/1o4r-RS4CaH7B4Ev1G0WaLHYfjslFkHfH/view)
-- [Blitz](https://drive.google.com/file/d/11994XZJWHqdjeMXDkGnJBoIMe0z1yvUK/view)
+- Wissenschaft (interner Rückweg – nicht öffentlich)
+- Mathematik (interner Rückweg – nicht öffentlich)
+- Quellen (interner Rückweg – nicht öffentlich)
+- Buchwege (interner Rückweg – nicht öffentlich)
+- Parallelverarbeitung (interner Rückweg – nicht öffentlich)
+- Blitz (interner Rückweg – nicht öffentlich)
 
-Dazu die weiterlaufenden Verbindungen: [Luna — Originalmodule und Prüfungen](https://docs.google.com/document/d/1-bzG5Nri9lvXpLPz-5x-SYSPDmAjAKCtgFiPwnLWIl8/edit) und [App-Zugänge — Entwicklung und Transport](https://docs.google.com/document/d/1w9lRtrT0jenvan57dzaMaA4diFSn7ZKQ81ZXSNRpi74/edit). Die Fachknoten der anderen Wissenschaften (27 Fächer) sind im Kreuznetz-Kapitel: `Wissenschaftsraetsel.md`.
+Dazu die weiterlaufenden Verbindungen: Luna — Originalmodule und Prüfungen (interner Rückweg – nicht öffentlich) und App-Zugänge — Entwicklung und Transport (interner Rückweg – nicht öffentlich). Die Fachknoten der anderen Wissenschaften (27 Fächer) sind im Kreuznetz-Kapitel: [Wissenschaftsrätsel](Wissenschaftsraetsel.md).
 
 ## Grenze — so bleibt es
 
