@@ -157,3 +157,14 @@ Zusammengetragen aus dem Bestand: Zettelregister (12.12.2026, siehe Luna-Nachtra
 **Offen:** Keine Skizze kompiliert oder übernommen. Vor einem Patch Toolchain, Namespace und Importkontext erneut prüfen. Keine öffentlichen Lean-Dateien geändert.
 
 **Rückweg:** [Fortsetzungszettel 08](https://github.com/dcgrosi/Module/blob/main/Modulwerkstatt/Fortsetzungszettel-08-Statische-Patchpruefung-2027-01-01.md) · [Patchvorlage](https://github.com/dcgrosi/Module/blob/main/Modulwerkstatt/Patchvorlagen/Universalformel-Additive-Lemmata-2027-01-01.md).
+
+
+## Nachtrag 01.01.2027 · Fortsetzungszettel 09 – Toolchain und Freigabegrenze
+
+**Befund:** Öffentlicher Lean-Hauptzweig nutzt Lean 4.37.1 und einen direkten Lean-CLI-Gegenprüfworkflow. Ziel-Namespaces und Einfügeorte für die zwei möglichen additiven Lemmas sind geklärt.
+
+**KI-Einordnung:** Die Patchvorlage ist um Namespace-/Toolchainhinweise ergänzt; sie bleibt ein nicht ausgeführter Vorschlag.
+
+**Offen:** Keine öffentliche Codeänderung, keine Branch, keine PR. Eine tatsächliche Umsetzung benötigt ausdrückliche Freigabe und vollständigen CI-Lauf.
+
+**Rückweg:** [Fortsetzungszettel 09](https://github.com/dcgrosi/Module/blob/main/Modulwerkstatt/Fortsetzungszettel-09-Toolchain-Namespace-Freigabe-2027-01-01.md) · [Patchvorlage](https://github.com/dcgrosi/Module/blob/main/Modulwerkstatt/Patchvorlagen/Universalformel-Additive-Lemmata-2027-01-01.md).
