@@ -78,3 +78,14 @@ Zusammengetragen aus dem Bestand: Zettelregister (12.12.2026, siehe Luna-Nachtra
 **Offen:** Ein-/Ausgänge, Abhängigkeiten, Status und tatsächliche Laufzeitverbindungen müssen einzeln geprüft werden. Die Notion-Datenbank „Stephis Zettelkasten“ ist als Stephis eigener Speicher ausgewiesen und wird nicht als Dennis' Ablage behandelt.
 
 **Fortsetzung:** [Fortsetzungszettel 01 – GitHub-/Notion-Bestandsabgleich](https://github.com/dcgrosi/Module/blob/main/Modulwerkstatt/Fortsetzungszettel-01-GitHub-Notion-2027-01-01.md). Nächster Dreierdurchgang: U-B-U/BeziehungsSuchkern/Modulwahl; danach Prüfmodul/Goldener Blitz/Kugel-Modulverbund; anschließend die konkreten Schnittstellen zu den Lean-Modulen abgleichen.
+
+
+## Nachtrag 01.01.2027 · Fortsetzungszettel 02 – Schnittstellen und Lean-Abgleich
+
+**Befund:** U-B-U-Lernvorschlag, BeziehungsSuchkern und Modulwahl sind als vorhandene Quellmodule nachgewiesen. Prüfmodul, Goldener Blitz E1 und Kugel-Modulverbund besitzen bereits eine isolierte Python-/GroCode-Testkette. Der E1-/Kugel-Browserlauf 52455619872 wurde mit erfolgreichem GitHub-Actions-Job und erfolgreichen Playwright-/Gegenproben-Schritten erneut verifiziert. Quelle und Testkopie der Wurzelauskunft sind blobidentisch.
+
+**KI-Einordnung:** Die allgemeine Werkstattkette ist in einer Testumgebung technisch verbunden. Die mathematischen Lean-Module der Universalformel sind damit noch nicht an diese Python-Laufzeit angeschlossen. In den geprüften Dateien wurde keine direkte Python↔Lean-API-Brücke gefunden.
+
+**Offen:** Produktivbetrieb, gemeinsame Datenbank, automatische Synchronisierung und die fachliche Wahrheit aller Beziehungslabels sind nicht belegt. Der Prüfadapter bleibt optional; Lean wurde in dieser Runde nicht neu kompiliert. Keine neuen Module angelegt; Originale erhalten.
+
+**Rückweg:** [Fortsetzungszettel 02 – Schnittstellen und Lean-Abgleich](https://github.com/dcgrosi/Module/blob/main/Modulwerkstatt/Fortsetzungszettel-02-Schnittstellen-Lean-Abgleich-2027-01-01.md) · [Prüfadapter-Anschlussprobe](https://github.com/dcgrosi/Module/blob/main/Modulwerkstatt/Pruefadapter-Anschlussprobe-2026-12-29.md) · [Goldener-Blitz-Spurentrennung](https://github.com/dcgrosi/Module/blob/main/Modulwerkstatt/Goldener-Blitz-Spurentrennung-2026-12-29.md).
