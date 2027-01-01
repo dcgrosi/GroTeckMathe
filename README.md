@@ -22,3 +22,12 @@ Mathematische Forschung: Beziehungen, Informationserhaltung und modulare Modellp
 [Originalfassung vor Kürzung](https://github.com/dcgrosi/GroTeckMathe/blob/a278422a369abdbd71dd0a5598fa03cbe0d7c1e4/README.md) – bisherige Langfassung und historische Stände vollständig erhalten.
 
 31.12.2026	Modulare Navigation; Original erhalten	Navi (KI-Unterstützung)	GroTeckMathe	GroTeckMathe
+
+
+## Herkunft und Beiträge – Nachtrag 01.01.2027
+
+- **Eigener Beitrag:** Dennis Christian Großer entwickelte den dokumentierten GroTeck-Arbeitsrahmen aus dem Bedarf seines Hausmeisterservice; mathematische Herleitung, Formalisierung und Gegenproben mit KI-Unterstützung. [Historische Projektbeschreibung](https://github.com/dcgrosi/GroTeckMathe/blob/a278422a369abdbd71dd0a5598fa03cbe0d7c1e4/README.md) · [Forschungsregister](Forschungsregister.md).
+- **Belegte Vorbilder und Werkzeuge:** [GroCode](GroCode/README.md) nennt Dennis als Initiator, Kimi und Claude als Entwicklungsunterstützung und Konrad Zuses Plankalkül (1942–45) als sprachgeschichtlichen Bezug. [Lean 4](https://github.com/leanprover/lean4) ist ein fremder formaler Prüfrahmen, keine eigene Erfindung. Die [Millennium-Aufgaben des Clay Mathematics Institute](https://www.claymath.org/millennium-problems/) sind fremde Forschungsfragen; eigene begrenzte Modell- und Teilantworten bleiben davon getrennt.
+- Die konkrete [R-02-Quellenkarte](GroTeckRaetsel/R-02/R02-Wachstum.bib) nennt Dennis und die ChatGPT-Unterstützung. Klassische Begriffe und fremde Forschung werden nicht als eigene Entdeckung ausgegeben; die jeweilige Literatur und Prüfgrenze verbleiben am Einzelzettel. [MIT-Lizenz](LICENSE).
+
+01.01.2027 · GT-HERKUNFT-54-0101 · Dennis Christian Großer · dokumentarischer Nachtrag mit KI-Unterstützung; vorherige Fassung unverändert erhalten.
