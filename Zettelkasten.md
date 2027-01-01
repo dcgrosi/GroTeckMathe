@@ -190,3 +190,12 @@ Zusammengetragen aus dem Bestand: Zettelregister (12.12.2026, siehe Luna-Nachtra
 **Offen (O):** Kein frischer 29/29-Testlauf in diesem Durchgang; nur statische Quell- und Schnittstellenprüfung. Dauerhafter Prüfbericht→Zettelkasten-Anschluss und mögliche Lean-Brücke müssen gesondert getestet werden. Keine neuen Module, keine Originale geändert.
 
 **Rückweg:** [Fortsetzungszettel 11 – Verbindungskarte](https://github.com/dcgrosi/Module/blob/main/Modulwerkstatt/Fortsetzungszettel-11-Universalformel-Verbindungskarte-2027-01-01.md) · [Kontakt- und Zuständigkeitsübersicht (intern)](https://github.com/dcgrosi/Module/blob/main/Modulwerkstatt/Kontakte-und-Zustaendigkeiten.md).
+
+
+## Nachtrag 01.01.2027 · Fortsetzungszettel 12 – frischer Testlauf
+
+**Befund (P):** Wiederholung des bestehenden Workflows „GroTeck Original-Anschlussprobe“ auf Commit `c6d20e549323d018056a7e4a8bfb141e87c6e65b`, Branch `zettelkasten-werkstatt-v0-1-2026-12-31`, attempt 2: erfolgreich. 8/8 Original-Anschlussproben, 9/9 Lernkreislaufprüfungen, Folgeaufgabe und GroBestand-Snapshotprüfung technisch bestanden. Lernverlust im synthetischen Test von 1,4287 auf 1,0722; Folgeaufgabe 1,1681 auf 0,9593. Gewichte nicht gespeichert. GroBestand: Snapshot 27 Repositories (18 öffentlich, 9 privat); kein Live-GitHub-Scan.
+
+**Prüfgrenze:** Der zweite umfassende Prüfadapter-Workflow läuft noch; Winzling-Eingang/Ausgang erfolgreich, Chromium-Vorbereitung bei letzter Abfrage in Arbeit. Der erfolgreiche Lauf lief auf einem älteren Branch-Commit, nicht auf aktuellem main. Keine neuen Module und keine Originaldateien geändert.
+
+**Rückweg:** [Fortsetzungszettel 12 – Testlauf und Befunde](https://github.com/dcgrosi/Module/blob/main/Modulwerkstatt/Fortsetzungszettel-12-Frischer-Testlauf-2027-01-01.md) · [Original-Anschlussprobe-Lauf](https://github.com/dcgrosi/Module/actions/runs/52971569802) · [Prüfadapter-Lauf](https://github.com/dcgrosi/Module/actions/runs/52971569786).
