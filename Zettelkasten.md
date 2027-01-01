@@ -89,3 +89,14 @@ Zusammengetragen aus dem Bestand: Zettelregister (12.12.2026, siehe Luna-Nachtra
 **Offen:** Produktivbetrieb, gemeinsame Datenbank, automatische Synchronisierung und die fachliche Wahrheit aller Beziehungslabels sind nicht belegt. Der Prüfadapter bleibt optional; Lean wurde in dieser Runde nicht neu kompiliert. Keine neuen Module angelegt; Originale erhalten.
 
 **Rückweg:** [Fortsetzungszettel 02 – Schnittstellen und Lean-Abgleich](https://github.com/dcgrosi/Module/blob/main/Modulwerkstatt/Fortsetzungszettel-02-Schnittstellen-Lean-Abgleich-2027-01-01.md) · [Prüfadapter-Anschlussprobe](https://github.com/dcgrosi/Module/blob/main/Modulwerkstatt/Pruefadapter-Anschlussprobe-2026-12-29.md) · [Goldener-Blitz-Spurentrennung](https://github.com/dcgrosi/Module/blob/main/Modulwerkstatt/Goldener-Blitz-Spurentrennung-2026-12-29.md).
+
+
+## Nachtrag 01.01.2027 · Fortsetzungszettel 03 – Fachmodule und Lean-Registerbrücke
+
+**Befund:** Fünf schriftliche Fachnotizen in der privaten Modulwerkstatt sind vorhanden, aber ausdrücklich ohne neue Lean-Abnahme oder Neuheitsbehauptung. Vier private Lean-Arbeitsdateien sind getrennt zu führen: Originalprüfung 9/13 ohne sorryAx, vier Fehler; separate Korrekturdatei laut Prüfbericht 4/4 erfolgreich. Im öffentlichen GroTeckMathe-Bestand stehen 53 Lean-Registereinträge. Register-/Werkstatt-CI 53063428392 und vollständiger Lean-Hauptlauf 52896658790 sind erfolgreich; seit dem Lean-Lauf wurden keine Lean-Dateien geändert.
+
+**KI-Einordnung:** Es existiert eine echte Metadaten-/CI-Verbindung zwischen Register, Lean-Dateien, Imports, Projektseiten und Bauordnung. Die Aussage „gar keine Verbindung“ war zu grob. Eine direkte Python↔Lean-Laufzeit-API ist weiterhin nicht nachgewiesen.
+
+**Offen:** Die fünf Fachnotizen müssen einzeln auf Überschneidungen mit bestehenden Modulen geprüft werden. Kein neues Modul angelegt; Originale erhalten.
+
+**Rückweg:** [Fortsetzungszettel 03 – Fachmodule, Lean-Status und Registerbrücke](https://github.com/dcgrosi/Module/blob/main/Modulwerkstatt/Fortsetzungszettel-03-Fachmodule-Lean-Register-2027-01-01.md).
