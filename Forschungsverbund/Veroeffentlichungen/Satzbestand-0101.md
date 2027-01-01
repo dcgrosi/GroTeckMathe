@@ -39,3 +39,23 @@ Der neue Quellstand enthält 15 theorem-Deklarationen und 15 Axiomabfragen; Lean
 
 Acht vorliegende Zenodo-DOIs waren am 01.01.2027 über die öffentliche DataCite-DOI-Registrierung auffindbar, jeweils mit derselben ORCID; sechs davon im öffentlichen ORCID-Werkeregister sichtbar. Die DOI-Einträge [25823658](https://doi.org/10.5281/zenodo.25823658) und [25823871](https://doi.org/10.5281/zenodo.25823871) fehlen dort weiterhin als Werke. Weitere Nachweise: [25808890](https://doi.org/10.5281/zenodo.25808890), [25808968](https://doi.org/10.5281/zenodo.25808968), [25810526](https://doi.org/10.5281/zenodo.25810526), [25772695](https://doi.org/10.5281/zenodo.25772695), [25793452](https://doi.org/10.5281/zenodo.25793452), [25754389](https://doi.org/10.5281/zenodo.25754389).
 Direkte Zenodo-Abfrage war HTTP 403 (Zugriff aus Prüfverbindung beschränkt), daher neue Zenodo-Sudoku-/Lean-Veröffentlichung nicht bestätigt. Kein neuer DOI oder ORCID-Eintrag ausgelöst. 
+
+
+## Nachtrag am 01.01.2027 – Warum nicht alle 898 im Hauptzweig liegen
+
+**690** Deklarationen sind im Mathe-Hauptzweig (56 Lean-Dateien), **118** zusätzlich als öffentlich zugängliche Originalquellen in anderen Projekten bzw. Prüfständen, **90** in privaten Entwicklungs- und historischen Fassungen. Die 118 sind hier zusätzlich als direkte Quellverweise auffindbar, nicht als Kopien in den Hauptzweig übernommen:
+
+| Öffentlicher Bestand außerhalb des Mathe-Hauptzweigs | Deklarationen | Prüfnachweis |
+|---|---:|---|
+| [GroATG01.lean](https://github.com/dcgrosi/GroTeckMathe/blob/d013fb841751adc899fd0a31eb7cc1d7fa2c43a1/GroATG01.lean) | 5 | fixierter ATG-Prüfstand, Lean-PASS |
+| [GroATG02.lean](https://github.com/dcgrosi/GroTeckMathe/blob/d013fb841751adc899fd0a31eb7cc1d7fa2c43a1/GroATG02.lean) | 5 | fixierter ATG-Prüfstand, Lean-PASS |
+| [GroCode-Rechenkern.lean](https://github.com/dcgrosi/GroTest/blob/main/Rattle-Pruefung/lean/GroCode-Rechenkern.lean) | 9 | eigenes GroTest-Fachprojekt, Lean-PASS |
+| [GroAlleRinge.lean](https://gitlab.com/dcgrosi/groteck-pruefstand/-/blob/ef27a179fe849bf7f6f47e7672d25956dbaf4eae/GroAlleRinge.lean) | 72 | öffentlicher GitLab-Prüfzweig, Lean-PASS |
+| [GroRing5832.lean](https://gitlab.com/dcgrosi/groteck-pruefstand/-/blob/ef27a179fe849bf7f6f47e7672d25956dbaf4eae/GroRing5832.lean) | 4 | Lean-PASS |
+| [GroRing648.lean](https://gitlab.com/dcgrosi/groteck-pruefstand/-/blob/ef27a179fe849bf7f6f47e7672d25956dbaf4eae/GroRing648.lean) | 4 | Lean-PASS |
+| [GroRingwechsel.lean](https://gitlab.com/dcgrosi/groteck-pruefstand/-/blob/ef27a179fe849bf7f6f47e7672d25956dbaf4eae/GroRingwechsel.lean) | 4 | Lean-PASS |
+| [GroRollRahmen.lean](https://gitlab.com/dcgrosi/groteck-pruefstand/-/blob/6b57d6b109130362bf8261a6363ae3af3ef9e8f3/GroRollRahmen.lean) | 15 | Lean-PASS |
+
+Von den 90 privaten Deklarationen finden sich 63 in sieben technisch bestätigten Dateiinhalten (einschließlich der zwei früher in Mathlib geprüften Aussagen), 27 in vier historisch fehlgeschlagenen Originaldateien mit grünen Gegenfassungen. Diese Zahlen sind keine Aussage, dass 27 einzelne Sätze falsch sind oder 63 neue eigenständige Veröffentlichungen vorliegen. Private Quellen, Namensdopplungen, Überschneidungen und abweichende Importbedingungen müssen fachlich und hinsichtlich Freigabe einzeln geklärt werden. Die historischen Originale bleiben unverändert. Kein ungeprüftes Zusammenführen, keine neue Veröffentlichungsfreigabe privater Quellen.
+
+**Öffentlich nachvollziehbarer Quellumfang: 808 Deklarationen** (690 + 118) in der gleichen Dateiinhaltszählung. Der 898er-Gesamtstand bleibt einschließlich privater Bestände und historischer Fassungen. Dennis Christian Großer · [ORCID](https://orcid.org/0009-0001-0727-9505) · KI-Unterstützung ausgewiesen.
