@@ -100,3 +100,16 @@ Zusammengetragen aus dem Bestand: Zettelregister (12.12.2026, siehe Luna-Nachtra
 **Offen:** Die fünf Fachnotizen müssen einzeln auf Überschneidungen mit bestehenden Modulen geprüft werden. Kein neues Modul angelegt; Originale erhalten.
 
 **Rückweg:** [Fortsetzungszettel 03 – Fachmodule, Lean-Status und Registerbrücke](https://github.com/dcgrosi/Module/blob/main/Modulwerkstatt/Fortsetzungszettel-03-Fachmodule-Lean-Register-2027-01-01.md).
+
+
+## Nachtrag 01.01.2027 · Fortsetzungszettel 04 – Fachnotizen und private Lean-Entwürfe
+
+**Befund:** Alle fünf privaten Fachnotizen haben bereits öffentliche Entsprechungen oder Erweiterungspunkte: Informationserhaltung in GroModulkette/GroEigeneRaetsel; allgemeine Vereinigungsformel in GroEigeneRaetsel; zyklische Rekonstruktion in Ring-Zwischenpaare; CRT 26/9 in Weitere-Raetselanschluesse; Vorzeicheninversion in GroKettenSchatten/GroKugelVerbund. Die private Ringnotiz setzt n≥2, die öffentliche Ringfassung n≥3; der Grenzfall bleibt offen.
+
+**Korrektur:** Die allgemeine Vereinigungsformel mit Schnitt ist bereits in GroEigeneRaetsel.lean formalisiert. Sie fehlte nur in GroMengenerhaltung.lean, nicht im Gesamtbestand.
+
+**KI-Einordnung:** Keine der fünf Fachnotizen rechtfertigt eine neue Moduldatei. Zwei mögliche private Zusatzlemmata (Collatz-Restklassen und Differenz-von-Quadraten) gehören bei weiterer Prüfung in bestehende Module. Die privaten Lean-Arbeitsdateien bleiben getrennt vom öffentlichen 53er-Lean-Bestand.
+
+**Offen:** n=2 bei der zyklischen Rekonstruktion prüfen; danach mögliche Ergänzungen in bestehenden Modulen einzeln bewerten. Keine neuen Module angelegt; Originale erhalten.
+
+**Rückweg:** [Fortsetzungszettel 04 – Fachnotizen und private Lean-Entwürfe](https://github.com/dcgrosi/Module/blob/main/Modulwerkstatt/Fortsetzungszettel-04-Fachnotizen-Ueberschneidungen-2027-01-01.md).
