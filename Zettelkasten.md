@@ -135,3 +135,14 @@ Zusammengetragen aus dem Bestand: Zettelregister (12.12.2026, siehe Luna-Nachtra
 **Offen:** Erst nach ausdrücklicher Freigabe eine additive Patch-Branch erstellen. Keine neuen Module angelegt; Originale erhalten.
 
 **Rückweg:** [Fortsetzungszettel 06](https://github.com/dcgrosi/Module/blob/main/Modulwerkstatt/Fortsetzungszettel-06-PR-Branch-Patchvorlage-2027-01-01.md) · [Patchvorlage](https://github.com/dcgrosi/Module/blob/main/Modulwerkstatt/Patchvorlagen/Universalformel-Additive-Lemmata-2027-01-01.md).
+
+
+## Nachtrag 01.01.2027 · Fortsetzungszettel 07 – Quellprüfung und Patchskizzen
+
+**Befund:** Öffentliche Ziel-SHAs wurden erneut geprüft. Die privaten GitLab-Berichte dokumentieren 9/13 Original-Einzelaussagen ohne sorryAx, vier Fehler und 0/2 vollständig bestandene Dateien; die separate Korrekturdatei wurde 4/4 erfolgreich geprüft. Die Teilbarkeitsregel gehört zu den neun erfolgreichen Einzelaussagen.
+
+**KI-Einordnung:** Zwei Collatz-Restklassenlemmata können in GroCollatz ergänzt werden; Differenz-von-Quadraten in GroRaetselAbnahme. Die Skizzen liegen nur privat in der Patchvorlage.
+
+**Offen:** Keine Skizze kompiliert oder in öffentlichen Code übernommen. GitLab-Pipeline nicht unabhängig über den Connector abgerufen. Keine neuen Module angelegt; Originale erhalten.
+
+**Rückweg:** [Fortsetzungszettel 07](https://github.com/dcgrosi/Module/blob/main/Modulwerkstatt/Fortsetzungszettel-07-Quellpruefung-Patchskizzen-2027-01-01.md) · [Patchvorlage](https://github.com/dcgrosi/Module/blob/main/Modulwerkstatt/Patchvorlagen/Universalformel-Additive-Lemmata-2027-01-01.md).
