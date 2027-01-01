@@ -220,3 +220,7 @@ Formal bestätigt: beide Inversen für ganzzahligen Paarschritt und Rahmen, Roll
 
 ## GT-RINGWECHSEL-0101
 [Quellbeleg und Gegenprobe](https://github.com/dcgrosi/GroTeckMathe/blob/88ea76332f98cd7733025ef0d240617ea306c8ee/GroTeckRaetsel/Ringgegenprobe-GitLab.md#gt-ringwechsel-0101--allgemeine-dreierpotenz-ringwechselregel) · GitLab #3271460542 PASS, 4 benannte Lean-Axiomabfragen ohne sorryAx; definierte Umschaltregel modulo 3^(k+1), Periode 8·9^k, frühere Wiederholung ausgeschlossen, besuchte Zustände primitiv. 531440 Zustände in sechs endlichen unabhängigen Gegenproben; drei Skalen-Negativkontrollen. Keine Aussage über andere Regeln oder Moduli. Fehlversuche erhalten, keine unabhängige Begutachtung. Dennis Christian Großer · ORCID 0009-0001-0727-9505.
+
+
+## GT-RINGWECHSEL-RUECKWEG-0101
+[Neue drei geprüfte Aussagen und Gegenproben](https://github.com/dcgrosi/GroTeckMathe/blob/b1993ae869897efd5e2c09c4fb969cb868ce6737/GroTeckRaetsel/Ringgegenprobe-GitLab.md#gt-ringwechsel-rueckweg-0101) – GitLab #3271472116 success, sieben Axiomabfragen ohne sorryAx (vier bereits zuvor, drei neu: mismatch, restore, inverseBoth). 28.602 Mismatch-, 915.264 Restore- und 1.195.740 Inversenproben bestanden nach Korrektur des eigenen JS-Testaufrufs; Fehlerspur erhalten. Geltung nur im definierten Umschaltmodell, keine unabhängige Begutachtung.
