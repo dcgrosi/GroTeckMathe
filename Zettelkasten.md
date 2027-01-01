@@ -68,3 +68,13 @@ Zusammengetragen aus dem Bestand: Zettelregister (12.12.2026, siehe Luna-Nachtra
 **Offen:** Dateifund und Registereintrag beweisen noch keine aktive Schnittstelle oder Produktivfreigabe. Die Verbindung zwischen privater Werkstatt und öffentlichen Lean-Modulen muss einzeln geprüft werden. Keine neuen Module angelegt; Originale bleiben erhalten.
 
 **Rückweg:** [Privater Modulwerkstatt-Bestandsabgleich](https://github.com/dcgrosi/Module/blob/main/Modulwerkstatt/Universalformel-Bestandsabgleich-2027-01-01.md) · [Universalformel-Projektseite](Projekte/01-Universalformel/README.md).
+
+## Nachtrag 01.01.2027 · Fortsetzungszettel 01 – GitHub-/Notion-Bestandsabgleich
+
+**Befund:** Der verbundene GitHub-Zugang `dcgrosi` liefert 51 zugängliche Repositories. Für alle wurden Metadaten erfasst; nicht alle Inhalte aller Repositories wurden gelesen. Im privaten Repo `Module` führt das Modulregister 24 benannte allgemeine Werkstattmodule. Das öffentliche Repo `GroTeckMathe` enthält ein maschinenlesbares Register mit 53 Lean-Einträgen und das kanonische Register mit 27 Mathekarten.
+
+**KI-Einordnung:** Die vorhandenen Bausteine lassen sich vorläufig den drei Universalformel-Clustern Information/Rückweg, Erhaltung/Addition und Perioden/Spiegelung zuordnen. Das ist zunächst eine Wiederverwendungs-Hypothese; eine aktive technische Kopplung ist damit nicht bewiesen.
+
+**Offen:** Ein-/Ausgänge, Abhängigkeiten, Status und tatsächliche Laufzeitverbindungen müssen einzeln geprüft werden. Die Notion-Datenbank „Stephis Zettelkasten“ ist als Stephis eigener Speicher ausgewiesen und wird nicht als Dennis' Ablage behandelt.
+
+**Fortsetzung:** [Fortsetzungszettel 01 – GitHub-/Notion-Bestandsabgleich](https://github.com/dcgrosi/Module/blob/main/Modulwerkstatt/Fortsetzungszettel-01-GitHub-Notion-2027-01-01.md). Nächster Dreierdurchgang: U-B-U/BeziehungsSuchkern/Modulwahl; danach Prüfmodul/Goldener Blitz/Kugel-Modulverbund; anschließend die konkreten Schnittstellen zu den Lean-Modulen abgleichen.
