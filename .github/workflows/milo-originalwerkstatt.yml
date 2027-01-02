@@ -40,3 +40,6 @@ jobs:
 
       - name: Drei weitere Fachproben
         run: python3 -B GroCode/werkstatt/BlitzDreiFachproben.py
+
+      - name: Letzte drei Fachproben
+        run: python3 -B GroCode/werkstatt/BlitzLetzteDreiFachproben.py
