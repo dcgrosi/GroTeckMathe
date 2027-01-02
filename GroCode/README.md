@@ -8,13 +8,16 @@ GroCode ist Dennis' eigene Programmiersprache auf deutscher Grundlage:
 Wortbefehle (WENN, SONST, SOLANGE, FUNKTION, GIB), Satzzeichen als Befehle
 (jedes Zeichen genau eine Bedeutung), Spannweiten statt Klammern-Wirrwarr,
 und Zuses Zuweisungszeichen ⇒. Grundprinzip: **Kleinste sinnvollste Verbindung.
-So viel wie nötig, so wenig wie möglich. Kein Leerzeichen.**
+So wenig wie nötig, so viel wie benötigt. Kein Leerzeichen.**
+
+Historischer Wortlaut (01.10.2026, veraltet): „So viel wie nötig, so wenig wie möglich.“ Die korrigierte Fassung vom 16.10.2026 steht in der [deutsch-chinesischen Zwillingsblaupause](Blaupause-DE-ZH-2026-10-01.md); die alte Originalfassung bleibt unverändert erhalten.
 
 ## Was hier liegt
 
 | Datei | Inhalt |
 |---|---|
 | `Blaupause.md` | Die Sprach-Definition (Original-Wortlaut vom 01.10.2026, unverändert) |
+| `Blaupause-DE-ZH-2026-10-01.md` | Deutsch-chinesische Zwillingsfassung mit Kimi, 01.10.2026; Korrektur 16.10.2026; [Prüfvermerk](PRUEFVERMERK-DE-ZH-2026-12-28.md) |
 | `grocode-interpreter-2026-12-09.py` | Der Interpreter: führt GroCode direkt aus (unverändert aus dem Drive-Bestand) |
 | `Spiegelung.gro` | Erste Forschungseinheit von GroTeckMathe in GroCode: Spiegelung, Rückweg, Kugel |
 | `Kugelweg.gro` | Wegfindung über den Spiegelwesen-Kugel-Graphen (Breitensuche) in GroCode |
@@ -51,3 +54,6 @@ python3 probe.py                                                # Kugel-Wegprüf
 ## Querverweis: Winzling und Beziehungs-Suchkern
 
 Die Werkstattkopien von Winzling und Beziehungs-Suchkern sind repositoryübergreifend verglichen worden. Der zentrale GroTeck-GitHub-Referenzort und die Herkunftsgrenzen stehen im [öffentlichen Modulregister und Prüfweg](werkstatt/README.md) (interne Original-Referenz bleibt geschützt). GroCode-Sprache und Interpreter bleiben in diesem Repository dokumentiert; die Quellkopien in anderen Projekten sind keine automatisch synchronisierte Laufzeitbibliothek.
+
+
+02.01.2027 · GT-GROCODE-REGEL-RUECKWEG-0201 · Dennis Christian Großer · ORCID 0009-0001-0727-9505 · Navigationskorrektur mit KI-Unterstützung: ursprünglicher GroCode-Entwurf gemeinsam mit Kimi (Moonshot AI), spätere Implementierung mit weiteren KI-Beiträgen. Historische Blaupause und Zwillingsfassung bleiben unverändert.
