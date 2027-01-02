@@ -32,3 +32,8 @@ Gegeben natürliche Seitenlängen a≤b≤c≤a+b und drei Wege, die jeweils aus
 
 ## GT-MAT-SUDOKU-TRANSFER-0101
 [Lean-Nachweis](../../GroSudokuTransfer.lean) formalisiert die konkreten Inversen, Kostenuntergrenze bei angegebener Wortklassenbedingung und Gleichstand; [Grenzen und Prüfung](../../Forschungsverbund/Veroeffentlichungen/Satzbestand-0101.md).
+
+
+## GT-BLITZ-ABSCHLUSS-0201-1307 · 02.01.2027
+
+[Öffentlicher Abschlussbericht](../../Forschungsverbund/Teilloesungen/GT-BLITZ-ABSCHLUSS-0201-1307.md). Abgeschlossenes diskretes Maximumsproblem: 54.229.907 disjunkte spiegelverträgliche Kreuzkopplungen vollständig aufgezählt, 35 Rückkehrzeiten, Maximum 168. Lean 4.37.1 lokal: 15/15 Aussagen ohne sorryAx oder native_decide. Räumliche Doppelhelix, Lernwirkung und allgemeine Millennium-Fragen bleiben offen. Freigabe Dennis Christian Großer, ORCID 0009-0001-0727-9505; KI-Unterstützung ausgewiesen.

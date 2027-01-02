@@ -1,0 +1,17 @@
+Lean (version 4.37.1, x86_64-unknown-linux-gnu, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)
+'GroBlitzAbschluss.GroPartitionVollstaendig' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GroBlitzAbschluss.GroLaengeHoechstensSumme' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GroBlitzAbschluss.GroUngeradeSpiegelFixpunkt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GroBlitzAbschluss.GroAnzahlPartitionen' does not depend on any axioms
+'GroBlitzAbschluss.GroAnzahlSpiegelPartitionen' does not depend on any axioms
+'GroBlitzAbschluss.GroMaxTabelle' does not depend on any axioms
+'GroBlitzAbschluss.GroMax168' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GroBlitzAbschluss.GroScharf168' depends on axioms: [propext]
+'GroBlitzAbschluss.GroSchrittImBereich' does not depend on any axioms
+'GroBlitzAbschluss.GroSchrittBijektiv' does not depend on any axioms
+'GroBlitzAbschluss.GroSpiegelInvolution' does not depend on any axioms
+'GroBlitzAbschluss.GroSpiegelHinRueck' does not depend on any axioms
+'GroBlitzAbschluss.GroUmlauf168' does not depend on any axioms
+'GroBlitzAbschluss.GroKeinKuerzererUmlauf' does not depend on any axioms
+'GroBlitzAbschluss.GroKopplungszahl' does not depend on any axioms
+Exitcode: 0
