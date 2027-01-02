@@ -32,6 +32,7 @@ trap 'rm -rf "$modulpfad"' EXIT
 export LEAN_PATH="$modulpfad${LEAN_PATH:+:$LEAN_PATH}"
 
 basis_module=(
+  GroZusatzalphabet.lean
   GroKugelVerbund.lean
   GroUebergang.lean
   GroDoppelspiegel.lean
@@ -42,7 +43,6 @@ basis_module=(
   GroRaetselVerbund.lean
   GroPaarmodell.lean
   GroRingentfaltung.lean
-  GroZusatzalphabet.lean
   GroMengenerhaltung.lean
   GroEigeneRaetsel.lean
   GroKugelbuendel.lean
@@ -70,7 +70,7 @@ done
 
 while IFS= read -r -d '' datei; do
   case "$datei" in
-    GroKugelVerbund.lean|GroUebergang.lean|GroDoppelspiegel.lean|GroUniversalformel.lean|GroAllesPro.lean|GroModulbauplan.lean|GroRaetselAbnahme.lean|GroRaetselVerbund.lean|GroPaarmodell.lean|GroRingentfaltung.lean|GroMengenerhaltung.lean|GroEigeneRaetsel.lean|GroKugelbuendel.lean|GroZwischenketten.lean|GroSpiegelachsen.lean|GroUniversalRingverbund.lean|GroUniversalSelbstpruefung.lean|GroZusatzalphabet.lean)
+    GroZusatzalphabet.lean|GroKugelVerbund.lean|GroUebergang.lean|GroDoppelspiegel.lean|GroUniversalformel.lean|GroAllesPro.lean|GroModulbauplan.lean|GroRaetselAbnahme.lean|GroRaetselVerbund.lean|GroPaarmodell.lean|GroRingentfaltung.lean|GroMengenerhaltung.lean|GroEigeneRaetsel.lean|GroKugelbuendel.lean|GroZwischenketten.lean|GroSpiegelachsen.lean|GroUniversalRingverbund.lean|GroUniversalSelbstpruefung.lean)
       continue ;;
   esac
   echo "Prüfe: $datei"
