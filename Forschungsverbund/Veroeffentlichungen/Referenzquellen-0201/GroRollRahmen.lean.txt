@@ -1,0 +1,142 @@
+/-
+GT-MAT-ROLL-MINIMUM-3112
+Dennis Christian Großer · ORCID 0009-0001-0727-9505
+GroTeck Hausmeisterservice / KiBi Spezial; KI-Unterstützung Navi.
+Original: https://github.com/dcgrosi/GroTeckMathe/blob/99540ad4c75cfd14b7a8c480b7c4d4cba6e23a84/Forschungsverbund/Teilloesungen/GT-MAT-NULLPUNKT-3112.md
+Geltung: ganzzahlige Rahmen, endliche Schrittketten und kleine konkrete Restproben.
+Keine formale allgemeine GCD-Faserzählung, physische Kugel oder Kryptographie.
+-/
+namespace GroRoll
+
+abbrev State := Int × Int
+
+def step (p : State) : State := (p.2, p.1 + p.2)
+def back (p : State) : State := (p.2 - p.1, p.1)
+def frame (s : Int) (p : State) : State := (p.1-s, p.2-s)
+def unframe (s : Int) (p : State) : State := (p.1+s, p.2+s)
+def roll (s t : Int) (p : State) : State :=
+  (p.2+s-t, p.1+p.2+2*s-t)
+def unroll (s t : Int) (p : State) : State :=
+  (p.2-p.1-s, p.1+t-s)
+
+theorem GroSchrittRueckweg (p : State) : back (step p) = p := by
+  rcases p with ⟨a,b⟩
+  apply Prod.ext <;> simp [back, step] <;> omega
+
+theorem GroRueckwegSchritt (p : State) : step (back p) = p := by
+  rcases p with ⟨a,b⟩
+  apply Prod.ext <;> simp [back, step] <;> omega
+
+theorem GroRahmenRueckweg (s : Int) (p : State) : unframe s (frame s p) = p := by
+  rcases p with ⟨a,b⟩
+  apply Prod.ext <;> simp [unframe, frame] <;> omega
+
+theorem GroRueckwegRahmen (s : Int) (p : State) : frame s (unframe s p) = p := by
+  rcases p with ⟨a,b⟩
+  apply Prod.ext <;> simp [unframe, frame] <;> omega
+
+theorem GroRollKonjugation (s t : Int) (p : State) :
+    roll s t (frame s p) = frame t (step p) := by
+  rcases p with ⟨a,b⟩
+  apply Prod.ext <;> simp [roll, frame, step] <;> omega
+
+theorem GroRollRueckweg (s t : Int) (p : State) : unroll s t (roll s t p) = p := by
+  rcases p with ⟨a,b⟩
+  apply Prod.ext <;> simp [roll, unroll] <;> omega
+
+theorem GroRueckwegRoll (s t : Int) (p : State) : roll s t (unroll s t p) = p := by
+  rcases p with ⟨a,b⟩
+  apply Prod.ext <;> simp [roll, unroll] <;> omega
+
+def orbit : Nat → State → State
+  | 0, p => p
+  | n+1, p => step (orbit n p)
+
+def track : Nat → (Nat → Int) → State → State
+  | 0, f, p => frame (f 0) p
+  | n+1, f, p => roll (f n) (f (n+1)) (track n f p)
+
+theorem GroZwischenrahmen (n : Nat) (f : Nat → Int) (p : State) :
+    track n f p = frame (f n) (orbit n p) := by
+  induction n with
+  | zero => rfl
+  | succ n ih =>
+    simp only [track, orbit, ih]
+    exact GroRollKonjugation (f n) (f (n+1)) (orbit n p)
+
+def rewind : Nat → State → State
+  | 0, p => p
+  | n+1, p => rewind n (back p)
+
+theorem GroUmlaufRueckweg (n : Nat) (p : State) :
+    rewind n (orbit n p) = p := by
+  induction n with
+  | zero => rfl
+  | succ n ih => simp only [rewind, orbit, GroSchrittRueckweg, ih]
+
+theorem GroEndrahmenGenuegt (n : Nat) (f : Nat → Int) (p : State) :
+    rewind n (unframe (f n) (track n f p)) = p := by
+  rw [GroZwischenrahmen, GroRahmenRueckweg, GroUmlaufRueckweg]
+
+theorem GroErsteOriginalkoordinate (t : Int) (p : State) :
+    (back (unframe t p)).1 = p.2-p.1 := by
+  rcases p with ⟨a,b⟩
+  simp [unframe, back] <;> omega
+
+theorem GroRahmenpaarEindeutig (s t s' t' : Int) (q : State)
+    (h : unroll s t q = unroll s' t' q) : s = s' ∧ t = t' := by
+  have h1 := congrArg Prod.fst h
+  have h2 := congrArg Prod.snd h
+  simp only [unroll] at h1 h2
+  constructor <;> omega
+
+def backVec : Nat → State
+  | 0 => (1,1)
+  | n+1 => back (backVec n)
+
+def delta (n : Nat) : Int := (backVec n).1 - (backVec n).2
+
+theorem GroDifferenzRekursion (n : Nat) :
+    delta (n+2) = delta n - delta (n+1) := by
+  simp only [delta, backVec, back]
+  omega
+
+def signedFib : Nat → Int
+  | 0 => 0
+  | 1 => -1
+  | n+2 => signedFib n - signedFib (n+1)
+
+theorem GroDifferenzHilfsfolge : (n : Nat) → delta n = signedFib n
+  | 0 => rfl
+  | 1 => rfl
+  | n+2 => by
+    rw [GroDifferenzRekursion, signedFib, GroDifferenzHilfsfolge n,
+      GroDifferenzHilfsfolge (n+1)]
+
+-- Separate finite image checks; general cardinality theorem remains open in Lean.
+def diffCount (m n : Nat) : Nat :=
+  ((List.range m).map (fun (t : Nat) => (Int.ofNat t * delta n) % Int.ofNat m)).eraseDups.length
+
+set_option maxRecDepth 10000 in
+set_option maxHeartbeats 1000000 in
+theorem GroFaserBeispiele :
+    diffCount 9 1 = 9 ∧ diffCount 9 4 = 3 ∧ diffCount 9 12 = 1 ∧
+    diffCount 27 4 = 9 ∧ diffCount 27 12 = 3 ∧ diffCount 81 4 = 27 := by
+  decide
+
+#print axioms GroSchrittRueckweg
+#print axioms GroRueckwegSchritt
+#print axioms GroRahmenRueckweg
+#print axioms GroRueckwegRahmen
+#print axioms GroRollKonjugation
+#print axioms GroRollRueckweg
+#print axioms GroRueckwegRoll
+#print axioms GroZwischenrahmen
+#print axioms GroUmlaufRueckweg
+#print axioms GroEndrahmenGenuegt
+#print axioms GroErsteOriginalkoordinate
+#print axioms GroRahmenpaarEindeutig
+#print axioms GroDifferenzRekursion
+#print axioms GroDifferenzHilfsfolge
+#print axioms GroFaserBeispiele
+end GroRoll

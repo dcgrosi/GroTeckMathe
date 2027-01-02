@@ -1,0 +1,25 @@
+import Mathlib
+
+namespace GroErhaltung
+
+variable {R : Type*} [Ring R]
+
+def GroHinweg (a b : R) : R × R :=
+  (a + b, a + 2 * b)
+
+def GroRueckweg (s t : R) : R × R :=
+  (2 * s - t, t - s)
+
+theorem GroErhaltungssatz (a b : R) :
+    GroRueckweg (GroHinweg a b).1
+                (GroHinweg a b).2 = (a, b) := by
+  unfold GroHinweg GroRueckweg
+  congr 1 <;> noncomm_ring
+
+theorem GroUmkehrsatz (s t : R) :
+    GroHinweg (GroRueckweg s t).1
+              (GroRueckweg s t).2 = (s, t) := by
+  unfold GroHinweg GroRueckweg
+  congr 1 <;> noncomm_ring
+
+end GroErhaltung

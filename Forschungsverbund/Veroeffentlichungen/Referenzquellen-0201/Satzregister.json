@@ -1,0 +1,713 @@
+{
+  "id": "GT-MAT-120-0201",
+  "date": "2027-01-02",
+  "author": "Dennis Christian Großer",
+  "orcid": "0009-0001-0727-9505",
+  "aiAssistance": true,
+  "count": 120,
+  "mainActiveDeclarations": 774,
+  "publicSourceDeclarations": 894,
+  "baselineCount": 898,
+  "archiveCopiesNotCounted": true,
+  "sources": [
+    {
+      "file": "GroATG01.lean",
+      "copy": "GroATG01.lean.txt",
+      "group": "ATG, begrenzte Modellprüfung",
+      "origin": "https://github.com/dcgrosi/GroTeckMathe/blob/d013fb841751adc899fd0a31eb7cc1d7fa2c43a1/GroATG01.lean",
+      "sourceRef": "d013fb841751adc899fd0a31eb7cc1d7fa2c43a1",
+      "sourceBlob": "00215ab664938a0da9b1ed0b51dc1eb328dacb4c",
+      "declarations": [
+        {
+          "name": "minimumSeiten",
+          "line": 12,
+          "number": 1
+        },
+        {
+          "name": "vergleich",
+          "line": 17,
+          "number": 2
+        },
+        {
+          "name": "gleichstand",
+          "line": 26,
+          "number": 3
+        },
+        {
+          "name": "grenzfall",
+          "line": 27,
+          "number": 4
+        },
+        {
+          "name": "gleicheSumme",
+          "line": 28,
+          "number": 5
+        }
+      ],
+      "proofStatus": "fixierte ATG-Modellfassung, Lean-PASS"
+    },
+    {
+      "file": "GroATG02.lean",
+      "copy": "GroATG02.lean.txt",
+      "group": "ATG, begrenzte Modellprüfung",
+      "origin": "https://github.com/dcgrosi/GroTeckMathe/blob/d013fb841751adc899fd0a31eb7cc1d7fa2c43a1/GroATG02.lean",
+      "sourceRef": "d013fb841751adc899fd0a31eb7cc1d7fa2c43a1",
+      "sourceBlob": "ba9a2a6c63c8ac55c1a2ba596aceae45b1bd4170",
+      "declarations": [
+        {
+          "name": "linear",
+          "line": 9,
+          "number": 1
+        },
+        {
+          "name": "exakt",
+          "line": 20,
+          "number": 2
+        },
+        {
+          "name": "andereMitte",
+          "line": 24,
+          "number": 3
+        },
+        {
+          "name": "verlust",
+          "line": 38,
+          "number": 4
+        },
+        {
+          "name": "rueckweg",
+          "line": 47,
+          "number": 5
+        }
+      ],
+      "proofStatus": "fixierte ATG-Modellfassung, Lean-PASS"
+    },
+    {
+      "file": "GroCode-Rechenkern.lean",
+      "copy": "GroCode-Rechenkern.lean.txt",
+      "group": "GroCode-Rechenkern",
+      "origin": "https://github.com/dcgrosi/GroTest/blob/44e808645d4a68767f6c9d4221d8a4fee91a721d/Rattle-Pruefung/lean/GroCode-Rechenkern.lean",
+      "sourceRef": "44e808645d4a68767f6c9d4221d8a4fee91a721d",
+      "sourceBlob": "4c0b52e92fb5207f1b5e4ab50eb7d078dcf6aa9c",
+      "declarations": [
+        {
+          "name": "probe_2_plus_3",
+          "line": 37,
+          "number": 1
+        },
+        {
+          "name": "probe_punkt_vor_strich",
+          "line": 41,
+          "number": 2
+        },
+        {
+          "name": "plus_vertauschbar",
+          "line": 45,
+          "number": 3
+        },
+        {
+          "name": "mal_vertauschbar",
+          "line": 49,
+          "number": 4
+        },
+        {
+          "name": "plus_klammern",
+          "line": 53,
+          "number": 5
+        },
+        {
+          "name": "mal_verteilt",
+          "line": 57,
+          "number": 6
+        },
+        {
+          "name": "mal_klammern",
+          "line": 62,
+          "number": 7
+        },
+        {
+          "name": "vorz_clippt",
+          "line": 69,
+          "number": 8
+        },
+        {
+          "name": "durch_null_modell",
+          "line": 74,
+          "number": 9
+        }
+      ],
+      "proofStatus": "GroTest-Prüfstand mit Lean-PASS, Rattle/AnTT als fremde Werkzeuge"
+    },
+    {
+      "file": "GroAlleRinge.lean",
+      "copy": "GroAlleRinge.lean.txt",
+      "group": "Ringwechsel, definierte Restklassenmodelle",
+      "origin": "https://gitlab.com/dcgrosi/groteck-pruefstand/-/blob/ef27a179fe849bf7f6f47e7672d25956dbaf4eae/GroAlleRinge.lean",
+      "sourceRef": "ef27a179fe849bf7f6f47e7672d25956dbaf4eae",
+      "sourceBlob": "f9f578a514f9a92803fe6b0fa0a97858a8c34440",
+      "declarations": [
+        {
+          "name": "ms",
+          "line": 13,
+          "number": 1
+        },
+        {
+          "name": "mt",
+          "line": 14,
+          "number": 2
+        },
+        {
+          "name": "nz",
+          "line": 15,
+          "number": 3
+        },
+        {
+          "name": "ls",
+          "line": 19,
+          "number": 4
+        },
+        {
+          "name": "rs",
+          "line": 21,
+          "number": 5
+        },
+        {
+          "name": "iz",
+          "line": 24,
+          "number": 6
+        },
+        {
+          "name": "iss",
+          "line": 25,
+          "number": 7
+        },
+        {
+          "name": "plus",
+          "line": 26,
+          "number": 8
+        },
+        {
+          "name": "dbl",
+          "line": 32,
+          "number": 9
+        },
+        {
+          "name": "cube",
+          "line": 35,
+          "number": 10
+        },
+        {
+          "name": "liftT",
+          "line": 43,
+          "number": 11
+        },
+        {
+          "name": "liftS",
+          "line": 60,
+          "number": 12
+        },
+        {
+          "name": "first",
+          "line": 70,
+          "number": 13
+        },
+        {
+          "name": "cancel",
+          "line": 99,
+          "number": 14
+        },
+        {
+          "name": "lower",
+          "line": 108,
+          "number": 15
+        },
+        {
+          "name": "eqG",
+          "line": 112,
+          "number": 16
+        },
+        {
+          "name": "wrap",
+          "line": 118,
+          "number": 17
+        },
+        {
+          "name": "earlyT",
+          "line": 123,
+          "number": 18
+        },
+        {
+          "name": "earlyS",
+          "line": 154,
+          "number": 19
+        },
+        {
+          "name": "reflE",
+          "line": 177,
+          "number": 20
+        },
+        {
+          "name": "symE",
+          "line": 179,
+          "number": 21
+        },
+        {
+          "name": "trE",
+          "line": 182,
+          "number": 22
+        },
+        {
+          "name": "tE",
+          "line": 186,
+          "number": 23
+        },
+        {
+          "name": "sE",
+          "line": 189,
+          "number": 24
+        },
+        {
+          "name": "comm",
+          "line": 192,
+          "number": 25
+        },
+        {
+          "name": "inv",
+          "line": 194,
+          "number": 26
+        },
+        {
+          "name": "fourG",
+          "line": 202,
+          "number": 27
+        },
+        {
+          "name": "vc",
+          "line": 211,
+          "number": 28
+        },
+        {
+          "name": "fE",
+          "line": 214,
+          "number": 29
+        },
+        {
+          "name": "fcomm",
+          "line": 220,
+          "number": 30
+        },
+        {
+          "name": "prefixT",
+          "line": 227,
+          "number": 31
+        },
+        {
+          "name": "posL",
+          "line": 233,
+          "number": 32
+        },
+        {
+          "name": "block",
+          "line": 237,
+          "number": 33
+        },
+        {
+          "name": "propagate",
+          "line": 246,
+          "number": 34
+        },
+        {
+          "name": "commute",
+          "line": 251,
+          "number": 35
+        },
+        {
+          "name": "coords",
+          "line": 256,
+          "number": 36
+        },
+        {
+          "name": "gateBack",
+          "line": 272,
+          "number": 37
+        },
+        {
+          "name": "period",
+          "line": 282,
+          "number": 38
+        },
+        {
+          "name": "distinct",
+          "line": 319,
+          "number": 39
+        },
+        {
+          "name": "primStep",
+          "line": 325,
+          "number": 40
+        },
+        {
+          "name": "primFour",
+          "line": 332,
+          "number": 41
+        },
+        {
+          "name": "primitive",
+          "line": 335,
+          "number": 42
+        },
+        {
+          "name": "total",
+          "line": 346,
+          "number": 43
+        },
+        {
+          "name": "dropG",
+          "line": 359,
+          "number": 44
+        },
+        {
+          "name": "mismatch",
+          "line": 364,
+          "number": 45
+        },
+        {
+          "name": "commuteScale",
+          "line": 401,
+          "number": 46
+        },
+        {
+          "name": "restore",
+          "line": 411,
+          "number": 47
+        },
+        {
+          "name": "undo",
+          "line": 440,
+          "number": 48
+        },
+        {
+          "name": "inverseBoth",
+          "line": 443,
+          "number": 49
+        },
+        {
+          "name": "routes",
+          "line": 464,
+          "number": 50
+        },
+        {
+          "name": "addCount",
+          "line": 468,
+          "number": 51
+        },
+        {
+          "name": "trim",
+          "line": 489,
+          "number": 52
+        },
+        {
+          "name": "posR",
+          "line": 515,
+          "number": 53
+        },
+        {
+          "name": "highBound",
+          "line": 518,
+          "number": 54
+        },
+        {
+          "name": "recover",
+          "line": 523,
+          "number": 55
+        },
+        {
+          "name": "decode",
+          "line": 538,
+          "number": 56
+        },
+        {
+          "name": "flatLen",
+          "line": 546,
+          "number": 57
+        },
+        {
+          "name": "size",
+          "line": 552,
+          "number": 58
+        },
+        {
+          "name": "inside",
+          "line": 559,
+          "number": 59
+        },
+        {
+          "name": "coverage",
+          "line": 563,
+          "number": 60
+        },
+        {
+          "name": "compact",
+          "line": 595,
+          "number": 61
+        },
+        {
+          "name": "splitTime",
+          "line": 604,
+          "number": 62
+        },
+        {
+          "name": "project3",
+          "line": 611,
+          "number": 63
+        },
+        {
+          "name": "boundIndex",
+          "line": 634,
+          "number": 64
+        },
+        {
+          "name": "reduceIndex",
+          "line": 639,
+          "number": 65
+        },
+        {
+          "name": "sameLabel",
+          "line": 642,
+          "number": 66
+        },
+        {
+          "name": "threeEnough",
+          "line": 665,
+          "number": 67
+        },
+        {
+          "name": "threeNeeded",
+          "line": 678,
+          "number": 68
+        },
+        {
+          "name": "normT",
+          "line": 706,
+          "number": 69
+        },
+        {
+          "name": "normE",
+          "line": 713,
+          "number": 70
+        },
+        {
+          "name": "normalE",
+          "line": 719,
+          "number": 71
+        },
+        {
+          "name": "formula",
+          "line": 727,
+          "number": 72
+        }
+      ],
+      "proofStatus": "fixierter GitLab-Prüfstand mit Lean-PASS"
+    },
+    {
+      "file": "GroRing5832.lean",
+      "copy": "GroRing5832.lean.txt",
+      "group": "Ringwechsel, definierte Restklassenmodelle",
+      "origin": "https://gitlab.com/dcgrosi/groteck-pruefstand/-/blob/ef27a179fe849bf7f6f47e7672d25956dbaf4eae/GroRing5832.lean",
+      "sourceRef": "ef27a179fe849bf7f6f47e7672d25956dbaf4eae",
+      "sourceBlob": "02aa2676ef8f05a3ea48fccc48b22b717c96388e",
+      "declarations": [
+        {
+          "name": "inverseExists",
+          "line": 5,
+          "number": 1
+        },
+        {
+          "name": "joinBlocks",
+          "line": 22,
+          "number": 2
+        },
+        {
+          "name": "inverse81",
+          "line": 48,
+          "number": 3
+        },
+        {
+          "name": "tour81",
+          "line": 61,
+          "number": 4
+        }
+      ],
+      "proofStatus": "fixierter GitLab-Prüfstand mit Lean-PASS"
+    },
+    {
+      "file": "GroRing648.lean",
+      "copy": "GroRing648.lean.txt",
+      "group": "Ringwechsel, definierte Restklassenmodelle",
+      "origin": "https://gitlab.com/dcgrosi/groteck-pruefstand/-/blob/ef27a179fe849bf7f6f47e7672d25956dbaf4eae/GroRing648.lean",
+      "sourceRef": "ef27a179fe849bf7f6f47e7672d25956dbaf4eae",
+      "sourceBlob": "1d93af369dc307cbe75b33ac9accf427597953ae",
+      "declarations": [
+        {
+          "name": "cover",
+          "line": 19,
+          "number": 1
+        },
+        {
+          "name": "nine",
+          "line": 23,
+          "number": 2
+        },
+        {
+          "name": "reverseTour",
+          "line": 29,
+          "number": 3
+        },
+        {
+          "name": "noCounter",
+          "line": 37,
+          "number": 4
+        }
+      ],
+      "proofStatus": "fixierter GitLab-Prüfstand mit Lean-PASS"
+    },
+    {
+      "file": "GroRingwechsel.lean",
+      "copy": "GroRingwechsel.lean.txt",
+      "group": "Ringwechsel, definierte Restklassenmodelle",
+      "origin": "https://gitlab.com/dcgrosi/groteck-pruefstand/-/blob/ef27a179fe849bf7f6f47e7672d25956dbaf4eae/GroRingwechsel.lean",
+      "sourceRef": "ef27a179fe849bf7f6f47e7672d25956dbaf4eae",
+      "sourceBlob": "862968746100d6e17344ec4185fe7104e18b577f",
+      "declarations": [
+        {
+          "name": "all81",
+          "line": 16,
+          "number": 1
+        },
+        {
+          "name": "coverage",
+          "line": 24,
+          "number": 2
+        },
+        {
+          "name": "onceOnly",
+          "line": 25,
+          "number": 3
+        },
+        {
+          "name": "blocks",
+          "line": 26,
+          "number": 4
+        }
+      ],
+      "proofStatus": "fixierter GitLab-Prüfstand mit Lean-PASS"
+    },
+    {
+      "file": "GroRollRahmen.lean",
+      "copy": "GroRollRahmen.lean.txt",
+      "group": "Rollrahmen",
+      "origin": "https://gitlab.com/dcgrosi/groteck-pruefstand/-/blob/6b57d6b109130362bf8261a6363ae3af3ef9e8f3/GroRollRahmen.lean",
+      "sourceRef": "6b57d6b109130362bf8261a6363ae3af3ef9e8f3",
+      "sourceBlob": "d6147e92966ac9393accfcf2e948cc0c6012ed99",
+      "declarations": [
+        {
+          "name": "GroSchrittRueckweg",
+          "line": 22,
+          "number": 1
+        },
+        {
+          "name": "GroRueckwegSchritt",
+          "line": 26,
+          "number": 2
+        },
+        {
+          "name": "GroRahmenRueckweg",
+          "line": 30,
+          "number": 3
+        },
+        {
+          "name": "GroRueckwegRahmen",
+          "line": 34,
+          "number": 4
+        },
+        {
+          "name": "GroRollKonjugation",
+          "line": 38,
+          "number": 5
+        },
+        {
+          "name": "GroRollRueckweg",
+          "line": 43,
+          "number": 6
+        },
+        {
+          "name": "GroRueckwegRoll",
+          "line": 47,
+          "number": 7
+        },
+        {
+          "name": "GroZwischenrahmen",
+          "line": 59,
+          "number": 8
+        },
+        {
+          "name": "GroUmlaufRueckweg",
+          "line": 71,
+          "number": 9
+        },
+        {
+          "name": "GroEndrahmenGenuegt",
+          "line": 77,
+          "number": 10
+        },
+        {
+          "name": "GroErsteOriginalkoordinate",
+          "line": 81,
+          "number": 11
+        },
+        {
+          "name": "GroRahmenpaarEindeutig",
+          "line": 86,
+          "number": 12
+        },
+        {
+          "name": "GroDifferenzRekursion",
+          "line": 99,
+          "number": 13
+        },
+        {
+          "name": "GroDifferenzHilfsfolge",
+          "line": 109,
+          "number": 14
+        },
+        {
+          "name": "GroFaserBeispiele",
+          "line": 122,
+          "number": 15
+        }
+      ],
+      "proofStatus": "fixierter GitLab-Prüfstand mit Lean-PASS"
+    },
+    {
+      "file": "GroErhaltung.lean",
+      "copy": "GroErhaltung.lean.txt",
+      "group": "Mathlib – beidseitige Umkehrung",
+      "origin": "https://gitlab.com/dcgrosi/groteck-pruefstand/-/blob/de0b1d4aff9097186b7dc99f5cff2d24ce42b673/Forschungsverbund/Veroeffentlichungen/Mathlib/GroErhaltung.lean",
+      "sourceRef": "de0b1d4aff9097186b7dc99f5cff2d24ce42b673",
+      "sourceBlob": "e6f5d6d0b4c2cc2b228237e1c2213a6f95fe10dc",
+      "declarations": [
+        {
+          "name": "GroErhaltungssatz",
+          "line": 13,
+          "number": 1
+        },
+        {
+          "name": "GroUmkehrsatz",
+          "line": 19,
+          "number": 2
+        }
+      ],
+      "proofStatus": "historischer Einzel-PASS; Gesamtjob wegen anderer Originale rot, keine erneute Mathlib-Ausführung"
+    }
+  ]
+}

@@ -74,3 +74,8 @@ Von den 90 privaten Deklarationen finden sich 63 in sieben technisch bestätigte
 
 ## GT-MAT-PUB-0201 · 02.01.2027
 [GT-MAT-PUB-0201, Quellen, Prüfprotokolle und neue Sichtbarkeitsbilanz](Lean-Quellen-0201/README.md) · 84 einzeln geprüfte Deklarationen, darunter 23 Korrekturfassungen; zwei weitere Mathlib-Quellen-Aussagen separat öffentlich. [ORCID 0009-0001-0727-9505](https://orcid.org/0009-0001-0727-9505). Historische Originale erhalten.
+
+
+## GT-MAT-120-0201 – zentraler Zugriff
+
+[Alle 120 weiteren öffentlichen Deklarationen](Referenzquellen-0201/README.md) mit ihren einzelnen Satznamen, neun bytegleichen Lesekopien, Original-Quellverweisen und Maschinenregister. 774 im aktiven Hauptbestand plus 120 weitere = 894 sichtbare Quell-Deklarationen; die Kopien erhöhen den Zählstand nicht. Keine neue fachliche Abnahme oder unabhängige Entdeckung behauptet.

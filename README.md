@@ -2,7 +2,9 @@
 
 # GroTeckMathe
 
-**Forschungsstand 01.01.2027:** [883 Satzdeklarationen vor dem Zusatzpaket, 15 neue Lean-Sätze und Prüfstatus](Forschungsverbund/Veroeffentlichungen/Satzbestand-0101.md). Dennis Christian Großer · [ORCID 0009-0001-0727-9505](https://orcid.org/0009-0001-0727-9505).
+**Forschungsstand 02.01.2027:** 894 öffentliche Quell-Deklarationen (774 Hauptbestand + 120 weitere geprüfte Quellen), 898 in bisheriger Bestandszählbasis. [Alle 120 weiteren Sätze mit vollständigen Quelltexten und Originalbelegen](Forschungsverbund/Veroeffentlichungen/Referenzquellen-0201/README.md) · [Prüfstatus und Zählgrenzen](Forschungsverbund/Veroeffentlichungen/Satzbestand-0101.md) · [ORCID 0009-0001-0727-9505](https://orcid.org/0009-0001-0727-9505).
+
+**Historischer Stand 01.01.2027:** [883 Satzdeklarationen vor dem Zusatzpaket, 15 neue Lean-Sätze und Prüfstatus](Forschungsverbund/Veroeffentlichungen/Satzbestand-0101.md). Dennis Christian Großer · [ORCID 0009-0001-0727-9505](https://orcid.org/0009-0001-0727-9505).
 
 ![GroTeck – GroTeckMathe](GroTeck-Vorschau.png)
 
