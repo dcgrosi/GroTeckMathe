@@ -257,3 +257,7 @@ Dennis Christian Großer · [ORCID 0009-0001-0727-9505](https://orcid.org/0009-0
 
 ## GT-MAT-UNIVERSAL-SELBST-0201 · 02.01.2027
 [Universalformel im eigenen mathematischen Bestand: Ring-Faser-Minimum, 72er-Anzeige, R-05 und Quersummen-Rückweg](Forschungsverbund/Teilloesungen/GT-MAT-UNIVERSAL-SELBST-0201.md). Forschungsimpuls Dennis Christian Großer, Gegenprüfungen und Herleitung KI-unterstützt. 2.100 Kombinationen, 4.812.000 endliche Index-Ziel-Auswertungen über Ringebenen (einschließlich der ersten 600 Kombinationen); vorhandene unbeschränkte Neunerreduktion GroRingentfaltung.D wiedergefunden, Nullkonvention ausdrücklich getrennt. Reproduzierbarer JavaScript-Block; keine neue Lean-Abnahme, keine Erhöhung der Satzzahl, keine Neuheitsbehauptung. [ORCID](https://orcid.org/0009-0001-0727-9505).
+
+
+## GT-QUANTENSCHUTZ-0201 · 02.01.2027
+[Öffentlicher GroTest-Forschungsnachtrag: Quantenschutz, Herkunft und Beziehungsnetz](https://github.com/dcgrosi/GroTest/tree/main/Forschung/GT-QUANTENSCHUTZ-0201). Dennis Christian Großer · ORCID 0009-0001-0727-9505 · KI-Unterstützung Navi. 17/17 erwartete Softwareprüfbeobachtungen inklusive zweier Grenzen, 5/5 exakt ausgeführte quantenmathematische Standardbeispiele. Historischer Ursprung 14.09. und 16.10.2026. Keine neuen Lean-Satzdeklarationen, kein Quantencomputer, keine neue physikalische Theorie und keine unabhängige Begutachtung.
