@@ -33,7 +33,7 @@ jobs:
           trap 'rm -rf "$modulpfad"' EXIT
           export LEAN_PATH="$modulpfad${LEAN_PATH:+:$LEAN_PATH}"
           # Module, die von anderen importiert werden, zuerst mit olean bauen
-          basis_module=(GroKugelVerbund.lean GroUebergang.lean GroDoppelspiegel.lean GroUniversalformel.lean GroAllesPro.lean GroModulbauplan.lean GroRaetselAbnahme.lean GroRaetselVerbund.lean GroPaarmodell.lean GroRingentfaltung.lean GroMengenerhaltung.lean GroEigeneRaetsel.lean GroKugelbuendel.lean GroZwischenketten.lean GroSpiegelachsen.lean GroUniversalRingverbund.lean GroUniversalSelbstpruefung.lean)
+          basis_module=(GroZusatzalphabet.lean GroKugelVerbund.lean GroUebergang.lean GroDoppelspiegel.lean GroUniversalformel.lean GroAllesPro.lean GroModulbauplan.lean GroRaetselAbnahme.lean GroRaetselVerbund.lean GroPaarmodell.lean GroRingentfaltung.lean GroMengenerhaltung.lean GroEigeneRaetsel.lean GroKugelbuendel.lean GroZwischenketten.lean GroSpiegelachsen.lean GroUniversalRingverbund.lean GroUniversalSelbstpruefung.lean)
           for m in "${basis_module[@]}"; do
             [ -f "$m" ] || continue
             echo "::group::lean $m (basis, olean)"
@@ -47,7 +47,7 @@ jobs:
           # Alle übrigen Dateien einzeln prüfen
           while IFS= read -r -d '' datei; do
             case "$datei" in
-              GroKugelVerbund.lean|GroUebergang.lean|GroDoppelspiegel.lean|GroUniversalformel.lean|GroAllesPro.lean|GroModulbauplan.lean|GroRaetselAbnahme.lean|GroRaetselVerbund.lean|GroPaarmodell.lean|GroRingentfaltung.lean|GroMengenerhaltung.lean|GroEigeneRaetsel.lean|GroKugelbuendel.lean|GroZwischenketten.lean|GroSpiegelachsen.lean|GroUniversalRingverbund.lean|GroUniversalSelbstpruefung.lean) continue ;;
+              GroZusatzalphabet.lean|GroKugelVerbund.lean|GroUebergang.lean|GroDoppelspiegel.lean|GroUniversalformel.lean|GroAllesPro.lean|GroModulbauplan.lean|GroRaetselAbnahme.lean|GroRaetselVerbund.lean|GroPaarmodell.lean|GroRingentfaltung.lean|GroMengenerhaltung.lean|GroEigeneRaetsel.lean|GroKugelbuendel.lean|GroZwischenketten.lean|GroSpiegelachsen.lean|GroUniversalRingverbund.lean|GroUniversalSelbstpruefung.lean) continue ;;
             esac
             echo "::group::lean $datei"
             ausgabe=$(lean "$datei" 2>&1) || { echo "$ausgabe"; echo "::endgroup::"; echo "::error file=$datei::Lean-Lauf fehlgeschlagen"; status=1; continue; }
