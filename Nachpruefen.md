@@ -21,7 +21,7 @@ cd GroTeckMathe
 
 ## 3. Alle nachverfolgten Lean-Dateien prüfen
 
-Stand 31.12.2026: Der Hauptordner enthält 51 Lean-Dateien; zwei weitere liegen unter `GroTeckRaetsel/`. Der folgende Lauf prüft rekursiv **alle von Git nachverfolgten `.lean`-Dateien** – wie der GitHub-Workflow. Die 17 Basisdateien werden zuerst als Module gebaut, damit abhängige Dateien sie importieren können.
+Stand 31.12.2026: Der Hauptordner enthält 51 Lean-Dateien; zwei weitere liegen unter `GroTeckRaetsel/`. Der folgende Lauf prüft rekursiv **alle von Git nachverfolgten `.lean`-Dateien** – wie der GitHub-Workflow. Die jetzt 18 Basisdateien (Stand 02.01.2027) werden zuerst als Module gebaut, damit abhängige Dateien sie importieren können.
 
 Im Repository-Hauptordner mit Bash ausführen:
 
@@ -42,6 +42,7 @@ basis_module=(
   GroRaetselVerbund.lean
   GroPaarmodell.lean
   GroRingentfaltung.lean
+  GroZusatzalphabet.lean
   GroMengenerhaltung.lean
   GroEigeneRaetsel.lean
   GroKugelbuendel.lean
@@ -69,7 +70,7 @@ done
 
 while IFS= read -r -d '' datei; do
   case "$datei" in
-    GroKugelVerbund.lean|GroUebergang.lean|GroDoppelspiegel.lean|GroUniversalformel.lean|GroAllesPro.lean|GroModulbauplan.lean|GroRaetselAbnahme.lean|GroRaetselVerbund.lean|GroPaarmodell.lean|GroRingentfaltung.lean|GroMengenerhaltung.lean|GroEigeneRaetsel.lean|GroKugelbuendel.lean|GroZwischenketten.lean|GroSpiegelachsen.lean|GroUniversalRingverbund.lean|GroUniversalSelbstpruefung.lean)
+    GroKugelVerbund.lean|GroUebergang.lean|GroDoppelspiegel.lean|GroUniversalformel.lean|GroAllesPro.lean|GroModulbauplan.lean|GroRaetselAbnahme.lean|GroRaetselVerbund.lean|GroPaarmodell.lean|GroRingentfaltung.lean|GroMengenerhaltung.lean|GroEigeneRaetsel.lean|GroKugelbuendel.lean|GroZwischenketten.lean|GroSpiegelachsen.lean|GroUniversalRingverbund.lean|GroUniversalSelbstpruefung.lean|GroZusatzalphabet.lean)
       continue ;;
   esac
   echo "Prüfe: $datei"

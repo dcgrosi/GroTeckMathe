@@ -534,6 +534,22 @@
       "Gruppe": "Kugel"
     },
     {
+      "Kennung": "GroUniversalformelAnschluss",
+      "Art": "Lean",
+      "Datei": "GroUniversalformelAnschluss.lean",
+      "Projekt": "01-Universalformel",
+      "Herkunft": "GT-MAT-UNIVERSAL-SELBST-0201; Dennis Christian Großer (ORCID 0009-0001-0727-9505), KI-unterstützte Formalisierung.",
+      "Zweck": "Exakte minimale Zusatzalphabetgröße für kanonische Restklassenfasern und kleinster positiver Fehler der historischen qZ-Formel.",
+      "Voraussetzungen": [
+        "GroZusatzalphabet",
+        "GroUniversalformel",
+        "GroRingentfaltung"
+      ],
+      "Ergebnis": "13 theorem-Deklarationen (11 öffentliche, 2 interne Hilfssätze); allgemeine endliche Faserformel, Ringkorollar und qZ-Grenzfall.",
+      "Freigabe": "Lean-Gegenprüfung erforderlich; keine externe fachliche Begutachtung.",
+      "Rueckweg": "Projekte/01-Universalformel/README.md"
+    },
+    {
       "Kennung": "GroUniversalRingverbund",
       "Art": "Lean",
       "Datei": "GroUniversalRingverbund.lean",

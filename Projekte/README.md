@@ -8,14 +8,14 @@ Dennis Christian Großer · [ORCID 0009-0001-0727-9505](https://orcid.org/0009-0
 
 | Arbeitsbereich | Lean-Quellmodule |
 |---|---:|
-| [Universalformel und Informationserhaltung](01-Universalformel/README.md) | 11 |
+| [Universalformel und Informationserhaltung](01-Universalformel/README.md) | 12 |
 | [Zahlenketten, Ringverteilung und Rückwege](02-Zahlenketten-Ringe/README.md) | 17 |
 | [Spiegelung, Kugel, Fünfeck und Geometrie](03-Spiegelung-Geometrie/README.md) | 15 |
 | [Zahlentheorie und klassische Vermutungen](04-Zahlentheorie/README.md) | 6 |
 | [Millennium-Fragen und veröffentlichte Modellprüfungen](05-Millennium/README.md) | 3 |
 | [Eigene Rätsel, Fachmodule und Querfragen](06-Eigene-Raetsel-Fachgebiete/README.md) | 9 |
 | [Prüfwerkstatt, Wegmodule und GroCode](07-Pruefwerkstatt/README.md) | 4 |
-| **Gesamt** | **65** |
+| **Gesamt** | **66** |
 
 Die sieben Ordner sind Navigationsmodule. Die Originaldateien bleiben an ihren vorhandenen Pfaden; eine primäre Zuordnung pro Lean-Datei. Geprüfte Modellresultate und offene Fragen getrennt halten.
 

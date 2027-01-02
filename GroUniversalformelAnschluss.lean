@@ -84,9 +84,9 @@ theorem GroRingFaserMinimum (m t d z : Nat)
     change a.val%m = b.val%m at hr
     have hmod : (a.val/m)%M = (b.val/m)%M := congrArg Fin.val hc
     have ha : a.val/m < t :=
-      (Nat.div_lt_iff_lt_mul hm).mpr (by simpa [Nat.mul_comm] using a.isLt)
+      (Nat.div_lt_iff_lt_mul hm).mpr (by rw [Nat.mul_comm t m]; exact a.isLt)
     have hb : b.val/m < t :=
-      (Nat.div_lt_iff_lt_mul hm).mpr (by simpa [Nat.mul_comm] using b.isLt)
+      (Nat.div_lt_iff_lt_mul hm).mpr (by rw [Nat.mul_comm t m]; exact b.isLt)
     have hp : (a.val/m)%period m d = (b.val/m)%period m d := by
       by_cases htp : t ≤ period m d
       · have hM : M=t := Nat.min_eq_left htp
@@ -142,7 +142,7 @@ theorem GroQuersummeBreite (k e n : Nat) (hn : n < 2*10^k) :
         rw [Nat.pow_succ] at hn
         omega
       have hb := ih (n/10) hq
-      rw [show k+1+1+e=k+1+e+1 by omega,GroQsFSchritt,if_neg h0]
+      rw [show k+1+1+e=k+1+e+1 by omega,GroQsFSchritt,ite_eq_right h0]
       omega
 
 theorem GroQuersummeStrikt (k e n : Nat) (hn : n < 2*10^k-1) :
@@ -158,7 +158,7 @@ theorem GroQuersummeStrikt (k e n : Nat) (hn : n < 2*10^k-1) :
     by_cases h0 : n=0
     · subst n
       simp [GroQsFNull]
-    · rw [show k+1+1+e=k+1+e+1 by omega,GroQsFSchritt,if_neg h0]
+    · rw [show k+1+1+e=k+1+e+1 by omega,GroQsFSchritt,ite_eq_right h0]
       by_cases h9 : n%10=9
       · have hq : n/10 < 2*10^k-1 := by
           rw [Nat.pow_succ] at hn
@@ -195,6 +195,7 @@ theorem GroNullKonvention : qZ 0 = 0 ∧ GroRingentfaltung.D 0 = 9 := by decide
 
 #print axioms GroPeriodPos
 #print axioms GroPeriodDvd
+#print axioms eqModDiff
 #print axioms orderedPeriod
 #print axioms GroPeriodEq
 #print axioms GroRingFaserMinimum
