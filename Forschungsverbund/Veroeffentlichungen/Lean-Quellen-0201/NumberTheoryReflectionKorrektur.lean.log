@@ -1,0 +1,37 @@
+Lean 4.37.1; Einzeldatei mit zusätzlichen #print axioms je Deklaration; Exit 0.
+'GroZahlentheorieVerbund.collatz_strict_descent_residue_one_mod_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GroZahlentheorieVerbund.collatz_strict_increase_residue_three_mod_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GroZahlentheorieVerbund.symmetric_decomposition_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GroZahlentheorieVerbund.twin_prime_midpoint_residue_condition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GroZahlentheorieVerbund.divisor_of_sum_and_summand_divides_other' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GroSpiegelAnschluss.reflection_sum_invariance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GroSpiegelAnschluss.reflection_involution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GroSpiegelAnschluss.reflection_fixed_point_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GroSpiegelAnschluss.goldbach_symmetric_decomposition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GroSpiegelAnschluss.additive_complement_reconstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GroZahlentheorieVerbund.collatz_strict_descent_residue_one_mod_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GroZahlentheorieVerbund.collatz_strict_increase_residue_three_mod_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GroZahlentheorieVerbund.symmetric_decomposition_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GroZahlentheorieVerbund.twin_prime_midpoint_residue_condition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GroZahlentheorieVerbund.divisor_of_sum_and_summand_divides_other' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GroSpiegelAnschluss.reflection_sum_invariance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GroSpiegelAnschluss.reflection_involution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GroSpiegelAnschluss.reflection_fixed_point_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GroSpiegelAnschluss.goldbach_symmetric_decomposition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GroSpiegelAnschluss.additive_complement_reconstruction' depends on axioms: [propext, Classical.choice, Quot.sound]

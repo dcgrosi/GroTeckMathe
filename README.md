@@ -33,3 +33,7 @@ Mathematische Forschung: Beziehungen, Informationserhaltung und modulare Modellp
 - Die konkrete [R-02-Quellenkarte](GroTeckRaetsel/R-02/R02-Wachstum.bib) nennt Dennis und die ChatGPT-Unterstützung. Klassische Begriffe und fremde Forschung werden nicht als eigene Entdeckung ausgegeben; die jeweilige Literatur und Prüfgrenze verbleiben am Einzelzettel. [MIT-Lizenz](LICENSE).
 
 01.01.2027 · GT-HERKUNFT-54-0101 · Dennis Christian Großer · dokumentarischer Nachtrag mit KI-Unterstützung; vorherige Fassung unverändert erhalten.
+
+
+## GT-MAT-PUB-0201 · 02.01.2027
+[GT-MAT-PUB-0201, Quellen und Prüfprotokolle](Forschungsverbund/Veroeffentlichungen/Lean-Quellen-0201/README.md) · 84 einzeln geprüfte Deklarationen, darunter 23 Korrekturfassungen; zwei weitere Mathlib-Quellen-Aussagen separat öffentlich. [ORCID 0009-0001-0727-9505](https://orcid.org/0009-0001-0727-9505). Historische Originale erhalten.

@@ -237,3 +237,7 @@ Die früheren fixierten Lean-Belege und Fehlversuche bleiben unverändert. Diese
 
 ## Satzbestand 01.01.2027 – 883 vor dem neuen Lean-Paket
 Dennis Christian Großer · [ORCID 0009-0001-0727-9505](https://orcid.org/0009-0001-0727-9505). [Nachzählung, 74 Quelldateien, Prüfstatus und 15 neue formale Aussagen](Forschungsverbund/Veroeffentlichungen/Satzbestand-0101.md). 883 Deklarationen vor dem Paket; mit 15 neuen insgesamt 898 in derselben Zählbasis, ohne korrigierte Beweisfassungen doppelt als neue Forschung zu zählen. Keine allgemeinen Millennium-Lösungen oder 898 eigenständige Entdeckungen.
+
+
+## GT-MAT-PUB-0201 · 02.01.2027
+[GT-MAT-PUB-0201, Quellen und Prüfprotokolle](Forschungsverbund/Veroeffentlichungen/Lean-Quellen-0201/README.md) · 84 einzeln geprüfte Deklarationen, darunter 23 Korrekturfassungen; zwei weitere Mathlib-Quellen-Aussagen separat öffentlich. [ORCID 0009-0001-0727-9505](https://orcid.org/0009-0001-0727-9505). Historische Originale erhalten.

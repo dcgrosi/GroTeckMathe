@@ -1,0 +1,7 @@
+Lean 4.37.1; Einzeldatei mit zusätzlichen #print axioms je Deklaration; Exit 0.
+'IntegerReflectionCoordinates.sum_difference_reconstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntegerReflectionCoordinates.difference_of_squares' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntegerReflectionCoordinates.coordinate_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntegerReflectionCoordinates.sum_difference_reconstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntegerReflectionCoordinates.difference_of_squares' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntegerReflectionCoordinates.coordinate_parity' depends on axioms: [propext, Classical.choice, Quot.sound]

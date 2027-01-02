@@ -1,0 +1,12 @@
+Lean 4.37.1; Einzeldatei mit zusätzlichen #print axioms je Deklaration; Exit 0.
+'GroVerbundAnschluesse.GroNeunAus26' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GroVerbundAnschluesse.GroEinAusschluss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GroVerbundAnschluesse.GroSummeNeunRueckweg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GroVerbundAnschluesse.GroVierAB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GroVerbundAnschluesse.GroNeunAus26' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GroVerbundAnschluesse.GroNeunBeispiel137' does not depend on any axioms
+'GroVerbundAnschluesse.GroEinAusschluss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GroVerbundAnschluesse.GroEinAusschlussBeispiel' does not depend on any axioms
+'GroVerbundAnschluesse.GroSummeNeunRueckweg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GroVerbundAnschluesse.GroVierAB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GroVerbundAnschluesse.GroSpiegelBeispiel' does not depend on any axioms

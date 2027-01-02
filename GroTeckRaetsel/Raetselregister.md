@@ -171,3 +171,7 @@ Dennis Christian Großer · [ORCID 0009-0001-0727-9505](https://orcid.org/0009-0
 
 ## GT-MAT-SUDOKU-TRANSFER-0101 – formaler Anschluss
 [15 formal geprüfte Aussagen und Bestandsabgleich](../Forschungsverbund/Veroeffentlichungen/Satzbestand-0101.md) für R-05/U04/W-01/U01/U03/R-04. Keine vollständige Lösung eines allgemeinen Originalrätsels oder Millennium-Problems; Originalstatus bleibt erhalten.
+
+
+## GT-MAT-PUB-0201 · 02.01.2027
+[GT-MAT-PUB-0201, Quellen und Prüfprotokolle](../Forschungsverbund/Veroeffentlichungen/Lean-Quellen-0201/README.md) · 84 einzeln geprüfte Deklarationen, darunter 23 Korrekturfassungen; zwei weitere Mathlib-Quellen-Aussagen separat öffentlich. [ORCID 0009-0001-0727-9505](https://orcid.org/0009-0001-0727-9505). Historische Originale erhalten.
