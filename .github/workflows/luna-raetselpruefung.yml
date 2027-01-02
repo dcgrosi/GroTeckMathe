@@ -10,3 +10,5 @@ jobs:
       - run: python3 -B GroCode/werkstatt/LunaRaetselpruefung.py
 
       - run: python3 -B GroCode/werkstatt/LunaWerkstattanschluss.py
+
+      - run: python3 -B GroCode/werkstatt/LunaMathematikVerbund.py
