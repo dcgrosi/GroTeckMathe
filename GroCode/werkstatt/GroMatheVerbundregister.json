@@ -1,0 +1,449 @@
+{
+  "Datum": "2027-01-02",
+  "Originalregister": "GroCode/werkstatt/Modulregister.json",
+  "Module": [
+    {
+      "Kennung": "GroAdditionsMinimum",
+      "Datei": "GroAdditionsMinimum.lean",
+      "Voraussetzungen": [],
+      "Status": "registriert; fachlicher Anschluss separat zu prüfen"
+    },
+    {
+      "Kennung": "GroAllesPro",
+      "Datei": "GroAllesPro.lean",
+      "Voraussetzungen": [],
+      "Status": "registriert; fachlicher Anschluss separat zu prüfen"
+    },
+    {
+      "Kennung": "GroAxiomenKontrolle",
+      "Datei": "GroAxiomenKontrolle.lean",
+      "Voraussetzungen": [
+        "GroAllesPro",
+        "GroModulbauplan",
+        "GroRaetselAbnahme",
+        "GroRaetselVerbund"
+      ],
+      "Status": "registriert; fachlicher Anschluss separat zu prüfen"
+    },
+    {
+      "Kennung": "GroCollatz",
+      "Datei": "GroCollatz.lean",
+      "Voraussetzungen": [],
+      "Status": "registriert; fachlicher Anschluss separat zu prüfen"
+    },
+    {
+      "Kennung": "GroCollatzKlein",
+      "Datei": "GroCollatzKlein.lean",
+      "Voraussetzungen": [],
+      "Status": "registriert; fachlicher Anschluss separat zu prüfen"
+    },
+    {
+      "Kennung": "GroDoppelspiegel",
+      "Datei": "GroDoppelspiegel.lean",
+      "Voraussetzungen": [],
+      "Status": "registriert; fachlicher Anschluss separat zu prüfen"
+    },
+    {
+      "Kennung": "GroDreierPhasenrueckweg",
+      "Datei": "GroDreierPhasenrueckweg.lean",
+      "Voraussetzungen": [],
+      "Status": "registriert; fachlicher Anschluss separat zu prüfen"
+    },
+    {
+      "Kennung": "GroEigeneRaetsel",
+      "Datei": "GroEigeneRaetsel.lean",
+      "Voraussetzungen": [],
+      "Status": "registriert; fachlicher Anschluss separat zu prüfen"
+    },
+    {
+      "Kennung": "GroFibonacciZweiDrei",
+      "Datei": "GroFibonacciZweiDrei.lean",
+      "Voraussetzungen": [],
+      "Status": "registriert; fachlicher Anschluss separat zu prüfen"
+    },
+    {
+      "Kennung": "GroFuenfeckModellB",
+      "Datei": "GroTeckRaetsel/R-02/GroFuenfeckModellB.lean",
+      "Voraussetzungen": [],
+      "Status": "registriert; fachlicher Anschluss separat zu prüfen"
+    },
+    {
+      "Kennung": "GroGoldenerBlitz",
+      "Datei": "GroGoldenerBlitz.lean",
+      "Voraussetzungen": [],
+      "Status": "registriert; fachlicher Anschluss separat zu prüfen"
+    },
+    {
+      "Kennung": "GroKetteSelbstKennt",
+      "Datei": "GroKetteSelbstKennt.lean",
+      "Voraussetzungen": [],
+      "Status": "registriert; fachlicher Anschluss separat zu prüfen"
+    },
+    {
+      "Kennung": "GroKettenRueckweg",
+      "Datei": "GroKettenRueckweg.lean",
+      "Voraussetzungen": [],
+      "Status": "registriert; fachlicher Anschluss separat zu prüfen"
+    },
+    {
+      "Kennung": "GroKettenSchatten",
+      "Datei": "GroKettenSchatten.lean",
+      "Voraussetzungen": [],
+      "Status": "registriert; fachlicher Anschluss separat zu prüfen"
+    },
+    {
+      "Kennung": "GroKindringIndex",
+      "Datei": "GroKindringIndex.lean",
+      "Voraussetzungen": [],
+      "Status": "registriert; fachlicher Anschluss separat zu prüfen"
+    },
+    {
+      "Kennung": "GroKugel",
+      "Datei": "GroKugel.lean",
+      "Voraussetzungen": [],
+      "Status": "registriert; fachlicher Anschluss separat zu prüfen"
+    },
+    {
+      "Kennung": "GroKugelVerbund",
+      "Datei": "GroKugelVerbund.lean",
+      "Voraussetzungen": [],
+      "Status": "registriert; fachlicher Anschluss separat zu prüfen"
+    },
+    {
+      "Kennung": "GroLuopan",
+      "Datei": "GroLuopan.lean",
+      "Voraussetzungen": [],
+      "Status": "registriert; fachlicher Anschluss separat zu prüfen"
+    },
+    {
+      "Kennung": "GroMengenerhaltung",
+      "Datei": "GroMengenerhaltung.lean",
+      "Voraussetzungen": [],
+      "Status": "registriert; fachlicher Anschluss separat zu prüfen"
+    },
+    {
+      "Kennung": "GroMillDreiModelle",
+      "Datei": "GroMillDreiModelle.lean",
+      "Voraussetzungen": [
+        "GroUniversalSelbstpruefung",
+        "GroMengenerhaltung"
+      ],
+      "Status": "registriert; fachlicher Anschluss separat zu prüfen"
+    },
+    {
+      "Kennung": "GroMillM02Auswahl",
+      "Datei": "GroMillM02Auswahl.lean",
+      "Voraussetzungen": [
+        "GroMengenerhaltung",
+        "GroUniversalSelbstpruefung"
+      ],
+      "Status": "registriert; fachlicher Anschluss separat zu prüfen"
+    },
+    {
+      "Kennung": "GroMillVierGrenzen",
+      "Datei": "GroMillVierGrenzen.lean",
+      "Voraussetzungen": [
+        "GroMengenerhaltung"
+      ],
+      "Status": "registriert; fachlicher Anschluss separat zu prüfen"
+    },
+    {
+      "Kennung": "GroMilmeinsyippi",
+      "Datei": "GroMilmeinsyippi.lean",
+      "Voraussetzungen": [],
+      "Status": "registriert; fachlicher Anschluss separat zu prüfen"
+    },
+    {
+      "Kennung": "GroModulbauplan",
+      "Datei": "GroModulbauplan.lean",
+      "Voraussetzungen": [],
+      "Status": "registriert; fachlicher Anschluss separat zu prüfen"
+    },
+    {
+      "Kennung": "GroModulkette",
+      "Datei": "GroModulkette.lean",
+      "Voraussetzungen": [],
+      "Status": "registriert; fachlicher Anschluss separat zu prüfen"
+    },
+    {
+      "Kennung": "GroOriginalAnschluss",
+      "Datei": "GroOriginalAnschluss.lean",
+      "Voraussetzungen": [
+        "GroRaetselAbnahme",
+        "GroEigeneRaetsel"
+      ],
+      "Status": "registriert; fachlicher Anschluss separat zu prüfen"
+    },
+    {
+      "Kennung": "GroPaarmodell",
+      "Datei": "GroPaarmodell.lean",
+      "Voraussetzungen": [],
+      "Status": "registriert; fachlicher Anschluss separat zu prüfen"
+    },
+    {
+      "Kennung": "GroPositionen",
+      "Datei": "GroPositionen.lean",
+      "Voraussetzungen": [],
+      "Status": "registriert; fachlicher Anschluss separat zu prüfen"
+    },
+    {
+      "Kennung": "GroR01Gegenmodell",
+      "Datei": "GroR01Gegenmodell.lean",
+      "Voraussetzungen": [],
+      "Status": "registriert; fachlicher Anschluss separat zu prüfen"
+    },
+    {
+      "Kennung": "GroRaetselAbnahme",
+      "Datei": "GroRaetselAbnahme.lean",
+      "Voraussetzungen": [],
+      "Status": "registriert; fachlicher Anschluss separat zu prüfen"
+    },
+    {
+      "Kennung": "GroRaetselVerbund",
+      "Datei": "GroRaetselVerbund.lean",
+      "Voraussetzungen": [
+        "GroAllesPro",
+        "GroModulbauplan",
+        "GroRaetselAbnahme"
+      ],
+      "Status": "registriert; fachlicher Anschluss separat zu prüfen"
+    },
+    {
+      "Kennung": "GroRingentfaltung",
+      "Datei": "GroRingentfaltung.lean",
+      "Voraussetzungen": [],
+      "Status": "registriert; fachlicher Anschluss separat zu prüfen"
+    },
+    {
+      "Kennung": "GroRingpruefung",
+      "Datei": "GroRingpruefung.lean",
+      "Voraussetzungen": [],
+      "Status": "registriert; fachlicher Anschluss separat zu prüfen"
+    },
+    {
+      "Kennung": "GroSchattenSumme",
+      "Datei": "GroSchattenSumme.lean",
+      "Voraussetzungen": [],
+      "Status": "registriert; fachlicher Anschluss separat zu prüfen"
+    },
+    {
+      "Kennung": "GroSchattenkugel",
+      "Datei": "GroSchattenkugel.lean",
+      "Voraussetzungen": [],
+      "Status": "registriert; fachlicher Anschluss separat zu prüfen"
+    },
+    {
+      "Kennung": "GroSinn",
+      "Datei": "GroSinn.lean",
+      "Voraussetzungen": [
+        "GroModulbauplan"
+      ],
+      "Status": "registriert; fachlicher Anschluss separat zu prüfen"
+    },
+    {
+      "Kennung": "GroSpiegelungsTeilbeweise",
+      "Datei": "GroSpiegelungsTeilbeweise.lean",
+      "Voraussetzungen": [],
+      "Status": "registriert; fachlicher Anschluss separat zu prüfen"
+    },
+    {
+      "Kennung": "GroStillerFixpunkt",
+      "Datei": "GroStillerFixpunkt.lean",
+      "Voraussetzungen": [],
+      "Status": "registriert; fachlicher Anschluss separat zu prüfen"
+    },
+    {
+      "Kennung": "GroStrukturKriterium",
+      "Datei": "GroTeckRaetsel/U04/GroStrukturKriterium.lean",
+      "Voraussetzungen": [],
+      "Status": "registriert; fachlicher Anschluss separat zu prüfen"
+    },
+    {
+      "Kennung": "GroUebergang",
+      "Datei": "GroUebergang.lean",
+      "Voraussetzungen": [],
+      "Status": "registriert; fachlicher Anschluss separat zu prüfen"
+    },
+    {
+      "Kennung": "GroUniversalformelAnschluss",
+      "Datei": "GroUniversalformelAnschluss.lean",
+      "Voraussetzungen": [
+        "GroZusatzalphabet",
+        "GroUniversalformel",
+        "GroRingentfaltung"
+      ],
+      "Status": "registriert; fachlicher Anschluss separat zu prüfen"
+    },
+    {
+      "Kennung": "GroUniversalRingverbund",
+      "Datei": "GroUniversalRingverbund.lean",
+      "Voraussetzungen": [
+        "GroModulbauplan"
+      ],
+      "Status": "registriert; fachlicher Anschluss separat zu prüfen"
+    },
+    {
+      "Kennung": "GroUniversalSelbstpruefung",
+      "Datei": "GroUniversalSelbstpruefung.lean",
+      "Voraussetzungen": [
+        "GroModulbauplan"
+      ],
+      "Status": "registriert; fachlicher Anschluss separat zu prüfen"
+    },
+    {
+      "Kennung": "GroUniversalformel",
+      "Datei": "GroUniversalformel.lean",
+      "Voraussetzungen": [],
+      "Status": "registriert; fachlicher Anschluss separat zu prüfen"
+    },
+    {
+      "Kennung": "GroWegsaetze",
+      "Datei": "GroWegsaetze.lean",
+      "Voraussetzungen": [],
+      "Status": "registriert; fachlicher Anschluss separat zu prüfen"
+    },
+    {
+      "Kennung": "GroWeitereRaetsel",
+      "Datei": "GroWeitereRaetsel.lean",
+      "Voraussetzungen": [],
+      "Status": "registriert; fachlicher Anschluss separat zu prüfen"
+    },
+    {
+      "Kennung": "GroZusatzalphabet",
+      "Datei": "GroZusatzalphabet.lean",
+      "Voraussetzungen": [],
+      "Status": "registriert; fachlicher Anschluss separat zu prüfen"
+    },
+    {
+      "Kennung": "GroZwillinge",
+      "Datei": "GroZwillinge.lean",
+      "Voraussetzungen": [],
+      "Status": "registriert; fachlicher Anschluss separat zu prüfen"
+    },
+    {
+      "Kennung": "UniversalformelExtern",
+      "Datei": "UniversalformelExtern.lean",
+      "Voraussetzungen": [
+        "GroUniversalformel"
+      ],
+      "Status": "registriert; fachlicher Anschluss separat zu prüfen"
+    },
+    {
+      "Kennung": "UniversalformelVonUnten",
+      "Datei": "UniversalformelVonUnten.lean",
+      "Voraussetzungen": [],
+      "Status": "registriert; fachlicher Anschluss separat zu prüfen"
+    },
+    {
+      "Kennung": "GroKugelbuendel",
+      "Datei": "GroKugelbuendel.lean",
+      "Voraussetzungen": [
+        "GroAllesPro",
+        "GroKugelVerbund",
+        "GroUebergang",
+        "GroDoppelspiegel"
+      ],
+      "Status": "registriert; fachlicher Anschluss separat zu prüfen"
+    },
+    {
+      "Kennung": "GroZwischenketten",
+      "Datei": "GroZwischenketten.lean",
+      "Voraussetzungen": [
+        "GroKugelbuendel"
+      ],
+      "Status": "registriert; fachlicher Anschluss separat zu prüfen"
+    },
+    {
+      "Kennung": "GroSpiegelachsen",
+      "Datei": "GroSpiegelachsen.lean",
+      "Voraussetzungen": [
+        "GroKugelbuendel"
+      ],
+      "Status": "registriert; fachlicher Anschluss separat zu prüfen"
+    },
+    {
+      "Kennung": "GroKompletteKugel",
+      "Datei": "GroKompletteKugel.lean",
+      "Voraussetzungen": [
+        "GroZwischenketten",
+        "GroSpiegelachsen",
+        "GroUniversalRingverbund"
+      ],
+      "Status": "registriert; fachlicher Anschluss separat zu prüfen"
+    },
+    {
+      "Kennung": "GroInformationserhaltung72",
+      "Datei": "GroInformationserhaltung72.lean",
+      "Voraussetzungen": [],
+      "Status": "registriert; fachlicher Anschluss separat zu prüfen"
+    },
+    {
+      "Kennung": "GroFuenfeckWachstum",
+      "Datei": "GroTeckRaetsel/R-02/GroFuenfeckWachstum.lean",
+      "Voraussetzungen": [],
+      "Status": "registriert; fachlicher Anschluss separat zu prüfen"
+    },
+    {
+      "Kennung": "GroSudokuTransfer",
+      "Datei": "GroSudokuTransfer.lean",
+      "Voraussetzungen": [],
+      "Status": "registriert; fachlicher Anschluss separat zu prüfen"
+    },
+    {
+      "Kennung": "GroRingverteilung",
+      "Datei": "Forschungsverbund/Veroeffentlichungen/Lean-Quellen-0201/GroRingverteilung.lean",
+      "Voraussetzungen": [],
+      "Status": "registriert; fachlicher Anschluss separat zu prüfen"
+    },
+    {
+      "Kennung": "GroRueckwegNeun",
+      "Datei": "Forschungsverbund/Veroeffentlichungen/Lean-Quellen-0201/GroRueckwegNeun.lean",
+      "Voraussetzungen": [],
+      "Status": "registriert; fachlicher Anschluss separat zu prüfen"
+    },
+    {
+      "Kennung": "Spiegelmitten",
+      "Datei": "Forschungsverbund/Veroeffentlichungen/Lean-Quellen-0201/Spiegelmitten.lean",
+      "Voraussetzungen": [],
+      "Status": "registriert; fachlicher Anschluss separat zu prüfen"
+    },
+    {
+      "Kennung": "GroQuadratZweiBeobachtungen",
+      "Datei": "Forschungsverbund/Veroeffentlichungen/Lean-Quellen-0201/GroQuadratZweiBeobachtungen.lean",
+      "Voraussetzungen": [],
+      "Status": "registriert; fachlicher Anschluss separat zu prüfen"
+    },
+    {
+      "Kennung": "GroVerbundAnschluesse",
+      "Datei": "Forschungsverbund/Veroeffentlichungen/Lean-Quellen-0201/GroVerbundAnschluesse.lean",
+      "Voraussetzungen": [],
+      "Status": "registriert; fachlicher Anschluss separat zu prüfen"
+    },
+    {
+      "Kennung": "GroKorrekturVierStrikt",
+      "Datei": "Forschungsverbund/Veroeffentlichungen/Lean-Quellen-0201/GroKorrekturVierStrikt.lean",
+      "Voraussetzungen": [],
+      "Status": "registriert; fachlicher Anschluss separat zu prüfen"
+    },
+    {
+      "Kennung": "GroZahlentheorieVerbundKorrektur",
+      "Datei": "Forschungsverbund/Veroeffentlichungen/Lean-Quellen-0201/GroZahlentheorieVerbundKorrektur.lean",
+      "Voraussetzungen": [],
+      "Status": "registriert; fachlicher Anschluss separat zu prüfen"
+    },
+    {
+      "Kennung": "IntegerReflectionCoordinatesKorrektur",
+      "Datei": "Forschungsverbund/Veroeffentlichungen/Lean-Quellen-0201/IntegerReflectionCoordinatesKorrektur.lean",
+      "Voraussetzungen": [],
+      "Status": "registriert; fachlicher Anschluss separat zu prüfen"
+    },
+    {
+      "Kennung": "NumberTheoryReflectionKorrektur",
+      "Datei": "Forschungsverbund/Veroeffentlichungen/Lean-Quellen-0201/NumberTheoryReflectionKorrektur.lean",
+      "Voraussetzungen": [],
+      "Status": "registriert; fachlicher Anschluss separat zu prüfen"
+    }
+  ],
+  "Ausfuehrung": "GroMillenniumBeweiswerkstatt.py",
+  "Grenze": "Register ist keine ausführbare Lean-Python-Verbindung; ModulModul maximal 20 Module pro Teilverbund."
+}
