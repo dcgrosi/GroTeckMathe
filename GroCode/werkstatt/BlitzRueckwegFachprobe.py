@@ -19,7 +19,14 @@ for m in range(1,19):
         if schluessel in antwort and antwort[schluessel]!=n%9: reicht=False
         antwort[schluessel]=n%9
     if reicht: zul.append(m)
-assert zul==[9,18]
+assert zul==[9,11,15,17,18]
+from math import lcm
+for m in range(1,19):
+    periode=lcm(26,m)
+    assert (m in zul)==(periode>=234 or periode%9==0)
+    assert (periode%9==0)==(m%9==0)
+    if m%9: assert periode%26==0 and periode%m==0 and periode%9!=0
+print('Endliche Kandidaten',zul,'unbeschränkt',[m for m in range(1,19) if m%9==0])
 assert min(zul)==9
 with TemporaryDirectory() as d:
     kern=Suchkern(Path(d)/'netz.sqlite')
