@@ -1,0 +1,5 @@
+# GT-MILO-NAVIER-STOKES-43–45
+02.01.2027. Vorblock 40–42 zurückgelesen; Main-Modulregister und GroModulkette gelesen.
+43 Geometrischer Rest F=P(u×curl u), P orthogonale Leray-Galerkin-Projektion. Y'/2+νZ=<F,−Δu>≤||F||₂ sqrt(Z). Young: Y'+νZ≤||F||₂²/ν. Uniformes Zeitintegral von ||F||₂² genügt. Scher- und Beltrami-Lösungen haben F=0.
+44 Noch genauer: für Z>0 definiere gerichteten Rest D=max(0,<F,−Δu>)/sqrt(Z), sonst 0. D≤||F||₂. Y'+νZ≤D²/ν. Dies bewahrt nur den tatsächlich verstärkenden Anteil, nicht die gesamte Kraft. Exakte Energiegleichung bleibt unverändert.
+45 Fourier-Rückweg: für k≠0, P_k f=f−k(k·f)/|k|², ||P_k f||²=||f||²−|k·f|²/|k|²=||k×f||²/|k|² (komplexe Koeffizienten mit Hermitescher Norm). Daher ||F||₂²=Σ_{0<|k|≤N} |k×(u×curl u)_k|²/|k|². Null genau wenn alle behaltenen nichtlinearen Moden parallel zu k sind (Nullmode des Kreuzprodukts verschwindet durch periodische Integration). Anschluss an AntwortKriterium: Projektion bewahrt die für die Geschwindigkeitsentwicklung relevante Kraft, nicht den Druckanteil. Uniforme Zeitintegralabschätzung bleibt offen. Klassischer analytischer Transfer, nicht formal geprüft.
