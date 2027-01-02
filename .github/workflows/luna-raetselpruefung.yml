@@ -18,3 +18,5 @@ jobs:
         with:
           name: LunaOriginaltextbefunde
           path: GroCode/werkstatt/LunaOriginaltextbefunde.json
+
+      - run: node Forschungsverbund/BlitzMillSchatten.mjs
