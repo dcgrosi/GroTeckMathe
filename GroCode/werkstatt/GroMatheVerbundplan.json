@@ -1,0 +1,413 @@
+{
+  "Datum": "2027-01-02",
+  "Pakete": [
+    {
+      "Stufe": 1,
+      "Module": [
+        "GroAdditionsMinimum",
+        "GroAllesPro",
+        "GroCollatz",
+        "GroCollatzKlein",
+        "GroDoppelspiegel",
+        "GroDreierPhasenrueckweg",
+        "GroEigeneRaetsel",
+        "GroFibonacciZweiDrei",
+        "GroFuenfeckModellB",
+        "GroGoldenerBlitz",
+        "GroKetteSelbstKennt",
+        "GroKettenRueckweg",
+        "GroKettenSchatten",
+        "GroKindringIndex",
+        "GroKugel",
+        "GroKugelVerbund",
+        "GroLuopan",
+        "GroMengenerhaltung",
+        "GroMilmeinsyippi",
+        "GroModulbauplan"
+      ]
+    },
+    {
+      "Stufe": 1,
+      "Module": [
+        "GroModulkette",
+        "GroPaarmodell",
+        "GroPositionen",
+        "GroR01Gegenmodell",
+        "GroRaetselAbnahme",
+        "GroRingentfaltung",
+        "GroRingpruefung",
+        "GroSchattenSumme",
+        "GroSchattenkugel",
+        "GroSpiegelungsTeilbeweise",
+        "GroStillerFixpunkt",
+        "GroStrukturKriterium",
+        "GroUebergang",
+        "GroUniversalformel",
+        "GroWegsaetze",
+        "GroWeitereRaetsel",
+        "GroZusatzalphabet",
+        "GroZwillinge",
+        "UniversalformelVonUnten",
+        "GroInformationserhaltung72"
+      ]
+    },
+    {
+      "Stufe": 1,
+      "Module": [
+        "GroFuenfeckWachstum",
+        "GroSudokuTransfer",
+        "GroRingverteilung",
+        "GroRueckwegNeun",
+        "Spiegelmitten",
+        "GroQuadratZweiBeobachtungen",
+        "GroVerbundAnschluesse",
+        "GroKorrekturVierStrikt",
+        "GroZahlentheorieVerbundKorrektur",
+        "IntegerReflectionCoordinatesKorrektur",
+        "NumberTheoryReflectionKorrektur"
+      ]
+    },
+    {
+      "Stufe": 2,
+      "Module": [
+        "GroMillVierGrenzen",
+        "GroOriginalAnschluss",
+        "GroRaetselVerbund",
+        "GroSinn",
+        "GroUniversalformelAnschluss",
+        "GroUniversalRingverbund",
+        "GroUniversalSelbstpruefung",
+        "UniversalformelExtern",
+        "GroKugelbuendel"
+      ]
+    },
+    {
+      "Stufe": 3,
+      "Module": [
+        "GroAxiomenKontrolle",
+        "GroMillDreiModelle",
+        "GroMillM02Auswahl",
+        "GroZwischenketten",
+        "GroSpiegelachsen"
+      ]
+    },
+    {
+      "Stufe": 4,
+      "Module": [
+        "GroKompletteKugel"
+      ]
+    }
+  ],
+  "Abhaengigkeiten": [
+    {
+      "Kennung": "GroAdditionsMinimum",
+      "Voraussetzungen": []
+    },
+    {
+      "Kennung": "GroAllesPro",
+      "Voraussetzungen": []
+    },
+    {
+      "Kennung": "GroAxiomenKontrolle",
+      "Voraussetzungen": [
+        "GroAllesPro",
+        "GroModulbauplan",
+        "GroRaetselAbnahme",
+        "GroRaetselVerbund"
+      ]
+    },
+    {
+      "Kennung": "GroCollatz",
+      "Voraussetzungen": []
+    },
+    {
+      "Kennung": "GroCollatzKlein",
+      "Voraussetzungen": []
+    },
+    {
+      "Kennung": "GroDoppelspiegel",
+      "Voraussetzungen": []
+    },
+    {
+      "Kennung": "GroDreierPhasenrueckweg",
+      "Voraussetzungen": []
+    },
+    {
+      "Kennung": "GroEigeneRaetsel",
+      "Voraussetzungen": []
+    },
+    {
+      "Kennung": "GroFibonacciZweiDrei",
+      "Voraussetzungen": []
+    },
+    {
+      "Kennung": "GroFuenfeckModellB",
+      "Voraussetzungen": []
+    },
+    {
+      "Kennung": "GroGoldenerBlitz",
+      "Voraussetzungen": []
+    },
+    {
+      "Kennung": "GroKetteSelbstKennt",
+      "Voraussetzungen": []
+    },
+    {
+      "Kennung": "GroKettenRueckweg",
+      "Voraussetzungen": []
+    },
+    {
+      "Kennung": "GroKettenSchatten",
+      "Voraussetzungen": []
+    },
+    {
+      "Kennung": "GroKindringIndex",
+      "Voraussetzungen": []
+    },
+    {
+      "Kennung": "GroKugel",
+      "Voraussetzungen": []
+    },
+    {
+      "Kennung": "GroKugelVerbund",
+      "Voraussetzungen": []
+    },
+    {
+      "Kennung": "GroLuopan",
+      "Voraussetzungen": []
+    },
+    {
+      "Kennung": "GroMengenerhaltung",
+      "Voraussetzungen": []
+    },
+    {
+      "Kennung": "GroMillDreiModelle",
+      "Voraussetzungen": [
+        "GroUniversalSelbstpruefung",
+        "GroMengenerhaltung"
+      ]
+    },
+    {
+      "Kennung": "GroMillM02Auswahl",
+      "Voraussetzungen": [
+        "GroMengenerhaltung",
+        "GroUniversalSelbstpruefung"
+      ]
+    },
+    {
+      "Kennung": "GroMillVierGrenzen",
+      "Voraussetzungen": [
+        "GroMengenerhaltung"
+      ]
+    },
+    {
+      "Kennung": "GroMilmeinsyippi",
+      "Voraussetzungen": []
+    },
+    {
+      "Kennung": "GroModulbauplan",
+      "Voraussetzungen": []
+    },
+    {
+      "Kennung": "GroModulkette",
+      "Voraussetzungen": []
+    },
+    {
+      "Kennung": "GroOriginalAnschluss",
+      "Voraussetzungen": [
+        "GroRaetselAbnahme",
+        "GroEigeneRaetsel"
+      ]
+    },
+    {
+      "Kennung": "GroPaarmodell",
+      "Voraussetzungen": []
+    },
+    {
+      "Kennung": "GroPositionen",
+      "Voraussetzungen": []
+    },
+    {
+      "Kennung": "GroR01Gegenmodell",
+      "Voraussetzungen": []
+    },
+    {
+      "Kennung": "GroRaetselAbnahme",
+      "Voraussetzungen": []
+    },
+    {
+      "Kennung": "GroRaetselVerbund",
+      "Voraussetzungen": [
+        "GroAllesPro",
+        "GroModulbauplan",
+        "GroRaetselAbnahme"
+      ]
+    },
+    {
+      "Kennung": "GroRingentfaltung",
+      "Voraussetzungen": []
+    },
+    {
+      "Kennung": "GroRingpruefung",
+      "Voraussetzungen": []
+    },
+    {
+      "Kennung": "GroSchattenSumme",
+      "Voraussetzungen": []
+    },
+    {
+      "Kennung": "GroSchattenkugel",
+      "Voraussetzungen": []
+    },
+    {
+      "Kennung": "GroSinn",
+      "Voraussetzungen": [
+        "GroModulbauplan"
+      ]
+    },
+    {
+      "Kennung": "GroSpiegelungsTeilbeweise",
+      "Voraussetzungen": []
+    },
+    {
+      "Kennung": "GroStillerFixpunkt",
+      "Voraussetzungen": []
+    },
+    {
+      "Kennung": "GroStrukturKriterium",
+      "Voraussetzungen": []
+    },
+    {
+      "Kennung": "GroUebergang",
+      "Voraussetzungen": []
+    },
+    {
+      "Kennung": "GroUniversalformelAnschluss",
+      "Voraussetzungen": [
+        "GroZusatzalphabet",
+        "GroUniversalformel",
+        "GroRingentfaltung"
+      ]
+    },
+    {
+      "Kennung": "GroUniversalRingverbund",
+      "Voraussetzungen": [
+        "GroModulbauplan"
+      ]
+    },
+    {
+      "Kennung": "GroUniversalSelbstpruefung",
+      "Voraussetzungen": [
+        "GroModulbauplan"
+      ]
+    },
+    {
+      "Kennung": "GroUniversalformel",
+      "Voraussetzungen": []
+    },
+    {
+      "Kennung": "GroWegsaetze",
+      "Voraussetzungen": []
+    },
+    {
+      "Kennung": "GroWeitereRaetsel",
+      "Voraussetzungen": []
+    },
+    {
+      "Kennung": "GroZusatzalphabet",
+      "Voraussetzungen": []
+    },
+    {
+      "Kennung": "GroZwillinge",
+      "Voraussetzungen": []
+    },
+    {
+      "Kennung": "UniversalformelExtern",
+      "Voraussetzungen": [
+        "GroUniversalformel"
+      ]
+    },
+    {
+      "Kennung": "UniversalformelVonUnten",
+      "Voraussetzungen": []
+    },
+    {
+      "Kennung": "GroKugelbuendel",
+      "Voraussetzungen": [
+        "GroAllesPro",
+        "GroKugelVerbund",
+        "GroUebergang",
+        "GroDoppelspiegel"
+      ]
+    },
+    {
+      "Kennung": "GroZwischenketten",
+      "Voraussetzungen": [
+        "GroKugelbuendel"
+      ]
+    },
+    {
+      "Kennung": "GroSpiegelachsen",
+      "Voraussetzungen": [
+        "GroKugelbuendel"
+      ]
+    },
+    {
+      "Kennung": "GroKompletteKugel",
+      "Voraussetzungen": [
+        "GroZwischenketten",
+        "GroSpiegelachsen",
+        "GroUniversalRingverbund"
+      ]
+    },
+    {
+      "Kennung": "GroInformationserhaltung72",
+      "Voraussetzungen": []
+    },
+    {
+      "Kennung": "GroFuenfeckWachstum",
+      "Voraussetzungen": []
+    },
+    {
+      "Kennung": "GroSudokuTransfer",
+      "Voraussetzungen": []
+    },
+    {
+      "Kennung": "GroRingverteilung",
+      "Voraussetzungen": []
+    },
+    {
+      "Kennung": "GroRueckwegNeun",
+      "Voraussetzungen": []
+    },
+    {
+      "Kennung": "Spiegelmitten",
+      "Voraussetzungen": []
+    },
+    {
+      "Kennung": "GroQuadratZweiBeobachtungen",
+      "Voraussetzungen": []
+    },
+    {
+      "Kennung": "GroVerbundAnschluesse",
+      "Voraussetzungen": []
+    },
+    {
+      "Kennung": "GroKorrekturVierStrikt",
+      "Voraussetzungen": []
+    },
+    {
+      "Kennung": "GroZahlentheorieVerbundKorrektur",
+      "Voraussetzungen": []
+    },
+    {
+      "Kennung": "IntegerReflectionCoordinatesKorrektur",
+      "Voraussetzungen": []
+    },
+    {
+      "Kennung": "NumberTheoryReflectionKorrektur",
+      "Voraussetzungen": []
+    }
+  ],
+  "Grenze": "Topologische Registerprüfung, keine Lean-Kompilierung oder fachliche Beweisverkettung"
+}
