@@ -24,3 +24,18 @@ for(let N=0;N<=100;N++)for(let p=0;p<2;p++){
  for(let i=0;i<r.length;i++){pruefe(r[i]===2*i+p);m05++;}
 }
 console.log({m01,m02,m05});
+
+let m03=0,m04=0,m06=0;
+for(let u=-10;u<=10;u++)for(let d=-10;d<=10;d++){
+ pruefe(u*0+0*d===0);m03++;
+}
+for(let m=0;m<=12;m++)for(let n=0;n<=12;n++)for(let k=0;k<=m+n;k++){
+ const a=[];for(let i=0;i<=m;i++)if(k-i>=0&&k-i<=n)a.push(i);
+ pruefe(a.length===Math.min(m,k)-Math.max(0,k-n)+1);
+ m04++;
+}
+for(let b=1;b<=10000;b++){
+ const n=BigInt(b+3);
+ pruefe(n*n>BigInt(b));m06++;
+}
+console.log({m03,m04,m06});
