@@ -37,3 +37,6 @@ jobs:
 
       - name: M02 Fachprobe
         run: python3 -B GroCode/werkstatt/BlitzM02Fachprobe.py
+
+      - name: Drei weitere Fachproben
+        run: python3 -B GroCode/werkstatt/BlitzDreiFachproben.py
