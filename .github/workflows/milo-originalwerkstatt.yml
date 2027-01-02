@@ -52,3 +52,6 @@ jobs:
 
       - name: Drei Formrätsel
         run: python3 -B GroCode/werkstatt/BlitzFormFachprobe.py
+
+      - name: Drei Mengenrätsel
+        run: python3 -B GroCode/werkstatt/BlitzMengenFachprobe.py
