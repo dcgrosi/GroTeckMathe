@@ -55,3 +55,6 @@ jobs:
 
       - name: Drei Mengenrätsel
         run: python3 -B GroCode/werkstatt/BlitzMengenFachprobe.py
+
+      - name: Gewichteter Rückweg
+        run: python3 -B GroCode/werkstatt/BlitzGewichteterRueckweg.py
