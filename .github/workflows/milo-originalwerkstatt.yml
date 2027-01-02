@@ -31,3 +31,6 @@ jobs:
           python3 -B GroDenKiBeziehungsSuchkern.py --test
       - name: Eigene Rätselkette
         run: python3 -B Forschungsverbund/Kettenprobe.py
+
+      - name: Goldener Blitz und DenKi Rätselanschluss
+        run: python3 -B GroCode/werkstatt/BlitzRaetselanschluss.py
