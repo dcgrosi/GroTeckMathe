@@ -49,3 +49,6 @@ jobs:
 
       - name: Ring und Schattenrückweg
         run: python3 -B GroCode/werkstatt/BlitzRingRueckweg.py
+
+      - name: Drei Formrätsel
+        run: python3 -B GroCode/werkstatt/BlitzFormFachprobe.py
