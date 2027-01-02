@@ -1,0 +1,1 @@
+02.01.2027 GT-MILO-EIGEN-12 Laufnachweis: 53270720342 Job 164970479355 success, 4096 Mengenpaare, 6087 teilerfremde Zahlenpaare, ABC-Schranke offen. Nächste Gruppe R05/GroSudoku/M01: vorhandene Rückkehr- und Auswahlregeln.
