@@ -223,3 +223,23 @@ Beobachtete Ausgabe:
 - Kein neuer Lean-Lauf in diesem Bericht; die historischen formalen Nachweise bleiben am fixierten Quellstand.
 - Nächste fachliche Aufgabe: Schnittstellen von qZ und D auf tatsächliche Nutzungen und Nullkonvention prüfen, bevor Code geändert wird. Unabhängige fachliche Prüfung der Ring-Faser-Folgerung bleibt offen.
 - Dokumentation: CC BY 4.0 nach GroTeck-Forschungskonvention; Codeblock unter dem bestehenden [MIT-Lizenztext](../../LICENSE). Keine Änderung der Repository-Lizenz.
+
+## 7. Anschlussprüfung: erster Fehler der historischen qZ-Implementierung
+
+Nicht nur die 40-Ziffern-Grenze ist relevant. Die drei fest ausgeführten Ziffernsummen können bereits vorher zu wenig sein. Der **kleinste positive Fehlerfall** ist N = 2·10^22−1 = 19999999999999999999999 (eine 1 gefolgt von 22 Neunen). Für N liefert der alte Weg 199 → 19 → 10, während die reduzierte Quersumme 1 beträgt. Die vorhandene D-Funktion liefert 1.
+
+Begründung der Minimalität: Jede positive natürliche Zahl kleiner als N besitzt höchstens 22 Dezimalziffern (Ziffernsumme höchstens 198), oder 23 Dezimalziffern mit führender 1 und mindestens einer der 22 nachfolgenden Ziffern kleiner als 9 (ebenfalls höchstens 198). Die erste qsF-40-Stufe ist in diesem Bereich die vollständige Ziffernsumme, positiv und höchstens 198. Jede positive Zahl bis 198 hat Ziffernsumme höchstens 18; eine positive Zahl bis 18 hat Ziffernsumme höchstens 9. Also endet qZ für alle 0<n<N nach drei Stufen auf der eindeutigen positiven modulo-9-Reduktion. Bei N ist die konkrete Folge 199 → 19 → 10 erstmals außerhalb 1..9. Dies ist ein elementarer schriftlicher Nachweis der minimalen Fehlerstelle, noch kein formaler Lean-Satz. Der bisher bewiesene Bereich n<10^11 bleibt gültig.
+
+Zusätzlicher Rechencheck (Node/V8; der Code enthält beide historischen und vorhandenen Wege):
+
+```javascript
+const qs=(k,n)=>{let r=0n;for(let i=0;i<k&&n>0n;i++){r+=n%10n;n/=10n;}return r;};
+const qz=n=>qs(40,qs(40,qs(40,n)));
+const D=n=>(n+8n)%9n+1n;
+const N=2n*10n**22n-1n;
+for(let v=1n;v<199n;v++)if(qs(40,qs(40,v))>9n)throw Error('Schranke');
+if(qz(N-1n)!==D(N-1n)||qz(N)!==10n||D(N)!==1n||qz(N+1n)!==D(N+1n))throw Error('Randprobe');
+console.log([N-1n,N,N+1n].map(n=>[n,qz(n),D(n)].map(String)));
+```
+
+Schnittstellen-Sichtung des unveränderten aktiven Lean-Bestands (65 Dateien, Textsuche nach qZ/qsF und qualifizierten Satzreferenzen): GroUniversalformel.lean und GroAllesPro.lean enthalten beide die begrenzte Definition; GroRaetselVerbund.lean verwendet den alten qZ-Weg in den beiden Verlust-/Hinreichendheitsbeweisen; GroAxiomenKontrolle.lean verweist auf die betroffenen Sätze für Axiomabfragen. Ein reiner Namensscan beweist keine vollständige Abhängigkeitsanalyse. Der Verlust bleibt auch beim neuen Weg bestehen (z. B. D(8)=D(17)=8). Deshalb bleibt der Rückweg-Prüfauftrag erhalten; keine unbedachte Änderung bestehender Beweise oder Nullkonvention. Kein neuer Lean-Lauf, keine Änderung der aktiven Dateien.
