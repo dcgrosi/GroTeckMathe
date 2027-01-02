@@ -253,3 +253,7 @@ Dennis Christian Großer · [ORCID 0009-0001-0727-9505](https://orcid.org/0009-0
 
 ## GT-MAT-120-0201 · 02.01.2027
 [Zentraler GitHub-Zugriff: 120 weitere geprüfte Deklarationen](Forschungsverbund/Veroeffentlichungen/Referenzquellen-0201/README.md) – 9 Originalquellen, alle Satznamen und bytegleiche Lesekopien mit Herkunft/Prüfstatus; kein neues Ergebnis oder zweiter Fachbestand. ORCID 0009-0001-0727-9505 · KI-Unterstützung ausgewiesen.
+
+
+## GT-MAT-UNIVERSAL-SELBST-0201 · 02.01.2027
+[Universalformel im eigenen mathematischen Bestand: Ring-Faser-Minimum, 72er-Anzeige, R-05 und Quersummen-Rückweg](Forschungsverbund/Teilloesungen/GT-MAT-UNIVERSAL-SELBST-0201.md). Forschungsimpuls Dennis Christian Großer, Gegenprüfungen und Herleitung KI-unterstützt. 2.100 Kombinationen, 4.812.000 endliche Index-Ziel-Auswertungen über Ringebenen (einschließlich der ersten 600 Kombinationen); vorhandene unbeschränkte Neunerreduktion GroRingentfaltung.D wiedergefunden, Nullkonvention ausdrücklich getrennt. Reproduzierbarer JavaScript-Block; keine neue Lean-Abnahme, keine Erhöhung der Satzzahl, keine Neuheitsbehauptung. [ORCID](https://orcid.org/0009-0001-0727-9505).
