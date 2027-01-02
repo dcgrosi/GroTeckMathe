@@ -179,3 +179,8 @@ Dennis Christian Großer · [ORCID 0009-0001-0727-9505](https://orcid.org/0009-0
 
 ## GT-MAT-120-0201 · 02.01.2027
 [Zentraler GitHub-Zugriff: 120 weitere geprüfte Deklarationen](../Forschungsverbund/Veroeffentlichungen/Referenzquellen-0201/README.md) – 9 Originalquellen, alle Satznamen und bytegleiche Lesekopien mit Herkunft/Prüfstatus; kein neues Ergebnis oder zweiter Fachbestand. ORCID 0009-0001-0727-9505 · KI-Unterstützung ausgewiesen.
+
+
+## GT-MAT-NACHTRAG-0201-1233 · 02.01.2027
+
+[Öffentlicher Rechenbericht](../Forschungsverbund/Teilloesungen/GT-MAT-NACHTRAG-0201-1233.md) – acht abgegrenzte Anschlüsse R-01/U02, R-02, R-04/R-05/U01/U03, U04 sowie M04/M05 und M-K01. Vollständige erneute Rechengegenprobe einschließlich 597.870 Restpaaren, Quadratwurzelfaser und Differenzrückweg; Prüferfehler dokumentiert und korrigiert, keine neue Lean-Abnahme oder allgemeine Rätsellösung. Freigabe Dennis Christian Großer, ORCID 0009-0001-0727-9505; KI-Unterstützung ausgewiesen.

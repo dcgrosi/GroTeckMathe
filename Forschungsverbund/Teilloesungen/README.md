@@ -115,3 +115,8 @@ Register-Rückwege: [Forschungsregister](https://github.com/dcgrosi/GroTeckMathe
 
 ## GT-SUDOKU-DREIER-0101 · 01.01.2027
 Dennis Christian Großer · [ORCID 0009-0001-0727-9505](https://orcid.org/0009-0001-0727-9505) · Forschungsimpuls Dennis, Prüfkomposition Navi (KI). 100 neue synthetische Testgitter: 60 eindeutig (Original 47/60, erweiterte Testfassung 60/60), 20 mehrdeutig offen, 20 unlösbar erkannt; 4.860/4.860 Lösungswerte unabhängig abgeglichen. Der historische 49/49-Nachtrag bleibt erhalten; Überschneidungsfreiheit nicht belegt. Kein neuer Lean-Beweis, keine allgemeine P=NP-Aussage. [Bericht, Rohdaten und Prüfcode](Sudoku-Dreier-Gegenprobe-0101.md).
+
+
+## GT-MAT-NACHTRAG-0201-1233 · 02.01.2027
+
+[Bericht](GT-MAT-NACHTRAG-0201-1233.md) · [Prüfcode](GT-MAT-NACHTRAG-0201-1233.mjs) · [Rechenergebnis](GT-MAT-NACHTRAG-0201-1233.json). Acht mathematische Modellanschlüsse einschließlich maximaler Urbildgröße modulo 3^k. Erneute Gegenprüfung bestanden, Originale erhalten. Keine neue Lean-Abnahme oder allgemeine Millennium-Lösung.

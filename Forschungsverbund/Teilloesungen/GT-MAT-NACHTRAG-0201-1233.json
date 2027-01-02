@@ -1,0 +1,107 @@
+{
+  "mengen": {
+    "setCases": 65536,
+    "sizeCases": 81
+  },
+  "spiegel": {
+    "qc": 4802
+  },
+  "quer": {
+    "counts": [
+      4,
+      11,
+      12
+    ],
+    "positions": 24
+  },
+  "transfer": {
+    "states": 105,
+    "steps": 91
+  },
+  "rang": {
+    "matrices": 512,
+    "ranks": [
+      1,
+      49,
+      294,
+      168
+    ],
+    "subsets": 65536
+  },
+  "hodge": {
+    "vectors": 1554,
+    "tuples": 204204,
+    "checks": 16329,
+    "example": [
+      1,
+      3,
+      6,
+      9,
+      11,
+      11,
+      9,
+      6,
+      3,
+      1
+    ]
+  },
+  "gruppe": {
+    "group": 60,
+    "pairs": 3600,
+    "distinct": 60
+  },
+  "gleichstand": {
+    "sets": 502,
+    "candidates": 1757,
+    "broken": 1757
+  },
+  "rest": {
+    "rows": [
+      {
+        "m": 3,
+        "distinct": 6,
+        "max": 2,
+        "expected": 2,
+        "cases": 9
+      },
+      {
+        "m": 9,
+        "distinct": 36,
+        "max": 3,
+        "expected": 3,
+        "cases": 81
+      },
+      {
+        "m": 27,
+        "distinct": 297,
+        "max": 6,
+        "expected": 6,
+        "cases": 729
+      },
+      {
+        "m": 81,
+        "distinct": 2511,
+        "max": 9,
+        "expected": 9,
+        "cases": 6561
+      },
+      {
+        "m": 243,
+        "distinct": 22356,
+        "max": 18,
+        "expected": 18,
+        "cases": 59049
+      },
+      {
+        "m": 729,
+        "distinct": 199746,
+        "max": 27,
+        "expected": 27,
+        "cases": 531441
+      }
+    ],
+    "total": 597870,
+    "discriminantChecks": 597870,
+    "differenceChecks": 597870
+  }
+}
