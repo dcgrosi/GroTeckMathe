@@ -1,0 +1,3 @@
+# GT-MILO-GRENZWERTE-19 · 02.01.2027
+Werkstattregister und Originalzettel 16/18 zurückgelesen. M02 Vollständigkeit und M06 uniforme Skalierung bleiben Anschlüsse.
+M03 erste erzwungene Mischmode ohne Rückkopplung: q=k²+l², a=νq>0. Ausgangsamplituden A0 exp(-νk²t), B0 exp(-νl²t). Für b'+ab=C exp(-at), b(0)=0, folgt durch integrierenden Faktor b=Ct exp(-at). Maximum des Betrags bei t=1/a: |b|≤|C|/(ea). Vektoramplitudennorm des Restes aus 18: |C|=|A0 B0| |l²−k²|/sqrt(q), damit Schranke |A0 B0|/(eν sqrt(q)). 2700 numerische Maximumprüfungen, keine PDE-Simulation. Schriftlicher Beweis für erste erzwungene Stufe, keine Rückkopplungskontrolle oder Lean-Abnahme.

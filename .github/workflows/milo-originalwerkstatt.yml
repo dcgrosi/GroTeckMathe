@@ -1,0 +1,60 @@
+name: Milo Originalwerkstatt
+
+on:
+  push:
+    branches: [milo-eigene-werkstatt-0201]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  modulwerkstatt:
+    name: Modulregister und Werkstatt prüfen
+    runs-on: ubuntu-latest
+    steps:
+      - name: Bestand holen
+        uses: actions/checkout@v4
+
+      - name: Modulregister abgleichen
+        run: python3 -B GroCode/werkstatt/modulregister.py
+
+      - name: Gegenproben zum Modulregister
+        run: python3 -B GroCode/werkstatt/test_modulregister.py
+
+      - name: Bisherige Werkstattprüfungen
+        working-directory: GroCode/werkstatt
+        run: |
+          python3 -B werkstatt.py
+          python3 -B pruefe09.py
+          python3 -B LaOla_Anschlussprobe_2026-12-16.py
+          python3 -B GroDenKiBeziehungsSuchkern.py --test
+      - name: Eigene Rätselkette
+        run: python3 -B Forschungsverbund/Kettenprobe.py
+
+      - name: Goldener Blitz und DenKi Rätselanschluss
+        run: python3 -B GroCode/werkstatt/BlitzRaetselanschluss.py
+
+      - name: M02 Fachprobe
+        run: python3 -B GroCode/werkstatt/BlitzM02Fachprobe.py
+
+      - name: Drei weitere Fachproben
+        run: python3 -B GroCode/werkstatt/BlitzDreiFachproben.py
+
+      - name: Letzte drei Fachproben
+        run: python3 -B GroCode/werkstatt/BlitzLetzteDreiFachproben.py
+
+      - name: Drei Rückwegrätsel
+        run: python3 -B GroCode/werkstatt/BlitzRueckwegFachprobe.py
+
+      - name: Ring und Schattenrückweg
+        run: python3 -B GroCode/werkstatt/BlitzRingRueckweg.py
+
+      - name: Drei Formrätsel
+        run: python3 -B GroCode/werkstatt/BlitzFormFachprobe.py
+
+      - name: Drei Mengenrätsel
+        run: python3 -B GroCode/werkstatt/BlitzMengenFachprobe.py
+
+      - name: Gewichteter Rückweg
+        run: python3 -B GroCode/werkstatt/BlitzGewichteterRueckweg.py

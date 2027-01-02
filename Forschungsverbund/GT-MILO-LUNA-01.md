@@ -1,0 +1,2 @@
+GT-MILO-LUNA-01 · 02.01.2027
+Original Band 6, Zeilen 5572–20300. Luna 1.29 November-Fassung, nicht mit Dezember-Fassung gleichgesetzt. Auftrag: alle 27 Rätselkarten mit originaler Luna prüfen; DenKi-Sonderadapter zurückstellen. Original unverändert, Testkopie.

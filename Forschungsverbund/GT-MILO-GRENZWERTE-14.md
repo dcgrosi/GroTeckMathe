@@ -1,0 +1,3 @@
+# GT-MILO-GRENZWERTE-14 · 02.01.2027
+Dennis erkennt Ähnlichkeit mit seiner Dreier-Lernkette; Originalgleichheit offen.
+Anschluss GroUniversalRingverbund.lean, GroPositionRueckweg, und GroDreierPhasenrueckweg.lean. Für L=8*3^j, 0≤r<L, d∈{0,1,2}, x=r+dL definiere Spiegelabstand D_L(r)=min(r,L-r). Dann D_{3L}(x)≥D_L(r), da x≥r und 3L−x=(3−d)L−r≥L−r. Daher bleibt ein einmal positiver unnormierter Abstand auf allen weiteren Stufen mindestens so groß. Normierter Abstand dagegen kann verschwinden: fester Index r=1, D_L(1)/L=1/L→0. 236184 exakte Übergangsprüfungen. Neuer schriftlicher Satz, keine Lean-Abnahme. Kein Nachweis einer physikalischen Massenlücke oder Riemann-/Navier-Stokes-Lösung. Original-Lernkette und vollständiger Kartenverbund noch nicht geprüft.

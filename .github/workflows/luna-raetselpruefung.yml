@@ -1,0 +1,22 @@
+name: Luna Rätselprüfung
+on:
+  push:
+    branches: [milo-eigene-werkstatt-0201]
+jobs:
+  pruefung:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -B GroCode/werkstatt/LunaRaetselpruefung.py
+
+      - run: python3 -B GroCode/werkstatt/LunaWerkstattanschluss.py
+
+      - run: python3 -B GroCode/werkstatt/LunaMathematikVerbund.py
+
+      - run: python3 -B GroCode/werkstatt/LunaOriginaltexte.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: LunaOriginaltextbefunde
+          path: GroCode/werkstatt/LunaOriginaltextbefunde.json
+
+      - run: node Forschungsverbund/BlitzMillSchatten.mjs
