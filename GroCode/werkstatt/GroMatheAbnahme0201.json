@@ -1,0 +1,24 @@
+{
+  "Datum": "2027-01-02",
+  "Originalmodule": 66,
+  "Abnahmen": [
+    {
+      "Kennung": "GroWirbelRestPruefung",
+      "Saetze": 3,
+      "Quelle": "https://docs.google.com/document/d/1bCRap7mG-4nzvBN_Q-7J0yf9kPfk5bap/edit"
+    },
+    {
+      "Kennung": "GroBeweisverbundGegenprobe",
+      "Saetze": 8,
+      "Quelle": "https://docs.google.com/document/d/174UfqY78begVpr5gDR8leGej-kndjzae/edit"
+    }
+  ],
+  "GesamtAlgebra": 20,
+  "Korrektur": "curl(U×V)_x=+cos(z)cos(2x), nicht minus",
+  "Raetsel": {
+    "M03": "Skalarer Schluss widerlegt; PDE-Struktur offen",
+    "M02": "Nullstellenanschluss offen",
+    "M06": "Spektralanschluss offen"
+  },
+  "Grenze": "Abnahmeberichte gelesen, keine erneute Lean-Ausführung; keine vollständige Lösung"
+}
