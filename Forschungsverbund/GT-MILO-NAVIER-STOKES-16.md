@@ -1,0 +1,3 @@
+# GT-MILO-NAVIER-STOKES-16 · 02.01.2027
+Quelle: Forschungsverbund/Millennium-Zweite-Pruefsatzrunde.md, M03 Fourier-Teilklasse; Anschluss GT-MILO-YANG-MILLS-15.
+Für m>0, νt>0 maximiert r=sqrt(m/(2νt)) die Funktion r^m exp(-νtr²), denn ihre logarithmische Ableitung ist m/r−2νtr. Maximum (m/(2eνt))^(m/2). Für die entkoppelte Scherströmung folgt per Parseval die L²-Abschätzung ||∂^α u(t)||₂ ≤ (m/(2eνt))^(m/2)||u(0)||₂, |α|=m. Schriftlicher Beweis, keine Lean-Abnahme. Allgemeine nichtlineare 3D-Regularität offen.
