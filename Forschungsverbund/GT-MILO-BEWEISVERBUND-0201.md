@@ -1,0 +1,2 @@
+# Beweisverbund · 02.01.2027
+Arbeitsentscheidung: keine weiteren isolierten Abschätzungen ohne Schließung einer Beweiskante. M03 priorisiert; M02 und M06 Originalanschlüsse fehlen. Vorbestand 20–51 bleibt erhalten. Ziel: gleichmäßige H¹-Schranke für feste glatte Anfangsdaten auf jedem endlichen Zeitintervall, unabhängig vom Galerkin-Schnitt. GroModulkette als Prüfkriterium, keine Gleichsetzung von Modell und Original.
