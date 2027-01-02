@@ -51,3 +51,7 @@ Dennis Christian Großer · [ORCID 0009-0001-0727-9505](https://orcid.org/0009-0
 
 ## GT-MAT-SATZBESTAND-0101
 [883er-Bestand, Gegenprobe und 15 neue Lean-Deklarationen](Satzbestand-0101.md) · ORCID [0009-0001-0727-9505](https://orcid.org/0009-0001-0727-9505).
+
+
+## GT-MAT-PUB-0201 · 02.01.2027
+[GT-MAT-PUB-0201, Quellen und Prüfprotokolle](Lean-Quellen-0201/README.md) · 84 einzeln geprüfte Deklarationen, darunter 23 Korrekturfassungen; zwei weitere Mathlib-Quellen-Aussagen separat öffentlich. [ORCID 0009-0001-0727-9505](https://orcid.org/0009-0001-0727-9505). Historische Originale erhalten.

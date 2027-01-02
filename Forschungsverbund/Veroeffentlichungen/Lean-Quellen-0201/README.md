@@ -1,0 +1,36 @@
+# GT-MAT-PUB-0201 – geprüfte Lean-Quellen
+
+Dennis Christian Großer · [ORCID 0009-0001-0727-9505](https://orcid.org/0009-0001-0727-9505) · GroTeck Hausmeisterservice / KiBi Spezial. Forschungsimpulse von Dennis, Formalisierung und Dokumentation mit KI-Unterstützung (Navi, Sunny und in den Quellen benannte Mitwirkende).
+
+## Deutsch
+Freigabe 02.01.2027. Neun einzeln reproduzierte Dateien, **84 theorem/lemma-Deklarationen**, davon 57 bisher intern, vier bereits als DOI-Bericht veröffentlichte Aussagen in strikter Syntaxfassung, 23 korrigierte historische Deklarationen. Alle neun Quellen sind bytegleich mit ihren jeweiligen geprüften Originalen bzw. getrennten Korrekturfassungen; die öffentlichen Dateinamen der vier Korrekturdateien sind vereinheitlicht, Inhalte bleiben gleich. Historische Entwürfe mit veralteten Kommentaren und roten Beweisen bleiben unverändert archiviert. Neue öffentliche Korrekturfassungen sind keine zusätzlichen unabhängigen Entdeckungen.
+
+Prüfstand: Lean 4.37.1, warningAsError=true, neun Einzeldateien Exit 0; pro Deklaration eine explizite Axiomabfrage, kein sorryAx. Bestehende zusätzliche Axiomabfragen wiederholen einige Ausgaben. Die Sätze sind nicht notwendigerweise gemeinsam importierbar (zwei historische Fassungen verwenden gleiche Namensräume und Definitionen), daher jeweils einzeln prüfen. Abgleich aller 56 bisherigen öffentlichen Lean-Quellen auf Namens- und wörtliche Aussageüberschneidungen: drei gleichnamige Kurzbezeichner mit anderer Aussage und anderem Namensraum; keine identische normalisierte Quell-Aussage in dieser Stichmethode. Inhaltlich äquivalente Aussagen, bekannte klassische Ergebnisse und Spezialisierungen können dennoch vorkommen. Kein Vollvergleich mathematischer Äquivalenz, keine allgemeine Millennium-Lösung oder externe wissenschaftliche Begutachtung.
+
+| Quelle (in diesem Verzeichnis) | Deklarationen | Fachlicher Anschluss | Git-Blob (Original / Korrekturfassung) |
+|---|---:|---|---|
+| [GroRingverteilung.lean](GroRingverteilung.lean) · [Prüflog](GroRingverteilung.lean.log) | 1 | Geometrische Zustandszahlsumme; eigene Ringdarstellung auf Grundlage elementarer Potenzrechnung. | `6bb9afa1d26a1d2a571cd7fe83d3dc8db7d337a8` |
+| [GroRueckwegNeun.lean](GroRueckwegNeun.lean) · [Prüflog](GroRueckwegNeun.lean.log) | 37 | Parität, invertierbare Blockabbildungen, endliche Ringbeispiele und Rückwege. | `0d161f170a6e221f38f2739770eff8398cf66f43` |
+| [Spiegelmitten.lean](Spiegelmitten.lean) · [Prüflog](Spiegelmitten.lean.log) | 8 | Zentrierte affine Rekursion und Punktspiegelung in angegebenen Modellen. | `adda2b3cfeb4cd591eb3e96ebd95337be09f7be9` |
+| [GroQuadratZweiBeobachtungen.lean](GroQuadratZweiBeobachtungen.lean) · [Prüflog](GroQuadratZweiBeobachtungen.lean.log) | 4 | Zwei verschobene Beobachtungen quadratischer Abbildungen; kein Mandelbrot-Satz. | `7dcdcea80c065c3c1b0a4e6d4019bb57512d2e5d` |
+| [GroVerbundAnschluesse.lean](GroVerbundAnschluesse.lean) · [Prüflog](GroVerbundAnschluesse.lean.log) | 7 | Restklassen, Ein-/Ausschluss und Summe-/Differenz-Rückweg. Dennis, Navi und Sunny. | `1220257583a56a640217ac423004d3dc045665b9` |
+| [GroKorrekturVierStrikt.lean](GroKorrekturVierStrikt.lean) · [Prüflog](GroKorrekturVierStrikt.lean.log) | 4 | Vier bereits berichtete Teilresultate; aktualisierte Beweissyntax, keine neue Entdeckung. DOI 10.5281/zenodo.25823658. | `2ec9bd9cfad95883eed1aa7f7fa0aa0f55675136` |
+| [GroZahlentheorieVerbundKorrektur.lean](GroZahlentheorieVerbundKorrektur.lean) · [Prüflog](GroZahlentheorieVerbundKorrektur.lean.log) | 10 | Zehn Korrekturaussagen der historischen Fassung; nur enge Teilresultate. | `3546c2b4bd8f7adfdf32baea58eab47edc00a24c` |
+| [IntegerReflectionCoordinatesKorrektur.lean](IntegerReflectionCoordinatesKorrektur.lean) · [Prüflog](IntegerReflectionCoordinatesKorrektur.lean.log) | 3 | Drei korrigierte ganzzahlige Reflexionsaussagen; elementare Algebra. | `11340dced91b9d048c84b0e4e848c00d1d2ee1bf` |
+| [NumberTheoryReflectionKorrektur.lean](NumberTheoryReflectionKorrektur.lean) · [Prüflog](NumberTheoryReflectionKorrektur.lean.log) | 10 | Zehn korrigierte Aussagen, teilweise gleichwertig zu anderen Fachfassungen; getrennt prüfen. | `857f1783bda73550c9a8c0d264c07f174679c43c` |
+
+Die erste lokale Modulregisterprobe meldete 13 Navigationsfehler (Quellmodule-Zeilen und Gesamtzahlen noch nicht nachgezogen); Originale blieben erhalten. Die bestehenden Projektübersichten wurden angepasst, erneuter Registertest: 65 Module, 0 Fehler, 0 Hinweise; 21/21 Gegenproben PASS vor Veröffentlichung.
+
+## Separater Mathlib-Prüfweg
+Zwei weitere unveränderte Aussagen sind aufgrund des nachgewiesenen früheren Einzel-PASS und identischen Quellblobs [auf GitLab veröffentlicht](https://gitlab.com/dcgrosi/groteck-pruefstand/-/blob/de0b1d4aff9097186b7dc99f5cff2d24ce42b673/Forschungsverbund/Veroeffentlichungen/Mathlib/GroErhaltung.lean). Kein neuer Mathlib-Lauf am 02.01.; historischer Gesamtjob war wegen anderer Originaldateien rot. Haupt-Repository bleibt ohne Mathlib-Import.
+
+## Sichtbarkeitsbilanz
+Originalzählbasis 898: 808 vorher öffentlich + 63 grüne Originalpositionen jetzt öffentlich (57 + 4 in strikter Fassung + 2 Mathlib) = **871 vertretene ursprüngliche Satzdeklarationen aus grünem Bestand**. Die 27 historischen roten Originalpositionen bleiben privat; 23 werden durch neue grüne Korrekturfassungen abgedeckt, vier durch die vorhandene öffentliche Ketten-Schatten-Gegenfassung. Nicht als neue 23 auf 898 addieren. Nach Übernahme in den Hauptzweig 774 deklarierte Sätze in 65 Hauptdateien (690 + 84); 120 weitere öffentliche Deklarationen außerhalb (118 + 2). Die 894 sichtbaren Quell-Deklarationen sind eine Dateiinhaltszählung mit Korrekturvarianten, keine Zahl unabhängiger Ergebnisse. Die Quell-Originale sind aufbewahrt.
+
+## Weiterer wissenschaftlicher Nachweis
+Bestehende Verfahren: [Wall 1960, Fibonacci Series Modulo m](https://doi.org/10.1080/00029890.1960.11989541); [Renault, The Period, Rank, and Order of the (a,b)-Fibonacci Sequence Mod m](https://webspace.ship.edu/msrenault/fibonacci/RenaultPeriodRankOrderMathMag.pdf). Eigenständige Kandidaten: [ternärer Phasenrückweg, externer Maschinenprüflauf und offene unabhängige Begutachtung](https://github.com/dcgrosi/GroTeckMathe/issues/96); [abgegrenzte Ringwechselregel](../../../GroTeckRaetsel/Ringgegenprobe-GitLab.md). Eine Literatursuche ist keine weltweite Neuheitsgarantie. Nächster Schritt: eine konkrete Aussage mit Beweisskizze, Vergleich zur Literatur, exaktem Quellcommit, reproduzierbarer Gegenprobe und Geltungsbereich in einer zitierbaren Fassung; externe mathematische Begutachtung ausdrücklich erbitten. Kein neuer DOI oder ORCID-Werkereintrag behauptet.
+
+## English
+Nine individually verified Lean 4.37.1 source files contain 84 declarations, including 23 corrected historical declarations. Two Mathlib declarations are published separately with a historical per-file PASS and matching source hash. The baseline count of 898 is not a count of independent discoveries. No general Millennium-problem solution, novelty certification or human peer review is claimed.
+
+[Satzbestand](../Satzbestand-0101.md) · [Veröffentlichungsregister](../README.md) · [Forschungsregister](../../../Forschungsregister.md) · [Rätselregister](../../../GroTeckRaetsel/Raetselregister.md) · [ORCID](https://orcid.org/0009-0001-0727-9505).

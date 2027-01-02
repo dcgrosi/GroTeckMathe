@@ -1,5 +1,5 @@
 {
-  "Stand": "31.12.2026",
+  "Stand": "02.01.2027",
   "Kennung": "GT-MODULREGISTER-3112",
   "Hinweis": "Verzeichnis mit Verweisen; die Originaldateien bleiben an ihren Pfaden. Ein Registereintrag ist keine Freigabe. Der Altbestand verweist für Einzelheiten auf die Originaldateien.",
   "Module": [
@@ -763,6 +763,141 @@
         "GroTeckRaetsel/U04/README.md",
         "GroTeckRaetsel/W-01/README.md",
         "Forschungsverbund/Teilloesungen/GT-SUDOKU-TRANSFER-LEAN-0101.log"
+      ]
+    },
+    {
+      "Kennung": "GroRingverteilung",
+      "Art": "Lean",
+      "Datei": "Forschungsverbund/Veroeffentlichungen/Lean-Quellen-0201/GroRingverteilung.lean",
+      "Projekt": "02-Zahlenketten-Ringe",
+      "Herkunft": "Eigener GroTeck-Forschungsbestand Dennis Christian Großer, ORCID 0009-0001-0727-9505; KI-Unterstützung und Quellenherkunft im Freigabebericht; GroRingverteilung.lean",
+      "Zweck": "Geometrische Zustandszahlsumme; eigene Ringdarstellung auf Grundlage elementarer Potenzrechnung.",
+      "Voraussetzungen": [],
+      "Ergebnis": "1 Deklarationen; Lean 4.37.1 strict PASS, Axiomabfragen ohne sorryAx; keine Neuheitsbehauptung.",
+      "Freigabe": "02.01.2027 durch Dennis; unveränderte freigegebene Fassung, historische Fehler bleiben erhalten.",
+      "Rueckweg": "Projekte/02-Zahlenketten-Ringe/README.md",
+      "Quellen": [
+        "Forschungsverbund/Veroeffentlichungen/Lean-Quellen-0201/README.md"
+      ]
+    },
+    {
+      "Kennung": "GroRueckwegNeun",
+      "Art": "Lean",
+      "Datei": "Forschungsverbund/Veroeffentlichungen/Lean-Quellen-0201/GroRueckwegNeun.lean",
+      "Projekt": "02-Zahlenketten-Ringe",
+      "Herkunft": "Eigener GroTeck-Forschungsbestand Dennis Christian Großer, ORCID 0009-0001-0727-9505; KI-Unterstützung und Quellenherkunft im Freigabebericht; GroRueckwegNeun.lean",
+      "Zweck": "Parität, invertierbare Blockabbildungen, endliche Ringbeispiele und Rückwege.",
+      "Voraussetzungen": [],
+      "Ergebnis": "37 Deklarationen; Lean 4.37.1 strict PASS, Axiomabfragen ohne sorryAx; keine Neuheitsbehauptung.",
+      "Freigabe": "02.01.2027 durch Dennis; unveränderte freigegebene Fassung, historische Fehler bleiben erhalten.",
+      "Rueckweg": "Projekte/02-Zahlenketten-Ringe/README.md",
+      "Quellen": [
+        "Forschungsverbund/Veroeffentlichungen/Lean-Quellen-0201/README.md"
+      ]
+    },
+    {
+      "Kennung": "Spiegelmitten",
+      "Art": "Lean",
+      "Datei": "Forschungsverbund/Veroeffentlichungen/Lean-Quellen-0201/Spiegelmitten.lean",
+      "Projekt": "03-Spiegelung-Geometrie",
+      "Herkunft": "Eigener GroTeck-Forschungsbestand Dennis Christian Großer, ORCID 0009-0001-0727-9505; KI-Unterstützung und Quellenherkunft im Freigabebericht; Spiegelmitten.lean",
+      "Zweck": "Zentrierte affine Rekursion und Punktspiegelung in angegebenen Modellen.",
+      "Voraussetzungen": [],
+      "Ergebnis": "8 Deklarationen; Lean 4.37.1 strict PASS, Axiomabfragen ohne sorryAx; keine Neuheitsbehauptung.",
+      "Freigabe": "02.01.2027 durch Dennis; unveränderte freigegebene Fassung, historische Fehler bleiben erhalten.",
+      "Rueckweg": "Projekte/03-Spiegelung-Geometrie/README.md",
+      "Quellen": [
+        "Forschungsverbund/Veroeffentlichungen/Lean-Quellen-0201/README.md"
+      ]
+    },
+    {
+      "Kennung": "GroQuadratZweiBeobachtungen",
+      "Art": "Lean",
+      "Datei": "Forschungsverbund/Veroeffentlichungen/Lean-Quellen-0201/GroQuadratZweiBeobachtungen.lean",
+      "Projekt": "06-Eigene-Raetsel-Fachgebiete",
+      "Herkunft": "Eigener GroTeck-Forschungsbestand Dennis Christian Großer, ORCID 0009-0001-0727-9505; KI-Unterstützung und Quellenherkunft im Freigabebericht; GroQuadratZweiBeobachtungen.lean",
+      "Zweck": "Zwei verschobene Beobachtungen quadratischer Abbildungen; kein Mandelbrot-Satz.",
+      "Voraussetzungen": [],
+      "Ergebnis": "4 Deklarationen; Lean 4.37.1 strict PASS, Axiomabfragen ohne sorryAx; keine Neuheitsbehauptung.",
+      "Freigabe": "02.01.2027 durch Dennis; unveränderte freigegebene Fassung, historische Fehler bleiben erhalten.",
+      "Rueckweg": "Projekte/06-Eigene-Raetsel-Fachgebiete/README.md",
+      "Quellen": [
+        "Forschungsverbund/Veroeffentlichungen/Lean-Quellen-0201/README.md"
+      ]
+    },
+    {
+      "Kennung": "GroVerbundAnschluesse",
+      "Art": "Lean",
+      "Datei": "Forschungsverbund/Veroeffentlichungen/Lean-Quellen-0201/GroVerbundAnschluesse.lean",
+      "Projekt": "06-Eigene-Raetsel-Fachgebiete",
+      "Herkunft": "Eigener GroTeck-Forschungsbestand Dennis Christian Großer, ORCID 0009-0001-0727-9505; KI-Unterstützung und Quellenherkunft im Freigabebericht; GroVerbundAnschluesse.lean",
+      "Zweck": "Restklassen, Ein-/Ausschluss und Summe-/Differenz-Rückweg. Dennis, Navi und Sunny.",
+      "Voraussetzungen": [],
+      "Ergebnis": "7 Deklarationen; Lean 4.37.1 strict PASS, Axiomabfragen ohne sorryAx; keine Neuheitsbehauptung.",
+      "Freigabe": "02.01.2027 durch Dennis; unveränderte freigegebene Fassung, historische Fehler bleiben erhalten.",
+      "Rueckweg": "Projekte/06-Eigene-Raetsel-Fachgebiete/README.md",
+      "Quellen": [
+        "Forschungsverbund/Veroeffentlichungen/Lean-Quellen-0201/README.md"
+      ]
+    },
+    {
+      "Kennung": "GroKorrekturVierStrikt",
+      "Art": "Lean",
+      "Datei": "Forschungsverbund/Veroeffentlichungen/Lean-Quellen-0201/GroKorrekturVierStrikt.lean",
+      "Projekt": "04-Zahlentheorie",
+      "Herkunft": "Eigener GroTeck-Forschungsbestand Dennis Christian Großer, ORCID 0009-0001-0727-9505; KI-Unterstützung und Quellenherkunft im Freigabebericht; GT-3112-KorrekturVier-Strikt.lean",
+      "Zweck": "Vier bereits berichtete Teilresultate; aktualisierte Beweissyntax, keine neue Entdeckung. DOI 10.5281/zenodo.25823658.",
+      "Voraussetzungen": [],
+      "Ergebnis": "4 Deklarationen; Lean 4.37.1 strict PASS, Axiomabfragen ohne sorryAx; keine Neuheitsbehauptung.",
+      "Freigabe": "02.01.2027 durch Dennis; unveränderte freigegebene Fassung, historische Fehler bleiben erhalten.",
+      "Rueckweg": "Projekte/04-Zahlentheorie/README.md",
+      "Quellen": [
+        "Forschungsverbund/Veroeffentlichungen/Lean-Quellen-0201/README.md"
+      ]
+    },
+    {
+      "Kennung": "GroZahlentheorieVerbundKorrektur",
+      "Art": "Lean",
+      "Datei": "Forschungsverbund/Veroeffentlichungen/Lean-Quellen-0201/GroZahlentheorieVerbundKorrektur.lean",
+      "Projekt": "04-Zahlentheorie",
+      "Herkunft": "Eigener GroTeck-Forschungsbestand Dennis Christian Großer, ORCID 0009-0001-0727-9505; KI-Unterstützung und Quellenherkunft im Freigabebericht; GroZahlentheorieVerbund-Korrektur.lean",
+      "Zweck": "Zehn Korrekturaussagen der historischen Fassung; nur enge Teilresultate.",
+      "Voraussetzungen": [],
+      "Ergebnis": "10 Deklarationen; Lean 4.37.1 strict PASS, Axiomabfragen ohne sorryAx; keine Neuheitsbehauptung.",
+      "Freigabe": "02.01.2027 durch Dennis; unveränderte freigegebene Fassung, historische Fehler bleiben erhalten.",
+      "Rueckweg": "Projekte/04-Zahlentheorie/README.md",
+      "Quellen": [
+        "Forschungsverbund/Veroeffentlichungen/Lean-Quellen-0201/README.md"
+      ]
+    },
+    {
+      "Kennung": "IntegerReflectionCoordinatesKorrektur",
+      "Art": "Lean",
+      "Datei": "Forschungsverbund/Veroeffentlichungen/Lean-Quellen-0201/IntegerReflectionCoordinatesKorrektur.lean",
+      "Projekt": "03-Spiegelung-Geometrie",
+      "Herkunft": "Eigener GroTeck-Forschungsbestand Dennis Christian Großer, ORCID 0009-0001-0727-9505; KI-Unterstützung und Quellenherkunft im Freigabebericht; IntegerReflectionCoordinates-Korrektur.lean",
+      "Zweck": "Drei korrigierte ganzzahlige Reflexionsaussagen; elementare Algebra.",
+      "Voraussetzungen": [],
+      "Ergebnis": "3 Deklarationen; Lean 4.37.1 strict PASS, Axiomabfragen ohne sorryAx; keine Neuheitsbehauptung.",
+      "Freigabe": "02.01.2027 durch Dennis; unveränderte freigegebene Fassung, historische Fehler bleiben erhalten.",
+      "Rueckweg": "Projekte/03-Spiegelung-Geometrie/README.md",
+      "Quellen": [
+        "Forschungsverbund/Veroeffentlichungen/Lean-Quellen-0201/README.md"
+      ]
+    },
+    {
+      "Kennung": "NumberTheoryReflectionKorrektur",
+      "Art": "Lean",
+      "Datei": "Forschungsverbund/Veroeffentlichungen/Lean-Quellen-0201/NumberTheoryReflectionKorrektur.lean",
+      "Projekt": "04-Zahlentheorie",
+      "Herkunft": "Eigener GroTeck-Forschungsbestand Dennis Christian Großer, ORCID 0009-0001-0727-9505; KI-Unterstützung und Quellenherkunft im Freigabebericht; NumberTheoryReflection-Korrektur.lean",
+      "Zweck": "Zehn korrigierte Aussagen, teilweise gleichwertig zu anderen Fachfassungen; getrennt prüfen.",
+      "Voraussetzungen": [],
+      "Ergebnis": "10 Deklarationen; Lean 4.37.1 strict PASS, Axiomabfragen ohne sorryAx; keine Neuheitsbehauptung.",
+      "Freigabe": "02.01.2027 durch Dennis; unveränderte freigegebene Fassung, historische Fehler bleiben erhalten.",
+      "Rueckweg": "Projekte/04-Zahlentheorie/README.md",
+      "Quellen": [
+        "Forschungsverbund/Veroeffentlichungen/Lean-Quellen-0201/README.md"
       ]
     }
   ]

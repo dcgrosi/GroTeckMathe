@@ -1,0 +1,9 @@
+Lean 4.37.1; Einzeldatei mit zusätzlichen #print axioms je Deklaration; Exit 0.
+'GroQuadratZweiBeobachtungen.QuadratSpiegel' depends on axioms: [propext]
+'GroQuadratZweiBeobachtungen.VerschobenerUnterschied' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GroQuadratZweiBeobachtungen.ZweiQuadratBeobachtungen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GroQuadratZweiBeobachtungen.IterationsKollisionBleibt' does not depend on any axioms
+'GroQuadratZweiBeobachtungen.QuadratSpiegel' depends on axioms: [propext]
+'GroQuadratZweiBeobachtungen.VerschobenerUnterschied' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GroQuadratZweiBeobachtungen.ZweiQuadratBeobachtungen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GroQuadratZweiBeobachtungen.IterationsKollisionBleibt' does not depend on any axioms
