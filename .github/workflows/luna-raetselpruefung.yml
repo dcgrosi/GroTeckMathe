@@ -1,0 +1,10 @@
+name: Luna Rätselprüfung
+on:
+  push:
+    branches: [milo-eigene-werkstatt-0201]
+jobs:
+  pruefung:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -B GroCode/werkstatt/LunaRaetselpruefung.py
