@@ -1,0 +1,52 @@
+name: Luna Mathematik Originalprüfung
+
+on:
+  push:
+    branches: [milo-eigene-werkstatt-0201]
+
+jobs:
+  gegenpruefung:
+    name: Jede Lean-Datei beweisen lassen (kein sorry)
+    runs-on: ubuntu-latest
+    steps:
+      - name: Bestand holen
+        uses: actions/checkout@v4
+
+      - name: Lean in der Version aus lean-toolchain laden
+        run: |
+          curl -sSfL https://elan.lean-lang.org/elan-init.sh | sh -s -- -y
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+
+      - name: Alle Lean-Dateien selbst beweisen lassen
+        run: |
+          set -e
+          status=0
+          modulpfad=$(mktemp -d)
+          trap 'rm -rf "$modulpfad"' EXIT
+          export LEAN_PATH="$modulpfad${LEAN_PATH:+:$LEAN_PATH}"
+          # Module, die von anderen importiert werden, zuerst mit olean bauen
+          basis_module=(GroKugelVerbund.lean GroUebergang.lean GroDoppelspiegel.lean GroUniversalformel.lean GroAllesPro.lean GroModulbauplan.lean GroRaetselAbnahme.lean GroRaetselVerbund.lean GroPaarmodell.lean GroRingentfaltung.lean GroMengenerhaltung.lean GroEigeneRaetsel.lean GroKugelbuendel.lean GroZwischenketten.lean GroSpiegelachsen.lean GroUniversalRingverbund.lean GroUniversalSelbstpruefung.lean)
+          for m in "${basis_module[@]}"; do
+            [ -f "$m" ] || continue
+            echo "::group::lean $m (basis, olean)"
+            ausgabe=$(lean -o "$modulpfad/${m%.lean}.olean" "$m" 2>&1) || { echo "$ausgabe"; echo "::endgroup::"; echo "::error file=$m::Lean-Lauf fehlgeschlagen"; status=1; continue; }
+            echo "$ausgabe"
+            if grep -Fq "declaration uses 'sorry'" <<< "$ausgabe" || grep -Fq 'sorryAx' <<< "$ausgabe"; then
+              echo "::error file=$m::Ein Beweis nutzt sorry"; status=1
+            fi
+            echo "::endgroup::"
+          done
+          # Alle übrigen Dateien einzeln prüfen
+          while IFS= read -r -d '' datei; do
+            case "$datei" in
+              GroKugelVerbund.lean|GroUebergang.lean|GroDoppelspiegel.lean|GroUniversalformel.lean|GroAllesPro.lean|GroModulbauplan.lean|GroRaetselAbnahme.lean|GroRaetselVerbund.lean|GroPaarmodell.lean|GroRingentfaltung.lean|GroMengenerhaltung.lean|GroEigeneRaetsel.lean|GroKugelbuendel.lean|GroZwischenketten.lean|GroSpiegelachsen.lean|GroUniversalRingverbund.lean|GroUniversalSelbstpruefung.lean) continue ;;
+            esac
+            echo "::group::lean $datei"
+            ausgabe=$(lean "$datei" 2>&1) || { echo "$ausgabe"; echo "::endgroup::"; echo "::error file=$datei::Lean-Lauf fehlgeschlagen"; status=1; continue; }
+            echo "$ausgabe"
+            if grep -Fq "declaration uses 'sorry'" <<< "$ausgabe" || grep -Fq 'sorryAx' <<< "$ausgabe"; then
+              echo "::error file=$datei::Ein Beweis nutzt sorry"; status=1
+            fi
+            echo "::endgroup::"
+          done < <(git ls-files -z '*.lean')
+          exit $status
